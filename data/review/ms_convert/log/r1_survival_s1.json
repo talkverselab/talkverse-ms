@@ -1,0 +1,85 @@
+{
+ "ep": "r1_survival_s1",
+ "file": "assets/data/dialogues/R1/survival/r1_survival_s1.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "와룽에서 나시고렝을 시키며 「조금만 맵게」라고 했는데, Bu Sri 의 「조금」은 차원이 달랐다",
+   "after": "와룽에서 나시고렝을 시키며 「조금만 맵게」라고 했는데, Mak Cik Rosnah 의 「조금」은 차원이 달랐다",
+   "why": "인물 이름 Bu Sri→Mak Cik Rosnah"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Mau pesan apa?",
+    "pedas sedikit",
+    "ya",
+    "Lho"
+   ],
+   "after": [
+    "Nak pesan apa?",
+    "pedas sikit",
+    "ya",
+    "Eh"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kak, mau pesan apa?",
+   "after": "Kak, nak pesan apa?",
+   "why": "Mau → Nak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Nasi goreng satu ya, Bu.",
+   "after": "Nasi goreng satu ya, Mak Cik.",
+   "why": "Bu → Mak Cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pedas atau nggak, Kak?",
+   "after": "Nak pedas atau tak, Kak?",
+   "why": "Pedas atau nggak → Nak pedas atau tak"
+  },
+  {
+   "where": "turn 4",
+   "before": "Sedikit aja deh, Bu.",
+   "after": "Sikit je, Mak Cik.",
+   "why": "Sedikit aja deh → Sikit je, Bu → Mak Cik"
+  },
+  {
+   "where": "turn 5",
+   "before": "Siap! Sedikit banget ya… eh, kebanyakan!",
+   "after": "Baik! Sikit je ya… eh, terlebih banyak!",
+   "why": "Siap → Baik, Sedikit banget → Sikit je, kebanyakan → terlebih banyak(말레이 kebanyakan = 대부분)"
+  },
+  {
+   "where": "turn 6",
+   "before": "Bu! Itu bukan sedikit!",
+   "after": "Mak Cik! Itu bukan sikit!",
+   "why": "Bu → Mak Cik, sedikit → sikit"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lho, ini sedikit buat orang sini.",
+   "after": "Eh, ni sikit untuk orang sini.",
+   "why": "Lho → Eh, ini → ni, sedikit → sikit, buat → untuk"
+  },
+  {
+   "where": "turn 8",
+   "before": "Es teh manis tiga dong.",
+   "after": "Teh ais tiga, tolong.",
+   "why": "Es teh manis tiga dong → Teh ais tiga, tolong(말레이 teh ais 는 이미 달다)"
+  }
+ ],
+ "doubt": []
+}

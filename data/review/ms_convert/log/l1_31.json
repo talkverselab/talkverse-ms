@@ -1,0 +1,91 @@
+{
+ "ep": "l1_31",
+ "file": "assets/data/dialogues/R1/study/l1_31.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 에게 인도네시아어 문장이 맞는지 봐 달라고 부탁하는 채팅",
+   "after": "Amir 에게 말레이어 문장이 맞는지 봐 달라고 부탁하는 채팅",
+   "why": "인물 이름 Raka→Amir, 인도네시아어 → 말레이어"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "tolong cek",
+    "bangun tidur",
+    "malu banget"
+   ],
+   "after": [
+    "tolong semak",
+    "bangun tidur",
+    "malu sangat"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Raka, tolong cek kalimatku, nih.",
+   "after": "Amir, tolong semak ayat aku ni.",
+   "why": "Raka → Amir, cek → semak(말레이 표준), kalimatku nih → ayat aku ni(kalimat 은 말레이에서 '문장' 아닌 '절·구' 쪽, ayat 사용)"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Raka, 내 문장 좀 봐 줘.",
+   "after": "Amir, 내 문장 좀 봐 줘.",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Boleh. Kalimatnya tentang apa?",
+   "after": "Boleh. Ayat tu pasal apa?",
+   "why": "Kalimatnya → Ayat tu, tentang → pasal(입말)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Tentang pagiku. Aku bangun rumah tiap pagi.",
+   "after": "Pasal pagi aku. Aku bangun rumah setiap pagi.",
+   "why": "Tentang pagiku → Pasal pagi aku, tiap → setiap"
+  },
+  {
+   "where": "turn 4",
+   "before": "Hebat! Tiap pagi bikin rumah baru?",
+   "after": "Hebat! Setiap pagi bina rumah baru?",
+   "why": "Tiap → Setiap, bikin → bina(말레이 '짓다')"
+  },
+  {
+   "where": "turn 5",
+   "before": "Hah? Maksudku bangun tidur di rumah.",
+   "after": "Hah? Maksud aku bangun tidur di rumah.",
+   "why": "Maksudku → Maksud aku"
+  },
+  {
+   "where": "turn 6",
+   "before": "Oh, harusnya bangun di rumah.",
+   "after": "Oh, sepatutnya bangun di rumah.",
+   "why": "harusnya → sepatutnya"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aduh, malu banget aku.",
+   "after": "Aduh, malu sangat aku.",
+   "why": "banget → sangat"
+  },
+  {
+   "where": "turn 8",
+   "before": "Padahal rumahnya mau kubeli, sih.",
+   "after": "Padahal aku nak beli rumah tu, tau.",
+   "why": "rumahnya mau kubeli, sih → aku nak beli rumah tu, tau"
+  }
+ ],
+ "doubt": [
+  "핵심 농담 bangun(깨다/짓다): 말레이어에서도 'bangun rumah' 은 어색하나 비표준적으로 '짓다' 로 읽혀 농담이 이어짐(표준은 membina/membangunkan rumah). 확신 중간"
+ ]
+}

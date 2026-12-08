@@ -1,0 +1,73 @@
+{
+ "ep": "l1_44",
+ "file": "assets/data/dialogues/R1/life/l1_44.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Pokoknya",
+    "Aku nggak tahan",
+    "asal kamu temani"
+   ],
+   "after": [
+    "Pendek kata",
+    "Aku tak tahan",
+    "asalkan kau temankan"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Omku jualan buah, sekarang dia kaya banget.",
+   "after": "Pak Su aku jual buah, sekarang dia kaya gila.",
+   "why": "Omku → Pak Su aku, jualan → jual, banget → gila"
+  },
+  {
+   "where": "turn 2",
+   "before": "Serius? Hidupnya pasti bagai tuan besar ya.",
+   "after": "Serius? Hidupnya mesti macam tuan besar kan.",
+   "why": "pasti → mesti, bagai → macam, ya → kan"
+  },
+  {
+   "where": "turn 3",
+   "before": "Iya, pembelinya laki-laki, perempuan, semua antre panjang.",
+   "after": "Ya, pembeli lelaki, perempuan, semua beratur panjang.",
+   "why": "Iya → Ya, laki-laki → lelaki, antre → beratur"
+  },
+  {
+   "where": "turn 4",
+   "before": "Rahasianya apa sih? Buahnya manis banget?",
+   "after": "Apa rahsianya? Buahnya manis sangat ke?",
+   "why": "Rahasianya apa sih → Apa rahsianya, banget → sangat, 의문 ke"
+  },
+  {
+   "where": "turn 5",
+   "before": "Pokoknya dia tahan berdiri dari subuh.",
+   "after": "Pendek kata dia tahan berdiri dari subuh.",
+   "why": "Pokoknya → Pendek kata(말레이 표현)"
+  },
+  {
+   "where": "turn 6",
+   "before": "Hebat. Aku nggak tahan bangun pagi.",
+   "after": "Hebat. Aku tak tahan bangun pagi.",
+   "why": "nggak → tak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Mari, Kak, mari! Gitu teriaknya tiap hari.",
+   "after": "Mari, Kak, mari! Macam tu dia menjerit setiap hari.",
+   "why": "Gitu teriaknya tiap hari → Macam tu dia menjerit setiap hari"
+  },
+  {
+   "where": "turn 8",
+   "before": "Besok aku beli, asal kamu temani.",
+   "after": "Esok aku beli, asalkan kau temankan.",
+   "why": "Besok → Esok, asal → asalkan, kamu → kau, temani → temankan"
+  }
+ ],
+ "doubt": [
+  "표현 'Pokoknya' → 'Pendek kata': 뜻이 완전히 같지는 않으나 가장 가까운 말레이 표현으로 대체"
+ ]
+}

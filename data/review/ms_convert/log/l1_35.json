@@ -1,0 +1,95 @@
+{
+ "ep": "l1_35",
+ "file": "assets/data/dialogues/R1/study/l1_35.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 가 보낸 음성 메시지가 너무 빨라 다시 말해 달라는 채팅",
+   "after": "Amir 가 보낸 음성 메시지가 너무 빨라 다시 말해 달라는 채팅",
+   "why": "인물 이름 Raka→Amir"
+  },
+  {
+   "where": "kick",
+   "before": "두 번이나 다시 들은 음성 메시지 내용은 「뭐 해?」, 그게 Raka 한텐 중요했다",
+   "after": "두 번이나 다시 들은 음성 메시지 내용은 「뭐 해?」, 그게 Amir 한텐 중요했다",
+   "why": "인물 이름 Raka→Amir"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "putus-putus",
+    "Aku ulang ya",
+    "lagi apa"
+   ],
+   "after": [
+    "putus-putus",
+    "Aku ulang ya",
+    "tengah buat apa"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Raka, pesan suaramu cepat banget.",
+   "after": "Amir, mesej suara kau laju sangat.",
+   "why": "Raka → Amir, pesan suaramu → mesej suara kau, cepat banget → laju sangat"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Raka, 네 음성 메시지 너무 빨라.",
+   "after": "Amir, 네 음성 메시지 너무 빨라.",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Masa? Padahal aku ngomong biasa.",
+   "after": "Ye ke? Padahal aku cakap macam biasa.",
+   "why": "Masa → Ye ke, ngomong → cakap, biasa → macam biasa"
+  },
+  {
+   "where": "turn 3",
+   "before": "Suaranya juga putus-putus. Kamu di luar?",
+   "after": "Suaranya pun putus-putus. Kau kat luar?",
+   "why": "juga → pun, Kamu → Kau, di luar → kat luar"
+  },
+  {
+   "where": "turn 4",
+   "before": "Iya, tempatnya ramai. Aku ulang ya.",
+   "after": "Ya, tempat ni bising. Aku ulang ya.",
+   "why": "Iya → Ya, tempatnya ramai → tempat ni bising(말레이 ramai=북적, 시끄러움은 bising)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Tolong kirim lagi, yang pelan.",
+   "after": "Tolong hantar lagi, yang perlahan.",
+   "why": "kirim → hantar, pelan → perlahan"
+  },
+  {
+   "where": "turn 6",
+   "before": "Udah. Sekarang kedengaran jelas?",
+   "after": "Dah. Sekarang dengar jelas?",
+   "why": "Udah → Dah, kedengaran → dengar"
+  },
+  {
+   "where": "turn 7",
+   "before": "Jelas. Jadi cuma tanya lagi apa?",
+   "after": "Jelas. Jadi kau cuma tanya tengah buat apa?",
+   "why": "kamu 추가, lagi apa → tengah buat apa"
+  },
+  {
+   "where": "turn 8",
+   "before": "Iya. Itu penting buatku.",
+   "after": "Ya. Tu penting untuk aku.",
+   "why": "Iya → Ya, Itu → Tu, buatku → untuk aku"
+  }
+ ],
+ "doubt": []
+}

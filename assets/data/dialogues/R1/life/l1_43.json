@@ -1,25 +1,26 @@
 {
+ "lang": "ms",
  "id": "l1_43",
  "free": false,
  "island": "life",
  "kind": "short",
  "title": "삼촌의 새 차",
  "emoji": "🏠",
- "scene": "Raka 가 가족 단체방 얘기를 해 주는 채팅(아빠·삼촌·형)",
+ "scene": "Amir 가 가족 단체방 얘기를 해 주는 채팅(아빠·삼촌·형)",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "kick": "삼촌 새 차를 노리던 형제에게 아빠가 날린 한마디, 「공짜 차는 없단다」.",
  "expressions": [
-  "Wah, sungguh?",
+  "Wah, betul ke?",
   "ajak aku",
   "jalan kaki lagi"
  ],
  "expression_notes": [
   {
-   "id": "Wah, sungguh?",
+   "id": "Wah, betul ke?",
    "ko": "와, 정말? — 놀라운 소식에 되물을 때"
   },
   {
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Grup keluargaku ramai banget pagi ini.",
+   "id": "Group keluarga aku riuh gila pagi ni.",
    "rd": "그룹 끌루아르가꾸 라마이 방읏 빠기 이니.",
    "ko": "우리 가족 단체방이 오늘 아침 엄청 시끄러워.",
    "tags": [],
@@ -73,7 +74,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Kenapa? Papa kamu kirim foto lagi?",
+   "id": "Kenapa? Papa kau hantar gambar lagi?",
    "rd": "끄나빠? 빠빠 까무 끼림 포또 라기?",
    "ko": "왜? 너희 아빠가 또 사진 보내셨어?",
    "tags": [],
@@ -104,7 +105,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Bukan. Om aku beli mobil baru!",
+   "id": "Bukan. Pak Su aku beli kereta baru!",
    "rd": "부깐. 옴 아꾸 블리 모빌 바루!",
    "ko": "아니. 우리 삼촌이 새 차를 샀어!",
    "tags": [],
@@ -135,7 +136,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Wah, sungguh? Abang kamu pasti mau pinjam.",
+   "id": "Wah, betul ke? Abang kau mesti nak pinjam.",
    "rd": "와, 숭구흐? 아방 까무 빠스띠 마우 삔잠.",
    "ko": "와, 정말? 너희 형이 분명 빌리고 싶어 하겠다.",
    "tags": [],
@@ -166,7 +167,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Iya! Aku juga tulis, ajak aku, Bang!",
+   "id": "Ya! Aku pun tulis, ajak aku, Abang!",
    "rd": "이야! 아꾸 주가 뚤리스, 아작 아꾸, 방!",
    "ko": "맞아! 나도 썼어, 나도 데려가, 형!",
    "tags": [],
@@ -192,7 +193,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Terus Papa jawab apa di grup?",
+   "id": "Lepas tu Papa jawab apa dalam group?",
    "rd": "뜨루스 빠빠 자왑 아빠 디 그룹?",
    "ko": "그래서 아빠는 방에서 뭐라고 하셨어?",
    "tags": [],
@@ -218,7 +219,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Tuhan memberi rezeki, Nak, bukan mobil gratis.",
+   "id": "Tuhan memberi rezeki, Nak, bukan kereta percuma.",
    "rd": "뚜한 믐브리 르즈끼, 낙, 부깐 모빌 그라띠스.",
    "ko": "하느님은 복을 주시는 거란다 얘야, 공짜 차가 아니라.",
    "tags": [],
@@ -264,7 +265,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Yah, berarti kita jalan kaki lagi!",
+   "id": "Alah, maknanya kita kena jalan kaki lagi!",
    "rd": "야흐, 브라르띠 끼따 잘란 까끼 라기!",
    "ko": "에이, 그럼 우리 또 걸어야겠네!",
    "tags": [],

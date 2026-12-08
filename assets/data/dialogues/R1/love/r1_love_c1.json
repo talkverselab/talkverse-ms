@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_love_c1",
  "island": "love",
  "kind": "chat",
@@ -23,9 +24,9 @@
   "friends"
  ],
  "expressions": [
-  "Udah tidur?",
+  "Dah tidur?",
   "Belum",
-  "Kok",
+  "Eh",
   "Mimpi indah"
  ],
  "region": "R1",
@@ -33,10 +34,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Udah bobok belum?",
+   "id": "Dah tidur belum?",
    "rd": "우다흐 보복 블룸?",
    "ko": "벌써 잤어?",
-   "note": "udah = 벌써(sudah)",
+   "note": "dah = 벌써(sudah 구어)",
    "tags": [],
    "ui": "bubble",
    "art": "assets/images/scenes/r1_love_c1_1.jpg",
@@ -62,7 +63,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Belum nih. Kamu?",
+   "id": "Belum lagi. Kau?",
    "rd": "블룸 니흐. 까무?",
    "ko": "아직이야. 너는?",
    "note": "belum = 아직 아니다",
@@ -118,10 +119,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kok sepi? Kamu kirim ke mana?",
+   "id": "Eh, kenapa senyap? Kau hantar ke mana?",
    "rd": "꼭 스삐? 까무 끼림 끄 마나?",
    "ko": "왜 조용해? 어디로 보낸 거야?",
-   "note": "kok = 왜(의아함)",
+   "note": "eh, kenapa = 왜(의아함)",
    "tags": [],
    "ui": "bubble",
    "art": "assets/images/scenes/r1_love_c1_3.jpg",
@@ -147,7 +148,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Ke grup keluarga. Ibu udah balas.",
+   "id": "Ke group keluarga. Mak dah balas.",
    "rd": "끄 그룹 끌루아르가. 이부 우다흐 발라스.",
    "ko": "가족 단톡방에. 엄마가 벌써 답장했어.",
    "note": "keluarga = 가족",
@@ -181,7 +182,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Wkwk. Terus buat aku mana?",
+   "id": "Hahaha. Habis tu yang untuk aku mana?",
    "rd": "웍웍. 뜨루스 부앗 아꾸 마나?",
    "ko": "ㅋㅋ. 그럼 내 건?",
    "note": "mana = 어디(재촉)",

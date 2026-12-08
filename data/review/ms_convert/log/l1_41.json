@@ -1,0 +1,71 @@
+{
+ "ep": "l1_41",
+ "file": "assets/data/dialogues/R1/life/l1_41.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "speakers.B",
+   "before": "Petugas",
+   "after": "Pegawai",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "jika boleh tahu",
+    "Mohon tunggu",
+    "sedang diantar"
+   ],
+   "after": [
+    "jika boleh tahu",
+    "Sila tunggu",
+    "sedang dihantar"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Selamat siang, saya ingin mengubah pesanan saya.",
+   "after": "Selamat tengah hari, saya ingin mengubah pesanan saya.",
+   "why": "Selamat siang → Selamat tengah hari"
+  },
+  {
+   "where": "turn 2",
+   "before": "Baik, Kak. Apakah Anda ingin mengubah alamatnya?",
+   "after": "Baik. Adakah anda ingin mengubah alamatnya?",
+   "why": "Kak 호칭 삭제, Apakah → Adakah"
+  },
+  {
+   "where": "turn 4",
+   "before": "Mohon tunggu, saya sedang memeriksa pesanan Anda.",
+   "after": "Sila tunggu, saya sedang menyemak pesanan anda.",
+   "why": "Mohon tunggu → Sila tunggu, memeriksa → menyemak, Anda → anda"
+  },
+  {
+   "where": "turn 5",
+   "before": "Itu adalah hadiah, mohon kirim kepada ibu saya.",
+   "after": "Itu hadiah, mohon hantar kepada ibu saya.",
+   "why": "kirim → hantar, adalah 삭제"
+  },
+  {
+   "where": "turn 6",
+   "before": "Maaf, paket Anda sedang diantar kurir sekarang.",
+   "after": "Maaf, bungkusan anda sedang dihantar oleh kurier sekarang.",
+   "why": "paket → bungkusan, diantar → dihantar, kurir → kurier"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aduh! Diantar ke alamat yang mana?",
+   "after": "Aduh! Dihantar ke alamat yang mana?",
+   "why": "diantar → dihantar"
+  },
+  {
+   "where": "turn 8",
+   "before": "Ke alamat ibu Anda, Kak.",
+   "after": "Ke alamat ibu anda.",
+   "why": "Kak 호칭 삭제, Anda → anda"
+  }
+ ],
+ "doubt": []
+}

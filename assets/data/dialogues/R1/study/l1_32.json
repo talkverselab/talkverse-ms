@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_32",
  "free": false,
  "island": "study",
@@ -11,23 +12,23 @@
   "B": "Nadia"
  },
  "register": "casual",
- "kick": "뜻을 물어본 「kangen」은 어제 Nadia 가 보낸 말, 잘못 보냈다며 허둥댄다",
+ "kick": "뜻을 물어본 「rindu」는 어제 Nadia 가 보낸 말, 잘못 보냈다며 허둥댄다",
  "expressions": [
-  "artinya apa",
-  "salah kirim",
-  "Emang harusnya buat siapa?"
+  "maksudnya apa",
+  "salah hantar",
+  "Sebenarnya patutnya untuk siapa?"
  ],
  "expression_notes": [
   {
-   "id": "artinya apa",
+   "id": "maksudnya apa",
    "ko": "무슨 뜻이야 — 낱말 뜻을 물을 때"
   },
   {
-   "id": "salah kirim",
+   "id": "salah hantar",
    "ko": "잘못 보냈어 — 메시지를 엉뚱한 사람에게 보냈을 때"
   },
   {
-   "id": "Emang harusnya buat siapa?",
+   "id": "Sebenarnya patutnya untuk siapa?",
    "ko": "원래 누구한테 보내려던 건데? — 상대의 변명을 캐물을 때"
   }
  ],
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Nadia, kangen itu artinya apa?",
+   "id": "Nadia, rindu tu maksudnya apa?",
    "rd": "나디아, 깡은 이뚜 아르띠냐 아빠?",
-   "ko": "Nadia, 「kangen」이 무슨 뜻이야?",
+   "ko": "Nadia, 「rindu」가 무슨 뜻이야?",
    "tags": [],
    "emotion": "neutral",
    "lemmas": [
@@ -63,7 +64,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Artinya rindu. Dapat kata itu dari mana?",
+   "id": "Maksudnya miss. Dari mana kau dapat perkataan tu?",
    "rd": "아르띠냐 린두. 다빳 까따 이뚜 다리 마나?",
    "ko": "보고 싶다는 뜻이야. 그 말 어디서 봤어?",
    "tags": [],
@@ -99,7 +100,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Dari chat kamu yang kemarin.",
+   "id": "Dari mesej kau semalam.",
    "rd": "다리 쯔핫 까무 양 끄마린.",
    "ko": "어제 네가 보낸 채팅에서.",
    "tags": [],
@@ -120,7 +121,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Ya Allah, itu salah kirim!",
+   "id": "Ya Allah, tu salah hantar!",
    "rd": "야 알라흐, 이뚜 살라흐 끼림!",
    "ko": "어머나, 그거 잘못 보낸 거야!",
    "tags": [],
@@ -141,7 +142,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Emang harusnya buat siapa?",
+   "id": "Sebenarnya patutnya untuk siapa?",
    "rd": "으망 하루스냐 부앗 시아빠?",
    "ko": "원래 누구한테 보내려던 건데?",
    "tags": [],
@@ -167,7 +168,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Buat kucingku. Eh, maksudku temanku!",
+   "id": "Untuk kucing aku. Eh, maksud aku kawan aku!",
    "rd": "부앗 꾸찡꾸. 에, 막숫꾸 뜨만꾸!",
    "ko": "우리 고양이한테. 아니, 친구한테!",
    "tags": [],
@@ -193,7 +194,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Aman, chatnya udah kusimpan, kok.",
+   "id": "Jangan risau, mesej tu aku dah simpan.",
    "rd": "아만, 쯔핫냐 우다흐 꾸심빤, 꼭.",
    "ko": "걱정 마, 그 채팅 잘 저장해 놨어.",
    "tags": [],
@@ -224,7 +225,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Jangan disimpan! Hapus sekarang!",
+   "id": "Jangan simpan! Padam sekarang!",
    "rd": "장안 디심빤! 하뿌스 스까랑!",
    "ko": "저장하지 마! 지금 지워!",
    "tags": [],

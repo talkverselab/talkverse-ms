@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_44",
  "free": false,
  "island": "life",
@@ -13,21 +14,21 @@
  "register": "casual",
  "kick": "부자 삼촌 비결을 듣다가, 과일 사러 가는 길을 데이트로 바꿔 버리는 A.",
  "expressions": [
-  "Pokoknya",
-  "Aku nggak tahan",
-  "asal kamu temani"
+  "Pendek kata",
+  "Aku tak tahan",
+  "asalkan kau temankan"
  ],
  "expression_notes": [
   {
-   "id": "Pokoknya",
+   "id": "Pendek kata",
    "ko": "아무튼·요컨대 — 긴 설명을 줄이고 핵심만 말할 때"
   },
   {
-   "id": "Aku nggak tahan",
+   "id": "Aku tak tahan",
    "ko": "난 못 견뎌 — 힘들어서 못 버틴다고 할 때"
   },
   {
-   "id": "asal kamu temani",
+   "id": "asalkan kau temankan",
    "ko": "네가 같이 가 준다면 — 조건을 달아 슬쩍 부탁할 때"
   }
  ],
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Omku jualan buah, sekarang dia kaya banget.",
+   "id": "Pak Su aku jual buah, sekarang dia kaya gila.",
    "rd": "옴꾸 주알란 부아흐, 스까랑 디아 까야 방읏.",
    "ko": "우리 삼촌 과일 파는데, 지금 엄청 부자야.",
    "tags": [],
@@ -73,7 +74,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Serius? Hidupnya pasti bagai tuan besar ya.",
+   "id": "Serius? Hidupnya mesti macam tuan besar kan.",
    "rd": "스리우스? 히둡냐 빠스띠 바가이 뚜안 브사르 야.",
    "ko": "진짜? 완전 대감님처럼 살겠네.",
    "tags": [],
@@ -104,7 +105,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Iya, pembelinya laki-laki, perempuan, semua antre panjang.",
+   "id": "Ya, pembeli lelaki, perempuan, semua beratur panjang.",
    "rd": "이야, 쁨블리냐 라끼-라끼, 쁘름뿌안, 스무아 안뜨르 빤장.",
    "ko": "응, 손님이 남자 여자 할 것 없이 다 줄을 길게 서.",
    "tags": [],
@@ -150,7 +151,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Rahasianya apa sih? Buahnya manis banget?",
+   "id": "Apa rahsianya? Buahnya manis sangat ke?",
    "rd": "라하시아냐 아빠 시흐? 부아흐냐 마니스 방읏?",
    "ko": "비결이 뭔데? 과일이 엄청 달아?",
    "tags": [],
@@ -181,7 +182,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Pokoknya dia tahan berdiri dari subuh.",
+   "id": "Pendek kata dia tahan berdiri dari subuh.",
    "rd": "뽀꼭냐 디아 따한 브르디리 다리 수부흐.",
    "ko": "아무튼 새벽부터 서서 버티는 거야.",
    "tags": [],
@@ -212,7 +213,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Hebat. Aku nggak tahan bangun pagi.",
+   "id": "Hebat. Aku tak tahan bangun pagi.",
    "rd": "헤밧. 아꾸 응각 따한 방운 빠기.",
    "ko": "대단하다. 난 일찍 일어나는 거 못 견뎌.",
    "tags": [],
@@ -248,7 +249,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Mari, Kak, mari! Gitu teriaknya tiap hari.",
+   "id": "Mari, Kak, mari! Macam tu dia menjerit setiap hari.",
    "rd": "마리, 깍, 마리! 기뚜 뜨리악냐 띠압 하리.",
    "ko": "어서 오세요, 어서! 매일 그렇게 외치셔.",
    "tags": [],
@@ -284,7 +285,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Besok aku beli, asal kamu temani.",
+   "id": "Esok aku beli, asalkan kau temankan.",
    "rd": "베속 아꾸 블리, 아살 까무 뜨마니.",
    "ko": "내일 사러 갈게, 네가 같이 가 준다면.",
    "tags": [],

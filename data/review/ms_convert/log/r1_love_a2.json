@@ -1,0 +1,75 @@
+{
+ "ep": "r1_love_a2",
+ "file": "assets/data/dialogues/R1/love/r1_love_a2.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kamu punya pacar?",
+    "Tanya saja",
+    "Jangan lihat aku",
+    "dari tadi"
+   ],
+   "after": [
+    "Kau ada pasangan?",
+    "Tanya je",
+    "Jangan tengok aku",
+    "dari tadi"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kamu punya pacar nggak?",
+   "after": "Kau ada pasangan tak?",
+   "why": "Kamu punya pacar nggak → Kau ada pasangan tak(pacar 대신 성별 중립 pasangan)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Nggak punya. Kenapa sih?",
+   "after": "Tak ada. Kenapa?",
+   "why": "Nggak punya → Tak ada, sih 삭제"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nggak apa-apa. Tanya aja.",
+   "after": "Tak ada apa-apa. Tanya je.",
+   "why": "Nggak apa-apa → Tak ada apa-apa, aja → je"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kamu sendiri punya?",
+   "after": "Kau sendiri ada?",
+   "why": "Kamu → Kau, punya → ada"
+  },
+  {
+   "where": "turn 5",
+   "before": "Belum. Aku nungguin kamu banget... eh, kopiku!",
+   "after": "Belum. Aku tunggu kau sangat-sangat... eh, kopi aku!",
+   "why": "nungguin → tunggu, kamu → kau, banget → sangat-sangat, kopiku → kopi aku"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kopimu udah datang dari tadi.",
+   "after": "Kopi kau dah sampai dari tadi.",
+   "why": "Kopimu → Kopi kau, udah datang → dah sampai"
+  },
+  {
+   "where": "turn 7",
+   "before": "Ya udah deh. Jangan lihat aku gitu!",
+   "after": "Dah lah. Jangan tengok aku macam tu!",
+   "why": "Ya udah deh → Dah lah, lihat → tengok, gitu → macam tu"
+  },
+  {
+   "where": "turn 8",
+   "before": "Aku lihat kopimu aja kok.",
+   "after": "Aku tengok kopi kau je lah.",
+   "why": "lihat kopimu aja kok → tengok kopi kau je lah"
+  }
+ ],
+ "doubt": [
+  "표현 'Kamu punya pacar?' → 'Kau ada pasangan?': 상대 성별이 정해져 있지 않아 teman lelaki/wanita 대신 pasangan 사용"
+ ]
+}

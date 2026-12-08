@@ -1,11 +1,12 @@
 {
+ "lang": "ms",
  "id": "l1_34",
  "free": false,
  "island": "study",
  "kind": "short",
  "title": "말하다 보니 배고파",
  "emoji": "🎓",
- "scene": "Ayu 에게 자카르타에서 먹을 만한 것을 추천해 달라는 채팅",
+ "scene": "Ayu 에게 쿠알라룸푸르에서 먹을 만한 것을 추천해 달라는 채팅",
  "speakers": {
   "A": "{name}",
   "B": "Ayu"
@@ -13,17 +14,17 @@
  "register": "casual",
  "kick": "사진을 보내 달랬더니 얘기하다 배고파져서 지금 사러 간다",
  "expressions": [
-  "enaknya makan apa",
-  "Nggak bosan?",
+  "makan apa yang sedap",
+  "Tak bosan?",
   "lapar mata"
  ],
  "expression_notes": [
   {
-   "id": "enaknya makan apa",
-   "ko": "뭘 먹으면 좋아 — 「enaknya + 동사」로 추천을 구할 때"
+   "id": "makan apa yang sedap",
+   "ko": "뭘 먹으면 좋아 — 「makan apa yang sedap」로 추천을 구할 때"
   },
   {
-   "id": "Nggak bosan?",
+   "id": "Tak bosan?",
    "ko": "안 질려? — 같은 걸 계속하는 사람에게"
   },
   {
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Ayu, di Jakarta enaknya makan apa?",
+   "id": "Ayu, kat Kuala Lumpur makan apa yang sedap?",
    "rd": "아유, 디 자까르따 으낙냐 마깐 아빠?",
-   "ko": "Ayu, 자카르타에서는 뭘 먹으면 좋아?",
+   "ko": "Ayu, 쿠알라룸푸르에서는 뭘 먹으면 좋아?",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -63,9 +64,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Banyak! Nasi uduk, ketoprak, soto Betawi.",
+   "id": "Banyak! Nasi lemak, roti canai, laksa.",
    "rd": "바냑! 나시 우둑, 끄똡락, 소또 브따위.",
-   "ko": "많지! 나시 우둑, 크토프락, 소토 브타위.",
+   "ko": "많지! 나시 르막, 로티 차나이, 락사.",
    "tags": [],
    "emotion": "excited",
    "lemmas": [
@@ -99,7 +100,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Maksudnya, yang paling kamu suka?",
+   "id": "Maksud aku, yang kau paling suka?",
    "rd": "막숫냐, 양 빨링 까무 수까?",
    "ko": "그러니까, 네가 제일 좋아하는 건?",
    "tags": [],
@@ -125,9 +126,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Nasi uduk. Aku makan tiap pagi.",
+   "id": "Nasi lemak. Aku makan setiap pagi.",
    "rd": "나시 우둑. 아꾸 마깐 띠압 빠기.",
-   "ko": "나시 우둑. 난 아침마다 먹어.",
+   "ko": "나시 르막. 난 아침마다 먹어.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -161,7 +162,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Tiap pagi? Nggak bosan?",
+   "id": "Setiap pagi? Tak bosan?",
    "rd": "띠압 빠기? 응각 보산?",
    "ko": "아침마다? 안 질려?",
    "tags": [],
@@ -192,7 +193,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Nggak. Lihat fotonya aja udah lapar mata.",
+   "id": "Tak. Tengok gambarnya pun dah lapar mata.",
    "rd": "응각. 리핫 포또냐 아자 우다흐 라빠르 마따.",
    "ko": "안 질려. 사진만 봐도 먹고 싶어져.",
    "tags": [],
@@ -233,7 +234,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Coba kirim fotonya ke aku.",
+   "id": "Cuba hantar gambar tu kat aku.",
    "rd": "쪼바 끼림 포또냐 끄 아꾸.",
    "ko": "그 사진 나한테도 보내 봐.",
    "tags": [],

@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_friends_a4",
  "island": "friends",
  "kind": "short",
@@ -20,9 +21,9 @@
   "friends"
  ],
  "expressions": [
-  "Jangan bilang siapa-siapa",
+  "Jangan beritahu sesiapa",
   "Kalau…",
-  "Benar?",
+  "Betul ke?",
   "baik-baik saja"
  ],
  "keep": [
@@ -40,10 +41,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Sini dong. Aku mau bilang rahasia.",
+   "id": "Mari sini. Aku nak beritahu satu rahsia.",
    "rd": "시니 동. 아꾸 마우 빌랑 라하시아.",
    "ko": "이리 와. 비밀 하나 말할게.",
-   "note": "rahasia = 비밀",
+   "note": "rahsia = 비밀",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a4_1.jpg",
    "lemmas": [
@@ -68,7 +69,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Rahasia? Kalau aku tak boleh tahu?",
+   "id": "Rahsia? Kalau aku tak boleh tahu?",
    "rd": "라하시아? 깔라우 아꾸 딱 볼레흐 따후?",
    "ko": "비밀? 내가 알면 안 되는 거면?",
    "note": "kalau = 만약",
@@ -101,10 +102,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Jangan bilang siapa-siapa ya.",
+   "id": "Jangan beritahu sesiapa ya.",
    "rd": "장안 빌랑 시아빠-시아빠 야.",
    "ko": "아무한테도 말하지 마.",
-   "note": "siapa-siapa = 아무도(중첩)",
+   "note": "sesiapa = 아무도",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a4_2.jpg",
    "lemmas": [
@@ -162,9 +163,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Raka dan Dimas sudah tahu duluan!",
+   "id": "Amir dan Hafiz sudah tahu dulu!",
    "rd": "라까 단 디마스 수다흐 따후 둘루안!",
-   "ko": "Raka 랑 Dimas 는 벌써 먼저 알고 있었어!",
+   "ko": "Amir 랑 Hafiz 는 벌써 먼저 알고 있었어!",
    "note": "dan = 그리고",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a4_3.jpg",
@@ -190,7 +191,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Mereka tahu? Benar?",
+   "id": "Mereka tahu? Betul ke?",
    "rd": "므르까 따후? 브나르?",
    "ko": "걔들이 알아? 진짜?",
    "note": "mereka = 그들",
@@ -213,7 +214,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Kami semua tahu. Cuma kamu belum.",
+   "id": "Kami semua tahu. Cuma kau je belum.",
    "rd": "까미 스무아 따후. 쭈마 까무 블룸.",
    "ko": "우리 다 알아. 너만 아직 몰라.",
    "note": "kami = 우리(듣는 사람 제외)",
@@ -241,7 +242,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Jadi rahasia ini tentang aku?!",
+   "id": "Jadi rahsia ini tentang aku?!",
    "rd": "자디 라하시아 이니 뜬땅 아꾸?!",
    "ko": "그럼 이 비밀이… 나 얘기야?!",
    "note": "tentang = ~에 대한",

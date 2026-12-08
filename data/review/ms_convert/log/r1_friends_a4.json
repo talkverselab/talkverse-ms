@@ -1,0 +1,75 @@
+{
+ "ep": "r1_friends_a4",
+ "file": "assets/data/dialogues/R1/friends/r1_friends_a4.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Jangan bilang siapa-siapa",
+    "Kalau…",
+    "Benar?",
+    "baik-baik saja"
+   ],
+   "after": [
+    "Jangan beritahu sesiapa",
+    "Kalau…",
+    "Betul ke?",
+    "baik-baik saja"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Sini dong. Aku mau bilang rahasia.",
+   "after": "Mari sini. Aku nak beritahu satu rahsia.",
+   "why": "dong → 없앰, mau bilang → nak beritahu, rahasia → rahsia(말레이 철자)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Rahasia? Kalau aku tak boleh tahu?",
+   "after": "Rahsia? Kalau aku tak boleh tahu?",
+   "why": "rahasia → rahsia"
+  },
+  {
+   "where": "turn 3",
+   "before": "Jangan bilang siapa-siapa ya.",
+   "after": "Jangan beritahu sesiapa ya.",
+   "why": "bilang → beritahu, siapa-siapa → sesiapa(말레이 표준)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Raka dan Dimas sudah tahu duluan!",
+   "after": "Amir dan Hafiz sudah tahu dulu!",
+   "why": "인물 이름 Raka→Amir, Dimas→Hafiz, duluan → dulu"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "Raka 랑 Dimas 는 벌써 먼저 알고 있었어!",
+   "after": "Amir 랑 Hafiz 는 벌써 먼저 알고 있었어!",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Mereka tahu? Benar?",
+   "after": "Mereka tahu? Betul ke?",
+   "why": "Benar? → Betul ke?(입말)"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kami semua tahu. Cuma kamu belum.",
+   "after": "Kami semua tahu. Cuma kau je belum.",
+   "why": "kamu → kau(친한 친구), je 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Jadi rahasia ini tentang aku?!",
+   "after": "Jadi rahsia ini tentang aku?!",
+   "why": "rahasia → rahsia"
+  }
+ ],
+ "doubt": [
+  "표현 'baik-baik saja' 는 대사에 쓰이지 않는 원문 그대로 둠(말레이어로도 자연스러움)"
+ ]
+}

@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_study_a1",
  "free": true,
  "island": "study",
@@ -23,8 +24,8 @@
   "friends"
  ],
  "expressions": [
-  "Makasih",
-  "Aku traktir",
+  "Terima kasih",
+  "Aku belanja",
   "Maksudnya",
   "tanpa"
  ],
@@ -33,9 +34,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Lo dari {country}? Bahasa Indonesia lo bagus banget!",
+   "id": "Kau dari {country}? Bahasa Melayu kau bagus sangat!",
    "rd": "로 다리 {country}? 바하사 인도느시아 로 바구스 방읏!",
-   "ko": "{country}에서 왔어? 인도네시아어 진짜 잘한다!",
+   "ko": "{country}에서 왔어? 말레이어 진짜 잘한다!",
    "note": "bagus = 좋다·잘한다",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a1_1.jpg",
@@ -56,7 +57,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Makasih! Gue belajar tiap hari.",
+   "id": "Terima kasih! Aku belajar setiap hari.",
    "rd": "마까시흐! 구에 블라자르 띠압 하리.",
    "ko": "고마워! 나 매일 공부해.",
    "note": "tiap hari = 매일",
@@ -89,10 +90,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Mau minum apa? Gue traktir dong.",
+   "id": "Nak minum apa? Aku belanja lah.",
    "rd": "마우 미눔 아빠? 구에 뜨락띠르 동.",
    "ko": "뭐 마실래? 내가 살게.",
-   "note": "traktir = (밥·음료를) 사 주다",
+   "note": "belanja = (밥·음료를) 사 주다",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a1_2.jpg",
    "lemmas": [
@@ -122,9 +123,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Gue mau es kepala muda deh!",
+   "id": "Aku nak air kepala muda!",
    "rd": "구에 마우 에스 끄빨라 무다 데흐!",
-   "ko": "나 어린 머리 아이스 할래!",
+   "ko": "나 어린 머리 음료 마실래!",
    "note": "kepala = 머리 ↔ kelapa = 코코넛",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a1_2.jpg",
@@ -155,7 +156,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kepala?! Hahaha! Kelapa dong!",
+   "id": "Kepala?! Hahaha! Kelapa lah!",
    "rd": "끄빨라?! 하하하! 끌라빠 동!",
    "ko": "머리?! 하하하! 코코넛이지!",
    "note": "maksudnya = ~라는 뜻이지",
@@ -178,7 +179,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Iya, kelapa! Bukan kepala kok!",
+   "id": "Ya, kelapa! Bukan kepala lah!",
    "rd": "이야, 끌라빠! 부깐 끄빨라 꼭!",
    "ko": "응, 코코넛! 머리 아니라니까!",
    "note": "",
@@ -211,9 +212,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Oke, buat lo es kelapa muda... tanpa kepala.",
+   "id": "Okey, untuk kau air kelapa muda... tanpa kepala.",
    "rd": "오께, 부앗 로 에스 끌라빠 무다... 딴빠 끄빨라.",
-   "ko": "오케이, 너 줄 어린 코코넛 아이스... 머리는 빼고.",
+   "ko": "오케이, 너 줄 어린 코코넛 워터... 머리는 빼고.",
    "note": "tanpa = ~ 없이",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a1_4.jpg",

@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_life_a5",
  "island": "life",
  "kind": "short",
@@ -7,7 +8,7 @@
  "scene": "동네 시장. 처음 보는 가게 주인에게 호칭을 잘못 불렀는데 주인이 못 들은 척한다",
  "speakers": {
   "A": "{name}",
-  "B": "Bu Sri"
+  "B": "Mak Cik Rosnah"
  },
  "register": "polite",
  "twist": 4,
@@ -20,10 +21,10 @@
   "life"
  ],
  "expressions": [
-  "Maaf, Bu",
+  "Maaf, Mak Cik",
   "Berapa …?",
-  "bagaimana",
-  "harus"
+  "macam mana",
+  "perlu"
  ],
  "keep": [
   "maaf",
@@ -40,7 +41,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Pak, ini berapa ya?",
+   "id": "Pak Cik, ini berapa ya?",
    "rd": "빡, 이니 브라빠 야?",
    "ko": "아저씨, 이거 얼마예요?",
    "note": "berapa = 얼마",
@@ -58,7 +59,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Hah? Saya tidak dengar kok.",
+   "id": "Hah? Saya tak dengar lah.",
    "rd": "하? 사야 띠닥 등아르 꼭.",
    "ko": "응? 안 들리는데요.",
    "note": "dengar = 듣다",
@@ -81,10 +82,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Maaf, Bu! Ini berapa, Bu?",
+   "id": "Maaf, Mak Cik! Ini berapa, Mak Cik?",
    "rd": "마아프, 부! 이니 브라빠, 부?",
    "ko": "죄송해요, 아주머니! 이거 얼마예요?",
-   "note": "maaf = 죄송·실례 · Bu = 아주머니",
+   "note": "maaf = 죄송·실례 · Mak Cik = 아주머니",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a5_2.jpg",
    "lemmas": [
@@ -104,9 +105,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Nah, sekarang saya dengar. Lima ribu!",
+   "id": "Nah, sekarang saya dengar. Lima ringgit!",
    "rd": "나흐, 스까랑 사야 등아르. 리마 리부!",
-   "ko": "자, 이제 들리네요. 오천!",
+   "ko": "자, 이제 들리네요. 5링깃!",
    "note": "nah = 자·거봐",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a5_2.jpg",
@@ -137,10 +138,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Bagaimana saya harus bayar, Bu?",
+   "id": "Macam mana saya perlu bayar, Mak Cik?",
    "rd": "바가이마나 사야 하루스 바야르, 부?",
    "ko": "어떻게 내야 돼요, 아주머니?",
-   "note": "bagaimana = 어떻게 · harus = ~해야 한다",
+   "note": "macam mana = 어떻게 · perlu = ~해야 한다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a5_3.jpg",
    "lemmas": [
@@ -165,7 +166,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Bayar dengan senyum dulu deh.",
+   "id": "Bayar dengan senyum dulu lah.",
    "rd": "바야르 등안 스늄 둘루 데흐.",
    "ko": "먼저 웃는 얼굴로 내요.",
    "note": "dengan = ~로",
@@ -193,10 +194,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Baik, Bu, begini ya?",
+   "id": "Baik, Mak Cik, macam ni ya?",
    "rd": "바익, 부, 브기니 야?",
    "ko": "네, 이렇게요?",
-   "note": "begini = 이렇게",
+   "note": "macam ni = 이렇게",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a5_4.jpg",
    "lemmas": [
@@ -211,10 +212,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Ditambahi lima ribu lagi. Baru bagus.",
+   "id": "Tambah lima ringgit lagi. Baru bagus.",
    "rd": "디땀바히 리마 리부 라기. 바루 바구스.",
-   "ko": "오천 더 얹어야 딱 좋네.",
-   "note": "di-tambah-i = 더해지다(접사)",
+   "ko": "5링깃 더 얹어야 딱 좋네.",
+   "note": "tambah = 더하다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a5_4.jpg",
    "lemmas": [

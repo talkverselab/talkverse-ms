@@ -1,0 +1,88 @@
+{
+ "ep": "r1_life_a1",
+ "file": "assets/data/dialogues/R1/life/r1_life_a1.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers.B",
+   "before": "Kasir",
+   "after": "Juruwang",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Mau pakai kantong?",
+    "Iya",
+    "Totalnya",
+    "cuma"
+   ],
+   "after": [
+    "Nak guna beg?",
+    "Ya",
+    "Jumlahnya",
+    "cuma"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Mau kantong nggak, Kak?",
+   "after": "Nak guna beg tak, Kak?",
+   "why": "Mau kantong nggak → Nak guna beg tak(말레이 입말, kantong → beg)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Iya, Kak.",
+   "after": "Ya, Kak.",
+   "why": "Iya → Ya"
+  },
+  {
+   "where": "turn 3",
+   "before": "Struknya mau diambil?",
+   "after": "Resitnya nak diambil, Kak?",
+   "why": "struk → resit, mau → nak"
+  },
+  {
+   "where": "turn 4",
+   "before": "Iya, Kak.",
+   "after": "Ya, Kak.",
+   "why": "Iya → Ya"
+  },
+  {
+   "where": "turn 5",
+   "before": "Ada promo, beli satu gratis satu. Mau?",
+   "after": "Ada promosi, beli satu percuma satu. Nak?",
+   "why": "promo → promosi, gratis → percuma(말레이 '공짜'), Mau → Nak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Iya! Gratis banyak banget! Eh?",
+   "after": "Ya! Percuma banyak sangat! Eh?",
+   "why": "Iya → Ya, Gratis → Percuma, banget → sangat"
+  },
+  {
+   "where": "turn 7",
+   "before": "Totalnya dua ratus ribu, Kak.",
+   "after": "Jumlahnya lima puluh ringgit, Kak.",
+   "why": "루피아 → 링깃(물 한 병이 터무니없이 비싼 농담 유지: 20만 루피아 → 50링깃), Totalnya → Jumlahnya"
+  },
+  {
+   "where": "turn 7 ko",
+   "before": "총 20만 루피아예요.",
+   "after": "총 50링깃이에요.",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kok mahal? Air doang, Kak!",
+   "after": "Kenapa mahal? Air mineral je, Kak!",
+   "why": "Kok → Kenapa, Air doang → Air mineral je(doang 은 인니 입말)"
+  }
+ ],
+ "doubt": [
+  "턴 7: 금액 20만 루피아 → 50링깃(생수 한 병 값으로 어이없는 가격이라는 농담 유지; 실제 물가 참고해 임의로 정함)",
+  "표현 'Totalnya' → 'Jumlahnya': 말레이 가게 입말은 'Semua RM…' 도 흔하나 낱말 난이도 유지를 위해 Jumlahnya 로 둠"
+ ]
+}

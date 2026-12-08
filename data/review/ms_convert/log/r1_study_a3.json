@@ -1,0 +1,67 @@
+{
+ "ep": "r1_study_a3",
+ "file": "assets/data/dialogues/R1/study/r1_study_a3.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Bagaimana",
+    "Kenapa tidak bilang",
+    "akan",
+    "Benar?"
+   ],
+   "after": [
+    "Macam mana",
+    "Kenapa tak beritahu",
+    "akan",
+    "Betul ke?"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Eh, ujianmu tadi gimana?",
+   "after": "Eh, peperiksaan kau tadi macam mana?",
+   "why": "ujianmu → peperiksaan kau, gimana → macam mana"
+  },
+  {
+   "where": "turn 2",
+   "before": "Hancur total. Aku nggak belajar.",
+   "after": "Teruk betul. Aku tak belajar.",
+   "why": "Hancur total → Teruk betul, nggak → tak"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kenapa nggak bilang ke aku?",
+   "after": "Kenapa tak beritahu aku?",
+   "why": "nggak bilang ke → tak beritahu"
+  },
+  {
+   "where": "turn 4",
+   "before": "Malu. Kamu selalu pintar banget.",
+   "after": "Malu. Kau selalu pandai sangat.",
+   "why": "Kamu → Kau, pintar → pandai(말레이 '똑똑하다'), banget → sangat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Mulai besok aku jadi guru pribadimu deh.",
+   "after": "Mulai esok aku jadi cikgu peribadi kau lah.",
+   "why": "besok → esok, guru pribadimu deh → cikgu peribadi kau lah"
+  },
+  {
+   "where": "turn 6",
+   "before": "Beneran? Tiap hari gitu?",
+   "after": "Betul ke? Setiap hari macam tu?",
+   "why": "Beneran → Betul ke, Tiap → Setiap, gitu → macam tu"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tiap hari dong. Tapi kopi kamu yang bayar.",
+   "after": "Setiap hari lah. Tapi kopi kau yang bayar.",
+   "why": "Tiap → Setiap, dong → lah, kamu → kau"
+  }
+ ],
+ "doubt": []
+}

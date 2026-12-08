@@ -1,0 +1,69 @@
+{
+ "ep": "r1_love_a3",
+ "file": "assets/data/dialogues/R1/love/r1_love_a3.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kau milikku",
+    "seperti di drama",
+    "Coba",
+    "-lah"
+   ],
+   "after": [
+    "Kau milikku",
+    "macam dalam drama",
+    "Cuba",
+    "-lah"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Eh, dia bilang \"Kau milikku!\"",
+   "after": "Eh, dia kata \"Kau milikku!\"",
+   "why": "bilang → kata"
+  },
+  {
+   "where": "turn 2",
+   "before": "Seperti drama saja sih.",
+   "after": "Macam dalam drama je lah.",
+   "why": "Seperti drama saja sih → Macam dalam drama je lah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Coba kamu bilang gitu dong.",
+   "after": "Cuba kau cakap macam tu.",
+   "why": "Coba → Cuba, kamu bilang gitu dong → kau cakap macam tu"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kau milikku... gitu?",
+   "after": "Kau milikku... macam tu?",
+   "why": "gitu → macam tu"
+  },
+  {
+   "where": "turn 5",
+   "before": "Aduh, jantungku meledak banget!",
+   "after": "Aduh, jantung aku nak meletup!",
+   "why": "jantungku meledak banget → jantung aku nak meletup"
+  },
+  {
+   "where": "turn 6",
+   "before": "Meledak? Mau ke dokter?",
+   "after": "Meletup? Nak jumpa doktor?",
+   "why": "meledak → meletup, Mau ke dokter → Nak jumpa doktor"
+  },
+  {
+   "where": "turn 7",
+   "before": "Bukan sakit, bodoh. Diamlah, nonton saja!",
+   "after": "Bukan sakit, bodoh. Diamlah, tengok je!",
+   "why": "nonton saja → tengok je"
+  }
+ ],
+ "doubt": [
+  "'keep' 칸(kau·seperti·saja·-lah)은 건드리지 않음 — seperti·saja 는 대사에서 macam·je 로 바뀜"
+ ]
+}

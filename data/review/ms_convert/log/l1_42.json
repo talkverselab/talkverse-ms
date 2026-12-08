@@ -1,0 +1,89 @@
+{
+ "ep": "l1_42",
+ "file": "assets/data/dialogues/R1/life/l1_42.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "하숙집 주인 Bu Sri 가 단체방에 올린 공지에 답하는 정중한 채팅",
+   "after": "하숙집 주인 Mak Cik Rosnah 가 단체방에 올린 공지에 답하는 정중한 채팅",
+   "why": "인물 이름 Bu Sri→Mak Cik Rosnah"
+  },
+  {
+   "where": "kick",
+   "before": "치우라던 빨간 신발의 주인이 바로 공지를 올린 Bu Sri 본인.",
+   "after": "치우라던 빨간 신발의 주인이 바로 공지를 올린 Mak Cik Rosnah 본인.",
+   "why": "인물 이름 Bu Sri→Mak Cik Rosnah"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Saya paham",
+    "bukan milik saya",
+    "agar tidak salah"
+   ],
+   "after": [
+    "Saya faham",
+    "bukan milik saya",
+    "agar tidak salah"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Anak-anak, mohon sepatu disimpan supaya teras rapi.",
+   "after": "Anak-anak, mohon kasut disimpan supaya beranda kemas.",
+   "why": "sepatu → kasut, teras → beranda(말레이에서 teras 는 '핵심')"
+  },
+  {
+   "where": "turn 2",
+   "before": "Baik, Bu. Saya paham dan mohon maaf.",
+   "after": "Baik, Mak Cik. Saya faham dan mohon maaf.",
+   "why": "Bu → Mak Cik, paham → faham"
+  },
+  {
+   "where": "turn 3",
+   "before": "Ibu tahu bahwa kalian semua sangat sibuk.",
+   "after": "Mak Cik tahu bahawa kamu semua sangat sibuk.",
+   "why": "Ibu → Mak Cik, bahwa → bahawa, kalian → kamu semua"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tetapi sepatu merah itu bukan milik saya, Bu.",
+   "after": "Tetapi kasut merah itu bukan milik saya, Mak Cik.",
+   "why": "sepatu → kasut, Bu → Mak Cik"
+  },
+  {
+   "where": "turn 5",
+   "before": "Namun sepatu itu selalu ada di depan kamarmu.",
+   "after": "Namun kasut itu selalu ada di depan bilik kamu.",
+   "why": "sepatu → kasut, kamarmu → bilik kamu"
+  },
+  {
+   "where": "turn 6",
+   "before": "Mohon diperiksa dahulu agar tidak salah, Bu.",
+   "after": "Mohon diperiksa dahulu agar tidak salah, Mak Cik.",
+   "why": "Bu → Mak Cik"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aduh, maaf! Ternyata itu milik Ibu sendiri.",
+   "after": "Aduh, maaf! Rupa-rupanya itu milik Mak Cik sendiri.",
+   "why": "Ternyata → Rupa-rupanya, Ibu → Mak Cik"
+  },
+  {
+   "where": "turn 8",
+   "before": "Pantas sepatunya cantik sekali, Bu!",
+   "after": "Patutlah kasutnya cantik sangat, Mak Cik!",
+   "why": "Pantas → Patutlah, sepatu → kasut, sekali → sangat, Bu → Mak Cik"
+  }
+ ],
+ "doubt": []
+}

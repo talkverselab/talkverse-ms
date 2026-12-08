@@ -1,0 +1,69 @@
+{
+ "ep": "r1_love_a1",
+ "file": "assets/data/dialogues/R1/love/r1_love_a1.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "kosong?",
+    "Silakan",
+    "Makasih",
+    "kok"
+   ],
+   "after": [
+    "kosong?",
+    "Silakan",
+    "Terima kasih",
+    "lah"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kursinya kosong nggak, Kak?",
+   "after": "Kerusi ni kosong tak, Kak?",
+   "why": "Kursinya → Kerusi ni(말레이 철자·입말), nggak → tak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Iya, kosong. Silakan Kak.",
+   "after": "Ya, kosong. Silakan, Kak.",
+   "why": "Iya → Ya"
+  },
+  {
+   "where": "turn 3",
+   "before": "Makasih Kak. Sering ke sini?",
+   "after": "Terima kasih, Kak. Sering ke sini?",
+   "why": "Makasih → Terima kasih(표준 정중체)"
+  },
+  {
+   "where": "turn 4",
+   "before": "Lumayan. Kopinya enak banget.",
+   "after": "Boleh tahan. Kopinya sedap sangat.",
+   "why": "Lumayan → Boleh tahan, enak banget → sedap sangat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Tiap Sabtu saya ke sini... bukan karena kopi.",
+   "after": "Setiap hari Sabtu saya datang sini... bukan kerana kopi.",
+   "why": "Tiap → Setiap hari, karena → kerana, ke sini → datang sini"
+  },
+  {
+   "where": "turn 6",
+   "before": "Lho, terus karena apa dong?",
+   "after": "Eh, habis tu sebab apa pula?",
+   "why": "Lho → Eh, terus → habis tu, karena apa dong → sebab apa pula"
+  },
+  {
+   "where": "turn 7",
+   "before": "Hehe, kopinya enak juga kok.",
+   "after": "Hehe, kopinya sedap juga lah.",
+   "why": "enak → sedap, kok → lah"
+  }
+ ],
+ "doubt": [
+  "표현 'kok' → 'lah': 말끝 부드럽게 하는 기능어로 대체"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "ep": "l1_33",
+ "file": "assets/data/dialogues/R1/study/l1_33.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 가 내 나라 말로 인사를 가르쳐 달라는 채팅",
+   "after": "Hafiz 가 내 나라 말로 인사를 가르쳐 달라는 채팅",
+   "why": "인물 이름 Dimas→Hafiz"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Ajarin",
+    "Berapa kali",
+    "Nggak salah juga"
+   ],
+   "after": [
+    "Ajar aku",
+    "Berapa kali",
+    "Tak salah juga"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Permisi, guru! Ajarin salam bahasamu, dong.",
+   "after": "Maaf, cikgu! Ajar aku salam dalam bahasa kau.",
+   "why": "Permisi → Maaf(부를 때), guru → cikgu(말레이 '선생님'), Ajarin → Ajar aku, bahasamu → bahasa kau"
+  },
+  {
+   "where": "turn 2",
+   "before": "Boleh. Dengar pesan suaraku ya.",
+   "after": "Boleh. Dengar mesej suara aku ya.",
+   "why": "pesan suaraku → mesej suara aku"
+  },
+  {
+   "where": "turn 3",
+   "before": "Udah. Susah! Berapa kali harus latihan?",
+   "after": "Dah. Susah! Berapa kali kena berlatih?",
+   "why": "Udah → Dah, harus → kena, latihan → berlatih"
+  },
+  {
+   "where": "turn 4",
+   "before": "Sepuluh kali. Coba bicara pelan-pelan.",
+   "after": "Sepuluh kali. Cuba cakap perlahan-lahan.",
+   "why": "Coba → Cuba, bicara → cakap, pelan-pelan → perlahan-lahan"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nih, aku yakin ini udah benar.",
+   "after": "Nah, aku yakin ini dah betul.",
+   "why": "Nih → Nah, udah benar → dah betul"
+  },
+  {
+   "where": "turn 6",
+   "before": "Hmm, itu artinya aku lapar.",
+   "after": "Hmm, tu maksudnya aku lapar.",
+   "why": "itu artinya → tu maksudnya"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak salah juga, aku emang lapar.",
+   "after": "Tak salah juga, aku memang lapar.",
+   "why": "Nggak → Tak, emang → memang"
+  },
+  {
+   "where": "turn 8",
+   "before": "Ya udah, makan dulu sana.",
+   "after": "Dah lah, pergi makan dulu.",
+   "why": "Ya udah → Dah lah, sana → pergi"
+  }
+ ],
+ "doubt": []
+}

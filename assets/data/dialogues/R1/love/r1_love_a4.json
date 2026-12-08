@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_love_a4",
  "island": "love",
  "kind": "short",
@@ -23,9 +24,9 @@
  ],
  "expressions": [
   "Dengan siapa?",
-  "Ayo",
-  "kalian",
-  "sekali"
+  "Jom",
+  "korang",
+  "sangat"
  ],
  "keep": [
   "siapa",
@@ -42,7 +43,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Kamu nonton dengan siapa sih?",
+   "id": "Kau tengok dengan siapa?",
    "rd": "까무 논똔 등안 시아빠 시흐?",
    "ko": "너 누구랑 보러 온 거야?",
    "note": "dengan siapa = 누구와",
@@ -65,10 +66,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Sendiri saja. Kamu?",
+   "id": "Sorang je. Kau?",
    "rd": "슨디리 사자. 까무?",
    "ko": "그냥 혼자. 너는?",
-   "note": "sendiri = 혼자",
+   "note": "sorang = 혼자",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a4_1.jpg",
    "lemmas": [
@@ -83,10 +84,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Aku juga. Ayo nonton bareng dong.",
+   "id": "Aku pun. Jom tengok sama-sama.",
    "rd": "아꾸 주가. 아요 논똔 바릉 동.",
    "ko": "나도. 같이 보자.",
-   "note": "ayo = ~하자 · bersama = 함께",
+   "note": "jom = ~하자 · sama-sama = 함께",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a4_2.jpg",
    "lemmas": [
@@ -106,10 +107,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Hai, kalian! Raka, Nadia, Dimas?",
+   "id": "Hai, korang! Amir, Nadia, Hafiz?",
    "rd": "하이, 깔리안! 라까, 나디아, 디마스?",
-   "ko": "어, 너희! Raka, Nadia, Dimas?",
-   "note": "kalian = 너희",
+   "ko": "어, 너희! Amir, Nadia, Hafiz?",
+   "note": "korang = 너희",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a4_2.jpg",
    "lemmas": [],
@@ -118,10 +119,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kenapa mereka semua di sini sih? Gila banget!",
+   "id": "Kenapa diorang semua ada kat sini? Gila betul!",
    "rd": "끄나빠 므르까 스무아 디 시니 시흐? 길라 방읏!",
    "ko": "왜 얘네가 다 여기 있는 거야? 완전 미쳤어!",
-   "note": "mereka = 그들",
+   "note": "diorang = 그들",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a4_3.jpg",
    "lemmas": [
@@ -151,10 +152,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Kebetulan sekali, ya.",
+   "id": "Kebetulan sangat, kan.",
    "rd": "끄브뚤란 스깔리, 야.",
    "ko": "우연치고 엄청나네.",
-   "note": "sekali = 아주·몹시",
+   "note": "sangat = 아주·몹시",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a4_3.jpg",
    "lemmas": [
@@ -174,7 +175,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Aku tak mau nonton dengan lima orang.",
+   "id": "Aku tak nak tengok dengan lima orang.",
    "rd": "아꾸 딱 마우 논똔 등안 리마 오랑.",
    "ko": "난 다섯 명이랑 보기 싫어.",
    "note": "tak = 안(tidak 줄임)",
@@ -212,7 +213,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Jadi aku dan kamu saja?",
+   "id": "Jadi aku dan kau je?",
    "rd": "자디 아꾸 단 까무 사자?",
    "ko": "그럼 나랑 너만?",
    "note": "ber-dua = 둘이서",

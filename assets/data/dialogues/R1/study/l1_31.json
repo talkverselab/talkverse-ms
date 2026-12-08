@@ -1,25 +1,26 @@
 {
+ "lang": "ms",
  "id": "l1_31",
  "free": false,
  "island": "study",
  "kind": "short",
  "title": "아침마다 집을 짓는다",
  "emoji": "🎓",
- "scene": "Raka 에게 인도네시아어 문장이 맞는지 봐 달라고 부탁하는 채팅",
+ "scene": "Amir 에게 말레이어 문장이 맞는지 봐 달라고 부탁하는 채팅",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "kick": "「집에서 일어난다」를 「집을 짓는다」로 써서 아침마다 집 짓는 사람이 된다",
  "expressions": [
-  "tolong cek",
+  "tolong semak",
   "bangun tidur",
-  "malu banget"
+  "malu sangat"
  ],
  "expression_notes": [
   {
-   "id": "tolong cek",
+   "id": "tolong semak",
    "ko": "좀 확인해 줘 — 「tolong + 동사」로 부탁할 때"
   },
   {
@@ -27,7 +28,7 @@
    "ko": "잠에서 깨다 — bangun 만 쓰면 '짓다'도 되니 통째로"
   },
   {
-   "id": "malu banget",
+   "id": "malu sangat",
    "ko": "너무 창피해 — 실수하고 나서"
   }
  ],
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Raka, tolong cek kalimatku, nih.",
+   "id": "Amir, tolong semak ayat aku ni.",
    "rd": "라까, 똘롱 쩩 깔리맛꾸, 니흐.",
-   "ko": "Raka, 내 문장 좀 봐 줘.",
+   "ko": "Amir, 내 문장 좀 봐 줘.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -63,7 +64,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Boleh. Kalimatnya tentang apa?",
+   "id": "Boleh. Ayat tu pasal apa?",
    "rd": "볼레흐. 깔리맛냐 뜬땅 아빠?",
    "ko": "좋아. 무슨 내용인데?",
    "tags": [],
@@ -84,7 +85,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Tentang pagiku. Aku bangun rumah tiap pagi.",
+   "id": "Pasal pagi aku. Aku bangun rumah setiap pagi.",
    "rd": "뜬땅 빠기꾸. 아꾸 방운 루마흐 띠압 빠기.",
    "ko": "내 아침 얘기. 나는 아침마다 집을 지어.",
    "tags": [],
@@ -115,7 +116,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Hebat! Tiap pagi bikin rumah baru?",
+   "id": "Hebat! Setiap pagi bina rumah baru?",
    "rd": "헤밧! 띠압 빠기 비낀 루마흐 바루?",
    "ko": "대단한데! 아침마다 새 집을 지어?",
    "tags": [],
@@ -156,7 +157,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Hah? Maksudku bangun tidur di rumah.",
+   "id": "Hah? Maksud aku bangun tidur di rumah.",
    "rd": "하? 막숫꾸 방운 띠두르 디 루마흐.",
    "ko": "어? 집에서 일어난다는 말이었는데.",
    "tags": [],
@@ -182,7 +183,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Oh, harusnya bangun di rumah.",
+   "id": "Oh, sepatutnya bangun di rumah.",
    "rd": "오, 하루스냐 방운 디 루마흐.",
    "ko": "아, 그럼 「bangun di rumah」라고 해야지.",
    "tags": [],
@@ -208,7 +209,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Aduh, malu banget aku.",
+   "id": "Aduh, malu sangat aku.",
    "rd": "아두흐, 말루 방읏 아꾸.",
    "ko": "아, 너무 창피하다.",
    "tags": [],
@@ -229,7 +230,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Padahal rumahnya mau kubeli, sih.",
+   "id": "Padahal aku nak beli rumah tu, tau.",
    "rd": "빠다할 루마흐냐 마우 꾸블리, 시흐.",
    "ko": "그 집 내가 사려고 했는데.",
    "tags": [],

@@ -1,0 +1,63 @@
+{
+ "ep": "r1_study_a4",
+ "file": "assets/data/dialogues/R1/study/r1_study_a4.json",
+ "turns": 8,
+ "same": 2,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Bagaimana kalau…",
+    "harus",
+    "Siapa yang…?",
+    "maaf"
+   ],
+   "after": [
+    "Macam mana kalau…",
+    "kena",
+    "Siapa yang…?",
+    "maaf"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Tenang dong, presentasi kita cuma lima menit.",
+   "after": "Rilek lah, pembentangan kita cuma lima minit.",
+   "why": "Tenang dong → Rilek lah, presentasi → pembentangan"
+  },
+  {
+   "where": "turn 2",
+   "before": "Bagaimana kalau Pak dosen nanya?",
+   "after": "Macam mana kalau pensyarah tanya?",
+   "why": "Bagaimana kalau Pak dosen nanya → Macam mana kalau pensyarah tanya"
+  },
+  {
+   "where": "turn 3",
+   "before": "Tidak akan. Dia selalu tidur sih.",
+   "after": "Tak akan. Dia selalu tidur.",
+   "why": "Tidak → Tak, sih 삭제"
+  },
+  {
+   "where": "turn 4",
+   "before": "Maaf, Pak... kok sudah bangun?!",
+   "after": "Maaf, Prof... kenapa dah bangun?!",
+   "why": "Pak → Prof, kok sudah → kenapa dah"
+  },
+  {
+   "where": "turn 5",
+   "before": "Siapa yang bikin dia bangun?!",
+   "after": "Siapa yang buat dia bangun?!",
+   "why": "bikin → buat"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sekarang mereka semua harus jawab.",
+   "after": "Sekarang mereka semua kena jawab.",
+   "why": "harus → kena"
+  }
+ ],
+ "doubt": [
+  "표현·턴 2·4: 교수 호칭 'Pak dosen/Pak' → 'pensyarah/Prof' 로 함(Dr 도 가능)"
+ ]
+}

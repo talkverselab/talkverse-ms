@@ -1,0 +1,81 @@
+{
+ "ep": "r1_love_a4",
+ "file": "assets/data/dialogues/R1/love/r1_love_a4.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Dengan siapa?",
+    "Ayo",
+    "kalian",
+    "sekali"
+   ],
+   "after": [
+    "Dengan siapa?",
+    "Jom",
+    "korang",
+    "sangat"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kamu nonton dengan siapa sih?",
+   "after": "Kau tengok dengan siapa?",
+   "why": "Kamu nonton → Kau tengok, sih 삭제"
+  },
+  {
+   "where": "turn 2",
+   "before": "Sendiri saja. Kamu?",
+   "after": "Sorang je. Kau?",
+   "why": "Sendiri saja → Sorang je, Kamu → Kau"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aku juga. Ayo nonton bareng dong.",
+   "after": "Aku pun. Jom tengok sama-sama.",
+   "why": "juga → pun, Ayo → Jom, nonton bareng dong → tengok sama-sama"
+  },
+  {
+   "where": "turn 4",
+   "before": "Hai, kalian! Raka, Nadia, Dimas?",
+   "after": "Hai, korang! Amir, Nadia, Hafiz?",
+   "why": "kalian → korang(입말), 인물 이름 Raka→Amir, Dimas→Hafiz"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "어, 너희! Raka, Nadia, Dimas?",
+   "after": "어, 너희! Amir, Nadia, Hafiz?",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kenapa mereka semua di sini sih? Gila banget!",
+   "after": "Kenapa diorang semua ada kat sini? Gila betul!",
+   "why": "mereka → diorang(입말), sih 삭제, banget → betul"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kebetulan sekali, ya.",
+   "after": "Kebetulan sangat, kan.",
+   "why": "sekali → sangat, ya → kan"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aku tak mau nonton dengan lima orang.",
+   "after": "Aku tak nak tengok dengan lima orang.",
+   "why": "tak mau → tak nak, nonton → tengok"
+  },
+  {
+   "where": "turn 8",
+   "before": "Jadi aku dan kamu saja?",
+   "after": "Jadi aku dan kau je?",
+   "why": "kamu saja → kau je"
+  }
+ ],
+ "doubt": [
+  "'keep' 칸(ayo·kalian·sekali…)은 건드리지 않음 — 대사의 jom·korang·sangat 와 어긋남"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "ep": "r1_study_a1",
+ "file": "assets/data/dialogues/R1/study/r1_study_a1.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Makasih",
+    "Aku traktir",
+    "Maksudnya",
+    "tanpa"
+   ],
+   "after": [
+    "Terima kasih",
+    "Aku belanja",
+    "Maksudnya",
+    "tanpa"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Lo dari {country}? Bahasa Indonesia lo bagus banget!",
+   "after": "Kau dari {country}? Bahasa Melayu kau bagus sangat!",
+   "why": "Lo → Kau, Bahasa Indonesia → Bahasa Melayu, banget → sangat"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "{country}에서 왔어? 인도네시아어 진짜 잘한다!",
+   "after": "{country}에서 왔어? 말레이어 진짜 잘한다!",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Makasih! Gue belajar tiap hari.",
+   "after": "Terima kasih! Aku belajar setiap hari.",
+   "why": "Makasih → Terima kasih, Gue → Aku, tiap → setiap"
+  },
+  {
+   "where": "turn 3",
+   "before": "Mau minum apa? Gue traktir dong.",
+   "after": "Nak minum apa? Aku belanja lah.",
+   "why": "Mau → Nak, Gue traktir dong → Aku belanja lah(말레이 '쏘다' = belanja)"
+  },
+  {
+   "where": "turn 4",
+   "before": "Gue mau es kepala muda deh!",
+   "after": "Aku nak air kepala muda!",
+   "why": "Gue mau es kepala muda deh → Aku nak air kepala muda(es kelapa 대신 air kelapa; kepala/kelapa 농담 유지)"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "나 어린 머리 아이스 할래!",
+   "after": "나 어린 머리 음료 마실래!",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kepala?! Hahaha! Kelapa dong!",
+   "after": "Kepala?! Hahaha! Kelapa lah!",
+   "why": "dong → lah"
+  },
+  {
+   "where": "turn 6",
+   "before": "Iya, kelapa! Bukan kepala kok!",
+   "after": "Ya, kelapa! Bukan kepala lah!",
+   "why": "Iya → Ya, kok → lah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Oke, buat lo es kelapa muda... tanpa kepala.",
+   "after": "Okey, untuk kau air kelapa muda... tanpa kepala.",
+   "why": "Oke → Okey, buat lo → untuk kau, es kelapa muda → air kelapa muda"
+  },
+  {
+   "where": "turn 7 ko",
+   "before": "오케이, 너 줄 어린 코코넛 아이스... 머리는 빼고.",
+   "after": "오케이, 너 줄 어린 코코넛 워터... 머리는 빼고.",
+   "why": "한국어 뜻을 맞춤"
+  }
+ ],
+ "doubt": [
+  "kepala(머리)/kelapa(코코넛) 농담은 말레이어에서도 철자·발음 그대로 성립(확인함). 'es kelapa muda' → 'air kelapa muda'(말레이시아에서 흔한 음료)"
+ ]
+}

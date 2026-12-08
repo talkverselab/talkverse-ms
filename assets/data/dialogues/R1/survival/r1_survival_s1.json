@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r1_survival_s1",
  "free": true,
  "island": "survival",
  "kind": "survival",
  "title": "조금만 맵게",
  "emoji": "🌶️",
- "scene": "와룽에서 나시고렝을 시키며 「조금만 맵게」라고 했는데, Bu Sri 의 「조금」은 차원이 달랐다",
+ "scene": "와룽에서 나시고렝을 시키며 「조금만 맵게」라고 했는데, Mak Cik Rosnah 의 「조금」은 차원이 달랐다",
  "speakers": {
   "A": "{name}",
-  "B": "Bu Sri"
+  "B": "Mak Cik Rosnah"
  },
  "register": "polite",
  "twist": 5,
@@ -23,17 +24,17 @@
   "travel"
  ],
  "expressions": [
-  "Mau pesan apa?",
-  "pedas sedikit",
+  "Nak pesan apa?",
+  "pedas sikit",
   "ya",
-  "Lho"
+  "Eh"
  ],
  "region": "R1",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Kak, mau pesan apa?",
+   "id": "Kak, nak pesan apa?",
    "rd": "깍, 마우 쁘산 아빠?",
    "ko": "손님, 뭐 주문할래요?",
    "note": "Kak = 손님을 부르는 말(언니·오빠 둘 다)",
@@ -61,10 +62,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Nasi goreng satu ya, Bu.",
+   "id": "Nasi goreng satu ya, Mak Cik.",
    "rd": "나시 고렝 사뚜 야, 부.",
    "ko": "나시고렝 하나요, 아주머니.",
-   "note": "Bu = 아주머니·여사님(Ibu 줄임)",
+   "note": "Mak Cik = 아주머니",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s1_1.jpg",
    "lemmas": [
@@ -89,10 +90,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Pedas atau nggak, Kak?",
+   "id": "Nak pedas atau tak, Kak?",
    "rd": "뻬다스 아따우 응각, 깍?",
    "ko": "맵게 할래요, 안 맵게 할래요?",
-   "note": "nggak = 아니(tidak 의 구어)",
+   "note": "tak = 아니(tidak 의 구어)",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s1_2.jpg",
    "lemmas": [
@@ -112,10 +113,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Sedikit aja deh, Bu.",
+   "id": "Sikit je, Mak Cik.",
    "rd": "스디낏 아자 데흐, 부.",
    "ko": "조금만요, 아주머니.",
-   "note": "sedikit aja = 조금만",
+   "note": "sikit je = 조금만",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s1_2.jpg",
    "lemmas": [
@@ -130,10 +131,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Siap! Sedikit banget ya… eh, kebanyakan!",
+   "id": "Baik! Sikit je ya… eh, terlebih banyak!",
    "rd": "시압! 스디낏 방읏 야… 에, 끄바냐깐!",
    "ko": "네! 아주 조금만… 어, 너무 많이 들어갔다!",
-   "note": "(삼발을 계속 붓는다) siap = 알겠어요",
+   "note": "baik = 알겠어요",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s1_3.jpg",
    "lemmas": [
@@ -163,7 +164,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Bu! Itu bukan sedikit!",
+   "id": "Mak Cik! Itu bukan sikit!",
    "rd": "부! 이뚜 부깐 스디낏!",
    "ko": "아주머니! 그건 조금이 아니에요!",
    "note": "bukan = (명사 부정) ~이 아니다",
@@ -186,10 +187,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Lho, ini sedikit buat orang sini.",
+   "id": "Eh, ni sikit untuk orang sini.",
    "rd": "로, 이니 스디낏 부앗 오랑 시니.",
    "ko": "어머, 여기 사람한텐 이게 조금인데.",
-   "note": "Lho = 어머·어라(의외)",
+   "note": "Eh = 어머·어라(의외)",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s1_4.jpg",
    "lemmas": [
@@ -209,10 +210,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Es teh manis tiga dong.",
+   "id": "Teh ais tiga, tolong.",
    "rd": "에스 떼흐 마니스 띠가 동.",
    "ko": "달달한 아이스티 세 잔 주세요.",
-   "note": "minta = 주세요(달라고 할 때)",
+   "note": "tolong = 주세요(달라고 할 때)",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s1_4.jpg",
    "lemmas": [

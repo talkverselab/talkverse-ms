@@ -1,0 +1,79 @@
+{
+ "ep": "r1_friends_c1",
+ "file": "assets/data/dialogues/R1/friends/r1_friends_c1.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "scene",
+   "before": "Raka 와의 채팅. 음성 메시지를 보냈는데 엉뚱한 방으로 갔다",
+   "after": "Amir 와의 채팅. 음성 메시지를 보냈는데 엉뚱한 방으로 갔다",
+   "why": "인물 이름 Raka→Amir"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "jadi?",
+    "bro",
+    "HAH?!",
+    "udah"
+   ],
+   "after": [
+    "jadi?",
+    "bro",
+    "HAH?!",
+    "dah"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Bro, nanti malem jadi dong?",
+   "after": "Bro, malam ni jadi tak?",
+   "why": "nanti malem jadi dong → malam ni jadi tak?"
+  },
+  {
+   "where": "turn 2",
+   "before": "Jadi! Gue kirim pesan suara ya.",
+   "after": "Jadi! Aku hantar mesej suara ya.",
+   "why": "gue → aku, kirim → hantar, pesan suara → mesej suara"
+  },
+  {
+   "where": "turn 3",
+   "before": "🎤 (pesan suara 0:42)",
+   "after": "🎤 (mesej suara 0:42)",
+   "why": "pesan suara → mesej suara"
+  },
+  {
+   "where": "turn 4",
+   "before": "Gila, itu masuk grup kantor!! Semua denger wkwk 😂",
+   "after": "Gila, tu masuk group pejabat!! Semua dengar hahaha 😂",
+   "why": "itu → tu, grup kantor → group pejabat, wkwk → hahaha"
+  },
+  {
+   "where": "turn 5",
+   "before": "HAH?! Gue nyanyi buat lo!",
+   "after": "HAH?! Aku nyanyi untuk kau!",
+   "why": "Gue/lo → aku/kau"
+  },
+  {
+   "where": "turn 6",
+   "before": "Bos lo udah balas \"Suaranya bagus\" wkwk",
+   "after": "Bos kau dah balas \"Sedap suara tu\" hahaha",
+   "why": "lo → kau, udah → dah, Suaranya bagus → Sedap suara tu(말레이 칭찬 표현)"
+  },
+  {
+   "where": "turn 7",
+   "before": "Gue mau pindah negara deh.",
+   "after": "Aku nak pindah negara lah.",
+   "why": "gue mau ... deh → aku nak ... lah"
+  }
+ ],
+ "doubt": []
+}

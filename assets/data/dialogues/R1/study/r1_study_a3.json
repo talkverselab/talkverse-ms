@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_study_a3",
  "island": "study",
  "kind": "short",
@@ -24,20 +25,20 @@
   "love"
  ],
  "expressions": [
-  "Bagaimana",
-  "Kenapa tidak bilang",
+  "Macam mana",
+  "Kenapa tak beritahu",
   "akan",
-  "Benar?"
+  "Betul ke?"
  ],
  "region": "R1",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Eh, ujianmu tadi gimana?",
+   "id": "Eh, peperiksaan kau tadi macam mana?",
    "rd": "에, 우지안무 따디 기마나?",
    "ko": "어, 아까 시험 어땠어?",
-   "note": "bagaimana = 어때·어떻게",
+   "note": "macam mana = 어때·어떻게",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a3_1.jpg",
    "lemmas": [
@@ -62,7 +63,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Hancur total. Aku nggak belajar.",
+   "id": "Teruk betul. Aku tak belajar.",
    "rd": "한쭈르 또딸. 아꾸 응각 블라자르.",
    "ko": "완전 망했어. 나 공부 안 했어.",
    "note": "",
@@ -95,10 +96,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Kenapa nggak bilang ke aku?",
+   "id": "Kenapa tak beritahu aku?",
    "rd": "끄나빠 응각 빌랑 끄 아꾸?",
    "ko": "왜 나한테 말 안 했어?",
-   "note": "bilang = 말하다",
+   "note": "beritahu = 알려주다·말하다",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a3_2.jpg",
    "lemmas": [
@@ -123,7 +124,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Malu. Kamu selalu pintar banget.",
+   "id": "Malu. Kau selalu pandai sangat.",
    "rd": "말루. 까무 슬랄루 삔따르 방읏.",
    "ko": "창피해서. 넌 항상 너무 똑똑해.",
    "note": "",
@@ -156,7 +157,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Mulai besok aku jadi guru pribadimu deh.",
+   "id": "Mulai esok aku jadi cikgu peribadi kau lah.",
    "rd": "물라이 베속 아꾸 자디 구루 쁘리바디무 데흐.",
    "ko": "내일부터 내가 개인 선생님 되어줄게.",
    "note": "meN-ajar-i = 가르치다 · akan = ~할 것이다",
@@ -194,10 +195,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Beneran? Tiap hari gitu?",
+   "id": "Betul ke? Setiap hari macam tu?",
    "rd": "브느란? 띠압 하리 기뚜?",
    "ko": "진짜로? 매일 그렇게?",
-   "note": "benar = 정말·맞다",
+   "note": "betul = 정말·맞다",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a3_3.jpg",
    "lemmas": [
@@ -227,10 +228,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Tiap hari dong. Tapi kopi kamu yang bayar.",
+   "id": "Setiap hari lah. Tapi kopi kau yang bayar.",
    "rd": "띠압 하리 동. 따삐 꼬삐 까무 양 바야르.",
    "ko": "매일 그럼. 근데 커피는 네가 내.",
-   "note": "traktir = 한턱내다",
+   "note": "belanja = 한턱내다",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a3_4.jpg",
    "lemmas": [

@@ -1,0 +1,79 @@
+{
+ "ep": "r1_life_a2",
+ "file": "assets/data/dialogues/R1/life/r1_life_a2.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Bu Sri 의 와룽. 메뉴가 너무 많아 「아무거나요」라고 했더니",
+   "after": "Mak Cik Rosnah 의 와룽. 메뉴가 너무 많아 「아무거나요」라고 했더니",
+   "why": "인물 이름 Bu Sri→Mak Cik Rosnah"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Apa saja",
+    "Habiskan",
+    "Kenyang",
+    "Enak"
+   ],
+   "after": [
+    "Apa-apa je",
+    "Habiskan",
+    "Kenyang",
+    "Sedap"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Hari ini mau makan apa, Kak?",
+   "after": "Hari ini nak makan apa, Kak?",
+   "why": "mau → nak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Apa aja, Bu. Semuanya enak kok.",
+   "after": "Apa-apa je, Mak Cik. Semuanya sedap.",
+   "why": "Apa aja → Apa-apa je, Bu → Mak Cik, enak → sedap, kok 삭제"
+  },
+  {
+   "where": "turn 3",
+   "before": "Oke deh, apa aja ya.",
+   "after": "Okey lah, apa-apa je ya.",
+   "why": "Oke deh → Okey lah, apa aja → apa-apa je"
+  },
+  {
+   "where": "turn 4",
+   "before": "Nih! Ayam ikan tahu tempe sayur telur semua!",
+   "after": "Nah! Ayam ikan tauhu tempe sayur telur semua!",
+   "why": "tahu → tauhu(말레이 철자)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Bu! Ini buat sepuluh orang!",
+   "after": "Mak Cik! Ini untuk sepuluh orang!",
+   "why": "Bu → Mak Cik, buat → untuk"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kamu bilang apa aja. Habisin dong!",
+   "after": "Kamu kata apa-apa je. Habiskan lah!",
+   "why": "Kamu bilang apa aja → Kamu kata apa-apa je, Habisin dong → Habiskan lah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Saya udah kenyang liat doang.",
+   "after": "Saya dah kenyang tengok je.",
+   "why": "udah → dah, liat doang → tengok je"
+  }
+ ],
+ "doubt": []
+}

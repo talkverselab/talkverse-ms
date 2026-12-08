@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_love_a3",
  "island": "love",
  "kind": "short",
@@ -23,8 +24,8 @@
  ],
  "expressions": [
   "Kau milikku",
-  "seperti di drama",
-  "Coba",
+  "macam dalam drama",
+  "Cuba",
   "-lah"
  ],
  "keep": [
@@ -38,7 +39,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Eh, dia bilang \"Kau milikku!\"",
+   "id": "Eh, dia kata \"Kau milikku!\"",
    "rd": "에, 디아 빌랑 \"까우 밀릭꾸!\"",
    "ko": "어, 저 사람 「넌 내 거야!」라고 해.",
    "note": "kau = 너(드라마·노랫말 말투) · -ku = 나의",
@@ -61,10 +62,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Seperti drama saja sih.",
+   "id": "Macam dalam drama je lah.",
    "rd": "스쁘르띠 드라마 사자 시흐.",
    "ko": "드라마에서나 하는 말이네, 그냥.",
-   "note": "seperti = ~같이",
+   "note": "macam = ~같이",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a3_1.jpg",
    "lemmas": [
@@ -79,10 +80,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Coba kamu bilang gitu dong.",
+   "id": "Cuba kau cakap macam tu.",
    "rd": "쪼바 까무 빌랑 기뚜 동.",
    "ko": "너도 그렇게 말해 봐.",
-   "note": "coba = 한번 ~해 봐",
+   "note": "cuba = 한번 ~해 봐",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a3_2.jpg",
    "lemmas": [
@@ -107,7 +108,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Kau milikku... gitu?",
+   "id": "Kau milikku... macam tu?",
    "rd": "까우 밀릭꾸... 기뚜?",
    "ko": "넌… 내 거야… 이렇게?",
    "note": "",
@@ -130,7 +131,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Aduh, jantungku meledak banget!",
+   "id": "Aduh, jantung aku nak meletup!",
    "rd": "아두흐, 잔뚱꾸 믈르닥 방읏!",
    "ko": "아이고, 내 심장 터질 것 같아!",
    "note": "jantung = 심장",
@@ -158,7 +159,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Meledak? Mau ke dokter?",
+   "id": "Meletup? Nak jumpa doktor?",
    "rd": "믈르닥? 마우 끄 독뜨르?",
    "ko": "터져? 병원 갈까?",
    "note": "",
@@ -186,7 +187,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Bukan sakit, bodoh. Diamlah, nonton saja!",
+   "id": "Bukan sakit, bodoh. Diamlah, tengok je!",
    "rd": "부깐 사낏, 보도흐. 디암라흐, 논똔 사자!",
    "ko": "아픈 거 아니야, 바보야. 조용히 보기나 해!",
    "note": "-lah = (권유·강조)",

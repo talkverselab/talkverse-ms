@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r1_life_a4",
  "island": "life",
  "kind": "short",
  "title": "양파 열 개",
  "emoji": "🧅",
- "scene": "Bu Sri 의 와룽 부엌. 아주머니가 「쉬워요」 하며 칼을 건넨다",
+ "scene": "Mak Cik Rosnah 의 와룽 부엌. 아주머니가 「쉬워요」 하며 칼을 건넨다",
  "speakers": {
   "A": "{name}",
-  "B": "Bu Sri"
+  "B": "Mak Cik Rosnah"
  },
  "register": "polite",
  "twist": 7,
@@ -20,9 +21,9 @@
   "life"
  ],
  "expressions": [
-  "Ayo",
-  "tak bisa",
-  "Gampang, kan?",
+  "Jom",
+  "tak pandai",
+  "Senang, kan?",
   "saja"
  ],
  "keep": [
@@ -38,10 +39,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Ayo, bantu Ibu masak dong!",
+   "id": "Jom, tolong Mak Cik masak!",
    "rd": "아요, 반뚜 이부 마삭 동!",
    "ko": "자, 아줌마 요리 좀 도와줘요!",
-   "note": "ayo = 자·하자",
+   "note": "jom = 자·하자",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a4_1.jpg",
    "lemmas": [
@@ -61,10 +62,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Saya tak bisa masak, Bu.",
+   "id": "Saya tak pandai masak, Mak Cik.",
    "rd": "사야 딱 비사 마삭, 부.",
    "ko": "저 요리 못 해요, 아주머니.",
-   "note": "tak = 안·못(tidak 줄임)",
+   "note": "tak pandai = ~할 줄 모르다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a4_1.jpg",
    "lemmas": [
@@ -89,7 +90,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Gampang kan? Potong bawang saja.",
+   "id": "Senang kan? Potong bawang saja.",
    "rd": "감빵 깐? 뽀똥 바왕 사자.",
    "ko": "쉽잖아요? 양파만 썰어요.",
    "note": "kan = ~잖아",
@@ -112,7 +113,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Bu... mata saya menangis banget!",
+   "id": "Mak Cik... mata saya menangis sangat!",
    "rd": "부... 마따 사야 므낭이스 방읏!",
    "ko": "아주머니… 눈이 너무 울어요!",
    "note": "meN-tangis = 울다",
@@ -140,7 +141,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Itu bukan menangis. Itu bawang kok!",
+   "id": "Itu bukan menangis. Itu bawang!",
    "rd": "이뚜 부깐 므낭이스. 이뚜 바왕 꼭!",
    "ko": "우는 거 아니에요. 양파 때문이지!",
    "note": "",
@@ -168,7 +169,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Bu, bawangnya sudah habis.",
+   "id": "Mak Cik, bawangnya sudah habis.",
    "rd": "부, 바왕냐 수다흐 하비스.",
    "ko": "아주머니, 양파 다 썰었어요.",
    "note": "habis = 다 떨어지다",

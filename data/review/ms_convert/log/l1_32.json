@@ -1,0 +1,86 @@
+{
+ "ep": "l1_32",
+ "file": "assets/data/dialogues/R1/study/l1_32.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "kick",
+   "before": "뜻을 물어본 「kangen」은 어제 Nadia 가 보낸 말, 잘못 보냈다며 허둥댄다",
+   "after": "뜻을 물어본 「rindu」는 어제 Nadia 가 보낸 말, 잘못 보냈다며 허둥댄다",
+   "why": "kangen 은 인도네시아 입말 → 말레이 표준 rindu, 어제"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "artinya apa",
+    "salah kirim",
+    "Emang harusnya buat siapa?"
+   ],
+   "after": [
+    "maksudnya apa",
+    "salah hantar",
+    "Sebenarnya patutnya untuk siapa?"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia, kangen itu artinya apa?",
+   "after": "Nadia, rindu tu maksudnya apa?",
+   "why": "kangen(인니 입말) → rindu, artinya apa → maksudnya apa"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Nadia, 「kangen」이 무슨 뜻이야?",
+   "after": "Nadia, 「rindu」가 무슨 뜻이야?",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Artinya rindu. Dapat kata itu dari mana?",
+   "after": "Maksudnya miss. Dari mana kau dapat perkataan tu?",
+   "why": "Artinya rindu → Maksudnya miss(rindu 를 설명하는 쉬운 말), kamu → kau, kata itu → perkataan tu"
+  },
+  {
+   "where": "turn 3",
+   "before": "Dari chat kamu yang kemarin.",
+   "after": "Dari mesej kau semalam.",
+   "why": "chat kamu yang kemarin → mesej kau semalam"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ya Allah, itu salah kirim!",
+   "after": "Ya Allah, tu salah hantar!",
+   "why": "salah kirim → salah hantar"
+  },
+  {
+   "where": "turn 5",
+   "before": "Emang harusnya buat siapa?",
+   "after": "Sebenarnya patutnya untuk siapa?",
+   "why": "Emang harusnya buat siapa → Sebenarnya patutnya untuk siapa"
+  },
+  {
+   "where": "turn 6",
+   "before": "Buat kucingku. Eh, maksudku temanku!",
+   "after": "Untuk kucing aku. Eh, maksud aku kawan aku!",
+   "why": "buat → untuk, teman → kawan"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aman, chatnya udah kusimpan, kok.",
+   "after": "Jangan risau, mesej tu aku dah simpan.",
+   "why": "Aman, chatnya udah kusimpan, kok → Jangan risau, mesej tu aku dah simpan"
+  },
+  {
+   "where": "turn 8",
+   "before": "Jangan disimpan! Hapus sekarang!",
+   "after": "Jangan simpan! Padam sekarang!",
+   "why": "Hapus → Padam(말레이 '지우다')"
+  }
+ ],
+ "doubt": [
+  "핵심 낱말 kangen(인니 입말)이 말레이어에 없어 rindu 로 교체; 턴 2 의 풀이는 'Maksudnya miss' 로 했음(rindu→miss, 쉬운 영어 차용). 확신 중간",
+  "표현 3번 'Emang harusnya buat siapa?' → 'Sebenarnya patutnya untuk siapa?'"
+ ]
+}

@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r1_friends_c1",
  "island": "friends",
  "kind": "chat",
  "title": "음성 메시지",
  "emoji": "🎤",
- "scene": "Raka 와의 채팅. 음성 메시지를 보냈는데 엉뚱한 방으로 갔다",
+ "scene": "Amir 와의 채팅. 음성 메시지를 보냈는데 엉뚱한 방으로 갔다",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "chat",
  "twist": 4,
@@ -23,14 +24,14 @@
   "jadi?",
   "bro",
   "HAH?!",
-  "udah"
+  "dah"
  ],
  "region": "R1",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Bro, nanti malem jadi dong?",
+   "id": "Bro, malam ni jadi tak?",
    "rd": "브로, 난띠 말름 자디 동?",
    "ko": "야, 오늘 밤 되는 거지?",
    "note": "jadi = (약속이) 그대로 하다",
@@ -64,10 +65,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Jadi! Gue kirim pesan suara ya.",
+   "id": "Jadi! Aku hantar mesej suara ya.",
    "rd": "자디! 구에 끼림 쁘산 수아라 야.",
    "ko": "되지! 음성 메시지 보낼게.",
-   "note": "pesan suara = 음성 메시지",
+   "note": "mesej suara = 음성 메시지",
    "tags": [],
    "ui": "bubble",
    "art": "assets/images/scenes/r1_friends_c1_1.jpg",
@@ -98,7 +99,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "🎤 (pesan suara 0:42)",
+   "id": "🎤 (mesej suara 0:42)",
    "rd": "🎤 (pesan suara 0:42)",
    "ko": "🎤 (음성 메시지 0:42)",
    "note": "",
@@ -122,10 +123,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Gila, itu masuk grup kantor!! Semua denger wkwk 😂",
+   "id": "Gila, tu masuk group pejabat!! Semua dengar hahaha 😂",
    "rd": "길라, 이뚜 마숙 그룹 깐또르!! 스무아 등으르 웍웍 😂",
    "ko": "미쳤다, 그거 회사 단톡에 갔어!! 다들 들었어 ㅋㅋ 😂",
-   "note": "grup = 단톡방",
+   "note": "group = 단톡방",
    "tags": [],
    "ui": "bubble",
    "art": "assets/images/scenes/r1_friends_c1_2.jpg",
@@ -166,10 +167,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "HAH?! Gue nyanyi buat lo!",
+   "id": "HAH?! Aku nyanyi untuk kau!",
    "rd": "하?! 구에 냐니 부앗 로!",
    "ko": "뭐?! 내가 너한테 노래한 건데!",
-   "note": "isinya = 그 내용",
+   "note": "",
    "tags": [],
    "ui": "bubble",
    "art": "assets/images/scenes/r1_friends_c1_3.jpg",
@@ -185,10 +186,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Bos lo udah balas \"Suaranya bagus\" wkwk",
+   "id": "Bos kau dah balas \"Sedap suara tu\" hahaha",
    "rd": "보스 로 우다흐 발라스 \"수아라냐 바구스\" 웍웍",
    "ko": "너네 사장님이 벌써 \"목소리 좋네\" 답했어 ㅋㅋ",
-   "note": "udah = 벌써(sudah 구어)",
+   "note": "dah = 벌써(sudah 구어)",
    "tags": [],
    "ui": "bubble",
    "art": "assets/images/scenes/r1_friends_c1_3.jpg",
@@ -219,7 +220,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Gue mau pindah negara deh.",
+   "id": "Aku nak pindah negara lah.",
    "rd": "구에 마우 삔다흐 느가라 데흐.",
    "ko": "나 나라 옮기고 싶다.",
    "note": "pindah = 옮기다·이사하다",

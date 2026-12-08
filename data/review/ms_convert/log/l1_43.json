@@ -1,0 +1,85 @@
+{
+ "ep": "l1_43",
+ "file": "assets/data/dialogues/R1/life/l1_43.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 가 가족 단체방 얘기를 해 주는 채팅(아빠·삼촌·형)",
+   "after": "Amir 가 가족 단체방 얘기를 해 주는 채팅(아빠·삼촌·형)",
+   "why": "인물 이름 Raka→Amir"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Wah, sungguh?",
+    "ajak aku",
+    "jalan kaki lagi"
+   ],
+   "after": [
+    "Wah, betul ke?",
+    "ajak aku",
+    "jalan kaki lagi"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Grup keluargaku ramai banget pagi ini.",
+   "after": "Group keluarga aku riuh gila pagi ni.",
+   "why": "grup → group, ramai banget → riuh gila(입말)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kenapa? Papa kamu kirim foto lagi?",
+   "after": "Kenapa? Papa kau hantar gambar lagi?",
+   "why": "kamu → kau, kirim foto → hantar gambar"
+  },
+  {
+   "where": "turn 3",
+   "before": "Bukan. Om aku beli mobil baru!",
+   "after": "Bukan. Pak Su aku beli kereta baru!",
+   "why": "Om → Pak Su, mobil → kereta"
+  },
+  {
+   "where": "turn 4",
+   "before": "Wah, sungguh? Abang kamu pasti mau pinjam.",
+   "after": "Wah, betul ke? Abang kau mesti nak pinjam.",
+   "why": "sungguh → betul ke, kamu → kau, mau → nak, pasti → mesti"
+  },
+  {
+   "where": "turn 5",
+   "before": "Iya! Aku juga tulis, ajak aku, Bang!",
+   "after": "Ya! Aku pun tulis, ajak aku, Abang!",
+   "why": "Iya → Ya, juga → pun, Bang → Abang"
+  },
+  {
+   "where": "turn 6",
+   "before": "Terus Papa jawab apa di grup?",
+   "after": "Lepas tu Papa jawab apa dalam group?",
+   "why": "Terus → Lepas tu, di grup → dalam group"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tuhan memberi rezeki, Nak, bukan mobil gratis.",
+   "after": "Tuhan memberi rezeki, Nak, bukan kereta percuma.",
+   "why": "mobil gratis → kereta percuma(말레이에서 percuma = 공짜, 이 문맥에 맞음)"
+  },
+  {
+   "where": "turn 8",
+   "before": "Yah, berarti kita jalan kaki lagi!",
+   "after": "Alah, maknanya kita kena jalan kaki lagi!",
+   "why": "Yah → Alah, berarti → maknanya, kena 추가"
+  }
+ ],
+ "doubt": [
+  "턴 7: 'percuma' 는 말레이어에서 '공짜' 뜻이라 원문 '공짜 차' 에 그대로 맞음(인니 false friend 아님)"
+ ]
+}

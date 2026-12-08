@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_study_a4",
  "island": "study",
  "kind": "short",
@@ -20,8 +21,8 @@
   "study"
  ],
  "expressions": [
-  "Bagaimana kalau…",
-  "harus",
+  "Macam mana kalau…",
+  "kena",
   "Siapa yang…?",
   "maaf"
  ],
@@ -40,7 +41,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Tenang dong, presentasi kita cuma lima menit.",
+   "id": "Rilek lah, pembentangan kita cuma lima minit.",
    "rd": "뜨낭 동, 쁘르슨따시 끼따 쭈마 리마 므닛.",
    "ko": "걱정 마, 우리 발표 5분이면 끝이야.",
    "note": "cuma = 겨우·만",
@@ -73,10 +74,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Bagaimana kalau Pak dosen nanya?",
+   "id": "Macam mana kalau pensyarah tanya?",
    "rd": "바가이마나 깔라우 빡 도슨 나냐?",
    "ko": "교수님이 질문하시면 어떡해?",
-   "note": "bagaimana kalau = ~하면 어떡하지 · ber-tanya = 묻다",
+   "note": "macam mana kalau = ~하면 어떡하지",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a4_1.jpg",
    "lemmas": [
@@ -101,7 +102,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Tidak akan. Dia selalu tidur sih.",
+   "id": "Tak akan. Dia selalu tidur.",
    "rd": "띠닥 아깐. 디아 슬랄루 띠두르 시흐.",
    "ko": "안 할 거야. 늘 주무시잖아.",
    "note": "akan = ~할 것이다",
@@ -134,7 +135,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Maaf, Pak... kok sudah bangun?!",
+   "id": "Maaf, Prof... kenapa dah bangun?!",
    "rd": "마아프, 빡... 꼭 수다흐 방운?!",
    "ko": "죄송해요 교수님… 왜 벌써 깨셨어요?!",
    "note": "maaf = 죄송·실례",
@@ -162,7 +163,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Siapa yang bikin dia bangun?!",
+   "id": "Siapa yang buat dia bangun?!",
    "rd": "시아빠 양 비낀 디아 방운?!",
    "ko": "누가 깨운 거야?!",
    "note": "siapa = 누구 · yang = ~하는 (사람)",
@@ -213,10 +214,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Sekarang mereka semua harus jawab.",
+   "id": "Sekarang mereka semua kena jawab.",
    "rd": "스까랑 므르까 스무아 하루스 자왑.",
    "ko": "이제 다른 조들도 전부 대답해야 해.",
-   "note": "mereka = 그들 · harus = ~해야 한다 · meN-jawab = 대답하다",
+   "note": "kena = ~해야 한다 · mereka = 그들 · meN-jawab = 대답하다",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a4_4.jpg",
    "lemmas": [

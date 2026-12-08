@@ -1,0 +1,94 @@
+{
+ "ep": "r1_life_a5",
+ "file": "assets/data/dialogues/R1/life/r1_life_a5.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Maaf, Bu",
+    "Berapa …?",
+    "bagaimana",
+    "harus"
+   ],
+   "after": [
+    "Maaf, Mak Cik",
+    "Berapa …?",
+    "macam mana",
+    "perlu"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak, ini berapa ya?",
+   "after": "Pak Cik, ini berapa ya?",
+   "why": "Pak → Pak Cik(말레이 호칭)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Hah? Saya tidak dengar kok.",
+   "after": "Hah? Saya tak dengar lah.",
+   "why": "tidak → tak, kok → lah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Maaf, Bu! Ini berapa, Bu?",
+   "after": "Maaf, Mak Cik! Ini berapa, Mak Cik?",
+   "why": "Bu → Mak Cik"
+  },
+  {
+   "where": "turn 4",
+   "before": "Nah, sekarang saya dengar. Lima ribu!",
+   "after": "Nah, sekarang saya dengar. Lima ringgit!",
+   "why": "루피아 → 링깃(5천 루피아 → 5링깃, 말레이 시장 물가에 맞춤)"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "자, 이제 들리네요. 오천!",
+   "after": "자, 이제 들리네요. 5링깃!",
+   "why": "한국어 뜻을 맞춤"
+  },
+  {
+   "where": "turn 5",
+   "before": "Bagaimana saya harus bayar, Bu?",
+   "after": "Macam mana saya perlu bayar, Mak Cik?",
+   "why": "bagaimana → macam mana, harus → perlu, Bu → Mak Cik"
+  },
+  {
+   "where": "turn 6",
+   "before": "Bayar dengan senyum dulu deh.",
+   "after": "Bayar dengan senyum dulu lah.",
+   "why": "deh → lah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Baik, Bu, begini ya?",
+   "after": "Baik, Mak Cik, macam ni ya?",
+   "why": "Bu → Mak Cik, begini → macam ni"
+  },
+  {
+   "where": "turn 8",
+   "before": "Ditambahi lima ribu lagi. Baru bagus.",
+   "after": "Tambah lima ringgit lagi. Baru bagus.",
+   "why": "Ditambahi lima ribu → Tambah lima ringgit(루피아→링깃, 인니 접사 -i 제거)"
+  },
+  {
+   "where": "turn 8 ko",
+   "before": "오천 더 얹어야 딱 좋네.",
+   "after": "5링깃 더 얹어야 딱 좋네.",
+   "why": "한국어 뜻을 맞춤"
+  }
+ ],
+ "doubt": [
+  "'keep' 칸(…di-, -i 등)은 건드리지 않음 — 턴 8 이 Ditambahi → Tambah 로 바뀌어 -i 접사 학습 포인트가 사라짐",
+  "턴 1: 같은 호칭 실수 농담(아저씨로 불러서 못 들은 척)을 Pak Cik / Mak Cik 로 유지"
+ ]
+}

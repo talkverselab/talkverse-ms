@@ -1,0 +1,69 @@
+{
+ "ep": "r1_study_a2",
+ "file": "assets/data/dialogues/R1/study/r1_study_a2.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Ssst",
+    "Maaf",
+    "lucu",
+    "Malu"
+   ],
+   "after": [
+    "Ssst",
+    "Maaf",
+    "comel",
+    "Malu"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ssst, diem. Perpus nih.",
+   "after": "Ssst, diam. Ni perpustakaan.",
+   "why": "diem → diam, Perpus nih(인니 줄임) → Ni perpustakaan"
+  },
+  {
+   "where": "turn 2",
+   "before": "Iya, maaf... Hah... HACIH!",
+   "after": "Ya, maaf... Hah... HACHUM!",
+   "why": "Iya → Ya, 재채기 소리 HACIH → HACHUM"
+  },
+  {
+   "where": "turn 3",
+   "before": "Wah, kita jadi tontonan deh!",
+   "after": "Wah, kita jadi tontonan lah!",
+   "why": "deh → lah"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aduh, aku malu banget, pengen kabur!",
+   "after": "Aduh, aku malu sangat, nak lari!",
+   "why": "banget → sangat, pengen kabur → nak lari(말레이 kabur = 흐릿함이라 피함)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kamu lucu banget kalau malu.",
+   "after": "Kau comel sangat bila malu.",
+   "why": "Kamu → Kau, lucu(말레이에서 '이상한/웃긴' 뜻도 있어 혼동) → comel, banget → sangat, kalau → bila"
+  },
+  {
+   "where": "turn 6",
+   "before": "Hah? Kamu bilang apa sih?",
+   "after": "Hah? Kau cakap apa?",
+   "why": "Kamu bilang apa sih → Kau cakap apa"
+  },
+  {
+   "where": "turn 7",
+   "before": "Ssst. Perpus, ingat dong.",
+   "after": "Ssst. Perpustakaan, ingat lah.",
+   "why": "Perpus → Perpustakaan, dong → lah"
+  }
+ ],
+ "doubt": [
+  "표현 'lucu'(귀엽다) → 'comel': 말레이에서 lucu 는 '이상한' 뜻도 있어 comel 로 교체"
+ ]
+}

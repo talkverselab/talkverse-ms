@@ -1,33 +1,34 @@
 {
+ "lang": "ms",
  "id": "l1_33",
  "free": false,
  "island": "study",
  "kind": "short",
  "title": "인사가 배고파요로",
  "emoji": "🎓",
- "scene": "Dimas 가 내 나라 말로 인사를 가르쳐 달라는 채팅",
+ "scene": "Hafiz 가 내 나라 말로 인사를 가르쳐 달라는 채팅",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
  "kick": "자신만만하게 따라 한 인사가 「나 배고파」로 들렸는데, 정말 배가 고팠다",
  "expressions": [
-  "Ajarin",
+  "Ajar aku",
   "Berapa kali",
-  "Nggak salah juga"
+  "Tak salah juga"
  ],
  "expression_notes": [
   {
-   "id": "Ajarin",
-   "ko": "가르쳐 줘 — 「동사 + in」 구어형으로 부탁할 때"
+   "id": "Ajar aku",
+   "ko": "가르쳐 줘 — 「Ajar aku」로 인사를 가르쳐 달라고 부탁할 때"
   },
   {
    "id": "Berapa kali",
    "ko": "몇 번 — 횟수를 물을 때"
   },
   {
-   "id": "Nggak salah juga",
+   "id": "Tak salah juga",
    "ko": "틀린 말은 아니네 — 뜻밖에 맞아떨어졌을 때"
   }
  ],
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Permisi, guru! Ajarin salam bahasamu, dong.",
+   "id": "Maaf, cikgu! Ajar aku salam dalam bahasa kau.",
    "rd": "쁘르미시, 구루! 아자린 살람 바하사무, 동.",
    "ko": "실례합니다, 선생님! 너희 말 인사 좀 가르쳐 줘.",
    "tags": [],
@@ -68,7 +69,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Boleh. Dengar pesan suaraku ya.",
+   "id": "Boleh. Dengar mesej suara aku ya.",
    "rd": "볼레흐. 등아르 쁘산 수아라꾸 야.",
    "ko": "좋아. 내 음성 메시지 들어 봐.",
    "tags": [],
@@ -99,7 +100,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Udah. Susah! Berapa kali harus latihan?",
+   "id": "Dah. Susah! Berapa kali kena berlatih?",
    "rd": "우다흐. 수사흐! 브라빠 깔리 하루스 라띠한?",
    "ko": "들었어. 어렵다! 몇 번 연습해야 돼?",
    "tags": [],
@@ -135,7 +136,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Sepuluh kali. Coba bicara pelan-pelan.",
+   "id": "Sepuluh kali. Cuba cakap perlahan-lahan.",
    "rd": "스뿔루흐 깔리. 쪼바 비짜라 쁠란-쁠란.",
    "ko": "열 번. 천천히 말해 봐.",
    "tags": [],
@@ -171,7 +172,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Nih, aku yakin ini udah benar.",
+   "id": "Nah, aku yakin ini dah betul.",
    "rd": "니흐, 아꾸 야낀 이니 우다흐 브나르.",
    "ko": "자, 이번엔 확실히 맞을 거야.",
    "tags": [],
@@ -197,7 +198,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Hmm, itu artinya aku lapar.",
+   "id": "Hmm, tu maksudnya aku lapar.",
    "rd": "흐므므, 이뚜 아르띠냐 아꾸 라빠르.",
    "ko": "음, 그건 「나 배고파」라는 뜻이야.",
    "tags": [],
@@ -223,7 +224,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Nggak salah juga, aku emang lapar.",
+   "id": "Tak salah juga, aku memang lapar.",
    "rd": "응각 살라흐 주가, 아꾸 으망 라빠르.",
    "ko": "틀린 말은 아니네, 나 진짜 배고프거든.",
    "tags": [],
@@ -254,7 +255,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Ya udah, makan dulu sana.",
+   "id": "Dah lah, pergi makan dulu.",
    "rd": "야 우다흐, 마깐 둘루 사나.",
    "ko": "그럼 가서 밥부터 먹어.",
    "tags": [],

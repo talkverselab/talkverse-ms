@@ -1,0 +1,57 @@
+{
+ "ep": "r1_love_c1",
+ "file": "assets/data/dialogues/R1/love/r1_love_c1.json",
+ "turns": 8,
+ "same": 3,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Udah tidur?",
+    "Belum",
+    "Kok",
+    "Mimpi indah"
+   ],
+   "after": [
+    "Dah tidur?",
+    "Belum",
+    "Eh",
+    "Mimpi indah"
+   ],
+   "why": "말레이 표현으로 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Udah bobok belum?",
+   "after": "Dah tidur belum?",
+   "why": "Udah bobok → Dah tidur"
+  },
+  {
+   "where": "turn 2",
+   "before": "Belum nih. Kamu?",
+   "after": "Belum lagi. Kau?",
+   "why": "nih 삭제, Kamu → Kau"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kok sepi? Kamu kirim ke mana?",
+   "after": "Eh, kenapa senyap? Kau hantar ke mana?",
+   "why": "Kok sepi → Eh, kenapa senyap, kamu kirim → kau hantar"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ke grup keluarga. Ibu udah balas.",
+   "after": "Ke group keluarga. Mak dah balas.",
+   "why": "grup → group, Ibu → Mak, udah → dah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Wkwk. Terus buat aku mana?",
+   "after": "Hahaha. Habis tu yang untuk aku mana?",
+   "why": "Wkwk → Hahaha, Terus buat aku → Habis tu yang untuk aku"
+  }
+ ],
+ "doubt": [
+  "표현 'Kok' → 'Eh': 의아함을 나타내는 말로 대체"
+ ]
+}
