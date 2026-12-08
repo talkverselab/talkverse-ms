@@ -1,0 +1,1348 @@
+{
+ "file": "assets/data/dialogues/id/L1.json",
+ "items": 80,
+ "same": 5,
+ "changes": [
+  {
+   "where": "ep1 turn 1.id",
+   "before": "Halo! Apa kabar?",
+   "after": "Helo! Apa khabar?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 1.note",
+   "before": "apa kabar = 인사 관용구 (직역: 소식이 뭐예요?). MS 는 khabar 철자.",
+   "after": "apa khabar = 인사 관용구 (직역: 소식이 뭐예요?). khabar 철자 (인도네시아어 kabar).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 2.id",
+   "before": "Baik, terima kasih. Kamu siapa, ya?",
+   "after": "Baik, terima kasih. Awak siapa, ya?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 2.gloss",
+   "before": "baik=좋은 terima kasih=고맙다 kamu=너 siapa=누구 ya=(부드러운 확인)",
+   "after": "baik=좋은 terima kasih=고맙다 awak=너 siapa=누구 ya=(부드러운 확인)",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 2.note",
+   "before": "문말 소사 ya — 부드럽게 묻기. 의문사 siapa 는 문장 끝에도 옴 (어순 자유). MS 는 kamu 대신 awak.",
+   "after": "문말 소사 ya — 부드럽게 묻기. 의문사 siapa 는 문장 끝에도 옴 (어순 자유). 말레이시아에서는 kamu 대신 awak 을 자주 써요.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 2.tags",
+   "before": [
+    "particle:ya",
+    "pronoun:kamu",
+    "question:siapa"
+   ],
+   "after": [
+    "particle:ya",
+    "pronoun:awak",
+    "question:siapa"
+   ],
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 4.id",
+   "before": "Oh, senang berkenalan! Nama saya Sari.",
+   "after": "Oh, gembira berkenalan! Nama saya Siti.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 4.ko",
+   "before": "아, 만나서 반가워요! 제 이름은 사리예요.",
+   "after": "아, 만나서 반가워요! 제 이름은 시티예요.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 4.gloss",
+   "before": "senang=기쁜 ber-kenal-an=서로 알게 되다",
+   "after": "gembira=기쁜 ber-kenal-an=서로 알게 되다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 5.id",
+   "before": "Sari tinggal di Jakarta?",
+   "after": "Siti tinggal di Kuala Lumpur?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 5.ko",
+   "before": "사리 씨는 자카르타에 살아요?",
+   "after": "시티 씨는 쿠알라룸푸르에 살아요?",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 6.id",
+   "before": "Iya, saya tinggal di Jakarta Selatan. Kamu?",
+   "after": "Ya, saya tinggal di Bangsar. Awak?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 6.ko",
+   "before": "네, 남부 자카르타에 살아요. 당신은요?",
+   "after": "네, 방사르에 살아요. 당신은요?",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 6.ms",
+   "before": "Ya, saya tinggal di Jakarta Selatan. Awak?",
+   "after": "Ya, saya tinggal di Bangsar. Awak?",
+   "why": "이름·지명 매핑"
+  },
+  {
+   "where": "ep1 turn 6.gloss",
+   "before": "iya=네 selatan=남쪽",
+   "after": "ya=네 di=~에 Bangsar=방사르(쿠알라룸푸르의 동네)",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 6.note",
+   "before": "Jakarta Selatan = 자카르타+남쪽 (수식어 후치). 구어 iya / 표준 ya.",
+   "after": "di + 지명 = ~에. Bangsar 는 쿠알라룸푸르의 동네 이름. 입말 ya / 표준 ya.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 7.id",
+   "before": "Saya baru datang ke Jakarta minggu lalu.",
+   "after": "Saya baru sampai di Kuala Lumpur minggu lepas.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 7.ko",
+   "before": "저는 지난주에 자카르타에 막 왔어요.",
+   "after": "저는 지난주에 쿠알라룸푸르에 막 도착했어요.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 7.gloss",
+   "before": "baru=막·방금 datang=오다 ke=~로 minggu=주 lalu=지난",
+   "after": "baru=막·방금 sampai=도착하다 di=~에 minggu=주 lepas=지난",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 7.note",
+   "before": "baru + 동사 = 막 ~했다 (완료 근접). minggu lalu = 주+지난 (후치).",
+   "after": "baru + 동사 = 막 ~했다 (완료 근접). minggu lepas = 주+지난 (후치).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 8.id",
+   "before": "Wah, sudah bisa bahasa Indonesia?",
+   "after": "Wah, dah boleh cakap bahasa Melayu?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 8.ko",
+   "before": "와, 벌써 인도네시아어 할 수 있어요?",
+   "after": "와, 벌써 말레이어 할 수 있어요?",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 8.ms",
+   "before": "Wah, dah boleh cakap bahasa Indonesia?",
+   "after": "Wah, dah boleh cakap bahasa Melayu?",
+   "why": "이름·지명 매핑"
+  },
+  {
+   "where": "ep1 turn 8.gloss",
+   "before": "wah=와 sudah=이미 bisa=할 수 있다 bahasa=언어",
+   "after": "wah=와 dah=이미 boleh=할 수 있다 cakap=말하다 bahasa=언어",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 8.note",
+   "before": "sudah = 완료상 표지 / bisa = 능력. 주어 kamu 생략. MS 는 bisa 대신 boleh.",
+   "after": "dah(sudah) = 완료상 표지 / boleh = 능력. 주어 awak 생략. 말레이어에서 bisa 는 '독'이라 쓰지 않아요.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 9.id",
+   "before": "Sedikit-sedikit. Saya masih belajar.",
+   "after": "Sikit-sikit. Saya masih belajar.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 9.gloss",
+   "before": "sedikit=조금 masih=아직 bel-ajar=배우다",
+   "after": "sikit=조금 masih=아직 bel-ajar=배우다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 9.note",
+   "before": "중첩(kata ulang) sedikit-sedikit = 조금씩. masih = 진행·지속. belajar = ber-+ajar 의 변이형 bel-.",
+   "after": "중첩(kata ulang) sikit-sikit = 조금씩 (sedikit-sedikit 의 입말). masih = 진행·지속. belajar = ber-+ajar 의 변이형 bel-.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 10.id",
+   "before": "Bagus! Nanti kita ngobrol lagi, ya.",
+   "after": "Bagus! Nanti kita berbual lagi, ya.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 10.gloss",
+   "before": "bagus=좋다 nanti=나중에 kita=우리(청자 포함) ngobrol=수다 떨다 lagi=다시",
+   "after": "bagus=좋다 nanti=나중에 kita=우리(청자 포함) berbual=이야기하다 lagi=다시",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 10.note",
+   "before": "kita(청자 포함) vs kami(청자 제외). ngobrol 은 자카르타 구어 (표준 mengobrol). MS 는 berbual.",
+   "after": "kita(청자 포함) vs kami(청자 제외). berbual = 담소하다 (입말 sembang).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 11.ko",
+   "before": "사리 씨는 무슨 일 해요?",
+   "after": "시티 씨는 무슨 일 해요?",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 11.note",
+   "before": "kerja apa = 일하다+무엇 (의문사 후치). 구어에서 bekerja 대신 kerja.",
+   "after": "kerja apa = 일하다+무엇 (의문사 후치). 입말에서 bekerja 대신 kerja.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 12.id",
+   "before": "Saya bekerja di kafe dekat kampus. Kamu?",
+   "after": "Saya bekerja di kafe dekat kampus. Awak?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 13.id",
+   "before": "Saya mengajar bahasa Inggris di sekolah.",
+   "after": "Saya mengajar bahasa Inggeris di sekolah.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 13.gloss",
+   "before": "meng-ajar=가르치다 Inggris=영국·영어 sekolah=학교",
+   "after": "meng-ajar=가르치다 Inggeris=영국·영어 sekolah=학교",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 14.id",
+   "before": "Wah, keren! Jadi kamu guru, ya.",
+   "after": "Wah, hebat! Jadi awak guru, ya.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 14.gloss",
+   "before": "keren=멋진 jadi=그래서·되다 guru=교사",
+   "after": "hebat=대단한 jadi=그래서·되다 guru=교사",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 14.note",
+   "before": "jadi = 문두에서 '그럼·그러니까'. keren 은 구어 칭찬.",
+   "after": "jadi = 문두에서 '그럼·그러니까'. hebat 은 칭찬.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 15.id",
+   "before": "Iya. Tapi bahasa Indonesia saya masih jelek.",
+   "after": "Ya. Tapi bahasa Melayu saya masih teruk.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 15.ko",
+   "before": "네. 근데 제 인도네시아어는 아직 형편없어요.",
+   "after": "네. 근데 제 말레이어는 아직 형편없어요.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 15.gloss",
+   "before": "tapi=하지만 jelek=나쁜·못생긴",
+   "after": "tapi=하지만 teruk=형편없는",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 15.note",
+   "before": "tapi = tetapi 의 구어형. bahasa Indonesia saya = 언어+인도네시아+나의 (2중 후치).",
+   "after": "tapi = tetapi 의 입말형. bahasa Melayu saya = 언어+말레이+나의 (2중 후치).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 16.id",
+   "before": "Tidak apa-apa. Pelan-pelan saja.",
+   "after": "Tak apa. Perlahan-lahan je.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 16.ms",
+   "before": "Tak apa. Perlahan-lahan saja.",
+   "after": "Tak apa. Perlahan-lahan je.",
+   "why": "이름·지명 매핑"
+  },
+  {
+   "where": "ep1 turn 16.gloss",
+   "before": "tidak apa-apa=괜찮다 pelan-pelan=천천히 saja=그냥·~만",
+   "after": "tak apa=괜찮다 perlahan-lahan=천천히 je=그냥·~만",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 16.note",
+   "before": "중첩 2개: apa-apa(아무것도), pelan-pelan(천천히). saja = '그냥 ~하면 돼'. MS 구어 tak = tidak.",
+   "after": "중첩 2개: apa-apa(아무것도), perlahan-lahan(천천히). je = saja 의 입말 '그냥 ~하면 돼'. tak = tidak 의 입말.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 17.id",
+   "before": "Kamu suka masak?",
+   "after": "Awak suka memasak?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 17.note",
+   "before": "suka + 동사원형 = ~하기를 좋아하다. memasak 의 구어형 masak.",
+   "after": "suka + 동사원형 = ~하기를 좋아하다. masak(요리하다)은 memasak 의 입말형.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 18.id",
+   "before": "Suka banget! Aku sering masak rendang.",
+   "after": "Suka sangat! Aku kerap masak rendang.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 18.gloss",
+   "before": "banget=완전·매우(구어) aku=나(친근) sering=자주 rendang=렌당",
+   "after": "sangat=매우 aku=나(친근) kerap=자주 rendang=렌당",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 18.note",
+   "before": "banget = sekali 의 자카르타 구어. saya → aku 전환 = 친해졌다는 신호!",
+   "after": "sangat = 매우 (친구 사이엔 gila·betul-betul 도). saya → aku 전환 = 친해졌다는 신호!",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 19.id",
+   "before": "Rendang? Aku belum pernah coba.",
+   "after": "Rendang? Aku belum pernah cuba.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 19.gloss",
+   "before": "belum=아직 안 pernah=~한 적 있다 coba=시도하다",
+   "after": "belum=아직 안 pernah=~한 적 있다 cuba=시도하다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 20.id",
+   "before": "Serius? Nanti aku masakkan, deh.",
+   "after": "Serius? Nanti aku masakkan, lah.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 20.gloss",
+   "before": "serius=진심 masak-kan=만들어 주다 deh=(제안 강조)",
+   "after": "serius=진심 masak-kan=만들어 주다 lah=(제안 강조)",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 20.note",
+   "before": "-kan 수혜 용법: masak(요리하다) → masakkan(요리해 주다). 소사 deh = '~할게, 그래'.",
+   "after": "-kan 수혜 용법: masak(요리하다) → masakkan(요리해 주다). 소사 lah = '~할게, 그래'.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 21.id",
+   "before": "Wah, mau banget! Kapan?",
+   "after": "Wah, nak sangat! Bila?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 21.gloss",
+   "before": "mau=원하다 kapan=언제",
+   "after": "nak=원하다 bila=언제",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 21.note",
+   "before": "MS: mau→nak, kapan→bila, banget→sangat. 의문사 kapan 은 단독 사용 가능.",
+   "after": "nak = mahu 의 입말, sangat = 매우, bila = 언제 (말레이어에서 kapan 은 안 써요). 의문사 bila 는 단독 사용 가능.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 22.id",
+   "before": "Hmm, hari Sabtu kamu ada waktu?",
+   "after": "Hmm, hari Sabtu awak ada masa?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 22.gloss",
+   "before": "hari=날 Sabtu=토요일 ada=있다 waktu=시간",
+   "after": "hari=날 Sabtu=토요일 ada=있다 masa=시간",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 23.id",
+   "before": "Ada. Sabtu aku kosong.",
+   "after": "Ada. Sabtu aku free.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 23.gloss",
+   "before": "kosong=비어 있는·0",
+   "after": "free=한가한",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 23.note",
+   "before": "kosong = 빈. 전화번호 읽을 때 0도 kosong. 한 단어 대답 Ada 가 자연스러움.",
+   "after": "free = 영어에서 온 입말 '시간 있는'. 한 단어 대답 Ada 가 자연스러움. kosong 은 '빈'.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 24.id",
+   "before": "Oke, kita ketemu di mana, ya?",
+   "after": "Okey, kita jumpa di mana, ya?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 24.gloss",
+   "before": "ketemu=만나다(구어) di mana=어디서",
+   "after": "jumpa=만나다 di mana=어디서",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 24.note",
+   "before": "ketemu = bertemu 의 구어형. di mana = 전치사+의문사. MS 는 jumpa.",
+   "after": "jumpa = 만나다 (입말). di mana = 전치사+의문사.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 25.id",
+   "before": "Di kafe tempat kamu kerja, bagaimana?",
+   "after": "Di kafe tempat awak kerja, macam mana?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 25.gloss",
+   "before": "tempat=장소 bagaimana=어떻게·어때",
+   "after": "tempat=장소 macam mana=어떻게·어때",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 25.note",
+   "before": "tempat kamu kerja = 관계절 없이 '장소+네가+일하다'. MS 는 bagaimana 대신 macam mana.",
+   "after": "tempat awak kerja = 관계절 없이 '장소+네가+일하다'. macam mana = 어때요 (입말 bagaimana).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 26.id",
+   "before": "Boleh! Jam berapa?",
+   "after": "Boleh! Pukul berapa?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 26.gloss",
+   "before": "boleh=해도 된다·좋다 jam=시 berapa=몇",
+   "after": "boleh=해도 된다·좋다 pukul=시 berapa=몇",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 26.note",
+   "before": "boleh = 허가·승낙 '좋아요'. jam berapa = 시+몇 (수량 의문사 후치).",
+   "after": "boleh = 허가·승낙 '좋아요'. pukul berapa = 시+몇 (수량 의문사 후치).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 27.id",
+   "before": "Jam dua siang, bisa?",
+   "after": "Pukul dua petang, boleh?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 27.gloss",
+   "before": "dua=2 siang=낮",
+   "after": "dua=2 petang=오후",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 27.note",
+   "before": "jam dua = 2시 (jam+숫자). siang(11~15시)·pagi·sore·malam 으로 시간대 구분.",
+   "after": "pukul dua = 2시 (pukul+숫자). pagi·tengah hari·petang·malam 으로 시간대 구분.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 28.id",
+   "before": "Bisa. Jangan telat, ya!",
+   "after": "Boleh. Jangan lewat, ya!",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 28.gloss",
+   "before": "jangan=~하지 마 telat=늦다(구어)",
+   "after": "jangan=~하지 마 lewat=늦다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 28.note",
+   "before": "jangan + 동사 = 금지 명령. telat 는 terlambat 의 구어형.",
+   "after": "jangan + 동사 = 금지 명령. lewat = 늦다 (입말 lambat).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 29.id",
+   "before": "Tenang saja. Aku selalu datang lebih awal.",
+   "after": "Jangan risau. Aku selalu datang lebih awal.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 29.gloss",
+   "before": "tenang=침착한 selalu=항상 lebih=더 awal=이른",
+   "after": "risau=걱정하는 selalu=항상 lebih=더 awal=이른",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 29.note",
+   "before": "tenang saja = '진정해, 걱정 마'. lebih + 형용사 = 비교급 (lebih awal 더 일찍).",
+   "after": "jangan risau = '걱정 마'. lebih + 형용사 = 비교급 (lebih awal 더 일찍).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 30.id",
+   "before": "Bagus. Oh iya, kamu suka kopi?",
+   "after": "Bagus. Oh ya, awak suka kopi?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 30.gloss",
+   "before": "oh iya=아 맞다 kopi=커피",
+   "after": "oh ya=아 맞다 kopi=커피",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 30.note",
+   "before": "oh iya = 화제 전환 '아 맞다'.",
+   "after": "oh ya = 화제 전환 '아 맞다'.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 32.id",
+   "before": "Kalau begitu, coba kopi Indonesia. Enak sekali!",
+   "after": "Kalau macam tu, cuba kopi Malaysia. Sedap sangat!",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 32.ko",
+   "before": "그러면 인도네시아 커피 마셔 봐요. 진짜 맛있어요!",
+   "after": "그러면 말레이시아 커피 마셔 봐요. 진짜 맛있어요!",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 32.gloss",
+   "before": "kalau begitu=그렇다면 enak=맛있는 sekali=매우",
+   "after": "kalau macam tu=그렇다면 sedap=맛있는 sangat=매우",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 32.note",
+   "before": "kalau begitu = 그렇다면. 형용사+sekali = 매우 ~하다 (후치 강조).",
+   "after": "kalau macam tu = 그렇다면. 형용사+sangat = 매우 ~하다 (후치 강조).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 33.id",
+   "before": "Aku dengar kopi Toraja terkenal.",
+   "after": "Aku dengar kopi Ipoh terkenal.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 33.ko",
+   "before": "토라자 커피가 유명하다고 들었어요.",
+   "after": "이포 커피가 유명하다고 들었어요.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 35.id",
+   "before": "Aku membaca tentang Indonesia setiap malam.",
+   "after": "Aku membaca tentang Malaysia setiap malam.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 35.ko",
+   "before": "매일 밤 인도네시아에 대해 읽어요.",
+   "after": "매일 밤 말레이시아에 대해 읽어요.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 36.id",
+   "before": "Rajin sekali! Kenapa kamu belajar bahasa Indonesia?",
+   "after": "Rajin sangat! Kenapa awak belajar bahasa Melayu?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 36.ko",
+   "before": "정말 부지런하네요! 왜 인도네시아어를 배워요?",
+   "after": "정말 부지런하네요! 왜 말레이어를 배워요?",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 36.ms",
+   "before": "Rajin sangat! Kenapa awak belajar bahasa Indonesia?",
+   "after": "Rajin sangat! Kenapa awak belajar bahasa Melayu?",
+   "why": "이름·지명 매핑"
+  },
+  {
+   "where": "ep1 turn 36.note",
+   "before": "kenapa = mengapa 의 구어형.",
+   "after": "kenapa = 왜 (mengapa 의 입말형).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 37.id",
+   "before": "Karena aku mau tinggal di sini lama.",
+   "after": "Kerana aku nak tinggal di sini lama.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 37.gloss",
+   "before": "karena=왜냐하면 di sini=여기 lama=오래",
+   "after": "kerana=왜냐하면 di sini=여기 lama=오래",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 37.note",
+   "before": "karena = 이유 접속사 (MS 철자 kerana). mau + 동사 = ~하고 싶다.",
+   "after": "kerana = 이유 접속사 (입말 sebab). nak + 동사 = ~하고 싶다.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 38.id",
+   "before": "Oh ya? Senangnya dengar itu.",
+   "after": "Oh ya? Seronoknya dengar tu.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 38.gloss",
+   "before": "senang-nya=기쁘게도 itu=그것",
+   "after": "seronok-nya=기쁘게도 tu=그것",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 38.note",
+   "before": "형용사+-nya = 감탄·부사화 (senangnya = '기쁘기도 해라').",
+   "after": "형용사+-nya = 감탄·부사화 (seronoknya = '기쁘기도 해라').",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 39.id",
+   "before": "Sampai ketemu hari Sabtu, Sari.",
+   "after": "Sampai jumpa hari Sabtu, Siti.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep1 turn 39.ko",
+   "before": "토요일에 봐요, 사리.",
+   "after": "토요일에 봐요, 시티.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep1 turn 39.ms",
+   "before": "Sampai jumpa hari Sabtu, Sari.",
+   "after": "Sampai jumpa hari Sabtu, Siti.",
+   "why": "이름·지명 매핑"
+  },
+  {
+   "where": "ep1 turn 39.gloss",
+   "before": "sampai=~까지 ketemu=만나다",
+   "after": "sampai=~까지 jumpa=만나다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep1 turn 39.note",
+   "before": "sampai ketemu / sampai jumpa = '또 만나요' 작별 인사.",
+   "after": "sampai jumpa = '또 만나요' 작별 인사.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 1.id",
+   "before": "Mark! Di sini!",
+   "after": "Mark! Kat sini!",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 1.gloss",
+   "before": "di sini=여기",
+   "after": "kat sini=여기",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 1.note",
+   "before": "di sini(여기)·di situ(거기)·di sana(저기) 3단 지시.",
+   "after": "kat = di 의 입말. di sini(여기)·di situ(거기)·di sana(저기) 3단 지시.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 2.id",
+   "before": "Halo, Sari! Maaf, aku telat sedikit.",
+   "after": "Helo, Siti! Maaf, aku lambat sikit.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 2.gloss",
+   "before": "maaf=미안 telat=늦다 sedikit=조금",
+   "after": "maaf=미안 lambat=늦다 sikit=조금",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 2.note",
+   "before": "maaf = 사과. sedikit 은 문미에서 '조금'.",
+   "after": "maaf = 사과. sikit 은 문미에서 '조금'.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 3.id",
+   "before": "Tidak apa-apa. Baru lima menit, kok.",
+   "after": "Tak apa. Baru lima minit je.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 3.ms",
+   "before": "Tak apa. Baru lima minit, kok.",
+   "after": "Tak apa. Baru lima minit je.",
+   "why": "이름·지명 매핑"
+  },
+  {
+   "where": "ep2 turn 3.gloss",
+   "before": "lima=5 menit=분 kok=(가벼운 반박·안심)",
+   "after": "lima=5 minit=분 je=~뿐",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 3.note",
+   "before": "소사 kok = '~인걸, 뭘'. baru + 수량 = 겨우 ~밖에. MS 철자 minit.",
+   "after": "je = saja 의 입말 '~뿐'. baru + 수량 = 겨우 ~밖에. 철자 minit.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 4.id",
+   "before": "Jalanan macet sekali.",
+   "after": "Jalan sesak sangat.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 4.gloss",
+   "before": "jalanan=도로 macet=막히다",
+   "after": "jalan=도로 sesak=막히다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 4.note",
+   "before": "macet = 교통 체증 (자카르타 필수 단어!). jalanan = jalan+-an (도로 전반).",
+   "after": "sesak = 붐비다·교통 체증 (KL 필수 단어!). jem 도 입말로 써요.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 5.id",
+   "before": "Biasa, Jakarta memang begitu.",
+   "after": "Biasalah, Kuala Lumpur memang macam tu.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 5.ko",
+   "before": "늘 그래요, 자카르타가 원래 그렇죠.",
+   "after": "늘 그래요, 쿠알라룸푸르가 원래 그렇죠.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep2 turn 5.gloss",
+   "before": "biasa=보통·늘 있는 일 memang=원래·정말 begitu=그렇게",
+   "after": "biasalah=늘 있는 일 memang=원래·정말 macam tu=그렇게",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 5.note",
+   "before": "memang = '원래, 사실'. begitu = begini(이렇게)의 짝.",
+   "after": "memang = '원래, 사실'. macam tu = 그렇게 (macam ni 이렇게 의 짝).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 6.id",
+   "before": "Kafe ini bagus. Kamu sering ke sini?",
+   "after": "Kafe ini bagus. Awak kerap datang sini?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 6.gloss",
+   "before": "ini=이 ke sini=여기로",
+   "after": "ini=이 datang sini=여기 오다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 6.note",
+   "before": "kafe ini = 카페+이 (지시사도 후치!). ke sini = 여기로 (동사 datang 생략).",
+   "after": "kafe ini = 카페+이 (지시사도 후치!). datang sini = 여기 오다.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 7.id",
+   "before": "Setiap hari! Kan aku kerja di sini.",
+   "after": "Setiap hari! Kan aku kerja kat sini.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 8.id",
+   "before": "Oh iya, benar. Aku lupa.",
+   "after": "Oh ya, betul. Aku lupa.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 8.gloss",
+   "before": "benar=맞다 lupa=잊다",
+   "after": "betul=맞다 lupa=잊다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 9.id",
+   "before": "Kamu mau minum apa?",
+   "after": "Awak nak minum apa?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 9.gloss",
+   "before": "mau=원하다 minum=마시다",
+   "after": "nak=원하다 minum=마시다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 9.note",
+   "before": "mau + 동사 + apa = 뭘 ~할래? (주문 표현).",
+   "after": "nak + 동사 + apa = 뭘 ~할래? (주문 표현).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 10.id",
+   "before": "Kopi hitam saja. Tidak pakai gula.",
+   "after": "Kopi hitam je. Tanpa gula.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 10.gloss",
+   "before": "hitam=검은 pakai=사용하다 gula=설탕",
+   "after": "hitam=검은 tanpa=~없이 gula=설탕",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 10.note",
+   "before": "kopi hitam = 커피+검은. tidak pakai X = X 빼고 (주문 필수 표현).",
+   "after": "kopi hitam = 커피+검은. tanpa X = X 빼고 (주문 필수 표현).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 12.id",
+   "before": "Terima kasih. Aku yang bayar, dong.",
+   "after": "Terima kasih. Aku yang bayar, lah.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 12.gloss",
+   "before": "yang=~하는 쪽 bayar=내다 dong=(당연·응석)",
+   "after": "yang=~하는 쪽 bayar=내다 lah=(당연·응석)",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 12.note",
+   "before": "aku yang bayar = '내가 (바로 그) 내는 사람' — yang 강조 구문. 소사 dong = '당연히 ~해야지'.",
+   "after": "aku yang bayar = '내가 (바로 그) 내는 사람' — yang 강조 구문. 소사 lah = '당연히 ~해야지'.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 13.id",
+   "before": "Tidak usah! Kamu kan tamu.",
+   "after": "Tak payah! Awak kan tetamu.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 13.gloss",
+   "before": "tidak usah=~할 필요 없다 tamu=손님",
+   "after": "tak payah=~할 필요 없다 tetamu=손님",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 13.note",
+   "before": "tidak usah = 부드러운 거절 '안 그래도 돼'. MS 는 tak payah, tamu→tetamu.",
+   "after": "tak payah = 부드러운 거절 '안 그래도 돼'. tetamu = 손님 (tamu 도 씀).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 14.id",
+   "before": "Baiklah. Lain kali aku yang traktir.",
+   "after": "Baiklah. Lain kali aku yang belanja.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 14.gloss",
+   "before": "lain kali=다음번 traktir=한턱내다",
+   "after": "lain kali=다음번 belanja=한턱내다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 14.note",
+   "before": "traktir = 한턱내다. MS 는 belanja (ID 에서 belanja 는 '쇼핑'! 뜻 충돌 주의).",
+   "after": "belanja = 한턱내다 (말레이어). 인도네시아어 belanja 는 '쇼핑'이라 뜻이 달라요.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 16.id",
+   "before": "Bahasa Indonesia kamu cepat sekali. Aku belum mengerti semua.",
+   "after": "Awak cakap laju sangat. Aku belum faham semua.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 16.ko",
+   "before": "인도네시아어가 너무 빨라요. 아직 다 못 알아들어요.",
+   "after": "말이 너무 빨라요. 아직 다 못 알아들어요.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep2 turn 16.gloss",
+   "before": "cepat=빠른 mengerti=이해하다 semua=전부",
+   "after": "cakap=말하다 laju=빠른 faham=이해하다 semua=전부",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 16.note",
+   "before": "mengerti = meng-+erti (이해하다). belum = '아직 안' (나중엔 할 것 암시).",
+   "after": "faham = 이해하다. belum = '아직 안' (나중엔 할 것 암시).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 17.id",
+   "before": "Maaf! Aku bicara pelan-pelan, ya.",
+   "after": "Maaf! Aku cakap perlahan-lahan, ya.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 17.gloss",
+   "before": "bicara=말하다 pelan-pelan=천천히",
+   "after": "cakap=말하다 perlahan-lahan=천천히",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 17.note",
+   "before": "중첩 부사 pelan-pelan. MS 는 bicara 대신 cakap.",
+   "after": "중첩 부사 perlahan-lahan.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 18.id",
+   "before": "Terima kasih. Pelan-pelan aku bisa mengerti.",
+   "after": "Terima kasih. Perlahan-lahan aku boleh faham.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 19.id",
+   "before": "Kata siapa bahasa kamu jelek? Sudah bagus, kok!",
+   "after": "Siapa kata bahasa awak teruk? Dah bagus, tau!",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 19.gloss",
+   "before": "kata siapa=누가 그래",
+   "after": "siapa kata=누가 그래",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 19.note",
+   "before": "kata siapa = '누가 그래?' 반박 관용구. sudah bagus = 이미 좋다.",
+   "after": "siapa kata = '누가 그래?' 반박 관용구. dah bagus = 이미 좋다. tau = '~거든' 말맛.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 20.id",
+   "before": "Kamu terlalu baik.",
+   "after": "Awak terlalu baik.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 22.id",
+   "before": "Wah, harum sekali. Ini kopi apa?",
+   "after": "Wah, wangi sangat. Ini kopi apa?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 22.gloss",
+   "before": "harum=향기로운",
+   "after": "wangi=향기로운",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 23.id",
+   "before": "Kopi Gayo, dari Aceh.",
+   "after": "Kopi Tenom, dari Sabah.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 23.ko",
+   "before": "가요 커피예요, 아체산이요.",
+   "after": "테놈 커피예요, 사바산이요.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep2 turn 24.id",
+   "before": "Enak! Pahitnya pas.",
+   "after": "Sedap! Pahitnya cukup elok.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 24.gloss",
+   "before": "pahit-nya=쓴맛이 pas=딱 맞다",
+   "after": "pahit-nya=쓴맛이 cukup elok=딱 알맞다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 24.note",
+   "before": "형용사+-nya = 명사화 (pahitnya = 그 쓴 정도). pas = 딱 맞음.",
+   "after": "형용사+-nya = 명사화 (pahitnya = 그 쓴 정도). cukup elok = 알맞게 좋다.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 25.id",
+   "before": "Kan? Kopi Indonesia terbaik di dunia.",
+   "after": "Kan? Kopi Malaysia terbaik di dunia.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 25.ko",
+   "before": "그렇죠? 인도네시아 커피가 세계 최고예요.",
+   "after": "그렇죠? 말레이시아 커피가 세계 최고예요.",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep2 turn 26.id",
+   "before": "Di Korea, kopi seperti ini mahal sekali.",
+   "after": "Di Korea, kopi macam ini mahal sangat.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 26.gloss",
+   "before": "seperti=~같은 mahal=비싼",
+   "after": "macam=~같은 mahal=비싼",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 26.note",
+   "before": "seperti ini = 이것 같은 → '이런'.",
+   "after": "macam ini = 이것 같은 → '이런'.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 27.id",
+   "before": "Di sini murah. Makanya, jangan pulang ke Korea.",
+   "after": "Kat sini murah. Sebab tu, jangan balik Korea.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 27.gloss",
+   "before": "murah=싼 makanya=그러니까 pulang=집·고국에 돌아가다",
+   "after": "murah=싼 sebab tu=그러니까 balik=돌아가다",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 27.note",
+   "before": "makanya = maka+-nya '그러니까'. pulang = '(자기 자리로) 돌아가다' 전용 동사.",
+   "after": "sebab tu = 그러니까. balik = '(자기 자리로) 돌아가다' 전용 동사.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 28.id",
+   "before": "Hahaha. Kalau ada kamu, aku tidak mau pulang.",
+   "after": "Hahaha. Kalau ada awak, aku tak nak balik.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 29.id",
+   "before": "Aduh, gombal!",
+   "after": "Aduh, jiwang!",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 29.gloss",
+   "before": "aduh=어이쿠 gombal=입발린 말",
+   "after": "aduh=어이쿠 jiwang=낯간지러운",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 29.note",
+   "before": "aduh = 감탄사. gombal = 달콤한 거짓말·작업 멘트 (구어 필수 단어).",
+   "after": "aduh = 감탄사. jiwang = 느끼하고 낯간지러운 말·작업 멘트 (입말 필수 단어).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 30.id",
+   "before": "Gombal itu apa?",
+   "after": "Jiwang tu apa?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 30.ko",
+   "before": "곰발이 뭐예요?",
+   "after": "지왕이 뭐예요?",
+   "why": "인도네시아 색(이름·지명·말레이어 표기)에 맞춤"
+  },
+  {
+   "where": "ep2 turn 30.note",
+   "before": "X itu apa? = X가 뭐예요? (뜻 묻기 만능 패턴).",
+   "after": "X tu apa? = X가 뭐예요? (뜻 묻기 만능 패턴).",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 31.id",
+   "before": "Artinya... kata-kata manis yang bohong.",
+   "after": "Maksudnya... kata-kata manis yang bohong.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 31.gloss",
+   "before": "arti-nya=그 뜻은 kata-kata=말들 manis=달콤한 bohong=거짓",
+   "after": "maksud-nya=그 뜻은 kata-kata=말들 manis=달콤한 bohong=거짓",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 33.id",
+   "before": "Iya, iya. Aku percaya, deh.",
+   "after": "Ya lah, ya lah. Aku percaya, lah.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 33.note",
+   "before": "iya, iya 반복 = '알았어 알았어'. deh = 양보 '~할게 뭐'.",
+   "after": "ya lah, ya lah 반복 = '알았어 알았어'. lah = 양보 '~할게 뭐'.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 35.id",
+   "before": "Iya! Datang ke rumahku jam dua belas.",
+   "after": "Ya! Datang ke rumah aku pukul dua belas.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 35.gloss",
+   "before": "rumah-ku=내 집 dua belas=12",
+   "after": "rumah aku=내 집 dua belas=12",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 35.note",
+   "before": "-ku = aku 의 소유 접미형 (rumahku = 내 집). belas = 11~19 의 단위.",
+   "after": "rumah aku = 내 집 (-ku 로도 씀). belas = 11~19 의 단위.",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 36.id",
+   "before": "Aku bawa apa? Buah? Kue?",
+   "after": "Aku bawa apa? Buah? Kek?",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 36.gloss",
+   "before": "bawa=가져가다 buah=과일 kue=과자·케이크",
+   "after": "bawa=가져가다 buah=과일 kek=케이크",
+   "why": "말레이어 문법 설명 맞춤"
+  },
+  {
+   "where": "ep2 turn 37.id",
+   "before": "Tidak usah bawa apa-apa. Datang saja.",
+   "after": "Tak payah bawa apa-apa. Datang saja.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "ep2 turn 39.id",
+   "before": "Aku juga. Hati-hati di jalan, ya.",
+   "after": "Aku pun. Hati-hati di jalan, ya.",
+   "why": "인니→말레이(입말·어휘)"
+  },
+  {
+   "where": "description",
+   "before": "외국인 Mark 와 인도네시아 여성 Sari 의 첫 만남 → 약속 → 가족 → 갈등 → 미래. 5 ep × 40 turn = 200. (현재 ep1·ep2 완성 = 80턴)",
+   "after": "외국인 Mark 와 말레이시아 여성 Siti 의 첫 만남 → 약속 → 가족 → 갈등 → 미래. 5 ep × 40 turn = 200. (현재 ep1·ep2 완성 = 80턴)",
+   "why": "인물 이름·국적"
+  },
+  {
+   "where": "characters.B",
+   "before": {
+    "name": "Sari",
+    "role": "인도네시아 여성(여)",
+    "gender": "female",
+    "voice": "id-ID female"
+   },
+   "after": {
+    "name": "Siti",
+    "role": "말레이시아 여성(여)",
+    "gender": "female",
+    "voice": "ms-MY female"
+   },
+   "why": "이름·국적·음성 라벨"
+  },
+  {
+   "where": "characters.A.voice",
+   "before": "id-ID male",
+   "after": "ms-MY male",
+   "why": "음성 라벨"
+  },
+  {
+   "where": "particles",
+   "before": [
+    "ya",
+    "sih",
+    "dong",
+    "kok",
+    "deh",
+    "lho",
+    "kan",
+    "nih",
+    "tuh",
+    "nah"
+   ],
+   "after": [
+    "ya",
+    "lah",
+    "kan",
+    "ke",
+    "pun",
+    "tau",
+    "je",
+    "kot",
+    "tu",
+    "ni"
+   ],
+   "why": "말레이 소사로 교체"
+  },
+  {
+   "where": "function_words",
+   "before": [
+    "sudah",
+    "belum",
+    "sedang",
+    "akan",
+    "masih",
+    "baru",
+    "bisa",
+    "mau",
+    "harus",
+    "boleh",
+    "jangan",
+    "usah"
+   ],
+   "after": [
+    "sudah",
+    "belum",
+    "sedang",
+    "akan",
+    "masih",
+    "baru",
+    "boleh",
+    "nak",
+    "mesti",
+    "kena",
+    "jangan",
+    "payah"
+   ],
+   "why": "bisa→boleh, mau→nak, harus→mesti/kena, usah→payah"
+  },
+  {
+   "where": "ep1.scenario",
+   "before": "Mark 언어교류앱 첫 메시지 → Sari 자기소개 → 직업·취미 → 렌당 약속 → 토요일 카페 약속 확정",
+   "after": "Mark 언어교류앱 첫 메시지 → Siti 자기소개 → 직업·취미 → 렌당 약속 → 토요일 카페 약속 확정",
+   "why": "인물 이름"
+  },
+  {
+   "where": "ep1 turn 11.id",
+   "before": "Sari kerja apa?",
+   "after": "Siti kerja apa?",
+   "why": "이름 Sari→Siti"
+  },
+  {
+   "where": "ep1 turn 11.ms",
+   "before": "Sari kerja apa?",
+   "after": "Siti kerja apa?",
+   "why": "이름 Sari→Siti"
+  },
+  {
+   "where": "ep1 turn 5.note",
+   "before": "이름을 2인칭 대신 사용 (kamu 보다 정중). 의문문은 어순 그대로 + 억양만 올림.",
+   "after": "이름을 2인칭 대신 사용 (awak 보다 정중). 의문문은 어순 그대로 + 억양만 올림.",
+   "why": "kamu→awak"
+  },
+  {
+   "where": "ep2 turn 2.ko",
+   "before": "안녕하세요, 사리! 미안해요, 조금 늦었어요.",
+   "after": "안녕하세요, 시티! 미안해요, 조금 늦었어요.",
+   "why": "이름"
+  },
+  {
+   "where": "ep2 turn 28.note",
+   "before": "kalau ada kamu = 네가 있다면. 플러팅 라인!",
+   "after": "kalau ada awak = 네가 있다면. 플러팅 라인!",
+   "why": "kamu→awak"
+  },
+  {
+   "where": "ep2 turn 34.id",
+   "before": "Minggu depan kamu masak rendang untuk aku, kan?",
+   "after": "Minggu depan awak masak rendang untuk aku, kan?",
+   "why": "kamu→awak"
+  },
+  {
+   "where": "ep2 turn 40.id",
+   "before": "Sampai jumpa, Sari!",
+   "after": "Sampai jumpa, Siti!",
+   "why": "이름"
+  },
+  {
+   "where": "ep2 turn 40.ko",
+   "before": "또 봐요, 사리!",
+   "after": "또 봐요, 시티!",
+   "why": "이름"
+  },
+  {
+   "where": "ep2 turn 40.note",
+   "before": "sampai jumpa — ID·MS 공통 작별 인사.",
+   "after": "sampai jumpa — 말레이어 작별 인사.",
+   "why": "ID·MS 공통 표기 정리"
+  },
+  {
+   "where": "ep2 turn 38.id",
+   "before": "Baik. Aku tidak sabar!",
+   "after": "Baik. Aku tak sabar!",
+   "why": "tidak→tak"
+  },
+  {
+   "where": "ep2 turn 21.id",
+   "before": "Hahaha. Oh iya, ini kopinya.",
+   "after": "Hahaha. Oh ya, ini kopinya.",
+   "why": "iya→ya"
+  },
+  {
+   "where": "ep1 turn 34.id",
+   "before": "Betul! Kamu tahu banyak, ya.",
+   "after": "Betul! Awak tahu banyak, ya.",
+   "why": "kamu→awak"
+  },
+  {
+   "where": "ep2 turn 11.id",
+   "before": "Oke. Aku pesan dulu, ya.",
+   "after": "Okey. Aku pesan dulu, ya.",
+   "why": "oke→okey"
+  }
+ ],
+ "doubt": [
+  "metadata voice 라벨 id-ID→ms-MY (코드가 읽는지 미확인)",
+  "particles·function_words 목록을 말레이 소사로 교체(원래 인니 목록)",
+  "ep1 t23 kosong→free(입말 영어), ep2 t24 pas→cukup elok(확신 낮음)",
+  "ep1 t33 Toraja→Ipoh, ep2 t23 Gayo/Aceh→Tenom/Sabah, ep1 t6 Jakarta Selatan→Bangsar(고른 지명)",
+  "variant 키는 'id' 그대로 둠(폴더명·코드 키)",
+  "lang:ms 를 파일 맨 위에 추가",
+  "tags(예: particle:kok, colloquial:banget, vocab:macet, modal:bisa)는 인니 라벨 그대로 둠 — 기능 키일 수 있어 미변경"
+ ]
+}
