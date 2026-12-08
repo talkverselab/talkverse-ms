@@ -67,7 +67,7 @@
           "id": "Helo! Apa khabar?",
           "ms": "Helo! Apa khabar?",
           "ko": "안녕하세요! 잘 지내세요?",
-          "gloss": "halo=안녕 apa=무엇 kabar=소식",
+          "gloss": "helo=안녕 apa=무엇 khabar=소식",
           "note": "apa khabar = 인사 관용구 (직역: 소식이 뭐예요?). khabar 철자 (인도네시아어 kabar).",
           "tags": [
             "greeting",

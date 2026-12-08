@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import 'dart:convert';
 import '../core/embed_env.dart';
 
@@ -299,7 +300,7 @@ class _WordTile extends StatelessWidget {
                   child: Text(w.word == 'RED' ? '중첩' : w.word, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
                 if (w.ko.isNotEmpty)
-                  Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center,
+                  Text(UiLang.trWord(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
               ],
             );

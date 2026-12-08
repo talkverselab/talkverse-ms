@@ -22,11 +22,13 @@ def ph_key(x):
 
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
+    import csv
+    words = {r['ko'] for r in csv.DictReader((ROOT / 'assets/data/freq/lang_ms_cliff2000.csv').open(encoding='utf-8'))}
     out_dir = ROOT / 'assets/data/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_out').iterdir()):
         if not d.is_dir(): continue
-        s, t, empty, han, ph, todo = {}, [], 0, 0, 0, 0
+        s, t, cw, empty, han, ph, todo = {}, [], {}, 0, 0, 0, 0
         for c in sorted((ROOT / 'data/i18n/content_chunks').glob('*.json')):
             src = json.loads(c.read_text(encoding='utf-8'))
             p = d / c.name
@@ -35,7 +37,10 @@ def main():
             if len(out) != len(src): print(d.name, c.stem, '개수가 달라 건너뜀'); todo += len(src); continue
             for row, tr in zip(src, out):
                 ko = row['ko']
-                if ko in ui: continue
+                if ko in ui:
+                    # 화면 문구가 이긴다. 다만 낱말 뜻은 따로 실어 낱말 화면에서만 쓴다(「저」= Low / I)
+                    if ko in words and tr and not HAN.search(tr): cw[ko] = tr
+                    continue
                 if not tr: empty += 1; continue
                 if HAN.search(PH.sub('', tr)): han += 1; continue
                 if sorted(map(ph_key, PH.findall(ko))) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue
@@ -44,8 +49,8 @@ def main():
                 else:
                     s[ko] = tr
         f = out_dir / f'{d.name}.json'
-        f.write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-        print(f'{d.name}: 문장 {len(s)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · 아직 안 온 묶음 {todo}문장 · {f.stat().st_size // 1024}KB')
+        f.write_text(json.dumps({'s': s, 't': t, 'c': cw}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(cw)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · 아직 안 온 묶음 {todo}문장 · {f.stat().st_size // 1024}KB')
 
 
 if __name__ == '__main__':

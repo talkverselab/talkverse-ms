@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -72,7 +73,7 @@ class WordAnalysisSheet extends StatelessWidget {
             const SizedBox(height: 6),
             Wrap(spacing: 8, runSpacing: 8, children: [
               _chip(root!.root, root!.meaningKo, root!.root == word),
-              for (final f in family) _chip(f.word, f.ko, f.word == word),
+              for (final f in family) _chip(f.word, UiLang.trWord(f.ko), f.word == word),
             ]),
           ] else ...[
             const SizedBox(height: 8),

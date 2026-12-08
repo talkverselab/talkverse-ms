@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -154,7 +155,7 @@ class _RootCard extends StatelessWidget {
                           style: const TextStyle(fontSize: 11, color: AppColors.kayuLight, fontWeight: FontWeight.w700)),
                     ),
                     Expanded(child: AffixText(f.word, fontSize: 15)),
-                    Text(f.ko, style: const TextStyle(fontSize: 12)),
+                    Text(UiLang.trWord(f.ko), style: const TextStyle(fontSize: 12)),
                     IconButton(
                       icon: const Icon(Icons.volume_up, size: 16, color: AppColors.merah),
                       onPressed: () => TtsService.instance.speak(f.word),
