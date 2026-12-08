@@ -1,0 +1,174 @@
+{
+ "ep": "l3_35",
+ "file": "assets/data/dialogues/R3/life/l3_35.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "Terserah kamu aja",
+   "after": "Terpulang kau je",
+   "why": "Terserah kamu aja→Terpulang kau je"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Jam segini",
+   "after": "Waktu macam ni",
+   "why": "Jam segini→Waktu macam ni"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Belum gajian",
+   "after": "Belum dapat gaji",
+   "why": "gajian→dapat gaji"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "dompetku lagi tipis",
+   "after": "dompet aku tengah nipis",
+   "why": "lagi→tengah"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "masa nasi padang lagi",
+   "after": "takkan nasi campur lagi",
+   "why": "masa→takkan, nasi padang→nasi campur"
+  },
+  {
+   "where": "expression_notes[4].ko",
+   "before": "또 나시 파당이라고? — masa 로 '설마, 또?' 하고 따질 때",
+   "after": "또 나시 참푸르라고? — takkan 으로 '설마, 또?' 하고 따질 때",
+   "why": "masa→takkan, nasi padang→nasi campur"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "Habisnya",
+   "after": "Sebabnya",
+   "why": "Habisnya→Sebabnya"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "ayo cepat",
+   "after": "jom cepat",
+   "why": "ayo→jom"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, makan siang di mana kita hari ini?",
+   "after": "{name}, makan tengah hari kat mana kita hari ni?",
+   "why": "makan siang→makan tengah hari"
+  },
+  {
+   "where": "turn 2",
+   "before": "Terserah kamu aja, aku ikut.",
+   "after": "Terpulang kau je, aku ikut.",
+   "why": "terserah→terpulang"
+  },
+  {
+   "where": "turn 3",
+   "before": "Jangan terserah dong, kemarin juga kamu bilang gitu.",
+   "after": "Jangan terpulang lah, semalam pun kau cakap macam tu.",
+   "why": "kemarin→semalam, gitu→macam tu, bilang→cakap"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ya udah, bakso di ujung jalan gimana?",
+   "after": "Okey, mi bebola kat hujung jalan macam mana?",
+   "why": "bakso→mi bebola"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "그럼 길 끝에 있는 박소 어때?",
+   "after": "그럼 길 끝에 있는 미 버볼라 어때?",
+   "why": "bakso→mi bebola"
+  },
+  {
+   "where": "turn 5",
+   "before": "Jam segini pasti ramai banget, antrenya panjang.",
+   "after": "Waktu macam ni mesti ramai gila, beratur panjang.",
+   "why": "antre→beratur"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kalau restoran sushi yang baru buka?",
+   "after": "Kalau restoran sushi yang baru dibuka?",
+   "why": "baru buka→baru dibuka"
+  },
+  {
+   "where": "turn 7",
+   "before": "Belum gajian, dompetku lagi tipis.",
+   "after": "Belum dapat gaji, dompet aku tengah nipis.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Nasi padang? Murah, cepat, kenyang.",
+   "after": "Nasi campur? Murah, cepat, kenyang.",
+   "why": "nasi padang→nasi campur(말레이시아 서민 식당 대표 메뉴)"
+  },
+  {
+   "where": "turn 8 ko",
+   "before": "나시 파당은? 싸고 빠르고 든든하잖아.",
+   "after": "나시 참푸르는? 싸고 빠르고 든든하잖아.",
+   "why": "nasi padang→nasi campur(말레이시아 서민 식당 대표 메뉴)"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kemarin udah, masa nasi padang lagi?",
+   "after": "Semalam dah makan, takkan nasi campur lagi?",
+   "why": "kemarin→semalam, masa→takkan"
+  },
+  {
+   "where": "turn 9 ko",
+   "before": "어제 먹었잖아, 또 나시 파당이야?",
+   "after": "어제 먹었잖아, 또 나시 참푸르야?",
+   "why": "kemarin→semalam, masa→takkan"
+  },
+  {
+   "where": "turn 10",
+   "before": "Aku sampai bikin daftar, lho, semuanya kamu tolak.",
+   "after": "Aku sampai buat senarai, tau, semua kau tolak.",
+   "why": "daftar→senarai, bikin→buat"
+  },
+  {
+   "where": "turn 11",
+   "before": "Habisnya aku bingung, semuanya pengin.",
+   "after": "Sebabnya aku keliru, semua nak makan.",
+   "why": "bingung→keliru, pengin→nak"
+  },
+  {
+   "where": "turn 12",
+   "before": "Oke, sekarang aku culik kamu ke tempat pilihanku.",
+   "after": "Okey, sekarang aku culik kau ke tempat pilihan aku.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 13",
+   "before": "Boleh, asal bukan mi instan di pantry.",
+   "after": "Boleh, asalkan bukan mi segera kat pantri.",
+   "why": "mi instan→mi segera"
+  },
+  {
+   "where": "turn 14",
+   "before": "Eh, lihat jam deh, istirahatnya tinggal sepuluh menit.",
+   "after": "Eh, tengok jam lah, rehat tinggal sepuluh minit.",
+   "why": "istirahat→rehat"
+  },
+  {
+   "where": "turn 15",
+   "before": "Ya ampun, jadi kita makan apa?",
+   "after": "Ya Allah, jadi kita makan apa?",
+   "why": "Ya ampun→Ya Allah"
+  },
+  {
+   "where": "turn 16",
+   "before": "Mi instan di pantry, ayo cepat.",
+   "after": "Mi segera kat pantri, jom cepat.",
+   "why": "ayo→jom"
+  }
+ ],
+ "doubt": [
+  "nasi padang → nasi campur 로 바꿈(말레이시아에서 싸고 빠르고 든든한 대표 점심); 한국어 칸도 '나시 참푸르'로 맞춤",
+  "pantry(탕비실) → pantri 철자 유지"
+ ]
+}

@@ -1,24 +1,25 @@
 {
+ "lang": "ms",
  "id": "l3_09",
  "free": false,
  "island": "friends",
  "kind": "short",
  "title": "외우는 번호는 하나뿐",
  "emoji": "🤝",
- "scene": "한동안 연락이 없던 Raka 를 만나 따지는 대화",
+ "scene": "한동안 연락이 없던 Amir 를 만나 따지는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "kick": "삼 주 잠수의 변명이 뜻밖의 고백 — 외우는 번호는 네 것 하나뿐.",
  "expressions": [
   "Akhirnya muncul juga",
-  "Ke mana aja",
-  "Rumit apanya",
-  "mati total",
-  "kasih kabar",
-  "Ya jelas marah",
+  "Pergi mana je",
+  "Rumit konon",
+  "mati terus",
+  "bagi khabar",
+  "Mestilah marah",
   "Lain kali"
  ],
  "expression_notes": [
@@ -27,24 +28,24 @@
    "ko": "드디어 나타났네 — 오래 안 보이던 사람을 만났을 때"
   },
   {
-   "id": "Ke mana aja",
+   "id": "Pergi mana je",
    "ko": "어디 갔었어 — 연락 없던 친구에게 따질 때"
   },
   {
-   "id": "Rumit apanya",
+   "id": "Rumit konon",
    "ko": "복잡은 무슨 — 변명을 받아칠 때"
   },
   {
-   "id": "mati total",
+   "id": "mati terus",
    "ko": "완전히 죽었다, 먹통이다 — 기계가 아예 안 켜질 때"
   },
   {
-   "id": "kasih kabar",
+   "id": "bagi khabar",
    "ko": "소식을 전하다 — 연락 좀 하라고 할 때"
   },
   {
-   "id": "Ya jelas marah",
-   "ko": "당연히 화나지 — 당연한 걸 묻는다고 받아칠 때(Ya jelas ~)"
+   "id": "Mestilah marah",
+   "ko": "당연히 화나지 — 당연한 걸 묻는다고 받아칠 때(Mestilah ~)"
   },
   {
    "id": "Lain kali",
@@ -57,9 +58,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Raka! Akhirnya muncul juga. Ke mana aja kamu tiga minggu ini?",
+   "id": "Amir! Akhirnya muncul juga. Pergi mana je kau tiga minggu ni?",
    "rd": "라까! 악히르냐 문쭐 주가. 끄 마나 아자 까무 띠가 밍구 이니?",
-   "ko": "Raka! 드디어 나타났네. 삼 주 동안 어디 갔었어?",
+   "ko": "Amir! 드디어 나타났네. 삼 주 동안 어디 갔었어?",
    "tags": [],
    "emotion": "annoyed",
    "lemmas": [
@@ -88,7 +89,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Eh, {name}. Sori, sori. Situasinya agak rumit kemarin.",
+   "id": "Eh, {name}. Sori, sori. Keadaan agak rumit sejak kebelakangan ni.",
    "rd": "에, {name}. 소리, 소리. 시뚜아시냐 아각 루밋 끄마린.",
    "ko": "어, {name}. 미안, 미안. 그동안 상황이 좀 복잡했어.",
    "tags": [],
@@ -119,7 +120,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Rumit apanya? Chat nggak dibalas, media sosial juga sepi.",
+   "id": "Rumit konon? Mesej tak dibalas, media sosial pun senyap.",
    "rd": "루밋 아빠냐? 쯔핫 응각 디발라스, 므디아 소시알 주가 스삐.",
    "ko": "복잡은 무슨. 답장도 없고, SNS도 조용하고.",
    "tags": [],
@@ -165,7 +166,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "HP-ku jatuh ke got, mati total.",
+   "id": "Telefon aku jatuh dalam parit, mati terus.",
    "rd": "흐쁘-꾸 자뚜흐 끄 곳, 마띠 또딸.",
    "ko": "휴대폰이 도랑에 빠져서 완전히 죽었어.",
    "tags": [],
@@ -201,7 +202,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Ya ampun. Terus kenapa nggak langsung diservis?",
+   "id": "Ya Allah. Habis kenapa tak terus hantar baiki?",
    "rd": "야 암뿐. 뜨루스 끄나빠 응각 랑숭 디스르피스?",
    "ko": "세상에. 그럼 왜 바로 안 고쳤어?",
    "tags": [],
@@ -237,7 +238,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Biaya servisnya mahal banget, aku harus nabung dulu.",
+   "id": "Kos baiki mahal gila, aku kena simpan duit dulu.",
    "rd": "비아야 스르피스냐 마할 방읏, 아꾸 하루스 나붕 둘루.",
    "ko": "수리비가 너무 비싸서 돈부터 모아야 했어.",
    "tags": [],
@@ -283,7 +284,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Kan bisa pinjam HP orang, kasih kabar dikit.",
+   "id": "Kan boleh pinjam telefon orang, bagi khabar sikit.",
    "rd": "깐 비사 삔잠 흐쁘 오랑, 까시흐 까바르 디낏.",
    "ko": "남의 휴대폰 빌려서 소식 좀 전하면 되잖아.",
    "tags": [],
@@ -324,7 +325,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Masalahnya, nomor yang aku hafal cuma satu.",
+   "id": "Masalahnya, nombor yang aku hafal cuma satu.",
    "rd": "마살라흐냐, 노모르 양 아꾸 하팔 쭈마 사뚜.",
    "ko": "문제는, 내가 외우는 번호가 딱 하나뿐이라는 거야.",
    "tags": [],
@@ -355,7 +356,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Nomor siapa? Nomor ibumu?",
+   "id": "Nombor siapa? Nombor mak kau?",
    "rd": "노모르 시아빠? 노모르 이부무?",
    "ko": "누구 번호? 너희 엄마 번호?",
    "tags": [],
@@ -376,7 +377,7 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Bukan. Cuma nomor kamu, {name}.",
+   "id": "Bukan. Cuma nombor kau, {name}.",
    "rd": "부깐. 쭈마 노모르 까무, {name}.",
    "ko": "아니. 네 번호뿐이야, {name}.",
    "tags": [],
@@ -397,7 +398,7 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Lho, kalau hafal, kenapa nggak telepon aku?",
+   "id": "Eh, kalau hafal, kenapa tak telefon aku?",
    "rd": "로, 깔라우 하팔, 끄나빠 응각 뗄레뽄 아꾸?",
    "ko": "뭐야, 외우면서 왜 전화 안 했어?",
    "tags": [],
@@ -428,7 +429,7 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Walaupun hafal, aku malu. Takut kamu marah.",
+   "id": "Walaupun hafal, aku malu. Takut kau marah.",
    "rd": "왈라우뿐 하팔, 아꾸 말루. 따꿋 까무 마라흐.",
    "ko": "외우긴 해도 창피했어. 네가 화낼까 봐 무섭기도 하고.",
    "tags": [],
@@ -464,7 +465,7 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Ya jelas marah. Tapi lebih marah kalau kamu hilang begitu aja.",
+   "id": "Mestilah marah. Tapi lagi marah kalau kau hilang macam tu je.",
    "rd": "야 즐라스 마라흐. 따삐 르비흐 마라흐 깔라우 까무 힐랑 브기뚜 아자.",
    "ko": "당연히 화나지. 근데 말없이 사라지면 더 화나.",
    "tags": [],
@@ -495,7 +496,7 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Iya, maaf. Lain kali aku lebih dewasa, deh.",
+   "id": "Ya, maaf. Lain kali aku lebih matang, lah.",
    "rd": "이야, 마아프. 라인 깔리 아꾸 르비흐 드와사, 데흐.",
    "ko": "응, 미안. 다음엔 좀 더 어른스럽게 굴게.",
    "tags": [],
@@ -536,7 +537,7 @@
   {
    "num": 15,
    "speaker": "A",
-   "id": "Janji? Kalau hilang lagi, aku lapor polisi.",
+   "id": "Janji? Kalau hilang lagi, aku lapor polis.",
    "rd": "잔지? 깔라우 힐랑 라기, 아꾸 라뽀르 뽈리시.",
    "ko": "약속해? 또 사라지면 경찰에 신고한다.",
    "tags": [],
@@ -572,7 +573,7 @@
   {
    "num": 16,
    "speaker": "B",
-   "id": "Lapor aja. Nomorku juga kamu nggak hafal, kan?",
+   "id": "Lapor je lah. Nombor aku pun kau tak hafal, kan?",
    "rd": "라뽀르 아자. 노모르꾸 주가 까무 응각 하팔, 깐?",
    "ko": "신고해. 근데 너도 내 번호 못 외우잖아?",
    "tags": [],

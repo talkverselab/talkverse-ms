@@ -1,0 +1,150 @@
+{
+ "ep": "l3_37",
+ "file": "assets/data/dialogues/R3/life/l3_37.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "오젝(오토바이 택시) 기사와 길이 막혀 나누는 대화",
+   "after": "Grab 오토바이 기사와 길이 막혀 나누는 대화",
+   "why": "ojek→Grab 오토바이 택시"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Sopir",
+   "after": "Pemandu",
+   "why": "Sopir→Pemandu"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "nggak gerak sama sekali",
+   "after": "langsung tak bergerak",
+   "why": "nggak gerak sama sekali→langsung tak bergerak"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Macet total",
+   "after": "Jem teruk",
+   "why": "Macet total→Jem teruk"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "pegangan yang kuat",
+   "after": "pegang kuat-kuat",
+   "why": "pegangan yang kuat→pegang kuat-kuat"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "jantung saya hampir copot",
+   "after": "jantung saya hampir luruh",
+   "why": "copot→luruh"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "langsung gas",
+   "after": "terus pecut",
+   "why": "langsung gas→terus pecut"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak, kok dari tadi nggak gerak sama sekali?",
+   "after": "Bang, kenapa dari tadi tak bergerak langsung?",
+   "why": "Pak→Bang, kok→kenapa, sama sekali→langsung"
+  },
+  {
+   "where": "turn 2",
+   "before": "Macet total, Kak, lampu merah di depan lama banget.",
+   "after": "Jem teruk, Kak, lampu merah kat depan lama gila.",
+   "why": "macet→jem, banget→gila"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aduh, saya ada wawancara kerja setengah jam lagi.",
+   "after": "Aduh, saya ada temu duga kerja setengah jam lagi.",
+   "why": "wawancara→temu duga"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tenang, Kak, saya tahu jalan tikus di ujung sana.",
+   "after": "Tenang, Kak, saya tahu jalan tikus kat hujung sana.",
+   "why": "di ujung→kat hujung"
+  },
+  {
+   "where": "turn 5",
+   "before": "Aman nggak, Pak? Gangnya kelihatan sempit banget.",
+   "after": "Selamat tak, Bang? Lorongnya nampak sempit sangat.",
+   "why": "aman→selamat, gang→lorong, kelihatan→nampak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Aman, pegangan yang kuat aja, ya.",
+   "after": "Selamat, pegang kuat-kuat je, ya.",
+   "why": "pegangan→pegang"
+  },
+  {
+   "where": "turn 7",
+   "before": "Pak, pelan-pelan! Itu ada gerobak bakso!",
+   "after": "Bang, perlahan-lahan! Tu ada gerai mi bebola!",
+   "why": "pelan-pelan→perlahan-lahan, gerobak bakso→gerai mi bebola"
+  },
+  {
+   "where": "turn 7 ko",
+   "before": "기사님, 천천히요! 저기 박소 수레 있어요!",
+   "after": "저기 미 버볼라 노점 있어요!",
+   "why": "pelan-pelan→perlahan-lahan, gerobak bakso→gerai mi bebola"
+  },
+  {
+   "where": "turn 8",
+   "before": "Jangan teriak di kuping saya, Kak, kaget saya.",
+   "after": "Jangan menjerit kat telinga saya, Kak, terkejut saya.",
+   "why": "teriak→menjerit, kuping→telinga, kaget→terkejut"
+  },
+  {
+   "where": "turn 9",
+   "before": "Maaf, Pak, jantung saya hampir copot tadi.",
+   "after": "Maaf, Bang, jantung saya hampir luruh tadi.",
+   "why": "copot→luruh"
+  },
+  {
+   "where": "turn 10",
+   "before": "Nah, sudah keluar gang. Cepat, kan?",
+   "after": "Nah, dah keluar lorong. Cepat, kan?",
+   "why": "sudah→dah, gang→lorong"
+  },
+  {
+   "where": "turn 11",
+   "before": "Lho, Pak, ini kan lampu merah yang tadi?",
+   "after": "Eh, Bang, ni kan lampu merah yang tadi?",
+   "why": "lho→eh"
+  },
+  {
+   "where": "turn 12",
+   "before": "Betul, tapi sekarang kita di barisan paling depan.",
+   "after": "Betul, tapi sekarang kita kat barisan paling depan.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 13",
+   "before": "Jadi kita muter-muter cuma buat maju lima meter?",
+   "after": "Jadi kita pusing-pusing cuma untuk maju lima meter?",
+   "why": "muter-muter→pusing-pusing(말레이 입말)"
+  },
+  {
+   "where": "turn 14",
+   "before": "Lima meter itu berharga, Kak, kalau jam segini.",
+   "after": "Lima meter tu berharga, Kak, kalau waktu macam ni.",
+   "why": "jam segini→waktu macam ni"
+  },
+  {
+   "where": "turn 15",
+   "before": "Ya sudah, begitu hijau langsung gas, Pak!",
+   "after": "Baiklah, bila hijau terus pecut, Bang!",
+   "why": "ya sudah→baiklah, begitu→bila, langsung gas→terus pecut"
+  }
+ ],
+ "doubt": [
+  "ojek → Grab 오토바이(GrabBike) 기사로 설정, B 호칭 Pak→Bang",
+  "gerobak bakso → gerai mi bebola(노점)로 바꿔 ko 도 '노점'으로 맞춤"
+ ]
+}

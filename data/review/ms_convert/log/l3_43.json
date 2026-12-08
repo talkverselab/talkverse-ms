@@ -1,0 +1,157 @@
+{
+ "ep": "l3_43",
+ "file": "assets/data/dialogues/R3/friends/l3_43.json",
+ "turns": 16,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 의 이슬람 가정 집에 초대받아 가족을 만나는 대화",
+   "after": "Hafiz 의 이슬람 가정 집에 초대받아 가족을 만나는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "kick",
+   "before": "처음 인사 온 날, Dimas 의 동생은 벌써 A 를 한 식구로 부르며 손을 흔든다.",
+   "after": "처음 인사 온 날, Hafiz 의 동생은 벌써 A 를 한 식구로 부르며 손을 흔든다.",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "Santai aja",
+   "after": "Rilek je",
+   "why": "Santai aja→Rilek je"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Aku deg-degan",
+   "after": "Aku berdebar-debar",
+   "why": "deg-degan→berdebar-debar"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Itu kalau sama teman",
+   "after": "Tu kalau dengan kawan",
+   "why": "Itu→Tu, teman→kawan"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "katanya habis operasi",
+   "after": "katanya baru lepas pembedahan",
+   "why": "habis operasi→baru lepas pembedahan"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "Ummi doang yang bilang",
+   "after": "Ummi je yang cakap",
+   "why": "doang→je, bilang→cakap"
+  },
+  {
+   "where": "turn 1",
+   "before": "Santai aja. Keluargaku keluarga Islam biasa, semua ramah kok.",
+   "after": "Rilek je. Keluarga aku keluarga Islam biasa, semua mesra.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aku deg-degan. Aku panggil orang tuamu apa?",
+   "after": "Aku berdebar-debar. Aku nak panggil orang tua kau apa?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Panggil Abi sama Ummi aja, kayak aku.",
+   "after": "Panggil Abi dan Ummi je, macam aku.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Abi dan Ummi. Kukira kamu bilang bokap sama nyokap.",
+   "after": "Abi dan Ummi. Ingatkan kau cakap bapak dengan mak.",
+   "why": "bokap/nyokap(자카르타 속어)→bapak/mak(KL 입말)"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "아비랑 움미. 난 네가 보캅, 뇨캅이라고 하는 줄 알았어.",
+   "after": "아비랑 움미. 난 네가 바팍, 마크라고 하는 줄 알았어.",
+   "why": "bokap/nyokap(자카르타 속어)→bapak/mak(KL 입말)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Itu kalau sama teman. Di rumah, bokap gue jadi Abi.",
+   "after": "Tu kalau dengan kawan. Kat rumah, bapak aku jadi Abi.",
+   "why": "gue→aku, bokap→bapak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Rumahnya adem ya. Halamannya lapang banget.",
+   "after": "Rumah kau nyaman, ya. Halaman luas gila.",
+   "why": "adem→nyaman, banget→gila"
+  },
+  {
+   "where": "turn 7",
+   "before": "Abi suka tanaman. Dulu beliau kerja di kapal, jadi kangen tanah.",
+   "after": "Abi suka tanaman. Dulu dia kerja di kapal, jadi rindu tanah.",
+   "why": "kangen→rindu, beliau→dia"
+  },
+  {
+   "where": "turn 9",
+   "before": "Bukan, jaga bar jus di kapal pesiar. Makanya jusnya enak.",
+   "after": "Bukan, jaga bar jus di kapal persiaran. Sebab tu jusnya sedap.",
+   "why": "kapal pesiar→kapal persiaran, makanya→sebab tu, enak→sedap"
+  },
+  {
+   "where": "turn 10",
+   "before": "Keren. Terus Ummi gimana, katanya habis operasi?",
+   "after": "Hebat. Lepas tu Ummi macam mana, katanya baru lepas pembedahan?",
+   "why": "keren→hebat, operasi→pembedahan"
+  },
+  {
+   "where": "turn 11",
+   "before": "Udah sehat. Sebulan ini aku yang rawat Ummi di rumah.",
+   "after": "Dah sihat. Sebulan ni aku yang jaga Ummi kat rumah.",
+   "why": "udah→dah, rawat→jaga"
+  },
+  {
+   "where": "turn 12",
+   "before": "Pantas di telepon Ummi bilang, putranya baik dan tampan.",
+   "after": "Patutlah Ummi cakap kat telefon, anak dia baik dan kacak.",
+   "why": "pantas→patutlah, tampan→kacak"
+  },
+  {
+   "where": "turn 13",
+   "before": "Itu Ummi doang yang bilang. Ni, minum dulu jusnya.",
+   "after": "Tu Ummi je yang cakap. Ni, minum dulu jus ni.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 14",
+   "before": "Makasih. Eh, bapak yang pakai peci itu siapa?",
+   "after": "Terima kasih. Eh, pak cik yang pakai songkok tu siapa?",
+   "why": "makasih→terima kasih, bapak→pak cik, peci→songkok"
+  },
+  {
+   "where": "turn 15",
+   "before": "Itu Ustaz Hasan, guru ngaji adikku. Tuh, adikku berangkat sambil dadah ke kamu.",
+   "after": "Tu Ustaz Hasan, guru mengaji adik aku. Tu, adik aku nak keluar sambil lambai kat kau.",
+   "why": "dadah→lambai"
+  },
+  {
+   "where": "turn 16",
+   "before": "Dadah, Dik! Lho, kok dia panggil aku kakak ipar?",
+   "after": "Babai, dik! Eh, kenapa dia panggil aku kakak ipar?",
+   "why": "dadah→babai, kok→eh kenapa"
+  }
+ ],
+ "doubt": [
+  "턴 4-5: bokap/nyokap(인니 속어) 대응으로 bapak/mak 사용 — 말레이 입말에서 bapak 은 다소 거칠 수 있음",
+  "Abi/Ummi 는 말레이 무슬림 가정에서도 쓰여 그대로 둠(Umi 철자 변형 가능)",
+  "턴 14: 원문 bapak(모르는 어른) → pak cik"
+ ]
+}

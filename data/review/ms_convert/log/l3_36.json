@@ -1,0 +1,135 @@
+{
+ "ep": "l3_36",
+ "file": "assets/data/dialogues/R3/life/l3_36.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "mau pesan apa",
+   "after": "nak pesan apa",
+   "why": "mau→nak"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "jago makan pedas",
+   "after": "kuat makan pedas",
+   "why": "jago→kuat"
+  },
+  {
+   "where": "expression_notes[2].ko",
+   "before": "매운 걸 잘 먹는다 — jago 로 '~을 잘한다'",
+   "after": "매운 걸 잘 먹는다 — kuat 로 '~을 잘 견딘다'",
+   "why": "jago→kuat"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "kalau begitu",
+   "after": "kalau macam tu",
+   "why": "begitu→macam tu"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "gaya-gayaan",
+   "after": "berlagak",
+   "why": "gaya-gayaan→berlagak"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "buat jaga-jaga",
+   "after": "untuk berjaga-jaga",
+   "why": "buat→untuk"
+  },
+  {
+   "where": "turn 1",
+   "before": "Selamat malam, Kak, mau pesan apa?",
+   "after": "Selamat malam, Kak, nak pesan apa?",
+   "why": "mau→nak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Nasi goreng satu, Mbak, yang paling pedas, ya.",
+   "after": "Nasi goreng satu, Kak, yang paling pedas, ya.",
+   "why": "Mbak→Kak"
+  },
+  {
+   "where": "turn 3",
+   "before": "Yakin, Kak? Pedasnya ada level satu sampai lima.",
+   "after": "Betul ke, Kak? Tahap pedasnya ada satu sampai lima.",
+   "why": "yakin→betul ke, level→tahap"
+  },
+  {
+   "where": "turn 4",
+   "before": "Level lima dong, saya kan jago makan pedas.",
+   "after": "Tahap lima lah, saya kan kuat makan pedas.",
+   "why": "level→tahap, jago→kuat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Level satu di sini aja pakai sepuluh cabai rawit, Kak.",
+   "after": "Tahap satu kat sini pun guna sepuluh biji cili padi, Kak.",
+   "why": "cabai rawit→cili padi, di sini→kat sini"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sepuluh? Terus level lima berapa cabainya?",
+   "after": "Sepuluh? Habis tahap lima berapa biji cilinya?",
+   "why": "terus→habis, cabai→cili"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lima puluh, Kak, itu masakan andalan warung ini.",
+   "after": "Lima puluh, Kak, itu menu utama warung ni.",
+   "why": "andalan→menu utama"
+  },
+  {
+   "where": "turn 8",
+   "before": "Eh… kalau begitu level tiga aja deh.",
+   "after": "Eh… kalau macam tu tahap tiga je lah.",
+   "why": "level→tahap, aja deh→je lah"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kemarin ada yang pesan level tiga, perutnya ribut sampai pagi.",
+   "after": "Semalam ada yang pesan tahap tiga, perutnya memulas sampai pagi.",
+   "why": "kemarin→semalam, ribut→memulas"
+  },
+  {
+   "where": "turn 10",
+   "before": "Level satu, Mbak, saya nggak mau gaya-gayaan lagi.",
+   "after": "Tahap satu, Kak, saya tak nak berlagak lagi.",
+   "why": "Mbak→Kak, gaya-gayaan→berlagak"
+  },
+  {
+   "where": "turn 11",
+   "before": "Sip, Kak. Minumnya es teh pakai es batu banyak?",
+   "after": "Baik, Kak. Minumnya teh ais, nak ais banyak?",
+   "why": "es teh→teh ais, es batu→ais"
+  },
+  {
+   "where": "turn 12",
+   "before": "Iya, es batunya yang banyak, buat jaga-jaga.",
+   "after": "Ya, ais banyak, untuk berjaga-jaga.",
+   "why": "es batu→ais, buat→untuk"
+  },
+  {
+   "where": "turn 13",
+   "before": "Kalau habis, foto Kakak layak dipajang di dinding juara.",
+   "after": "Kalau habis, gambar Kakak layak digantung di dinding juara.",
+   "why": "foto→gambar, dipajang→digantung"
+  },
+  {
+   "where": "turn 14",
+   "before": "Level satu aja bisa masuk dinding juara?",
+   "after": "Tahap satu je boleh masuk dinding juara?",
+   "why": "level→tahap, bisa→boleh"
+  },
+  {
+   "where": "turn 15",
+   "before": "Bisa, Kak, sampai sekarang dindingnya masih kosong.",
+   "after": "Boleh, Kak, sampai sekarang dindingnya masih kosong.",
+   "why": "bisa→boleh"
+  }
+ ],
+ "doubt": []
+}

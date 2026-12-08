@@ -1,0 +1,147 @@
+{
+ "ep": "l3_07",
+ "file": "assets/data/dialogues/R3/friends/l3_07.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 가 자기 친구를 소개해 주는 모임 자리의 대화",
+   "after": "Amir 가 자기 친구를 소개해 주는 모임 자리의 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "sini dulu",
+   "after": "mari sini kejap",
+   "why": "sini dulu→mari sini kejap"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "mau kenalin kamu ke",
+   "after": "nak kenalkan kau dengan",
+   "why": "mau kenalin kamu ke→nak kenalkan kau dengan"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Teman dari kecil",
+   "after": "Kawan sejak kecil",
+   "why": "Teman→Kawan"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "malu banget",
+   "after": "malu gila",
+   "why": "banget→gila"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "Santai dikit",
+   "after": "Rilek sikit",
+   "why": "Santai dikit→Rilek sikit"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, sini dulu. Aku mau kenalin kamu ke temanku.",
+   "after": "{name}, mari sini kejap. Aku nak kenalkan kau dengan kawan aku.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Teman yang mana? Yang pakai baju putih itu?",
+   "after": "Kawan yang mana? Yang pakai baju putih tu?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Iya, itu. Dia teman spesial, orangnya baik banget.",
+   "after": "Ha'ah, tu lah. Dia kawan istimewa, orangnya baik sangat.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Teman spesial? Wah, calon Nyonya Raka, nih?",
+   "after": "Kawan istimewa? Wah, bakal Puan Amir ke ni?",
+   "why": "인물 이름 표, Nyonya→Puan"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "특별한 친구? 오, 미래의 Raka 사모님?",
+   "after": "특별한 친구? 오, 미래의 Amir 사모님?",
+   "why": "인물 이름 표, Nyonya→Puan"
+  },
+  {
+   "where": "turn 5",
+   "before": "Hus, bukan. Teman dari kecil. Dia suster di klinik dekat sini.",
+   "after": "Shh, bukan. Kawan sejak kecil. Dia jururawat di klinik dekat sini.",
+   "why": "suster→jururawat"
+  },
+  {
+   "where": "turn 6",
+   "before": "Suster? Klinik yang di sebelah apotek itu?",
+   "after": "Jururawat? Klinik sebelah farmasi tu?",
+   "why": "apotek→farmasi"
+  },
+  {
+   "where": "turn 7",
+   "before": "Iya. Kok mukamu tiba-tiba pucat begitu?",
+   "after": "Ha'ah. Kenapa muka kau tiba-tiba pucat ni?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Minggu lalu aku disuntik di sana, dan aku teriak kencang banget.",
+   "after": "Minggu lepas aku kena suntik kat sana, dan aku menjerit kuat gila.",
+   "why": "minggu lalu→minggu lepas, teriak→menjerit, banget→gila"
+  },
+  {
+   "where": "turn 9",
+   "before": "Tunggu, tunggu. Jadi pasien yang teriak itu kamu?",
+   "after": "Tunggu, tunggu. Jadi pesakit yang menjerit tu kau?",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 10",
+   "before": "Lho, dia cerita ke kamu? Aduh, malu banget aku.",
+   "after": "Eh, dia cerita kat kau? Aduh, malu gila aku.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Cerita, dong. Katanya satu klinik sampai kaget.",
+   "after": "Cerita lah. Katanya satu klinik terkejut.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Aku pulang aja, deh. Bilang aja aku sakit perut.",
+   "after": "Aku nak balik je lah. Cakap je aku sakit perut.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 13",
+   "before": "Eh, jangan. Santai dikit, makanannya juga gratis.",
+   "after": "Eh, jangan. Rilek sikit, makanan pun percuma.",
+   "why": "santai dikit→rilek sikit, gratis→percuma(말레이 = 공짜)"
+  },
+  {
+   "where": "turn 14",
+   "before": "Oke, tapi jangan sebut-sebut soal suntik, ya.",
+   "after": "Okey, tapi jangan sebut-sebut pasal suntikan, ya.",
+   "why": "oke→okey, soal→pasal"
+  },
+  {
+   "where": "turn 15",
+   "before": "Telat. Dia sudah lihat kamu, tuh.",
+   "after": "Lambat. Dia dah nampak kau, tu.",
+   "why": "인니 입말→말레이 입말"
+  }
+ ],
+ "doubt": []
+}

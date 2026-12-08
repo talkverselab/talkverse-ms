@@ -1,0 +1,135 @@
+{
+ "ep": "l3_08",
+ "file": "assets/data/dialogues/R3/friends/l3_08.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "Lagi ngapain",
+   "after": "Tengah buat apa",
+   "why": "Lagi ngapain→Tengah buat apa"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Tumben banget",
+   "after": "Tak pernah-pernah",
+   "why": "Tumben banget→Tak pernah-pernah(말레이 관용구)"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Sejak kapan",
+   "after": "Sejak bila",
+   "why": "Sejak kapan→Sejak bila"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "nggak ada kerjaan",
+   "after": "tak ada kerja",
+   "why": "nggak→tak"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "Mau banget",
+   "after": "Nak sangat",
+   "why": "Mau banget→Nak sangat"
+  },
+  {
+   "where": "turn 1",
+   "before": "Halo, Ayu. Lagi ngapain? Aku bosan banget, nih.",
+   "after": "Helo, Ayu. Tengah buat apa? Aku bosan gila ni.",
+   "why": "halo→helo, banget→gila"
+  },
+  {
+   "where": "turn 2",
+   "before": "Halo, {name}. Bentar, aku lagi ngos-ngosan.",
+   "after": "Helo, {name}. Kejap, aku tengah semput.",
+   "why": "bentar→kejap, ngos-ngosan→semput"
+  },
+  {
+   "where": "turn 3",
+   "before": "Ngos-ngosan? Kamu lagi olahraga? Tumben banget.",
+   "after": "Semput? Kau tengah bersenam? Tak pernah-pernah.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aku lagi tanding futsal ama anak-anak panti.",
+   "after": "Aku tengah bertanding futsal dengan anak-anak rumah anak yatim.",
+   "why": "panti→rumah anak yatim"
+  },
+  {
+   "where": "turn 5",
+   "before": "Panti? Sejak kapan kamu main ke panti asuhan?",
+   "after": "Rumah anak yatim? Sejak bila kau pergi sana?",
+   "why": "panti asuhan→rumah anak yatim"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tiap Sabtu aku ngajar di sini. Murid-muridku lucu banget.",
+   "after": "Setiap Sabtu aku mengajar kat sini. Murid-murid aku comel gila.",
+   "why": "lucu(귀엽다)→comel"
+  },
+  {
+   "where": "turn 7",
+   "before": "Wah, aku baru tahu. Terus, siapa yang menang?",
+   "after": "Wah, aku baru tahu. Jadi, siapa yang menang?",
+   "why": "terus→jadi"
+  },
+  {
+   "where": "turn 8",
+   "before": "Jangan tanya. Lima kosong, sisa waktu tinggal tiga menit.",
+   "after": "Jangan tanya. Lima kosong, masa tinggal tiga minit.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 9",
+   "before": "Lima kosong? Kamu kalah ama anak SD?",
+   "after": "Lima kosong? Kau kalah dengan budak sekolah rendah?",
+   "why": "SD→sekolah rendah"
+  },
+  {
+   "where": "turn 10",
+   "before": "Mereka larinya cepat banget, aku ditabrak terus dari tadi.",
+   "after": "Diorang lari laju gila, dari tadi aku asyik kena langgar.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Kasihan. Mau aku bantu? Aku lagi nggak ada kerjaan.",
+   "after": "Kesian. Nak aku tolong? Aku tak ada kerja pun sekarang.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Mau banget. Sini, kami butuh kiper satu lagi.",
+   "after": "Nak sangat. Mari sini, kami perlukan seorang penjaga gol lagi.",
+   "why": "butuh→perlu(금기), kiper→penjaga gol"
+  },
+  {
+   "where": "turn 13",
+   "before": "Oke, aku jalan sekarang. Dua puluh menit sampai.",
+   "after": "Okey, aku gerak sekarang. Dua puluh minit sampai.",
+   "why": "oke→okey"
+  },
+  {
+   "where": "turn 14",
+   "before": "Sekalian beli es krim, ya. Aku kalah taruhan.",
+   "after": "Sekali belikan aiskrim, ya. Aku kalah pertaruhan.",
+   "why": "es krim→aiskrim, taruhan→pertaruhan"
+  },
+  {
+   "where": "turn 15",
+   "before": "Es krimnya berapa bungkus, Bu Guru?",
+   "after": "Aiskrim tu berapa bungkus, Cikgu?",
+   "why": "Bu Guru→Cikgu"
+  },
+  {
+   "where": "turn 16",
+   "before": "Cuma tiga puluh dua bungkus, kok.",
+   "after": "Cuma tiga puluh dua bungkus je.",
+   "why": "인니 입말→말레이 입말"
+  }
+ ],
+ "doubt": []
+}

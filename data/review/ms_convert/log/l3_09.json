@@ -1,0 +1,159 @@
+{
+ "ep": "l3_09",
+ "file": "assets/data/dialogues/R3/friends/l3_09.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "한동안 연락이 없던 Raka 를 만나 따지는 대화",
+   "after": "한동안 연락이 없던 Amir 를 만나 따지는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Ke mana aja",
+   "after": "Pergi mana je",
+   "why": "Ke mana aja→Pergi mana je"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Rumit apanya",
+   "after": "Rumit konon",
+   "why": "Rumit apanya→Rumit konon"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "mati total",
+   "after": "mati terus",
+   "why": "mati total→mati terus"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "kasih kabar",
+   "after": "bagi khabar",
+   "why": "kasih kabar→bagi khabar"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "Ya jelas marah",
+   "after": "Mestilah marah",
+   "why": "Ya jelas→Mestilah"
+  },
+  {
+   "where": "expression_notes[5].ko",
+   "before": "당연히 화나지 — 당연한 걸 묻는다고 받아칠 때(Ya jelas ~)",
+   "after": "당연히 화나지 — 당연한 걸 묻는다고 받아칠 때(Mestilah ~)",
+   "why": "Ya jelas→Mestilah"
+  },
+  {
+   "where": "turn 1",
+   "before": "Raka! Akhirnya muncul juga. Ke mana aja kamu tiga minggu ini?",
+   "after": "Amir! Akhirnya muncul juga. Pergi mana je kau tiga minggu ni?",
+   "why": "인물 이름 표, 인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Raka! 드디어 나타났네. 삼 주 동안 어디 갔었어?",
+   "after": "Amir! 드디어 나타났네. 삼 주 동안 어디 갔었어?",
+   "why": "인물 이름 표, 인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Eh, {name}. Sori, sori. Situasinya agak rumit kemarin.",
+   "after": "Eh, {name}. Sori, sori. Keadaan agak rumit sejak kebelakangan ni.",
+   "why": "kemarin→말레이에서는 '어제'라 오해 소지, 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Rumit apanya? Chat nggak dibalas, media sosial juga sepi.",
+   "after": "Rumit konon? Mesej tak dibalas, media sosial pun senyap.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "HP-ku jatuh ke got, mati total.",
+   "after": "Telefon aku jatuh dalam parit, mati terus.",
+   "why": "HP→telefon, got→parit"
+  },
+  {
+   "where": "turn 5",
+   "before": "Ya ampun. Terus kenapa nggak langsung diservis?",
+   "after": "Ya Allah. Habis kenapa tak terus hantar baiki?",
+   "why": "Ya ampun→Ya Allah, servis→baiki"
+  },
+  {
+   "where": "turn 6",
+   "before": "Biaya servisnya mahal banget, aku harus nabung dulu.",
+   "after": "Kos baiki mahal gila, aku kena simpan duit dulu.",
+   "why": "biaya servis→kos baiki, nabung→simpan duit"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kan bisa pinjam HP orang, kasih kabar dikit.",
+   "after": "Kan boleh pinjam telefon orang, bagi khabar sikit.",
+   "why": "bisa→boleh, HP→telefon"
+  },
+  {
+   "where": "turn 8",
+   "before": "Masalahnya, nomor yang aku hafal cuma satu.",
+   "after": "Masalahnya, nombor yang aku hafal cuma satu.",
+   "why": "nomor→nombor"
+  },
+  {
+   "where": "turn 9",
+   "before": "Nomor siapa? Nomor ibumu?",
+   "after": "Nombor siapa? Nombor mak kau?",
+   "why": "ibu→mak"
+  },
+  {
+   "where": "turn 10",
+   "before": "Bukan. Cuma nomor kamu, {name}.",
+   "after": "Bukan. Cuma nombor kau, {name}.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 11",
+   "before": "Lho, kalau hafal, kenapa nggak telepon aku?",
+   "after": "Eh, kalau hafal, kenapa tak telefon aku?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Walaupun hafal, aku malu. Takut kamu marah.",
+   "after": "Walaupun hafal, aku malu. Takut kau marah.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 13",
+   "before": "Ya jelas marah. Tapi lebih marah kalau kamu hilang begitu aja.",
+   "after": "Mestilah marah. Tapi lagi marah kalau kau hilang macam tu je.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 14",
+   "before": "Iya, maaf. Lain kali aku lebih dewasa, deh.",
+   "after": "Ya, maaf. Lain kali aku lebih matang, lah.",
+   "why": "dewasa→matang, deh→lah"
+  },
+  {
+   "where": "turn 15",
+   "before": "Janji? Kalau hilang lagi, aku lapor polisi.",
+   "after": "Janji? Kalau hilang lagi, aku lapor polis.",
+   "why": "polisi→polis"
+  },
+  {
+   "where": "turn 16",
+   "before": "Lapor aja. Nomorku juga kamu nggak hafal, kan?",
+   "after": "Lapor je lah. Nombor aku pun kau tak hafal, kan?",
+   "why": "인니 입말→말레이 입말"
+  }
+ ],
+ "doubt": []
+}

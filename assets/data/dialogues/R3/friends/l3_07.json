@@ -1,37 +1,38 @@
 {
+ "lang": "ms",
  "id": "l3_07",
  "free": false,
  "island": "friends",
  "kind": "short",
  "title": "주사 맞고 소리 지른 환자",
  "emoji": "🤝",
- "scene": "Raka 가 자기 친구를 소개해 주는 모임 자리의 대화",
+ "scene": "Amir 가 자기 친구를 소개해 주는 모임 자리의 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "kick": "소개받을 친구가 지난주 내 비명을 들은 바로 그 간호사.",
  "expressions": [
-  "sini dulu",
-  "mau kenalin kamu ke",
-  "Teman dari kecil",
+  "mari sini kejap",
+  "nak kenalkan kau dengan",
+  "Kawan sejak kecil",
   "Tunggu, tunggu",
-  "malu banget",
-  "Santai dikit",
+  "malu gila",
+  "Rilek sikit",
   "jangan sebut-sebut"
  ],
  "expression_notes": [
   {
-   "id": "sini dulu",
+   "id": "mari sini kejap",
    "ko": "일단 이리 와 봐 — 사람을 가까이 부를 때"
   },
   {
-   "id": "mau kenalin kamu ke",
+   "id": "nak kenalkan kau dengan",
    "ko": "너를 ~에게 소개해 주려고 — 사람을 소개할 때"
   },
   {
-   "id": "Teman dari kecil",
+   "id": "Kawan sejak kecil",
    "ko": "어릴 때부터 친구 — 오랜 친구라고 말할 때"
   },
   {
@@ -39,11 +40,11 @@
    "ko": "잠깐, 잠깐 — 뭔가 알아차리고 말을 끊을 때"
   },
   {
-   "id": "malu banget",
+   "id": "malu gila",
    "ko": "진짜 창피해 — 부끄러운 일이 들통났을 때"
   },
   {
-   "id": "Santai dikit",
+   "id": "Rilek sikit",
    "ko": "좀 편하게 있어 — 긴장한 친구를 풀어 줄 때"
   },
   {
@@ -57,7 +58,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "{name}, sini dulu. Aku mau kenalin kamu ke temanku.",
+   "id": "{name}, mari sini kejap. Aku nak kenalkan kau dengan kawan aku.",
    "rd": "{name}, 시니 둘루. 아꾸 마우 끄날린 까무 끄 뜨만꾸.",
    "ko": "{name}, 이리 와 봐. 내 친구 소개해 줄게.",
    "tags": [],
@@ -88,7 +89,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Teman yang mana? Yang pakai baju putih itu?",
+   "id": "Kawan yang mana? Yang pakai baju putih tu?",
    "rd": "뜨만 양 마나? 양 빠까이 바주 뿌띠흐 이뚜?",
    "ko": "어떤 친구? 저기 흰옷 입은 사람?",
    "tags": [],
@@ -124,7 +125,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Iya, itu. Dia teman spesial, orangnya baik banget.",
+   "id": "Ha'ah, tu lah. Dia kawan istimewa, orangnya baik sangat.",
    "rd": "이야, 이뚜. 디아 뜨만 스쁘시알, 오랑냐 바익 방읏.",
    "ko": "응, 맞아. 특별한 친구야, 사람 진짜 좋아.",
    "tags": [],
@@ -165,9 +166,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Teman spesial? Wah, calon Nyonya Raka, nih?",
+   "id": "Kawan istimewa? Wah, bakal Puan Amir ke ni?",
    "rd": "뜨만 스쁘시알? 와, 짤론 뇨냐 라까, 니흐?",
-   "ko": "특별한 친구? 오, 미래의 Raka 사모님?",
+   "ko": "특별한 친구? 오, 미래의 Amir 사모님?",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
@@ -191,7 +192,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Hus, bukan. Teman dari kecil. Dia suster di klinik dekat sini.",
+   "id": "Shh, bukan. Kawan sejak kecil. Dia jururawat di klinik dekat sini.",
    "rd": "후스, 부깐. 뜨만 다리 끄찔. 디아 수스뜨르 디 끄리닉 드깟 시니.",
    "ko": "쉿, 아니야. 어릴 때부터 친구야. 이 근처 병원 간호사고.",
    "tags": [],
@@ -237,7 +238,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Suster? Klinik yang di sebelah apotek itu?",
+   "id": "Jururawat? Klinik sebelah farmasi tu?",
    "rd": "수스뜨르? 끄리닉 양 디 스블라흐 아뽀뜩 이뚜?",
    "ko": "간호사? 약국 옆에 있는 그 병원?",
    "tags": [],
@@ -263,7 +264,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Iya. Kok mukamu tiba-tiba pucat begitu?",
+   "id": "Ha'ah. Kenapa muka kau tiba-tiba pucat ni?",
    "rd": "이야. 꼭 무까무 띠바-띠바 뿌짯 브기뚜?",
    "ko": "응. 근데 너 갑자기 얼굴이 왜 하얘져?",
    "tags": [],
@@ -294,7 +295,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Minggu lalu aku disuntik di sana, dan aku teriak kencang banget.",
+   "id": "Minggu lepas aku kena suntik kat sana, dan aku menjerit kuat gila.",
    "rd": "밍구 랄루 아꾸 디순띡 디 사나, 단 아꾸 뜨리악 끈짱 방읏.",
    "ko": "나 지난주에 거기서 주사 맞았는데, 엄청 크게 소리 질렀거든.",
    "tags": [],
@@ -330,7 +331,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Tunggu, tunggu. Jadi pasien yang teriak itu kamu?",
+   "id": "Tunggu, tunggu. Jadi pesakit yang menjerit tu kau?",
    "rd": "뚱구, 뚱구. 자디 빠시은 양 뜨리악 이뚜 까무?",
    "ko": "잠깐, 잠깐. 그 소리 지른 환자가 너였어?",
    "tags": [],
@@ -361,7 +362,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Lho, dia cerita ke kamu? Aduh, malu banget aku.",
+   "id": "Eh, dia cerita kat kau? Aduh, malu gila aku.",
    "rd": "로, 디아 쯔리따 끄 까무? 아두흐, 말루 방읏 아꾸.",
    "ko": "뭐, 너한테 얘기했어? 아, 진짜 창피해.",
    "tags": [],
@@ -387,7 +388,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Cerita, dong. Katanya satu klinik sampai kaget.",
+   "id": "Cerita lah. Katanya satu klinik terkejut.",
    "rd": "쯔리따, 동. 까따냐 사뚜 끄리닉 삼빠이 까긋.",
    "ko": "했지. 병원 사람들이 다 놀랐다던데.",
    "tags": [],
@@ -418,7 +419,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Aku pulang aja, deh. Bilang aja aku sakit perut.",
+   "id": "Aku nak balik je lah. Cakap je aku sakit perut.",
    "rd": "아꾸 뿔랑 아자, 데흐. 빌랑 아자 아꾸 사낏 쁘룻.",
    "ko": "나 그냥 집에 갈래. 배 아프다고 해 줘.",
    "tags": [],
@@ -449,7 +450,7 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Eh, jangan. Santai dikit, makanannya juga gratis.",
+   "id": "Eh, jangan. Rilek sikit, makanan pun percuma.",
    "rd": "에, 장안. 산따이 디낏, 마까난냐 주가 그라띠스.",
    "ko": "야, 가지 마. 좀 편하게 있어, 음식도 공짜잖아.",
    "tags": [],
@@ -480,7 +481,7 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Oke, tapi jangan sebut-sebut soal suntik, ya.",
+   "id": "Okey, tapi jangan sebut-sebut pasal suntikan, ya.",
    "rd": "오께, 따삐 장안 스붓-스붓 소알 순띡, 야.",
    "ko": "알았어, 대신 주사 얘기는 꺼내지도 마.",
    "tags": [],
@@ -516,7 +517,7 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Telat. Dia sudah lihat kamu, tuh.",
+   "id": "Lambat. Dia dah nampak kau, tu.",
    "rd": "뜰랏. 디아 수다흐 리핫 까무, 뚜흐.",
    "ko": "늦었어. 벌써 너 봤다, 저기.",
    "tags": [],

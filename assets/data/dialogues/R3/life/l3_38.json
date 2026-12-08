@@ -1,24 +1,25 @@
 {
+ "lang": "ms",
  "id": "l3_38",
  "free": false,
  "island": "life",
  "kind": "short",
  "title": "범인은 나였다",
  "emoji": "🏠",
- "scene": "하숙방 물이 안 나와 Pak Darto 에게 도움을 청하는 대화",
+ "scene": "하숙방 물이 안 나와 Pak Cik Hamid 에게 도움을 청하는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Pak Darto"
+  "B": "Pak Cik Hamid"
  },
  "register": "casual",
  "kick": "연장까지 챙겨 와서 찾아낸 고장 원인은 어젯밤 내가 잠근 메인 밸브",
  "expressions": [
   "maaf mengganggu",
-  "sejak kapan",
-  "jadi merepotkan",
-  "memang sudah tugas saya",
-  "saya kira",
-  "ini mah kecil"
+  "sejak bila",
+  "jadi menyusahkan",
+  "memang dah tugas saya",
+  "saya ingatkan",
+  "ini kecil je"
  ],
  "expression_notes": [
   {
@@ -26,23 +27,23 @@
    "ko": "방해해서 죄송해요 — 부탁하러 말을 걸 때"
   },
   {
-   "id": "sejak kapan",
+   "id": "sejak bila",
    "ko": "언제부터 — 일이 시작된 때를 물을 때"
   },
   {
-   "id": "jadi merepotkan",
+   "id": "jadi menyusahkan",
    "ko": "번거롭게 해 드렸네요 — 신세 질 때 미안함을 전하는 말"
   },
   {
-   "id": "memang sudah tugas saya",
+   "id": "memang dah tugas saya",
    "ko": "원래 제 일인걸요 — 고맙다는 말에 겸손하게 답할 때"
   },
   {
-   "id": "saya kira",
+   "id": "saya ingatkan",
    "ko": "~인 줄 알았다 — 착각했다고 털어놓을 때"
   },
   {
-   "id": "ini mah kecil",
+   "id": "ini kecil je",
    "ko": "이건 아무것도 아니다 — 별일 아니라고 달랠 때"
   }
  ],
@@ -52,9 +53,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Pak Darto, maaf mengganggu, air di kamar saya mati.",
+   "id": "Pak Cik Hamid, maaf mengganggu, air kat bilik saya tak keluar.",
    "rd": "빡 다르또, 마아프 믕강구, 아이르 디 까마르 사야 마띠.",
-   "ko": "Darto 아저씨, 죄송한데 제 방 물이 안 나와요.",
+   "ko": "Hamid 아저씨, 죄송한데 제 방 물이 안 나와요.",
    "tags": [],
    "emotion": "polite",
    "lemmas": [
@@ -88,7 +89,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Lho, sejak kapan, {name}?",
+   "id": "Eh, sejak bila, {name}?",
    "rd": "로, 스작 까빤, {name}?",
    "ko": "어, 언제부터, {name}?",
    "tags": [],
@@ -109,7 +110,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Sejak pagi, Pak, mungkin sudah takdir saya nggak mandi hari ini.",
+   "id": "Sejak pagi, Pak Cik, mungkin dah takdir saya tak mandi hari ni.",
    "rd": "스작 빠기, 빡, 뭉낀 수다흐 딱디르 사야 응각 만디 하리 이니.",
    "ko": "아침부터요, 오늘은 못 씻을 운명인가 봐요.",
    "tags": [],
@@ -160,7 +161,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Kamar lain lancar, tampaknya cuma kamar kamu.",
+   "id": "Bilik lain lancar, nampaknya cuma bilik awak.",
    "rd": "까마르 라인 란짜르, 땀빡냐 쭈마 까마르 까무.",
    "ko": "다른 방은 잘 나오는데, 네 방만 그런 것 같네.",
    "tags": [],
@@ -191,7 +192,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Apa pipanya bocor, ya, Pak?",
+   "id": "Paip bocor ke, Pak Cik?",
    "rd": "아빠 삐빠냐 보쪼르, 야, 빡?",
    "ko": "배관이 새는 걸까요?",
    "tags": [],
@@ -217,7 +218,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Sebentar, saya ambil kunci pipa, alat saya lengkap kok.",
+   "id": "Sekejap, saya ambil sepana paip, peralatan saya lengkap.",
    "rd": "스븐따르, 사야 암빌 꾼찌 삐빠, 알랏 사야 릉깝 꼭.",
    "ko": "잠깐만, 렌치 가져올게, 연장은 다 있어.",
    "tags": [],
@@ -258,7 +259,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Maaf, ya, Pak, jadi merepotkan pagi-pagi.",
+   "id": "Maaf, ya, Pak Cik, jadi menyusahkan pagi-pagi.",
    "rd": "마아프, 야, 빡, 자디 므르뽓깐 빠기-빠기.",
    "ko": "아침부터 번거롭게 해서 죄송해요.",
    "tags": [],
@@ -289,7 +290,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Nggak apa-apa, memang sudah tugas saya.",
+   "id": "Tak apa, memang dah tugas saya.",
    "rd": "응각 아빠-아빠, 므망 수다흐 뚜가스 사야.",
    "ko": "괜찮아, 원래 내 일인걸.",
    "tags": [],
@@ -325,7 +326,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Gimana, Pak, rusaknya parah?",
+   "id": "Macam mana, Pak Cik, rosaknya teruk?",
    "rd": "기마나, 빡, 루삭냐 빠라흐?",
    "ko": "어때요, 많이 고장 났어요?",
    "tags": [],
@@ -351,7 +352,7 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Hmm, keran utamanya tertutup rapat. Siapa yang tutup?",
+   "id": "Hmm, injap utamanya tertutup rapat. Siapa yang tutup?",
    "rd": "흐므므, 끄란 우따마냐 뜨르뚜뚭 라빳. 시아빠 양 뚜뚭?",
    "ko": "흠, 메인 밸브가 꽉 잠겨 있네. 누가 잠갔지?",
    "tags": [],
@@ -392,7 +393,7 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Oh… semalam saya putar, saya kira itu yang bikin berisik.",
+   "id": "Oh… malam tadi saya pulas, saya ingatkan itu yang buat bising.",
    "rd": "오… 스말람 사야 뿌따르, 사야 끼라 이뚜 양 비낀 브리식.",
    "ko": "아… 어젯밤에 제가 돌렸어요, 그게 시끄러운 소리 내는 줄 알고요.",
    "tags": [],
@@ -428,7 +429,7 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Yang berisik itu pompa, bukan keran, {name}.",
+   "id": "Yang bising tu pam, bukan injap, {name}.",
    "rd": "양 브리식 이뚜 뽐빠, 부깐 끄란, {name}.",
    "ko": "시끄러운 건 밸브가 아니라 펌프야, {name}.",
    "tags": [],
@@ -459,7 +460,7 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Aduh, saya malu banget, Pak.",
+   "id": "Aduh, saya malu sangat, Pak Cik.",
    "rd": "아두흐, 사야 말루 방읏, 빡.",
    "ko": "아이고, 너무 창피하네요.",
    "tags": [],
@@ -480,7 +481,7 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Dibanding penghuni dulu yang bakar panci, ini mah kecil.",
+   "id": "Berbanding penyewa dulu yang bakar periuk, ini kecil je.",
    "rd": "디반딩 쁭후니 둘루 양 바까르 빤찌, 이니 마흐 끄찔.",
    "ko": "냄비 태워 먹던 예전 세입자에 비하면 이건 아무것도 아니야.",
    "tags": [],
@@ -526,7 +527,7 @@
   {
    "num": 15,
    "speaker": "A",
-   "id": "Kalau begitu saya masih penghuni teladan, ya, Pak?",
+   "id": "Kalau macam tu saya masih penyewa teladan, ya, Pak Cik?",
    "rd": "깔라우 브기뚜 사야 마시흐 쁭후니 뜰라단, 야, 빡?",
    "ko": "그럼 저는 아직 모범 세입자인 거죠?",
    "tags": [],
@@ -552,7 +553,7 @@
   {
    "num": 16,
    "speaker": "B",
-   "id": "Teladan, asal jangan sentuh keran itu lagi.",
+   "id": "Teladan, asalkan jangan sentuh injap tu lagi.",
    "rd": "뜰라단, 아살 장안 슨뚜흐 끄란 이뚜 라기.",
    "ko": "모범이지, 그 밸브만 다시 안 건드리면.",
    "tags": [],

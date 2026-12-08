@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r3_friends_a2",
  "island": "friends",
  "kind": "short",
  "title": "창업 제안",
  "emoji": "🚀",
- "scene": "오랜 친구 Raka가 같이 카페를 차리자며 사업계획서를 내민다",
+ "scene": "오랜 친구 Amir가 같이 카페를 차리자며 사업계획서를 내민다",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "twist": 5,
@@ -22,14 +23,14 @@
  "expressions": [
   "Modal",
   "Untung",
-  "Pikir-pikir dulu"
+  "Fikir-fikir dulu"
  ],
  "region": "R3",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Kali ini serius, ayo kita buka kafe bareng.",
+   "id": "Kali ini serius, jom kita buka kafe sama-sama.",
    "rd": "깔리 이니 스리우스, 아요 끼따 부까 까페 바릉.",
    "ko": "이번엔 진심이야, 우리 같이 카페 차리자.",
    "note": "serius = 진심이다",
@@ -66,7 +67,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Kamu bilang gitu tiap tahun sih.",
+   "id": "Kau cakap macam tu setiap tahun lah.",
    "rd": "까무 빌랑 기뚜 띠압 따훈 시흐.",
    "ko": "너 매년 그렇게 말하잖아.",
    "note": "tiap tahun = 매년",
@@ -98,10 +99,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Kali ini beda, aku bawa proposal bisnis.",
+   "id": "Kali ini lain, aku bawa proposal perniagaan.",
    "rd": "깔리 이니 브다, 아꾸 바와 쁘로뽀살 비스니스.",
    "ko": "이번엔 달라, 사업계획서도 가져왔어.",
-   "note": "proposal bisnis = 사업계획서",
+   "note": "proposal perniagaan = 사업계획서",
    "emotion": "proud",
    "tags": [],
    "lemmas": [
@@ -135,7 +136,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Modal awalnya berapa?",
+   "id": "Modal awal berapa?",
    "rd": "모달 아왈냐 브라빠?",
    "ko": "초기 자금은 얼마야?",
    "note": "Modal = 자본/자금",
@@ -164,7 +165,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kita bagi dua, tiga bulan udah balik modal.",
+   "id": "Kita bahagi dua, tiga bulan dah balik modal.",
    "rd": "끼따 바기 두아, 띠가 불란 우다흐 발릭 모달.",
    "ko": "반반 내고, 석 달이면 본전 뽑아.",
    "note": "balik modal = 본전 뽑다",
@@ -213,7 +214,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Untungnya kapan sih? Terlalu optimis.",
+   "id": "Untungnya bila? Terlalu optimis.",
    "rd": "운뚱냐 까빤 시흐? 뜨르랄루 옵띠미스.",
    "ko": "수익은 언제 나? 너무 낙관적이야.",
    "note": "Untung = 이익",
@@ -247,10 +248,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Modalnya nggak banyak, sewa juga gratis.",
+   "id": "Modalnya tak banyak, sewa pun percuma.",
    "rd": "모달냐 응각 바냑, 스와 주가 그라띠스.",
    "ko": "자금도 많이 안 들고, 월세도 무료야.",
-   "note": "Modal = 자본",
+   "note": "percuma = 무료",
    "emotion": "proud",
    "tags": [
     "expr:Modal"
@@ -286,10 +287,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Gratis? Di mana tempatnya?",
+   "id": "Percuma? Di mana tempatnya?",
    "rd": "그라띠스? 디 마나 뜸빳냐?",
    "ko": "무료? 장소가 어디인데?",
-   "note": "gratis = 무료",
+   "note": "percuma = 무료",
    "emotion": "curious",
    "tags": [],
    "lemmas": [
@@ -313,10 +314,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Di garasi rumah kamu.",
+   "id": "Di garaj rumah kau.",
    "rd": "디 가라시 루마흐 까무.",
    "ko": "네 집 차고에서.",
-   "note": "garasi = 차고",
+   "note": "garaj = 차고",
    "emotion": "proud",
    "tags": [],
    "lemmas": [
@@ -352,7 +353,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Ibu kamu udah setuju, bahkan mau jadi barista.",
+   "id": "Mak kau dah setuju, siap nak jadi barista.",
    "rd": "이부 까무 우다흐 스뚜주, 바흐깐 마우 자디 바리스따.",
    "ko": "네 엄마도 이미 허락하셨고, 바리스타도 하고 싶대.",
    "note": "setuju = 동의하다",
@@ -394,10 +395,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Kamu tanya ibu dulu sebelum aku?",
+   "id": "Kau tanya mak dulu sebelum aku?",
    "rd": "까무 따냐 이부 둘루 스블룸 아꾸?",
    "ko": "나한테 묻기 전에 엄마한테 먼저 물었어?",
-   "note": "ibu = 엄마",
+   "note": "mak = 엄마",
    "emotion": "shocked",
    "tags": [],
    "lemmas": [
@@ -421,13 +422,13 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Iya dong, pikir-pikir dulu ya.",
+   "id": "Ya lah, fikir-fikir dulu ya.",
    "rd": "이야 동, 삐끼르-삐끼르 둘루 야.",
    "ko": "응, 일단 생각해 봐.",
-   "note": "Pikir-pikir dulu = 일단 생각해 봐",
+   "note": "Fikir-fikir dulu = 일단 생각해 봐",
    "emotion": "laughing",
    "tags": [
-    "expr:Pikir-pikir dulu"
+    "expr:Fikir-fikir dulu"
    ],
    "lemmas": [
     [

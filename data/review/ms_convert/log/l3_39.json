@@ -1,0 +1,150 @@
+{
+ "ep": "l3_39",
+ "file": "assets/data/dialogues/R3/life/l3_39.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers.B",
+   "before": "Apoteker",
+   "after": "Ahli farmasi",
+   "why": "Apoteker→Ahli farmasi"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "meski sudah tidur",
+   "after": "walaupun dah tidur",
+   "why": "meski sudah→walaupun dah"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "itu dia penyebabnya",
+   "after": "itulah puncanya",
+   "why": "itu dia penyebabnya→itulah puncanya"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Boleh digabung sama",
+   "after": "Boleh digabung dengan",
+   "why": "sama→dengan"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "lagi seru-serunya",
+   "after": "tengah syok",
+   "why": "lagi seru-serunya→tengah syok"
+  },
+  {
+   "where": "expression_notes[4].ko",
+   "before": "한창 재밌을 때다 — lagi + 형용사 반복 + nya 로 '한창 ~할 때'",
+   "after": "한창 재밌을 때다 — tengah + 형용사로 '한창 ~하다'(syok = 푹 빠져 재밌다)",
+   "why": "lagi seru-serunya→tengah syok"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "Jangan kasih bocoran",
+   "after": "Jangan bocorkan",
+   "why": "kasih bocoran→bocorkan"
+  },
+  {
+   "where": "turn 1",
+   "before": "Selamat sore, Bu, leher saya kaku dan kepala pusing.",
+   "after": "Selamat petang, Puan, leher saya kaku dan kepala pening.",
+   "why": "sore→petang, pusing→pening"
+  },
+  {
+   "where": "turn 2",
+   "before": "Sudah berapa hari begitu, Kak?",
+   "after": "Dah berapa hari macam tu, Cik?",
+   "why": "Kak→Cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Dua hari, Bu, meski sudah tidur tetap pegal.",
+   "after": "Dua hari, Puan, walaupun dah tidur tetap lenguh.",
+   "why": "pegal→lenguh, meski sudah→walaupun dah"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tidurnya jam berapa biasanya, Kak?",
+   "after": "Biasanya tidur pukul berapa, Cik?",
+   "why": "jam→pukul"
+  },
+  {
+   "where": "turn 5",
+   "before": "Jam tiga pagi, Bu, saya nonton drama sambil tiduran.",
+   "after": "Pukul tiga pagi, Puan, saya tengok drama sambil baring.",
+   "why": "nonton→tengok, tiduran→baring"
+  },
+  {
+   "where": "turn 6",
+   "before": "Nah, itu dia penyebabnya, bukan penyakit.",
+   "after": "Nah, itulah puncanya, bukan penyakit.",
+   "why": "itu dia penyebabnya→itulah puncanya"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tapi ada obatnya, kan, Bu?",
+   "after": "Tapi ada ubatnya, kan, Puan?",
+   "why": "obat→ubat"
+  },
+  {
+   "where": "turn 8",
+   "before": "Ada koyo sama obat pegal, batasnya tiga hari saja.",
+   "after": "Ada koyok dan ubat lenguh, tapi hadnya tiga hari je.",
+   "why": "koyo→koyok, obat pegal→ubat lenguh, batas→had"
+  },
+  {
+   "where": "turn 9",
+   "before": "Boleh digabung sama vitamin, Bu?",
+   "after": "Boleh digabung dengan vitamin, Puan?",
+   "why": "sama→dengan"
+  },
+  {
+   "where": "turn 10",
+   "before": "Boleh, tapi obat utamanya tidur sebelum jam sebelas.",
+   "after": "Boleh, tapi ubat utamanya tidur sebelum pukul sebelas.",
+   "why": "obat→ubat, jam→pukul"
+  },
+  {
+   "where": "turn 11",
+   "before": "Aduh, susah, Bu, dramanya lagi seru-serunya.",
+   "after": "Aduh, susah, Puan, dramanya tengah syok.",
+   "why": "lagi seru-serunya→tengah syok"
+  },
+  {
+   "where": "turn 12",
+   "before": "Yang ceritanya dokter jatuh cinta sama tetangganya itu?",
+   "after": "Yang ceritanya doktor jatuh cinta dengan jirannya tu?",
+   "why": "dokter→doktor, tetangga→jiran, sama→dengan"
+  },
+  {
+   "where": "turn 13",
+   "before": "Lho, Ibu nonton juga?",
+   "after": "Eh, Puan tengok juga?",
+   "why": "lho→eh, nonton→tengok"
+  },
+  {
+   "where": "turn 14",
+   "before": "Makanya leher saya juga pakai koyo, nih.",
+   "after": "Sebab tu leher saya pun pakai koyok, ni.",
+   "why": "makanya→sebab tu, koyo→koyok"
+  },
+  {
+   "where": "turn 15",
+   "before": "Kalau begitu koyonya dua bungkus, Bu, satu buat Ibu.",
+   "after": "Kalau macam tu koyoknya dua bungkus, Puan, satu untuk Puan.",
+   "why": "koyo→koyok, buat→untuk"
+  },
+  {
+   "where": "turn 16",
+   "before": "Jangan kasih bocoran episode terakhir, ya.",
+   "after": "Jangan bocorkan episod terakhir, ya.",
+   "why": "kasih bocoran→bocorkan, episode→episod"
+  }
+ ],
+ "doubt": [
+  "koyo → koyok(말레이어 파스, 약국에서 통용)",
+  "B 호칭: Bu/Ibu → Puan, B 가 손님을 부르는 Kak → Cik"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "ep": "l3_38",
+ "file": "assets/data/dialogues/R3/life/l3_38.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "하숙방 물이 안 나와 Pak Darto 에게 도움을 청하는 대화",
+   "after": "하숙방 물이 안 나와 Pak Cik Hamid 에게 도움을 청하는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Pak Darto",
+   "after": "Pak Cik Hamid",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "sejak kapan",
+   "after": "sejak bila",
+   "why": "kapan→bila"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "jadi merepotkan",
+   "after": "jadi menyusahkan",
+   "why": "merepotkan→menyusahkan"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "memang sudah tugas saya",
+   "after": "memang dah tugas saya",
+   "why": "sudah→dah"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "saya kira",
+   "after": "saya ingatkan",
+   "why": "kira→ingatkan"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "ini mah kecil",
+   "after": "ini kecil je",
+   "why": "mah→삭제, aja→je"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak Darto, maaf mengganggu, air di kamar saya mati.",
+   "after": "Pak Cik Hamid, maaf mengganggu, air kat bilik saya tak keluar.",
+   "why": "인물 이름, kamar→bilik, mati→tak keluar"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Darto 아저씨, 죄송한데 제 방 물이 안 나와요.",
+   "after": "Hamid 아저씨, 죄송한데 제 방 물이 안 나와요.",
+   "why": "인물 이름, kamar→bilik, mati→tak keluar"
+  },
+  {
+   "where": "turn 2",
+   "before": "Lho, sejak kapan, {name}?",
+   "after": "Eh, sejak bila, {name}?",
+   "why": "lho→eh, kapan→bila"
+  },
+  {
+   "where": "turn 3",
+   "before": "Sejak pagi, Pak, mungkin sudah takdir saya nggak mandi hari ini.",
+   "after": "Sejak pagi, Pak Cik, mungkin dah takdir saya tak mandi hari ni.",
+   "why": "Pak→Pak Cik, nggak→tak"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kamar lain lancar, tampaknya cuma kamar kamu.",
+   "after": "Bilik lain lancar, nampaknya cuma bilik awak.",
+   "why": "kamar→bilik, tampaknya→nampaknya, kamu→awak"
+  },
+  {
+   "where": "turn 5",
+   "before": "Apa pipanya bocor, ya, Pak?",
+   "after": "Paip bocor ke, Pak Cik?",
+   "why": "pipa→paip"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sebentar, saya ambil kunci pipa, alat saya lengkap kok.",
+   "after": "Sekejap, saya ambil sepana paip, peralatan saya lengkap.",
+   "why": "sebentar→sekejap, kunci pipa→sepana paip, alat→peralatan"
+  },
+  {
+   "where": "turn 7",
+   "before": "Maaf, ya, Pak, jadi merepotkan pagi-pagi.",
+   "after": "Maaf, ya, Pak Cik, jadi menyusahkan pagi-pagi.",
+   "why": "merepotkan→menyusahkan"
+  },
+  {
+   "where": "turn 8",
+   "before": "Nggak apa-apa, memang sudah tugas saya.",
+   "after": "Tak apa, memang dah tugas saya.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Gimana, Pak, rusaknya parah?",
+   "after": "Macam mana, Pak Cik, rosaknya teruk?",
+   "why": "gimana→macam mana, parah→teruk"
+  },
+  {
+   "where": "turn 10",
+   "before": "Hmm, keran utamanya tertutup rapat. Siapa yang tutup?",
+   "after": "Hmm, injap utamanya tertutup rapat. Siapa yang tutup?",
+   "why": "keran utama→injap utama"
+  },
+  {
+   "where": "turn 11",
+   "before": "Oh… semalam saya putar, saya kira itu yang bikin berisik.",
+   "after": "Oh… malam tadi saya pulas, saya ingatkan itu yang buat bising.",
+   "why": "semalam(말레이 = 어제)→malam tadi, kira→ingatkan, berisik→bising"
+  },
+  {
+   "where": "turn 12",
+   "before": "Yang berisik itu pompa, bukan keran, {name}.",
+   "after": "Yang bising tu pam, bukan injap, {name}.",
+   "why": "pompa→pam, keran→injap"
+  },
+  {
+   "where": "turn 13",
+   "before": "Aduh, saya malu banget, Pak.",
+   "after": "Aduh, saya malu sangat, Pak Cik.",
+   "why": "banget→sangat"
+  },
+  {
+   "where": "turn 14",
+   "before": "Dibanding penghuni dulu yang bakar panci, ini mah kecil.",
+   "after": "Berbanding penyewa dulu yang bakar periuk, ini kecil je.",
+   "why": "penghuni→penyewa, panci→periuk, dibanding→berbanding"
+  },
+  {
+   "where": "turn 15",
+   "before": "Kalau begitu saya masih penghuni teladan, ya, Pak?",
+   "after": "Kalau macam tu saya masih penyewa teladan, ya, Pak Cik?",
+   "why": "penghuni→penyewa"
+  },
+  {
+   "where": "turn 16",
+   "before": "Teladan, asal jangan sentuh keran itu lagi.",
+   "after": "Teladan, asalkan jangan sentuh injap tu lagi.",
+   "why": "keran→injap"
+  }
+ ],
+ "doubt": []
+}

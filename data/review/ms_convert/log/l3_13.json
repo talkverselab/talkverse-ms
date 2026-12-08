@@ -1,0 +1,203 @@
+{
+ "ep": "l3_13",
+ "file": "assets/data/dialogues/R3/friends/l3_13.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 의 이사를 도와주며 나누는 대화",
+   "after": "Amir 의 이사를 도와주며 나누는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "Pelan-pelan aja",
+   "after": "Perlahan-lahan je",
+   "why": "Pelan-pelan aja→Perlahan-lahan je"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Tinggal dikit lagi",
+   "after": "Tinggal sikit lagi",
+   "why": "dikit→sikit"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Es teh doang",
+   "after": "Teh ais je",
+   "why": "es teh→teh ais, doang→je"
+  },
+  {
+   "where": "expression_notes[2].ko",
+   "before": "달랑 아이스티뿐이야? — 겨우 그것뿐이냐고 투덜댈 때(~ doang)",
+   "after": "달랑 아이스티뿐이야? — 겨우 그것뿐이냐고 투덜댈 때(~ je)",
+   "why": "es teh→teh ais, doang→je"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Nah, makanya",
+   "after": "Hah, sebab tulah",
+   "why": "Nah, makanya→Hah, sebab tulah"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "aku jadi penasaran",
+   "after": "aku jadi tertanya-tanya",
+   "why": "penasaran→tertanya-tanya"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "Dasar pengkhianat",
+   "after": "Pengkhianat betul",
+   "why": "Dasar pengkhianat→Pengkhianat betul"
+  },
+  {
+   "where": "expression_notes[5].ko",
+   "before": "이 배신자 — 친구를 장난스럽게 나무랄 때(Dasar ~)",
+   "after": "이 배신자 — 친구를 장난스럽게 나무랄 때(~ betul)",
+   "why": "Dasar pengkhianat→Pengkhianat betul"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "Siap, Bos",
+   "after": "Baik, Bos",
+   "why": "Siap→Baik"
+  },
+  {
+   "where": "turn 1",
+   "before": "Raka, kardus ini berat banget. Isinya apa, sih?",
+   "after": "Amir, kotak ni berat gila. Isinya apa?",
+   "why": "인물 이름, kardus→kotak, banget→gila"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Raka, 이 상자 엄청 무거워. 뭐가 든 거야?",
+   "after": "Amir, 이 상자 엄청 무거워. 뭐가 든 거야?",
+   "why": "인물 이름, kardus→kotak, banget→gila"
+  },
+  {
+   "where": "turn 2",
+   "before": "Sori, sori. Itu buku semua. Pelan-pelan aja angkatnya.",
+   "after": "Sori, sori. Itu buku semua. Angkat perlahan-lahan je.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Katanya barangmu dikit. Ini sudah kardus kedua belas.",
+   "after": "Katanya barang kau sikit. Ni dah kotak kedua belas.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tinggal dikit lagi, kok. Nanti aku traktir es teh.",
+   "after": "Tinggal sikit lagi. Nanti aku belanja teh ais.",
+   "why": "traktir→belanja, es teh→teh ais"
+  },
+  {
+   "where": "turn 5",
+   "before": "Es teh doang? Minimal sama bakso, dong.",
+   "after": "Teh ais je? Sekurang-kurangnya dengan mi bebola lah.",
+   "why": "bakso→mi bebola(ko 미 버볼라), minimal→sekurang-kurangnya"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "달랑 아이스티? 적어도 박소는 같이 사야지.",
+   "after": "달랑 아이스티? 적어도 미 버볼라는 같이 사야지.",
+   "why": "bakso→mi bebola(ko 미 버볼라), minimal→sekurang-kurangnya"
+  },
+  {
+   "where": "turn 6",
+   "before": "Oke, bakso juga. Yang penting kamu jangan kabur.",
+   "after": "Okey, mi bebola pun. Yang penting kau jangan lari.",
+   "why": "bakso→mi bebola, kabur→lari"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "알았어, 박소도. 도망만 가지 마.",
+   "after": "알았어, 미 버볼라도. 도망만 가지 마.",
+   "why": "bakso→mi bebola, kabur→lari"
+  },
+  {
+   "where": "turn 7",
+   "before": "Mau kabur gimana, pulangnya aja aku butuh tumpangan kamu.",
+   "after": "Nak lari macam mana, nak balik pun aku kena tumpang motosikal kau.",
+   "why": "butuh→말레이 금기 회피, 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Nah, makanya. Eh, kardus yang itu jangan dibuka, ya.",
+   "after": "Hah, sebab tulah. Eh, kotak yang tu jangan buka, ya.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kenapa? Wah, aku jadi penasaran. Aku buka, ya.",
+   "after": "Kenapa? Wah, aku jadi tertanya-tanya. Aku buka, ya.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 10",
+   "before": "Jangan, {name}! Itu barang pribadi!",
+   "after": "Jangan, {name}! Itu barang peribadi!",
+   "why": "pribadi→peribadi"
+  },
+  {
+   "where": "turn 11",
+   "before": "Lho, ini kan komikku yang hilang tiga tahun lalu?",
+   "after": "Eh, ini kan komik aku yang hilang tiga tahun lepas?",
+   "why": "lalu→lepas"
+  },
+  {
+   "where": "turn 12",
+   "before": "Eh, itu, aku cuma pinjam. Lupa balikin aja.",
+   "after": "Eh, tu, aku cuma pinjam. Lupa pulangkan je.",
+   "why": "balikin→pulangkan"
+  },
+  {
+   "where": "turn 13",
+   "before": "Tiga tahun, Raka. Dasar pengkhianat.",
+   "after": "Tiga tahun, Amir. Pengkhianat betul.",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 13 ko",
+   "before": "삼 년이야, Raka. 이 배신자.",
+   "after": "삼 년이야, Amir. 이 배신자.",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 14",
+   "before": "Maaf, maaf. Baksonya aku tambah jadi dua mangkuk, deh.",
+   "after": "Maaf, maaf. Aku tambah mi bebola jadi dua mangkuk, lah.",
+   "why": "bakso→mi bebola"
+  },
+  {
+   "where": "turn 14 ko",
+   "before": "미안, 미안. 박소 두 그릇으로 올려 줄게.",
+   "after": "미안, 미안. 미 버볼라 두 그릇으로 올려 줄게.",
+   "why": "bakso→mi bebola"
+  },
+  {
+   "where": "turn 15",
+   "before": "Tiga mangkuk, plus es teh yang segar.",
+   "after": "Tiga mangkuk, tambah teh ais yang sejuk.",
+   "why": "es teh→teh ais"
+  },
+  {
+   "where": "turn 16",
+   "before": "Siap, Bos. Komiknya boleh aku pinjam lagi?",
+   "after": "Baik, Bos. Komik tu boleh aku pinjam lagi?",
+   "why": "Siap→Baik"
+  }
+ ],
+ "doubt": [
+  "턴 7: 원문 tumpangan(차 얻어 탐) → motosikal 로 ko(오토바이)와 맞춤"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "ep": "l3_14",
+ "file": "assets/data/dialogues/R3/friends/l3_14.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "Iya, dong",
+   "after": "Mestilah",
+   "why": "Iya, dong→Mestilah"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Jangan protes",
+   "after": "Jangan bantah",
+   "why": "protes→bantah(말레이 입말)"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Siap, Komandan",
+   "after": "Baik, Komander",
+   "why": "Siap, Komandan→Baik, Komander"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "Perhatian banget",
+   "after": "Prihatin betul",
+   "why": "Perhatian banget→Prihatin betul"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "nggak usah",
+   "after": "tak payah",
+   "why": "nggak usah→tak payah"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, lihat, nih. Jadwal liburan kita sudah aku bikin.",
+   "after": "{name}, tengok ni. Jadual percutian kita aku dah buat.",
+   "why": "liburan→percutian, lihat→tengok"
+  },
+  {
+   "where": "turn 2",
+   "before": "Wah, rapi banget. Tunggu, bangun jam lima pagi?",
+   "after": "Wah, kemas gila. Tunggu, bangun pukul lima pagi?",
+   "why": "jam→pukul, rapi banget→kemas gila"
+  },
+  {
+   "where": "turn 3",
+   "before": "Iya, dong. Kita harus manfaatin waktu sebaik mungkin.",
+   "after": "Mestilah. Kita kena guna masa sebaik mungkin.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Nadia, ini liburan, bukan latihan tentara.",
+   "after": "Nadia, ini percutian, bukan latihan tentera.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 5",
+   "before": "Jangan protes. Jam enam sarapan, jam tujuh sudah di pantai.",
+   "after": "Jangan bantah. Pukul enam sarapan, pukul tujuh dah di pantai.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 6",
+   "before": "Siap, Komandan. Terus, payung ini buat apa? Kan lagi musim kemarau.",
+   "after": "Baik, Komander. Habis, payung ni untuk apa? Kan tengah musim kemarau.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sedia payung sebelum hujan. Kamu kan gampang sakit.",
+   "after": "Sedia payung sebelum hujan. Kau kan mudah jatuh sakit.",
+   "why": "gampang(말레이 = 쉽다)→mudah"
+  },
+  {
+   "where": "turn 8",
+   "before": "Perhatian banget. Eh, ini apa? Jam lima sore, acara pribadi?",
+   "after": "Prihatin betul. Eh, ni apa? Pukul lima petang, acara peribadi?",
+   "why": "sore→petang, pribadi→peribadi"
+  },
+  {
+   "where": "turn 9",
+   "before": "Oh, itu. Itu nggak usah dibaca dulu.",
+   "after": "Oh, tu. Tu tak payah baca dulu.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Acara pribadi siapa? Kamu mau ketemu orang di sana?",
+   "after": "Acara peribadi siapa? Kau nak jumpa orang kat sana?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Bukan. Itu acara kita berdua.",
+   "after": "Bukan. Tu acara kita berdua.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kita berdua? Emang mau ngapain?",
+   "after": "Kita berdua? Nak buat apa?",
+   "why": "emang mau ngapain→nak buat apa"
+  },
+  {
+   "where": "turn 13",
+   "before": "Lihat matahari terbenam. Nggak boleh ada yang main HP.",
+   "after": "Tengok matahari terbenam. Tak boleh ada yang main telefon.",
+   "why": "HP→telefon"
+  },
+  {
+   "where": "turn 14",
+   "before": "Oh. Kalau yang itu, aku nggak akan protes.",
+   "after": "Oh. Kalau yang tu, aku tak akan bantah.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 15",
+   "before": "Bagus. Tapi tetap bangun jam lima, ya.",
+   "after": "Bagus. Tapi tetap bangun pukul lima, ya.",
+   "why": "jam→pukul"
+  },
+  {
+   "where": "turn 16",
+   "before": "Demi yang jam lima sore, siap, Komandan.",
+   "after": "Demi yang pukul lima petang, baik, Komander.",
+   "why": "인니어→말레이어 어휘"
+  }
+ ],
+ "doubt": []
+}

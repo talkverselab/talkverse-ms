@@ -1,0 +1,147 @@
+{
+ "ep": "l3_11",
+ "file": "assets/data/dialogues/R3/friends/l3_11.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "애인이 생긴 Dimas 를 놀리는 대화",
+   "after": "애인이 생긴 Hafiz 를 놀리는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "senyum-senyum sendiri",
+   "after": "senyum sorang-sorang",
+   "why": "senyum-senyum sendiri→senyum sorang-sorang"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Apaan, sih",
+   "after": "Apa kau ni",
+   "why": "Apaan sih→Apa kau ni"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Kalah gimana maksudnya",
+   "after": "Kalah macam mana maksudnya",
+   "why": "gimana→macam mana"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "Kasihan banget",
+   "after": "Kesian betul",
+   "why": "Kasihan banget→Kesian betul"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dimas, senyum-senyum sendiri lihat langit. Lagi jatuh cinta, ya?",
+   "after": "Hafiz, senyum sorang-sorang tengok langit. Tengah jatuh cinta ke?",
+   "why": "인물 이름, lihat→tengok(입말)"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Dimas, 하늘 보면서 혼자 실실 웃네. 사랑에 빠졌구나?",
+   "after": "Hafiz, 하늘 보면서 혼자 실실 웃네. 사랑에 빠졌구나?",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "turn 2",
+   "before": "Apaan, sih. Langitnya emang lagi bagus.",
+   "after": "Apa kau ni. Langit memang tengah cantik.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Alah, alasan. Itu celana baru juga, kan? Rapi banget.",
+   "after": "Alah, alasan. Seluar tu baru juga, kan? Kemas gila.",
+   "why": "celana→seluar, rapi banget→kemas gila"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ini dipilihin dia. Katanya celanaku yang lama kayak karung.",
+   "after": "Ni dia pilihkan. Katanya seluar lama aku macam guni.",
+   "why": "celana→seluar, karung→guni"
+  },
+  {
+   "where": "turn 5",
+   "before": "Cie, sudah diatur-atur pacar. Sudah dikenalin ke nyokap belum?",
+   "after": "Amboi, dah kena atur dengan teman wanita. Dah kenalkan kat mak belum?",
+   "why": "pacar→teman wanita(여자 친구), nyokap→mak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sudah, minggu lalu. Dan sekarang aku nyesel.",
+   "after": "Dah, minggu lepas. Dan sekarang aku menyesal.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lho, kenapa? Nyokapmu nggak suka?",
+   "after": "Eh, kenapa? Mak kau tak suka?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kebalikannya. Nyokap terlalu suka, aku jadi kalah.",
+   "after": "Sebaliknya. Mak terlalu suka, aku pula yang kalah.",
+   "why": "nyokap→mak"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kalah gimana maksudnya, Dimas?",
+   "after": "Kalah macam mana maksudnya, Hafiz?",
+   "why": "인물 이름, gimana→macam mana"
+  },
+  {
+   "where": "turn 10",
+   "before": "Dia dikasih gelang emas, katanya buat kenang-kenangan.",
+   "after": "Dia diberi gelang emas, katanya untuk kenang-kenangan.",
+   "why": "dikasih→diberi"
+  },
+  {
+   "where": "turn 11",
+   "before": "Wah, mantap. Terus kamu dikasih apa?",
+   "after": "Wah, hebat. Habis kau dapat apa?",
+   "why": "mantap→hebat"
+  },
+  {
+   "where": "turn 12",
+   "before": "Aku? Aku disuruh cuci piring.",
+   "after": "Aku? Aku kena suruh basuh pinggan.",
+   "why": "cuci piring→basuh pinggan"
+  },
+  {
+   "where": "turn 13",
+   "before": "Kasihan banget. Posisimu sudah digeser, tuh.",
+   "after": "Kesian betul. Kedudukan kau dah kena ganti, tu.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 14",
+   "before": "Kemarin nyokap telepon, yang ditanya malah dia, bukan aku.",
+   "after": "Semalam mak telefon, yang ditanya dia, bukan aku.",
+   "why": "kemarin→semalam, nyokap→mak"
+  },
+  {
+   "where": "turn 15",
+   "before": "Sabar, ya. Anak kandung emang kalah sama calon menantu.",
+   "after": "Sabar, ya. Anak kandung memang kalah dengan bakal menantu.",
+   "why": "emang→memang, sama→dengan"
+  },
+  {
+   "where": "turn 16",
+   "before": "Sudah, jangan nambah-nambahin luka, deh.",
+   "after": "Dah, jangan tambah luka lagi lah.",
+   "why": "인니 입말→말레이 입말"
+  }
+ ],
+ "doubt": []
+}

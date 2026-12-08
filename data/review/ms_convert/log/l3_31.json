@@ -1,0 +1,155 @@
+{
+ "ep": "l3_31",
+ "file": "assets/data/dialogues/R3/life/l3_31.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "mau tukar ukuran",
+   "after": "nak tukar saiz",
+   "why": "mau tukar ukuran→nak tukar saiz"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "kekecilan atau kebesaran",
+   "after": "terlalu kecil ke terlalu besar",
+   "why": "kekecilan→terlalu kecil"
+  },
+  {
+   "where": "expression_notes[1].ko",
+   "before": "너무 작은지 너무 큰지 — ke-an 으로 '지나치게 ~하다'",
+   "after": "너무 작은지 너무 큰지 — terlalu + 형용사로 '지나치게 ~하다'",
+   "why": "kekecilan→terlalu kecil"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "saya cek dulu",
+   "after": "saya semak dulu",
+   "why": "cek→semak"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Masa sih",
+   "after": "Biar betul",
+   "why": "Masa sih→Biar betul"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "salah masuk",
+   "after": "tersalah masuk",
+   "why": "salah masuk→tersalah masuk"
+  },
+  {
+   "where": "expression_notes[5].ko",
+   "before": "잘못 들어오다 — salah + 동사로 '잘못 ~하다'",
+   "after": "잘못 들어오다 — tersalah + 동사로 '잘못 ~하다'",
+   "why": "salah masuk→tersalah masuk"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "saya malu banget",
+   "after": "saya malu sangat",
+   "why": "banget→sangat"
+  },
+  {
+   "where": "turn 1",
+   "before": "Permisi, Mbak, saya mau tukar ukuran baju ini.",
+   "after": "Maaf, Kak, saya nak tukar saiz baju ni.",
+   "why": "permisi(부를 때)→maaf, Mbak→Kak, ukuran→saiz"
+  },
+  {
+   "where": "turn 2",
+   "before": "Boleh, Kak, kekecilan atau kebesaran?",
+   "after": "Boleh, Kak, terlalu kecil ke terlalu besar?",
+   "why": "kekecilan→terlalu kecil"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kekecilan, Mbak, napas aja susah.",
+   "after": "Terlalu kecil, Kak, nak bernafas pun susah.",
+   "why": "napas aja→nak bernafas pun"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ada struknya, Kak? Syaratnya harus ada struk.",
+   "after": "Ada resit, Kak? Syaratnya mesti ada resit.",
+   "why": "struk→resit, harus→mesti"
+  },
+  {
+   "where": "turn 5",
+   "before": "Ada, ini. Saya keliling mal dari siang sampai senja cari tokonya.",
+   "after": "Ada, ni. Saya pusing mal dari tengah hari sampai senja cari kedainya.",
+   "why": "siang→tengah hari, keliling→pusing(돌아다니다 뜻으로 말레이에서도 통함)"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sebentar, ya, Kak, saya cek dulu.",
+   "after": "Sekejap, ya, Kak, saya semak dulu.",
+   "why": "sebentar→sekejap, cek→semak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tadi satpam ngelihatin saya terus, kayak lihat maling.",
+   "after": "Tadi pengawal keselamatan asyik pandang saya, macam tengok pencuri.",
+   "why": "satpam→pengawal keselamatan, maling→pencuri"
+  },
+  {
+   "where": "turn 8",
+   "before": "Maaf, Kak, tapi baju ini bukan dari toko kami.",
+   "after": "Maaf, Kak, tapi baju ni bukan dari kedai kami.",
+   "why": "toko→kedai"
+  },
+  {
+   "where": "turn 9",
+   "before": "Masa sih? Warnanya sama persis, kok.",
+   "after": "Biar betul? Warnanya sama persis.",
+   "why": "masa sih→biar betul"
+  },
+  {
+   "where": "turn 10",
+   "before": "Di struknya tertulis nama toko sebelah, Kak.",
+   "after": "Dalam resit tertulis nama kedai sebelah, Kak.",
+   "why": "struk→resit, toko→kedai"
+  },
+  {
+   "where": "turn 11",
+   "before": "Aduh, pantas dari tadi saya nggak nemu modelnya.",
+   "after": "Aduh, patutlah dari tadi saya tak jumpa model dia.",
+   "why": "pantas→patutlah, nggak nemu→tak jumpa"
+  },
+  {
+   "where": "turn 12",
+   "before": "Nggak apa-apa, Kak, sering kok yang salah masuk.",
+   "after": "Tak apa, Kak, selalu je ada yang tersalah masuk.",
+   "why": "nggak apa-apa→tak apa"
+  },
+  {
+   "where": "turn 13",
+   "before": "Mbak jangan tertawa, dong, saya malu banget.",
+   "after": "Kakak jangan ketawa lah, saya malu sangat.",
+   "why": "tertawa→ketawa"
+  },
+  {
+   "where": "turn 14",
+   "before": "Maaf, Kak. Tapi di sini modelnya mirip dan lebih murah.",
+   "after": "Maaf, Kak. Tapi kat sini modelnya serupa dan lebih murah.",
+   "why": "di sini→kat sini"
+  },
+  {
+   "where": "turn 15",
+   "before": "Jangan bikin saya goyah, Mbak, yang ini saja sudah mahal.",
+   "after": "Jangan goyahkan saya, Kak, yang ni pun dah mahal.",
+   "why": "bikin goyah→goyahkan, saja sudah→pun dah"
+  },
+  {
+   "where": "turn 16",
+   "before": "Tukar di sebelah, belanja di sini.",
+   "after": "Tukar kat sebelah, beli-belah kat sini.",
+   "why": "belanja→beli-belah"
+  }
+ ],
+ "doubt": [
+  "턴 5: pusing 은 말레이에서 '돌다'라 길 돌아다니는 뜻으로 통하지만 어색하면 pusing-pusing 로 바꿀 수 있음"
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "ep": "l3_04",
+ "file": "assets/data/dialogues/R3/friends/l3_04.json",
+ "turns": 16,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "몇 년 만에 만난 동창 Dimas 와 근황을 나누는 대화",
+   "after": "몇 년 만에 만난 동창 Hafiz 와 근황을 나누는 대화",
+   "why": "인물 이름 표(Dimas→Hafiz)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표(Dimas→Hafiz)"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "Ya ampun",
+   "after": "Ya Allah",
+   "why": "인니어→말레이어 어휘(Ya ampun→Ya Allah)"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Coba tebak",
+   "after": "Cuba teka",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "pelan-pelan akhirnya bisa",
+   "after": "perlahan-lahan akhirnya boleh",
+   "why": "bisa→boleh, 말레이 철자"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Gila, keren banget",
+   "after": "Gila, hebatlah",
+   "why": "인니어→말레이어 어휘(keren banget→hebatlah)"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "masih ingat aja",
+   "after": "masih ingat lagi",
+   "why": "인니 입말→말레이 입말(aja→lagi)"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dimas? Ya ampun, ini beneran kamu?",
+   "after": "Hafiz? Ya Allah, betul-betul kau ke ni?",
+   "why": "인니 입말→말레이 입말, 이름"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Dimas? 세상에, 진짜 너야?",
+   "after": "Hafiz? 세상에, 진짜 너야?",
+   "why": "인니 입말→말레이 입말, 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": "{name}! Sudah berapa tahun ya kita nggak ketemu?",
+   "after": "{name}! Dah berapa tahun kita tak jumpa ni?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Lama banget. Eh, kulitmu kok jadi gelap begini?",
+   "after": "Lama gila. Eh, kenapa kulit kau gelap sangat ni?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aku sekarang tinggal di daerah pantai, tiap hari kena matahari.",
+   "after": "Aku sekarang tinggal di kawasan pantai, hari-hari kena matahari.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 5",
+   "before": "Di pantai? Kerja apa kamu di sana?",
+   "after": "Di pantai? Kau kerja apa kat sana?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Coba tebak. Dulu aku paling lemah di pelajaran apa?",
+   "after": "Cuba teka. Dulu aku paling lemah dalam subjek apa?",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 7",
+   "before": "Olahraga. Lari satu putaran aja kamu sudah pucat.",
+   "after": "Sukan. Lari satu pusingan je muka kau dah pucat.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Nah, sekarang aku jadi pelatih selancar.",
+   "after": "Nah, sekarang aku jadi jurulatih selancar.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 9",
+   "before": "Serius? Kamu yang dulu takut air itu?",
+   "after": "Serius? Kau yang dulu takut air tu?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Serius. Aku kerja sambil belajar, pelan-pelan akhirnya bisa.",
+   "after": "Serius. Aku kerja sambil belajar, perlahan-lahan akhirnya boleh.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 11",
+   "before": "Gila, keren banget. Kedengarannya asyik hidupmu sekarang.",
+   "after": "Gila, hebatlah. Dengar macam seronok hidup kau sekarang.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 12",
+   "before": "Asyik, sih. Tapi ada satu yang belum tercapai.",
+   "after": "Seronok jugak. Tapi ada satu benda yang belum tercapai.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 13",
+   "before": "Apa itu? Punya sekolah selancar sendiri?",
+   "after": "Apa tu? Nak buka sekolah selancar sendiri?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 14",
+   "before": "Ngajarin kamu berenang. Kamu dulu juga takut air, kan?",
+   "after": "Ajar kau berenang. Kau dulu pun takut air, kan?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 15",
+   "before": "Waduh, masih ingat aja kamu.",
+   "after": "Alamak, masih ingat lagi kau.",
+   "why": "인니어→말레이어 어휘"
+  }
+ ],
+ "doubt": []
+}

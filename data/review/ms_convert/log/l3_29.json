@@ -1,0 +1,143 @@
+{
+ "ep": "l3_29",
+ "file": "assets/data/dialogues/R3/life/l3_29.json",
+ "turns": 16,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "yang kayak gimana",
+   "after": "yang macam mana",
+   "why": "yang kayak gimana→yang macam mana"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "masing-masing punya kelebihan sendiri",
+   "after": "masing-masing ada kelebihan sendiri",
+   "why": "punya→ada"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "toh sama-sama awet",
+   "after": "lagipun sama-sama tahan lama",
+   "why": "toh→lagipun, awet→tahan lama"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Tumben",
+   "after": "Jarang-jarang",
+   "why": "Tumben→Jarang-jarang"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "nggak tega",
+   "after": "tak sampai hati",
+   "why": "nggak tega→tak sampai hati(말레이 관용구)"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "sampai ketemu Senin",
+   "after": "jumpa Isnin",
+   "why": "ketemu Senin→jumpa Isnin(요일 철자)"
+  },
+  {
+   "where": "turn 1",
+   "before": "Selamat siang, Kak, lagi cari laptop yang kayak gimana?",
+   "after": "Selamat tengah hari, Kak, tengah cari laptop yang macam mana?",
+   "why": "siang→tengah hari, lagi→tengah"
+  },
+  {
+   "where": "turn 2",
+   "before": "Buat kerja sama nonton aja, Mas, yang ringan.",
+   "after": "Untuk kerja dan tengok video je, Bang, yang ringan.",
+   "why": "nonton→tengok, Mas→Bang, aja→je"
+  },
+  {
+   "where": "turn 3",
+   "before": "Ada dua pilihan, masing-masing punya kelebihan sendiri.",
+   "after": "Ada dua pilihan, masing-masing ada kelebihan sendiri.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 4",
+   "before": "Bedanya apa, Mas? Harganya jauh banget.",
+   "after": "Bezanya apa, Bang? Harganya jauh sangat.",
+   "why": "beda→beza, banget→sangat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Yang mahal lebih kencang, cocok buat edit video.",
+   "after": "Yang mahal lebih laju, sesuai untuk edit video.",
+   "why": "kencang→laju, cocok→sesuai"
+  },
+  {
+   "where": "turn 6",
+   "before": "Saya nggak edit video sih, cuma tugas yang menggunung.",
+   "after": "Saya tak edit video pun, cuma tugasan yang bertimbun.",
+   "why": "tugas→tugasan, menggunung→bertimbun"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kalau begitu yang murah aja, Kak, toh sama-sama awet.",
+   "after": "Kalau macam tu yang murah je, Kak, lagipun sama-sama tahan lama.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Tumben ada penjual nyaranin yang murah.",
+   "after": "Jarang-jarang ada penjual cadangkan yang murah.",
+   "why": "nyaranin→cadangkan"
+  },
+  {
+   "where": "turn 9",
+   "before": "Saya dulu pernah ketipu, Kak, jadi nggak tega.",
+   "after": "Saya dulu pernah kena tipu, Kak, jadi tak sampai hati.",
+   "why": "ketipu→kena tipu"
+  },
+  {
+   "where": "turn 10",
+   "before": "Wah, jujur banget. Ya udah, saya ambil yang murah.",
+   "after": "Wah, jujur betul. Baiklah, saya ambil yang murah.",
+   "why": "ya udah→baiklah"
+  },
+  {
+   "where": "turn 12",
+   "before": "Lho, kenapa? Saya malah diusir, nih?",
+   "after": "Eh, kenapa? Saya kena halau ke ni?",
+   "why": "diusir→kena halau"
+  },
+  {
+   "where": "turn 13",
+   "before": "Bukan, Senin depan harganya turun satu juta.",
+   "after": "Bukan, Isnin depan harganya turun dua ratus ringgit.",
+   "why": "Senin→Isnin, 백만 루피아→이백 링깃(노트북 가격 하락폭 환산)"
+  },
+  {
+   "where": "turn 13 ko",
+   "before": "아니요, 다음 주 월요일에 백만 루피아 내려가요.",
+   "after": "아니요, 다음 주 월요일에 이백 링깃 내려가요.",
+   "why": "Senin→Isnin, 백만 루피아→이백 링깃(노트북 가격 하락폭 환산)"
+  },
+  {
+   "where": "turn 14",
+   "before": "Serius? Mas nggak dimarahin bos?",
+   "after": "Betul ke? Abang tak kena marah dengan bos?",
+   "why": "Mas→Abang, dimarahin→kena marah"
+  },
+  {
+   "where": "turn 15",
+   "before": "Asal Senin Kakak carinya saya, bonusnya tetap masuk.",
+   "after": "Asalkan Isnin Kakak cari saya, bonusnya tetap masuk.",
+   "why": "요일 철자"
+  },
+  {
+   "where": "turn 16",
+   "before": "Oke, sampai ketemu Senin, Mas Jujur.",
+   "after": "Okey, jumpa Isnin, Bang Jujur.",
+   "why": "oke→okey, Mas→Bang, Senin→Isnin"
+  }
+ ],
+ "doubt": [
+  "턴 13: 100만 루피아(약 RM260) 할인을 RM200 으로 임의 환산"
+ ]
+}

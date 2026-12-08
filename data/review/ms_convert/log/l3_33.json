@@ -1,0 +1,138 @@
+{
+ "ep": "l3_33",
+ "file": "assets/data/dialogues/R3/life/l3_33.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers.B",
+   "before": "Pedagang",
+   "after": "Peniaga",
+   "why": "Pedagang→Peniaga"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "harga langganan",
+   "after": "harga pelanggan tetap",
+   "why": "langganan→pelanggan tetap"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "Ya sudah, saya ambil",
+   "after": "Baiklah, saya ambil",
+   "why": "Ya sudah→Baiklah"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "ketinggalan kereta",
+   "after": "ketinggalan tren",
+   "why": "kereta(기차)→tren"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak, saya cari oleh-oleh, tapi kereta saya setengah jam lagi.",
+   "after": "Pak Cik, saya cari buah tangan, tapi tren saya setengah jam lagi.",
+   "why": "Pak→Pak Cik, oleh-oleh→buah tangan, kereta→tren"
+  },
+  {
+   "where": "turn 2",
+   "before": "Tenang, Kak, stasiunnya dekat. Buat siapa oleh-olehnya?",
+   "after": "Tenang, Kak, stesennya dekat. Untuk siapa buah tangannya?",
+   "why": "stasiun→stesen, buat→untuk, oleh-oleh→buah tangan"
+  },
+  {
+   "where": "turn 3",
+   "before": "Buat ibu saya, Pak, yang nggak terlalu berat.",
+   "after": "Untuk ibu saya, Pak Cik, yang tak terlalu berat.",
+   "why": "buat→untuk, Pak→Pak Cik, nggak→tak"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kalau begitu selendang ini, tenunan tangan asli sini.",
+   "after": "Kalau macam tu, selendang ni, tenunan tangan asli sini.",
+   "why": "itu→tu"
+  },
+  {
+   "where": "turn 5",
+   "before": "Bagus, Pak. Harganya masuk akal nggak, nih?",
+   "after": "Cantik, Pak Cik. Harganya masuk akal tak?",
+   "why": "bagus→cantik, nggak→tak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Dua ratus ribu, itu sudah harga langganan.",
+   "after": "Lapan puluh ringgit, tu dah harga pelanggan tetap.",
+   "why": "루피아→링깃(200,000 루피아≈RM50 → 상품 가격 감안 RM80), langganan→pelanggan tetap"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "이십만 루피아, 그게 단골 가격이에요.",
+   "after": "팔십 링깃, 그게 단골 가격이에요.",
+   "why": "루피아→링깃(200,000 루피아≈RM50 → 상품 가격 감안 RM80), langganan→pelanggan tetap"
+  },
+  {
+   "where": "turn 7",
+   "before": "Saya kan baru pertama kali ke sini, Pak.",
+   "after": "Saya kan baru pertama kali ke sini, Pak Cik.",
+   "why": "Pak→Pak Cik"
+  },
+  {
+   "where": "turn 8",
+   "before": "Makanya saya kasih harga langganan, biar datang lagi.",
+   "after": "Sebab tulah saya bagi harga pelanggan tetap, supaya datang lagi.",
+   "why": "makanya→sebab tulah, kasih→bagi, biar→supaya"
+  },
+  {
+   "where": "turn 9",
+   "before": "Bapak pintar banget jualannya. Ya sudah, saya ambil.",
+   "after": "Pak Cik pandai betul berniaga. Baiklah, saya ambil.",
+   "why": "Bapak→Pak Cik, jualan→berniaga"
+  },
+  {
+   "where": "turn 10",
+   "before": "Mau dibungkus kado sekalian? Lima menit saja.",
+   "after": "Nak dibungkus hadiah sekali? Lima minit je.",
+   "why": "mau→nak, kado→hadiah, menit→minit"
+  },
+  {
+   "where": "turn 11",
+   "before": "Aduh, Pak, nanti saya ketinggalan kereta.",
+   "after": "Aduh, Pak Cik, nanti saya ketinggalan tren.",
+   "why": "kereta→tren"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kalau ketinggalan, penginapan anak saya ada di sebelah.",
+   "after": "Kalau ketinggalan, homestay anak saya ada di sebelah.",
+   "why": "penginapan→homestay(말레이 통용)"
+  },
+  {
+   "where": "turn 13",
+   "before": "Lho, Bapak ini banyak akal, ya!",
+   "after": "Eh, Pak Cik ni banyak akal, ya!",
+   "why": "Bapak ini→Pak Cik ni"
+  },
+  {
+   "where": "turn 14",
+   "before": "Kafe di depan itu juga punya menantu saya.",
+   "after": "Kafe di depan tu pun kepunyaan menantu saya.",
+   "why": "punya→kepunyaan"
+  },
+  {
+   "where": "turn 15",
+   "before": "Jangan-jangan stasiunnya juga punya keluarga Bapak?",
+   "after": "Entah-entah stesen pun milik keluarga Pak Cik?",
+   "why": "jangan-jangan→entah-entah, Bapak→Pak Cik"
+  },
+  {
+   "where": "turn 16",
+   "before": "Belum, Kak, itu masih dicicil.",
+   "after": "Belum, Kak, tu masih bayar ansuran.",
+   "why": "dicicil→bayar ansuran"
+  }
+ ],
+ "doubt": [
+  "턴 6: 200,000 루피아 → RM80 로 임의 환산(숄 가격 감안)",
+  "턴 12: penginapan → homestay(말레이시아에서 흔한 숙소)"
+ ]
+}

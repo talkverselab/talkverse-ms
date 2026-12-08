@@ -1,0 +1,153 @@
+{
+ "ep": "l3_34",
+ "file": "assets/data/dialogues/R3/life/l3_34.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Bu Sri 에게 동네 맛집을 추천받는 대화",
+   "after": "Mak Cik Rosnah 에게 동네 맛집을 추천받는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "kick",
+   "before": "삼십 년 된 간판 없는 공짜 맛집은 스리 아주머니네 부엌이었다",
+   "after": "삼십 년 된 간판 없는 공짜 맛집은 로스나 아주머니네 부엌이었다",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "nasib anak kos",
+   "after": "nasib penyewa bilik",
+   "why": "anak kos→penyewa bilik"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "nggak ada lawan",
+   "after": "tiada tandingan",
+   "why": "nggak ada lawan→tiada tandingan"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "saya jadi penasaran",
+   "after": "saya jadi teringin nak tahu",
+   "why": "penasaran→teringin nak tahu"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "jalan kaki satu menit juga sampai",
+   "after": "jalan kaki satu minit pun sampai",
+   "why": "menit→minit, juga→pun"
+  },
+  {
+   "where": "turn 1",
+   "before": "Bu Sri, di sekitar sini ada tempat makan enak nggak?",
+   "after": "Mak Cik Rosnah, di sekitar sini ada tempat makan sedap tak?",
+   "why": "인물 이름, Bu Sri→Mak Cik Rosnah, enak→sedap"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Sri 아주머니, 이 근처에 맛있는 밥집 있어요?",
+   "after": "Rosnah 아주머니, 이 근처에 맛있는 밥집 있어요?",
+   "why": "인물 이름, Bu Sri→Mak Cik Rosnah, enak→sedap"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ada, {name}. Kamu sukanya makanan yang kayak gimana?",
+   "after": "Ada, {name}. Awak suka makanan yang macam mana?",
+   "why": "kamu→awak, kayak gimana→macam mana"
+  },
+  {
+   "where": "turn 3",
+   "before": "Yang berkuah, Bu, saya bosan makan mi instan terus.",
+   "after": "Yang berkuah, Mak Cik, saya dah bosan asyik makan mi segera.",
+   "why": "Bu→Mak Cik, mi instan→mi segera, terus→asyik"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kasihan, nasib anak kos memang begitu, ya.",
+   "after": "Kesian, nasib penyewa bilik memang macam tu, ya.",
+   "why": "kasihan→kesian, anak kos→penyewa bilik"
+  },
+  {
+   "where": "turn 5",
+   "before": "Makanya, Bu, saya butuh rekomendasi.",
+   "after": "Sebab tulah, Mak Cik, saya perlukan cadangan.",
+   "why": "makanya→sebab tulah, butuh→perlu(금기), rekomendasi→cadangan"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ada soto ayam, cita rasanya nggak ada lawan.",
+   "after": "Ada soto ayam, rasanya tiada tandingan.",
+   "why": "cita rasa→rasa"
+  },
+  {
+   "where": "turn 7",
+   "before": "Wah, saya jadi penasaran. Tempatnya jauh, Bu?",
+   "after": "Wah, saya jadi teringin nak tahu. Tempatnya jauh, Mak Cik?",
+   "why": "penasaran→teringin nak tahu"
+  },
+  {
+   "where": "turn 8",
+   "before": "Dekat banget, jalan kaki satu menit juga sampai.",
+   "after": "Dekat sangat, jalan kaki satu minit pun sampai.",
+   "why": "banget→sangat"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kok saya nggak pernah lihat warungnya, ya?",
+   "after": "Eh, kenapa saya tak pernah nampak warung tu?",
+   "why": "kok→eh kenapa, lihat→nampak"
+  },
+  {
+   "where": "turn 10",
+   "before": "Memang nggak ada papan namanya, tapi usianya sudah tiga puluh tahun.",
+   "after": "Memang tak ada papan tanda, tapi umurnya dah tiga puluh tahun.",
+   "why": "papan nama→papan tanda"
+  },
+  {
+   "where": "turn 11",
+   "before": "Harganya mahal nggak, Bu?",
+   "after": "Harganya mahal tak, Mak Cik?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Gratis, asal habis makan piringnya dicuci sendiri.",
+   "after": "Percuma, asalkan lepas makan awak basuh sendiri pinggan tu.",
+   "why": "gratis→percuma"
+  },
+  {
+   "where": "turn 13",
+   "before": "Gratis? Tunggu, itu warung siapa, Bu?",
+   "after": "Percuma? Tunggu, tu warung siapa, Mak Cik?",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 14",
+   "before": "Dapur Ibu sendiri, sotonya baru matang.",
+   "after": "Dapur Mak Cik sendiri, sotonya baru masak.",
+   "why": "Ibu→Mak Cik, matang→masak"
+  },
+  {
+   "where": "turn 15",
+   "before": "Bu Sri, saya ambil piring sekarang juga!",
+   "after": "Mak Cik Rosnah, saya ambil pinggan sekarang juga!",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 15 ko",
+   "before": "아주머니, 저 지금 당장 그릇 챙겨 올게요!",
+   "after": "Rosnah 아주머니, 저 지금 당장 그릇 챙겨 올게요!",
+   "why": "인물 이름"
+  }
+ ],
+ "doubt": []
+}

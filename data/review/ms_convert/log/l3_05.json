@@ -1,0 +1,168 @@
+{
+ "ep": "l3_05",
+ "file": "assets/data/dialogues/R3/friends/l3_05.json",
+ "turns": 16,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "족자카르타 게스트하우스에서 다른 여행자와 말을 트는 대화",
+   "after": "믈라카 게스트하우스에서 다른 여행자와 말을 트는 대화",
+   "why": "지명 Yogyakarta→Melaka"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Turis",
+   "after": "Pelancong",
+   "why": "Turis→Pelancong"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "silakan duduk",
+   "after": "jemputlah duduk",
+   "why": "인니어→말레이어 어휘(silakan→jemput)"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "kok bisa",
+   "after": "macam mana boleh",
+   "why": "kok bisa→macam mana boleh"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Berarti kita satu bus",
+   "after": "Maknanya kita satu bas",
+   "why": "Berarti→Maknanya, bus→bas"
+  },
+  {
+   "where": "expression_notes[3].ko",
+   "before": "그럼 우리 같은 버스네요 — 앞말에서 결론을 끌어낼 때(Berarti ~)",
+   "after": "그럼 우리 같은 버스네요 — 앞말에서 결론을 끌어낼 때(Maknanya ~)",
+   "why": "Berarti→Maknanya, bus→bas"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "Kayaknya iya",
+   "after": "Rasanya ya",
+   "why": "Kayaknya→Rasanya"
+  },
+  {
+   "where": "turn 1",
+   "before": "Permisi, Kak. Kursi ini kosong?",
+   "after": "Tumpang tanya, Kak. Kerusi ini kosong?",
+   "why": "permisi→tumpang tanya, kursi→kerusi"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kosong, silakan duduk. Baru sampai di Jogja, ya?",
+   "after": "Kosong, jemputlah duduk. Baru sampai di Melaka, ya?",
+   "why": "silakan→jemput, 지명 Jogja→Melaka"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "네, 앉으세요. 족자에 막 오셨나 봐요?",
+   "after": "네, 앉으세요. 믈라카에 막 오셨나 봐요?",
+   "why": "silakan→jemput, 지명 Jogja→Melaka"
+  },
+  {
+   "where": "turn 3",
+   "before": "Iya, baru tadi pagi. Kakak sudah lama di sini?",
+   "after": "Ya, baru pagi tadi. Kakak dah lama di sini?",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 4",
+   "before": "Rencananya dua hari, eh, sekarang sudah dua minggu.",
+   "after": "Rancangannya dua hari, eh, sekarang dah dua minggu.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 5",
+   "before": "Lho, kok bisa selama itu, Kak?",
+   "after": "Eh, macam mana boleh sampai selama itu, Kak?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Saya terjebak. Gudeg di sini juara, orangnya juga ramah-ramah.",
+   "after": "Saya terperangkap. Asam pedas kat sini memang juara, orangnya pun mesra-mesra.",
+   "why": "terjebak→terperangkap, gudeg→asam pedas(멜라카 음식)"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "발이 묶였어요. 여기 구득이 최고거든요, 사람들도 다 친절하고요.",
+   "after": "발이 묶였어요. 여기 아삼 페다스가 최고거든요, 사람들도 다 친절하고요.",
+   "why": "terjebak→terperangkap, gudeg→asam pedas(멜라카 음식)"
+  },
+  {
+   "where": "turn 7",
+   "before": "Wah, saya jadi takut ikut terjebak juga.",
+   "after": "Wah, saya pun takut terperangkap sekali.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 8",
+   "before": "Hati-hati, ya. Besok saya baru lanjut jalan ke timur.",
+   "after": "Hati-hati, ya. Esok baru saya sambung perjalanan ke timur.",
+   "why": "besok→esok"
+  },
+  {
+   "where": "turn 10",
+   "before": "Naik bus pagi ke Malang, lanjut terus hingga Banyuwangi.",
+   "after": "Naik bas pagi ke Cameron Highlands, terus sampai Kuantan.",
+   "why": "Malang→Cameron Highlands, Banyuwangi→Kuantan"
+  },
+  {
+   "where": "turn 10 ko",
+   "before": "아침 버스로 말랑에 갔다가 바뉴왕이까지 쭉 가려고요.",
+   "after": "아침 버스로 카메론 하일랜드에 갔다가 콴탄까지 쭉 가려고요.",
+   "why": "Malang→Cameron Highlands, Banyuwangi→Kuantan"
+  },
+  {
+   "where": "turn 11",
+   "before": "Lho, saya juga naik bus pagi ke Malang besok.",
+   "after": "Eh, saya pun naik bas pagi ke Cameron Highlands esok.",
+   "why": "지명, besok→esok"
+  },
+  {
+   "where": "turn 11 ko",
+   "before": "어, 저도 내일 아침 버스로 말랑 가는데요.",
+   "after": "어, 저도 내일 아침 버스로 카메론 하일랜드 가는데요.",
+   "why": "지명, besok→esok"
+  },
+  {
+   "where": "turn 12",
+   "before": "Serius? Berarti kita satu bus, dong.",
+   "after": "Betul ke? Maknanya kita satu bas, lah.",
+   "why": "인니 입말→말레이 입말, Berarti→Maknanya"
+  },
+  {
+   "where": "turn 13",
+   "before": "Kayaknya iya. Eh, Kakak lagi mencatat apa dari tadi?",
+   "after": "Rasanya ya. Eh, Kakak tengah catat apa dari tadi?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 14",
+   "before": "Nama orang yang ingin saya temui lagi. Namamu siapa?",
+   "after": "Nama orang yang saya nak jumpa lagi. Siapa nama awak?",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 15",
+   "before": "Saya {name}. Wah, saya langsung masuk catatan, nih?",
+   "after": "Saya {name}. Wah, saya terus masuk catatan ke ni?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 16",
+   "before": "Masuk, dong. Nomor satu hari ini.",
+   "after": "Masuklah. Nombor satu hari ini.",
+   "why": "인니어→말레이어 어휘"
+  }
+ ],
+ "doubt": [
+  "턴 10-11: 멜라카→카메론 하일랜드 직행 버스는 현실과 다를 수 있음(동쪽 이동 설정 유지용), 종점 Kuantan 은 Banyuwangi 대응 임의 선택",
+  "턴 6: gudeg(족자 음식) → asam pedas(멜라카 음식)로 대체"
+ ]
+}

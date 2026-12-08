@@ -1,0 +1,153 @@
+{
+ "ep": "l3_12",
+ "file": "assets/data/dialogues/R3/friends/l3_12.json",
+ "turns": 16,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "tolongin aku, dong",
+   "after": "tolong aku lah",
+   "why": "tolongin→tolong, dong→lah"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Tega banget",
+   "after": "Tergamak kau",
+   "why": "Tega banget→Tergamak kau"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "terserah kamu",
+   "after": "terpulang pada kau",
+   "why": "terserah→terpulang"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Makasih banget",
+   "after": "Terima kasih banyak",
+   "why": "Makasih banget→Terima kasih banyak"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "Jangan bilang",
+   "after": "Jangan cakap",
+   "why": "bilang→cakap"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "lagi bokek",
+   "after": "tengah pokai",
+   "why": "lagi bokek→tengah pokai"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ayu, tolongin aku, dong. Ini darurat banget.",
+   "after": "Ayu, tolong aku lah. Ini kecemasan sangat.",
+   "why": "darurat→kecemasan"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kenapa? Mukamu seram banget, kayak habis lihat hantu.",
+   "after": "Kenapa? Muka kau seram sangat, macam baru nampak hantu.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kartu ATM-ku ketelan mesin, dompetku kosong.",
+   "after": "Kad ATM aku tertelan dalam mesin, dompet aku kosong.",
+   "why": "ketelan→tertelan"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aduh, kasihan. Terus kamu butuh berapa?",
+   "after": "Aduh, kesian. Habis kau perlu berapa?",
+   "why": "butuh→perlu(금기)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Seratus ribu aja, besok langsung aku balikin.",
+   "after": "Lima puluh ringgit je, esok terus aku bayar balik.",
+   "why": "seratus ribu→lima puluh ringgit(화폐), besok→esok"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "십만 루피아만. 내일 바로 갚을게.",
+   "after": "오십 링깃만. 내일 바로 갚을게.",
+   "why": "seratus ribu→lima puluh ringgit(화폐), besok→esok"
+  },
+  {
+   "where": "turn 6",
+   "before": "Hmm, seratus ribu. Bunganya berapa persen, nih?",
+   "after": "Hmm, lima puluh ringgit. Faedahnya berapa peratus, ni?",
+   "why": "화폐, bunga→faedah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Ya ampun, Ayu. Tega banget kamu sama teman sendiri.",
+   "after": "Ya Allah, Ayu. Tergamak kau buat kawan sendiri macam ni.",
+   "why": "Ya ampun→Ya Allah, teman→kawan"
+  },
+  {
+   "where": "turn 8",
+   "before": "Bercanda. Tapi biar sah, kita foto dulu buat bukti.",
+   "after": "Gurau je. Tapi supaya sah, kita ambil gambar dulu sebagai bukti.",
+   "why": "foto→gambar"
+  },
+  {
+   "where": "turn 9",
+   "before": "Iya, iya, terserah kamu. Kamu penyelamatku, pasti masuk surga.",
+   "after": "Yalah, yalah, terpulang pada kau. Kau penyelamat aku, mesti masuk syurga.",
+   "why": "surga→syurga"
+  },
+  {
+   "where": "turn 10",
+   "before": "Amin. Bentar, aku ambil dompet dulu.",
+   "after": "Amin. Kejap, aku ambil dompet dulu.",
+   "why": "bentar→kejap"
+  },
+  {
+   "where": "turn 11",
+   "before": "Makasih banget, ya. Aku belum makan dari pagi.",
+   "after": "Terima kasih banyak, ya. Aku belum makan dari pagi.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 12",
+   "before": "Eh, tunggu. Kok dompetku isinya cuma dua puluh ribu?",
+   "after": "Eh, tunggu. Kenapa dompet aku ada sepuluh ringgit je?",
+   "why": "화폐(dua puluh ribu→sepuluh ringgit)"
+  },
+  {
+   "where": "turn 12 ko",
+   "before": "어, 잠깐. 내 지갑에 왜 이만밖에 없지?",
+   "after": "내 지갑에 왜 십 링깃밖에 없지?",
+   "why": "화폐(dua puluh ribu→sepuluh ringgit)"
+  },
+  {
+   "where": "turn 13",
+   "before": "Hah? Jangan bilang kamu juga lagi bokek.",
+   "after": "Hah? Jangan cakap kau pun tengah pokai.",
+   "why": "bokek→pokai"
+  },
+  {
+   "where": "turn 14",
+   "before": "Sebenarnya, tadi aku juga mau pinjam ke kamu.",
+   "after": "Sebenarnya, tadi aku pun nak pinjam kat kau.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 15",
+   "before": "Ya sudah, dua puluh ribu cukup buat mi ayam semangkuk.",
+   "after": "Tak apalah, sepuluh ringgit cukup untuk semangkuk mi ayam.",
+   "why": "화폐, buat→untuk"
+  },
+  {
+   "where": "turn 15 ko",
+   "before": "됐다, 이만이면 닭고기 국수 한 그릇은 먹겠네.",
+   "after": "됐다, 십 링깃이면 닭고기 국수 한 그릇은 먹겠네.",
+   "why": "화폐, buat→untuk"
+  }
+ ],
+ "doubt": []
+}

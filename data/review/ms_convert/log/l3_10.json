@@ -1,0 +1,141 @@
+{
+ "ep": "l3_10",
+ "file": "assets/data/dialogues/R3/friends/l3_10.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "jujur deh",
+   "after": "jujur lah",
+   "why": "deh→lah"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Kepo banget",
+   "after": "Penyibuk betul",
+   "why": "Kepo→Penyibuk(말레이 표현)"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Penasaran aja",
+   "after": "Saja nak tahu",
+   "why": "Penasaran aja→Saja nak tahu"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Masih ada lagi",
+   "after": "Ada lagi ke",
+   "why": "Masih ada lagi→Ada lagi ke"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "Masa, sih",
+   "after": "Ye ke",
+   "why": "Masa, sih→Ye ke"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "Jantungku hampir copot",
+   "after": "Jantung aku hampir luruh",
+   "why": "copot→luruh(말레이 관용구)"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "sekarang giliran kamu",
+   "after": "sekarang giliran kau",
+   "why": "kamu→kau"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia, jujur deh. Tipe idaman kamu kayak gimana, sih?",
+   "after": "Nadia, jujur lah. Orang idaman kau macam mana?",
+   "why": "tipe idaman→orang idaman, gimana→macam mana"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kok tiba-tiba nanya begitu? Kepo banget kamu.",
+   "after": "Kenapa tiba-tiba tanya macam tu? Penyibuk betul kau.",
+   "why": "kepo→penyibuk"
+  },
+  {
+   "where": "turn 3",
+   "before": "Penasaran aja. Ayo, sebutin satu-satu.",
+   "after": "Saja nak tahu. Jom, sebut satu-satu.",
+   "why": "ayo→jom"
+  },
+  {
+   "where": "turn 4",
+   "before": "Oke. Pertama, harus sayang kucing.",
+   "after": "Okey. Pertama, mesti sayang kucing.",
+   "why": "oke→okey, harus→mesti"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kucing? Gampang itu. Terus, yang kedua?",
+   "after": "Kucing? Senang je tu. Lepas tu, yang kedua?",
+   "why": "gampang→senang(말레이 = 쉽다)"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sabar. Sabarnya kayak dokter ngadepin pasien yang rewel.",
+   "after": "Sabar. Sabar macam doktor menghadapi pesakit yang banyak kerenah.",
+   "why": "dokter→doktor, rewel→banyak kerenah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Hmm, lumayan berat. Yang ketiga apa?",
+   "after": "Hmm, agak berat. Yang ketiga apa?",
+   "why": "lumayan→agak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kalau ada proyek kelompok, dia nggak kabur pas susah.",
+   "after": "Kalau ada projek berkumpulan, dia tak lari bila susah.",
+   "why": "proyek kelompok→projek berkumpulan, nggak→tak"
+  },
+  {
+   "where": "turn 9",
+   "before": "Waduh, syaratmu banyak juga, ya. Masih ada lagi?",
+   "after": "Alamak, banyak juga syarat kau, ya. Ada lagi ke?",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 10",
+   "before": "Satu lagi. Tinggalnya di lantai tiga, kos warna hijau.",
+   "after": "Satu lagi. Tinggal di tingkat tiga, rumah sewa warna hijau.",
+   "why": "lantai→tingkat, kos→rumah sewa"
+  },
+  {
+   "where": "turn 11",
+   "before": "Tunggu. Lantai tiga, kos hijau, itu kan tempatku?",
+   "after": "Tunggu. Tingkat tiga, rumah sewa hijau, itu kan tempat aku?",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 12",
+   "before": "Masa, sih? Kebetulan banget, ya.",
+   "after": "Ye ke? Kebetulan betul, ya.",
+   "why": "masa sih→ye ke"
+  },
+  {
+   "where": "turn 13",
+   "before": "Nadia, jangan bercanda. Jantungku hampir copot, nih.",
+   "after": "Nadia, jangan main-main. Jantung aku hampir luruh, ni.",
+   "why": "bercanda→main-main"
+  },
+  {
+   "where": "turn 14",
+   "before": "Sudah, sekarang giliran kamu. Tipe kamu kayak gimana?",
+   "after": "Dah, sekarang giliran kau. Orang idaman kau macam mana?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 15",
+   "before": "Yang suka bikin syarat aneh-aneh.",
+   "after": "Orang yang suka buat syarat pelik-pelik.",
+   "why": "aneh→pelik"
+  }
+ ],
+ "doubt": []
+}

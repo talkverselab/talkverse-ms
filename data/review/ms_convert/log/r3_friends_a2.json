@@ -1,0 +1,135 @@
+{
+ "ep": "r3_friends_a2",
+ "file": "assets/data/dialogues/R3/friends/r3_friends_a2.json",
+ "turns": 13,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "오랜 친구 Raka가 같이 카페를 차리자며 사업계획서를 내민다",
+   "after": "오랜 친구 Amir가 같이 카페를 차리자며 사업계획서를 내민다",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Pikir-pikir dulu",
+   "after": "Fikir-fikir dulu",
+   "why": "Pikir→Fikir(말레이 철자)"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kali ini serius, ayo kita buka kafe bareng.",
+   "after": "Kali ini serius, jom kita buka kafe sama-sama.",
+   "why": "ayo→jom, bareng→sama-sama"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kamu bilang gitu tiap tahun sih.",
+   "after": "Kau cakap macam tu setiap tahun lah.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kali ini beda, aku bawa proposal bisnis.",
+   "after": "Kali ini lain, aku bawa proposal perniagaan.",
+   "why": "beda→lain, bisnis→perniagaan"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "proposal bisnis = 사업계획서",
+   "after": "proposal perniagaan = 사업계획서",
+   "why": "bisnis→perniagaan"
+  },
+  {
+   "where": "turn 4",
+   "before": "Modal awalnya berapa?",
+   "after": "Modal awal berapa?",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kita bagi dua, tiga bulan udah balik modal.",
+   "after": "Kita bahagi dua, tiga bulan dah balik modal.",
+   "why": "bagi→bahagi, udah→dah"
+  },
+  {
+   "where": "turn 6",
+   "before": "Untungnya kapan sih? Terlalu optimis.",
+   "after": "Untungnya bila? Terlalu optimis.",
+   "why": "kapan→bila, sih 삭제"
+  },
+  {
+   "where": "turn 7",
+   "before": "Modalnya nggak banyak, sewa juga gratis.",
+   "after": "Modalnya tak banyak, sewa pun percuma.",
+   "why": "gratis→percuma, nggak→tak"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "Modal = 자본",
+   "after": "percuma = 무료",
+   "why": "gratis→percuma"
+  },
+  {
+   "where": "turn 8",
+   "before": "Gratis? Di mana tempatnya?",
+   "after": "Percuma? Di mana tempatnya?",
+   "why": "gratis→percuma"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "gratis = 무료",
+   "after": "percuma = 무료",
+   "why": "gratis→percuma"
+  },
+  {
+   "where": "turn 9",
+   "before": "Di garasi rumah kamu.",
+   "after": "Di garaj rumah kau.",
+   "why": "garasi→garaj, kamu→kau"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "garasi = 차고",
+   "after": "garaj = 차고",
+   "why": "garasi→garaj"
+  },
+  {
+   "where": "turn 11",
+   "before": "Ibu kamu udah setuju, bahkan mau jadi barista.",
+   "after": "Mak kau dah setuju, siap nak jadi barista.",
+   "why": "ibu→mak, bahkan→siap, mau→nak"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kamu tanya ibu dulu sebelum aku?",
+   "after": "Kau tanya mak dulu sebelum aku?",
+   "why": "ibu→mak"
+  },
+  {
+   "where": "turn 12 note",
+   "before": "ibu = 엄마",
+   "after": "mak = 엄마",
+   "why": "ibu→mak"
+  },
+  {
+   "where": "turn 13",
+   "before": "Iya dong, pikir-pikir dulu ya.",
+   "after": "Ya lah, fikir-fikir dulu ya.",
+   "why": "iya dong→ya lah, pikir→fikir"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "Pikir-pikir dulu = 일단 생각해 봐",
+   "after": "Fikir-fikir dulu = 일단 생각해 봐",
+   "why": "철자"
+  }
+ ],
+ "doubt": []
+}

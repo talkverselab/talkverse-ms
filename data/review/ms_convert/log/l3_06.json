@@ -1,0 +1,143 @@
+{
+ "ep": "l3_06",
+ "file": "assets/data/dialogues/R3/friends/l3_06.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers.B",
+   "before": "Bapak",
+   "after": "Encik",
+   "why": "Bapak→Encik"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "Numpang tanya",
+   "after": "Tumpang tanya",
+   "why": "Numpang→Tumpang"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "Kira-kira jauh nggak",
+   "after": "Kira-kira jauh tak",
+   "why": "nggak→tak"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "sebentar lagi sampai",
+   "after": "sekejap lagi sampai",
+   "why": "sebentar→sekejap(입말)"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Romantis apanya",
+   "after": "Romantik konon",
+   "why": "Romantis apanya→Romantik konon"
+  },
+  {
+   "where": "expression_notes[3].ko",
+   "before": "로맨틱은 무슨 — 상대 말을 웃으며 부정할 때(~ apanya)",
+   "after": "로맨틱은 무슨 — 상대 말을 웃으며 부정할 때(~ konon)",
+   "why": "Romantis apanya→Romantik konon"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "Ya begitulah jodoh",
+   "after": "Begitulah jodoh",
+   "why": "Ya begitulah→Begitulah(말레이 입말)"
+  },
+  {
+   "where": "turn 1",
+   "before": "Permisi, Kak. Numpang tanya, stasiun ke arah mana, ya?",
+   "after": "Maaf, Kak. Tumpang tanya, stesen ke arah mana, ya?",
+   "why": "permisi(부를 때)→maaf, stasiun→stesen"
+  },
+  {
+   "where": "turn 2",
+   "before": "Oh, stasiun. Bapak lurus aja, nanti lewat kampus, terus belok kiri.",
+   "after": "Oh, stesen. Pak Cik jalan terus saja, nanti lalu kampus, kemudian belok kiri.",
+   "why": "Bapak→Pak Cik, lurus→terus, lalu→lalu(지나다)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kira-kira jauh nggak, Kak? Saya agak buru-buru.",
+   "after": "Kira-kira jauh tak, Kak? Saya agak tergesa-gesa.",
+   "why": "인니 입말→말레이 입말, buru-buru→tergesa-gesa"
+  },
+  {
+   "where": "turn 4",
+   "before": "Jalan kaki sekitar lima belas menit, Pak.",
+   "after": "Jalan kaki dalam lima belas minit, Pak Cik.",
+   "why": "Pak→Pak Cik, menit→minit"
+  },
+  {
+   "where": "turn 5",
+   "before": "Waduh, lima belas menit. Kereta istri saya sebentar lagi sampai.",
+   "after": "Alamak, lima belas minit. Tren isteri saya sekejap lagi sampai.",
+   "why": "kereta(기차)→tren, istri→isteri"
+  },
+  {
+   "where": "turn 6",
+   "before": "Oh, mau jemput istri. Pantas Bapak bawa bunga.",
+   "after": "Oh, nak ambil isteri. Patutlah Pak Cik bawa bunga.",
+   "why": "jemput(말레이=초대)→ambil, pantas→patutlah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Iya, hari ini hari khusus. Dulu kami kenalan di stasiun itu.",
+   "after": "Ya, hari ini hari istimewa. Dulu kami berkenalan di stesen itu.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 8",
+   "before": "Wah, kisahnya romantis banget, Pak.",
+   "after": "Wah, kisahnya romantik sangat, Pak Cik.",
+   "why": "romantis→romantik, banget→sangat"
+  },
+  {
+   "where": "turn 9",
+   "before": "Romantis apanya. Dulu saya salah duduk di kursi dia, terus dimarahi.",
+   "after": "Romantik konon. Dulu saya tersalah duduk kerusi dia, lepas tu kena marah.",
+   "why": "인니어→말레이어 어휘, dimarahi→kena marah"
+  },
+  {
+   "where": "turn 10",
+   "before": "Lho, dimarahi kok malah jadi suami istri, Pak?",
+   "after": "Eh, kena marah tapi boleh jadi suami isteri, Pak Cik?",
+   "why": "kok→없앰, bisa 회피"
+  },
+  {
+   "where": "turn 11",
+   "before": "Ya begitulah jodoh, Kak. Aduh, saya harus cepat.",
+   "after": "Begitulah jodoh, Kak. Aduh, saya kena cepat.",
+   "why": "harus→kena"
+  },
+  {
+   "where": "turn 12",
+   "before": "Ayo, Pak, saya anter aja. Saya tahu jalan pintas.",
+   "after": "Jom, Pak Cik, saya hantar je. Saya tahu jalan pintas.",
+   "why": "ayo→jom, anter→hantar, aja→je"
+  },
+  {
+   "where": "turn 13",
+   "before": "Wah, terima kasih banyak. Kakak baik sekali.",
+   "after": "Wah, terima kasih banyak. Kakak baik sangat.",
+   "why": "sekali→sangat"
+  },
+  {
+   "where": "turn 14",
+   "before": "Sama-sama, Pak. Yang penting Bapak jangan salah kursi lagi.",
+   "after": "Sama-sama, Pak Cik. Yang penting Pak Cik jangan tersalah kerusi lagi.",
+   "why": "인니어→말레이어 어휘"
+  },
+  {
+   "where": "turn 15",
+   "before": "Kali ini saya salah jalan saja cukup.",
+   "after": "Kali ini cukuplah saya tersalah jalan saja.",
+   "why": "인니어→말레이어 어휘"
+  }
+ ],
+ "doubt": [
+  "speakers.B: 표의 Bapak→Encik 를 따랐으나 대사에서는 나이 든 이웃 느낌의 Pak Cik 으로 부름(호칭 규칙)"
+ ]
+}

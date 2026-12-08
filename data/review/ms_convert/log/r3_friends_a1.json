@@ -1,0 +1,123 @@
+{
+ "ep": "r3_friends_a1",
+ "file": "assets/data/dialogues/R3/friends/r3_friends_a1.json",
+ "turns": 13,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "Salah paham",
+   "after": "Salah faham",
+   "why": "paham→faham(말레이 철자)"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Jujur saja",
+   "after": "Jujur je",
+   "why": "Jujur saja→Jujur je(입말)"
+  },
+  {
+   "where": "turn 1",
+   "before": "Jujur saja, kemarin di grup itu soal aku kan?",
+   "after": "Jujur je, semalam dalam grup tu pasal aku kan?",
+   "why": "kemarin→semalam, soal→pasal"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Jujur saja = 솔직히",
+   "after": "Jujur je = 솔직히",
+   "why": "표현 변경에 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Yang mana sih? Aku nggak ngeh.",
+   "after": "Yang mana? Aku tak perasan.",
+   "why": "sih 삭제, nggak ngeh→tak perasan"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "nggak ngeh = 알아채지 못하다",
+   "after": "tak perasan = 알아채지 못하다",
+   "why": "nggak ngeh→tak perasan"
+  },
+  {
+   "where": "turn 3",
+   "before": "Yang bilang selalu telat dan pura-pura sibuk.",
+   "after": "Yang kata aku selalu lambat dan pura-pura sibuk.",
+   "why": "bilang→kata, telat→lambat"
+  },
+  {
+   "where": "turn 4",
+   "before": "Salah paham banget. Bukan soal kamu.",
+   "after": "Salah faham betul. Bukan pasal kau.",
+   "why": "banget→betul, kamu→kau, 철자"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "Salah paham = 오해",
+   "after": "Salah faham = 오해",
+   "why": "철자"
+  },
+  {
+   "where": "turn 5",
+   "before": "Salah paham? Namanya aja nggak disebut, tapi jelas.",
+   "after": "Salah faham? Nama je tak disebut, tapi jelas.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Bukan begitu maksudnya. Itu soal kucing baru.",
+   "after": "Bukan begitu maksudnya. Tu pasal kucing baru.",
+   "why": "itu→tu, soal→pasal"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kucing bisa pura-pura sibuk?",
+   "after": "Kucing boleh pura-pura sibuk?",
+   "why": "bisa→boleh"
+  },
+  {
+   "where": "turn 8",
+   "before": "Tiap aku kerja, dia duduk di laptop.",
+   "after": "Setiap kali aku kerja, dia duduk atas laptop.",
+   "why": "tiap→setiap kali"
+  },
+  {
+   "where": "turn 9",
+   "before": "Terus yang keliling sampai subuh?",
+   "after": "Habis yang merayau sampai subuh?",
+   "why": "terus→habis, keliling→merayau"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "keliling = 돌아다니다",
+   "after": "merayau = 돌아다니다",
+   "why": "keliling→merayau"
+  },
+  {
+   "where": "turn 10",
+   "before": "Iya, dia keluyuran di luar sampai pagi.",
+   "after": "Ya, dia merayau di luar sampai pagi.",
+   "why": "iya→ya, keluyuran→merayau"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "keluyuran = 어슬렁거리다",
+   "after": "merayau = 어슬렁거리다",
+   "why": "keluyuran→merayau"
+  },
+  {
+   "where": "turn 12",
+   "before": "Besok kalau ada apa-apa, tanya aku dulu ya.",
+   "after": "Esok kalau ada apa-apa, tanya aku dulu ya.",
+   "why": "besok→esok"
+  },
+  {
+   "where": "turn 13",
+   "before": "Tapi kenapa nama kucingnya Bos Besar?",
+   "after": "Tapi kenapa nama kucing tu Bos Besar?",
+   "why": "itu→tu"
+  }
+ ],
+ "doubt": []
+}

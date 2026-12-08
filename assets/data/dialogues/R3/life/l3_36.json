@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l3_36",
  "free": false,
  "island": "life",
@@ -13,17 +14,17 @@
  "register": "casual",
  "kick": "5단계를 외치다 1단계로 내려왔는데, 그것만 다 먹어도 아무도 못 오른 챔피언 벽에 걸린다",
  "expressions": [
-  "mau pesan apa",
+  "nak pesan apa",
   "yang paling pedas",
-  "jago makan pedas",
-  "kalau begitu",
-  "gaya-gayaan",
-  "buat jaga-jaga",
+  "kuat makan pedas",
+  "kalau macam tu",
+  "berlagak",
+  "untuk berjaga-jaga",
   "sampai sekarang"
  ],
  "expression_notes": [
   {
-   "id": "mau pesan apa",
+   "id": "nak pesan apa",
    "ko": "뭐 주문하시겠어요? — 가게에서 주문받을 때"
   },
   {
@@ -31,19 +32,19 @@
    "ko": "제일 매운 것 — yang paling 으로 '가장 ~한 것'"
   },
   {
-   "id": "jago makan pedas",
-   "ko": "매운 걸 잘 먹는다 — jago 로 '~을 잘한다'"
+   "id": "kuat makan pedas",
+   "ko": "매운 걸 잘 먹는다 — kuat 로 '~을 잘 견딘다'"
   },
   {
-   "id": "kalau begitu",
+   "id": "kalau macam tu",
    "ko": "그렇다면 — 상대 말을 듣고 마음을 바꿀 때"
   },
   {
-   "id": "gaya-gayaan",
+   "id": "berlagak",
    "ko": "허세 부리기, 폼 잡기 — 괜히 센 척할 때"
   },
   {
-   "id": "buat jaga-jaga",
+   "id": "untuk berjaga-jaga",
    "ko": "혹시 모르니까 — 만일에 대비할 때"
   },
   {
@@ -57,7 +58,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Selamat malam, Kak, mau pesan apa?",
+   "id": "Selamat malam, Kak, nak pesan apa?",
    "rd": "슬라맛 말람, 깍, 마우 쁘산 아빠?",
    "ko": "어서 오세요, 뭐 주문하시겠어요?",
    "tags": [],
@@ -93,7 +94,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Nasi goreng satu, Mbak, yang paling pedas, ya.",
+   "id": "Nasi goreng satu, Kak, yang paling pedas, ya.",
    "rd": "나시 고렝 사뚜, 음박, 양 빨링 뻬다스, 야.",
    "ko": "나시고렝 하나요, 제일 매운 걸로요.",
    "tags": [],
@@ -129,7 +130,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Yakin, Kak? Pedasnya ada level satu sampai lima.",
+   "id": "Betul ke, Kak? Tahap pedasnya ada satu sampai lima.",
    "rd": "야낀, 깍? 쁘다스냐 아다 르플 사뚜 삼빠이 리마.",
    "ko": "정말요? 맵기가 1단계부터 5단계까지 있어요.",
    "tags": [],
@@ -165,7 +166,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Level lima dong, saya kan jago makan pedas.",
+   "id": "Tahap lima lah, saya kan kuat makan pedas.",
    "rd": "르플 리마 동, 사야 깐 자고 마깐 뻬다스.",
    "ko": "당연히 5단계죠, 저 매운 거 잘 먹거든요.",
    "tags": [],
@@ -201,7 +202,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Level satu di sini aja pakai sepuluh cabai rawit, Kak.",
+   "id": "Tahap satu kat sini pun guna sepuluh biji cili padi, Kak.",
    "rd": "르플 사뚜 디 시니 아자 빠까이 스뿔루흐 짜바이 라윗, 깍.",
    "ko": "여기는 1단계만 해도 매운 고추가 열 개 들어가요.",
    "tags": [],
@@ -242,7 +243,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Sepuluh? Terus level lima berapa cabainya?",
+   "id": "Sepuluh? Habis tahap lima berapa biji cilinya?",
    "rd": "스뿔루흐? 뜨루스 르플 리마 브라빠 짜바이냐?",
    "ko": "열 개요? 그럼 5단계는 몇 개예요?",
    "tags": [],
@@ -278,7 +279,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Lima puluh, Kak, itu masakan andalan warung ini.",
+   "id": "Lima puluh, Kak, itu menu utama warung ni.",
    "rd": "리마 뿔루흐, 깍, 이뚜 마사깐 안달란 와룽 이니.",
    "ko": "오십 개요, 그게 이 가게 간판 요리예요.",
    "tags": [],
@@ -314,7 +315,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Eh… kalau begitu level tiga aja deh.",
+   "id": "Eh… kalau macam tu tahap tiga je lah.",
    "rd": "에… 깔라우 브기뚜 르플 띠가 아자 데흐.",
    "ko": "어… 그럼 그냥 3단계로 할게요.",
    "tags": [],
@@ -335,7 +336,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Kemarin ada yang pesan level tiga, perutnya ribut sampai pagi.",
+   "id": "Semalam ada yang pesan tahap tiga, perutnya memulas sampai pagi.",
    "rd": "끄마린 아다 양 쁘산 르플 띠가, 쁘룻냐 리붓 삼빠이 빠기.",
    "ko": "어제 3단계 시킨 분은 아침까지 배 속이 난리였대요.",
    "tags": [],
@@ -386,7 +387,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Level satu, Mbak, saya nggak mau gaya-gayaan lagi.",
+   "id": "Tahap satu, Kak, saya tak nak berlagak lagi.",
    "rd": "르플 사뚜, 음박, 사야 응각 마우 가야-가야안 라기.",
    "ko": "1단계요, 이제 허세 안 부릴게요.",
    "tags": [],
@@ -427,7 +428,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Sip, Kak. Minumnya es teh pakai es batu banyak?",
+   "id": "Baik, Kak. Minumnya teh ais, nak ais banyak?",
    "rd": "십, 깍. 미눔냐 에스 떼흐 빠까이 에스 바뚜 바냑?",
    "ko": "네. 음료는 얼음 많이 넣은 아이스티로 드릴까요?",
    "tags": [],
@@ -468,7 +469,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Iya, es batunya yang banyak, buat jaga-jaga.",
+   "id": "Ya, ais banyak, untuk berjaga-jaga.",
    "rd": "이야, 에스 바뚜냐 양 바냑, 부앗 자가-자가.",
    "ko": "네, 얼음 많이요, 혹시 모르니까.",
    "tags": [],
@@ -504,7 +505,7 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Kalau habis, foto Kakak layak dipajang di dinding juara.",
+   "id": "Kalau habis, gambar Kakak layak digantung di dinding juara.",
    "rd": "깔라우 하비스, 포또 까깍 라약 디빠장 디 딘딩 주아라.",
    "ko": "다 드시면 손님 사진이 챔피언 벽에 걸릴 자격이 생겨요.",
    "tags": [],
@@ -545,7 +546,7 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Level satu aja bisa masuk dinding juara?",
+   "id": "Tahap satu je boleh masuk dinding juara?",
    "rd": "르플 사뚜 아자 비사 마숙 딘딩 주아라?",
    "ko": "1단계만 먹어도 챔피언 벽에 올라가요?",
    "tags": [],
@@ -586,7 +587,7 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Bisa, Kak, sampai sekarang dindingnya masih kosong.",
+   "id": "Boleh, Kak, sampai sekarang dindingnya masih kosong.",
    "rd": "비사, 깍, 삼빠이 스까랑 딘딩냐 마시흐 꼬송.",
    "ko": "네, 지금까지 그 벽이 텅 비어 있거든요.",
    "tags": [],

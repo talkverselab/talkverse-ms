@@ -1,44 +1,45 @@
 {
+ "lang": "ms",
  "id": "l3_04",
  "free": false,
  "island": "friends",
  "kind": "short",
  "title": "물 무서워하던 애가",
  "emoji": "🤝",
- "scene": "몇 년 만에 만난 동창 Dimas 와 근황을 나누는 대화",
+ "scene": "몇 년 만에 만난 동창 Hafiz 와 근황을 나누는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
  "kick": "체육 꼴찌가 서핑 강사가 됐고, 남은 꿈은 나한테 수영 가르치기.",
  "expressions": [
-  "Ya ampun",
-  "Coba tebak",
-  "pelan-pelan akhirnya bisa",
-  "Gila, keren banget",
-  "masih ingat aja",
+  "Ya Allah",
+  "Cuba teka",
+  "perlahan-lahan akhirnya boleh",
+  "Gila, hebatlah",
+  "masih ingat lagi",
   "Mana mungkin aku lupa"
  ],
  "expression_notes": [
   {
-   "id": "Ya ampun",
+   "id": "Ya Allah",
    "ko": "세상에 — 놀라거나 반가울 때 터져 나오는 말"
   },
   {
-   "id": "Coba tebak",
+   "id": "Cuba teka",
    "ko": "맞혀 봐 — 바로 답하지 않고 뜸 들일 때"
   },
   {
-   "id": "pelan-pelan akhirnya bisa",
+   "id": "perlahan-lahan akhirnya boleh",
    "ko": "천천히 하다 보니 결국 되더라 — 꾸준히 해서 해낸 얘기를 할 때"
   },
   {
-   "id": "Gila, keren banget",
+   "id": "Gila, hebatlah",
    "ko": "미쳤다, 진짜 멋있다 — 친구 소식에 크게 감탄할 때"
   },
   {
-   "id": "masih ingat aja",
+   "id": "masih ingat lagi",
    "ko": "그걸 아직도 기억하네 — 상대가 옛일을 꺼내 민망할 때"
   },
   {
@@ -52,9 +53,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Dimas? Ya ampun, ini beneran kamu?",
+   "id": "Hafiz? Ya Allah, betul-betul kau ke ni?",
    "rd": "디마스? 야 암뿐, 이니 브느란 까무?",
-   "ko": "Dimas? 세상에, 진짜 너야?",
+   "ko": "Hafiz? 세상에, 진짜 너야?",
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
@@ -73,7 +74,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "{name}! Sudah berapa tahun ya kita nggak ketemu?",
+   "id": "{name}! Dah berapa tahun kita tak jumpa ni?",
    "rd": "{name}! 수다흐 브라빠 따훈 야 끼따 응각 끄뜨무?",
    "ko": "{name}! 우리 못 본 지 몇 년이냐?",
    "tags": [],
@@ -109,7 +110,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Lama banget. Eh, kulitmu kok jadi gelap begini?",
+   "id": "Lama gila. Eh, kenapa kulit kau gelap sangat ni?",
    "rd": "라마 방읏. 에, 꿀릿무 꼭 자디 글랍 브기니?",
    "ko": "진짜 오래됐지. 근데 너 피부가 왜 이렇게 탔어?",
    "tags": [],
@@ -145,7 +146,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Aku sekarang tinggal di daerah pantai, tiap hari kena matahari.",
+   "id": "Aku sekarang tinggal di kawasan pantai, hari-hari kena matahari.",
    "rd": "아꾸 스까랑 띵갈 디 다으라흐 빤따이, 띠압 하리 끄나 마따하리.",
    "ko": "나 지금 바닷가 동네 살아. 날마다 햇볕 쬐거든.",
    "tags": [],
@@ -196,7 +197,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Di pantai? Kerja apa kamu di sana?",
+   "id": "Di pantai? Kau kerja apa kat sana?",
    "rd": "디 빤따이? 끄르자 아빠 까무 디 사나?",
    "ko": "바닷가? 거기서 무슨 일 하는데?",
    "tags": [],
@@ -222,7 +223,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Coba tebak. Dulu aku paling lemah di pelajaran apa?",
+   "id": "Cuba teka. Dulu aku paling lemah dalam subjek apa?",
    "rd": "쪼바 뜨박. 둘루 아꾸 빨링 르마흐 디 쁠라자란 아빠?",
    "ko": "맞혀 봐. 옛날에 내가 제일 못했던 과목이 뭐였지?",
    "tags": [],
@@ -268,7 +269,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Olahraga. Lari satu putaran aja kamu sudah pucat.",
+   "id": "Sukan. Lari satu pusingan je muka kau dah pucat.",
    "rd": "올라흐라가. 라리 사뚜 뿌따란 아자 까무 수다흐 뿌짯.",
    "ko": "체육. 한 바퀴만 뛰어도 얼굴이 하얘졌잖아.",
    "tags": [],
@@ -309,7 +310,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Nah, sekarang aku jadi pelatih selancar.",
+   "id": "Nah, sekarang aku jadi jurulatih selancar.",
    "rd": "나흐, 스까랑 아꾸 자디 쁠라띠흐 슬란짜르.",
    "ko": "그런 내가 지금 서핑 강사야.",
    "tags": [],
@@ -340,7 +341,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Serius? Kamu yang dulu takut air itu?",
+   "id": "Serius? Kau yang dulu takut air tu?",
    "rd": "스리우스? 까무 양 둘루 따꿋 아이르 이뚜?",
    "ko": "진짜? 물 무서워하던 네가?",
    "tags": [],
@@ -371,7 +372,7 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Serius. Aku kerja sambil belajar, pelan-pelan akhirnya bisa.",
+   "id": "Serius. Aku kerja sambil belajar, perlahan-lahan akhirnya boleh.",
    "rd": "스리우스. 아꾸 끄르자 삼빌 블라자르, 쁠란-쁠란 악히르냐 비사.",
    "ko": "진짜야. 일하면서 배웠어. 천천히 하다 보니 되더라.",
    "tags": [],
@@ -417,7 +418,7 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Gila, keren banget. Kedengarannya asyik hidupmu sekarang.",
+   "id": "Gila, hebatlah. Dengar macam seronok hidup kau sekarang.",
    "rd": "길라, 께렌 방읏. 끄등아란냐 아식 히둡무 스까랑.",
    "ko": "미쳤다, 진짜 멋있다. 요즘 사는 게 재밌겠는데.",
    "tags": [],
@@ -458,7 +459,7 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Asyik, sih. Tapi ada satu yang belum tercapai.",
+   "id": "Seronok jugak. Tapi ada satu benda yang belum tercapai.",
    "rd": "아식, 시흐. 따삐 아다 사뚜 양 블룸 뜨르짜빠이.",
    "ko": "재밌긴 해. 근데 아직 못 이룬 게 하나 있어.",
    "tags": [],
@@ -494,7 +495,7 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Apa itu? Punya sekolah selancar sendiri?",
+   "id": "Apa tu? Nak buka sekolah selancar sendiri?",
    "rd": "아빠 이뚜? 뿌냐 스꼴라흐 슬란짜르 슨디리?",
    "ko": "뭔데? 네 서핑 학교 차리는 거?",
    "tags": [],
@@ -530,7 +531,7 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Ngajarin kamu berenang. Kamu dulu juga takut air, kan?",
+   "id": "Ajar kau berenang. Kau dulu pun takut air, kan?",
    "rd": "은가자린 까무 브르낭. 까무 둘루 주가 따꿋 아이르, 깐?",
    "ko": "너 수영 가르치는 거. 너도 옛날에 물 무서워했잖아.",
    "tags": [],
@@ -566,7 +567,7 @@
   {
    "num": 15,
    "speaker": "A",
-   "id": "Waduh, masih ingat aja kamu.",
+   "id": "Alamak, masih ingat lagi kau.",
    "rd": "와두흐, 마시흐 잉앗 아자 까무.",
    "ko": "아이고, 그걸 아직도 기억하네.",
    "tags": [],

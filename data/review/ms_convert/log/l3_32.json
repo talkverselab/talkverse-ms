@@ -1,0 +1,167 @@
+{
+ "ep": "l3_32",
+ "file": "assets/data/dialogues/R3/life/l3_32.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "kick",
+   "before": "구만을 불렀는데 팔만에 주더니, 기분 좋아진 내가 두 장을 사게 만드는 게 상인의 진짜 수",
+   "after": "사십오 링깃을 불렀는데 사십 링깃에 주더니, 기분 좋아진 내가 두 장을 사게 만드는 게 상인의 진짜 수",
+   "why": "화폐 환산(구만→사십오 링깃, 팔만→사십 링깃)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Pedagang",
+   "after": "Peniaga",
+   "why": "Pedagang→Peniaga"
+  },
+  {
+   "where": "expressions[0]",
+   "before": "Bisa kurang nggak",
+   "after": "Boleh kurang tak",
+   "why": "Bisa kurang nggak→Boleh kurang tak"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "saya nggak nawar lagi",
+   "after": "saya tak tawar lagi",
+   "why": "nggak nawar→tak tawar"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "Justru itu",
+   "after": "Sebab itulah",
+   "why": "Justru itu→Sebab itulah"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "kok malah",
+   "after": "kenapa pula",
+   "why": "kok malah→kenapa pula"
+  },
+  {
+   "where": "expressions[6]",
+   "before": "intinya memang itu",
+   "after": "intipatinya memang itu",
+   "why": "intinya→intipatinya"
+  },
+  {
+   "where": "turn 1",
+   "before": "Bu, taplak meja batik ini berapa harganya?",
+   "after": "Mak Cik, alas meja batik ni berapa harganya?",
+   "why": "Bu→Mak Cik, taplak→alas meja"
+  },
+  {
+   "where": "turn 2",
+   "before": "Yang gede seratus lima puluh ribu, Kak.",
+   "after": "Yang besar tu tujuh puluh lima ringgit, Kak.",
+   "why": "gede→besar, 루피아→링깃"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "큰 건 십오만 루피아예요.",
+   "after": "큰 건 칠십오 링깃이에요.",
+   "why": "gede→besar, 루피아→링깃"
+  },
+  {
+   "where": "turn 3",
+   "before": "Wah, mahal, Bu. Bisa kurang nggak?",
+   "after": "Wah, mahal, Mak Cik. Boleh kurang tak?",
+   "why": "Bu→Mak Cik, bisa→boleh"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ini batik tulis, Kak, bukan cetakan pabrik.",
+   "after": "Ni batik tulis, Kak, bukan cetakan kilang.",
+   "why": "pabrik→kilang"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sembilan puluh ribu, ya, Bu? Saya masih pelajar.",
+   "after": "Empat puluh lima ringgit, ya, Mak Cik? Saya masih pelajar.",
+   "why": "화폐, Bu→Mak Cik"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "구만 루피아에 해 주세요. 저 아직 학생이에요.",
+   "after": "사십오 링깃에 해 주세요. 저 아직 학생이에요.",
+   "why": "화폐, Bu→Mak Cik"
+  },
+  {
+   "where": "turn 6",
+   "before": "Aduh, belum balik modal itu, Kak.",
+   "after": "Aduh, belum balik modal tu, Kak.",
+   "why": "itu→tu"
+  },
+  {
+   "where": "turn 7",
+   "before": "Seratus ribu deh, Bu, saya nggak nawar lagi.",
+   "after": "Lima puluh ringgit lah, Mak Cik, saya tak tawar lagi.",
+   "why": "화폐, deh→lah"
+  },
+  {
+   "where": "turn 7 ko",
+   "before": "그럼 십만 루피아요, 더는 안 깎을게요.",
+   "after": "그럼 오십 링깃요, 더는 안 깎을게요.",
+   "why": "화폐, deh→lah"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kakak ini pembeli pertama yang datang hari ini, lho.",
+   "after": "Kakak ni pembeli pertama yang datang hari ni, tau.",
+   "why": "lho→tau"
+  },
+  {
+   "where": "turn 9",
+   "before": "Terus, Bu? Jadi nggak boleh, ya?",
+   "after": "Habis, Mak Cik? Jadi tak boleh, ya?",
+   "why": "Bu→Mak Cik"
+  },
+  {
+   "where": "turn 10",
+   "before": "Justru itu, buat penglaris Ibu kasih delapan puluh ribu.",
+   "after": "Sebab itulah, buat penglaris Mak Cik bagi empat puluh ringgit.",
+   "why": "Justru itu→Sebab itulah, kasih→bagi, 화폐"
+  },
+  {
+   "where": "turn 10 ko",
+   "before": "오히려 그래서, 마수걸이로 팔만 루피아에 줄게요.",
+   "after": "오히려 그래서, 마수걸이로 사십 링깃에 줄게요.",
+   "why": "Justru itu→Sebab itulah, kasih→bagi, 화폐"
+  },
+  {
+   "where": "turn 11",
+   "before": "Lho, kok malah lebih murah dari tawaran saya?",
+   "after": "Eh, kenapa pula lebih murah daripada tawaran saya?",
+   "why": "kok malah→kenapa pula, dari→daripada"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kakak nawarnya sopan, Ibu jadi senang.",
+   "after": "Kakak tawar dengan sopan, Mak Cik jadi gembira.",
+   "why": "senang(말레이 = 쉽다)→gembira"
+  },
+  {
+   "where": "turn 13",
+   "before": "Kalau begitu saya ambil dua, Bu, satu buat teman.",
+   "after": "Kalau macam tu saya ambil dua, Mak Cik, satu untuk kawan.",
+   "why": "teman→kawan"
+  },
+  {
+   "where": "turn 14",
+   "before": "Nah, intinya memang itu, Kak.",
+   "after": "Nah, intipatinya memang itu, Kak.",
+   "why": "intinya→intipatinya"
+  },
+  {
+   "where": "turn 15",
+   "before": "Wah, ternyata saya yang kena jurus Ibu.",
+   "after": "Wah, rupa-rupanya saya yang kena jurus Mak Cik.",
+   "why": "ternyata→rupa-rupanya, Ibu→Mak Cik"
+  }
+ ],
+ "doubt": [
+  "금액: 150/90/100/80 천 루피아의 비율을 RM75/45/50/40 으로 환산(kick 의 ko 도 맞춤)"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "ep": "l3_30",
+ "file": "assets/data/dialogues/R3/life/l3_30.json",
+ "turns": 16,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions[0]",
+   "before": "bagus nggak di aku",
+   "after": "okey tak kat aku",
+   "why": "bagus nggak di aku→okey tak kat aku"
+  },
+  {
+   "where": "expressions[1]",
+   "before": "bikin stres",
+   "after": "buat stres",
+   "why": "bikin→buat"
+  },
+  {
+   "where": "expression_notes[1].ko",
+   "before": "스트레스 받게 한다 — bikin + 상태로 '~하게 만든다'",
+   "after": "스트레스 받게 한다 — buat + 상태로 '~하게 만든다'",
+   "why": "bikin→buat"
+  },
+  {
+   "where": "expressions[2]",
+   "before": "Mahal sih, tapi",
+   "after": "Mahal memang mahal, tapi",
+   "why": "Mahal sih→Mahal memang mahal"
+  },
+  {
+   "where": "expressions[3]",
+   "before": "beli nggak, ya",
+   "after": "beli ke tak, ya",
+   "why": "beli nggak→beli ke tak"
+  },
+  {
+   "where": "expressions[4]",
+   "before": "bukan jodohku",
+   "after": "bukan jodoh aku",
+   "why": "-ku→aku"
+  },
+  {
+   "where": "expressions[5]",
+   "before": "kenapa baru bilang sekarang",
+   "after": "kenapa baru cakap sekarang",
+   "why": "bilang→cakap"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia, celana ini bagus nggak di aku?",
+   "after": "Nadia, seluar ni okey tak kat aku?",
+   "why": "celana→seluar, oke→okey"
+  },
+  {
+   "where": "turn 2",
+   "before": "Bagus banget, kakimu jadi kelihatan panjang.",
+   "after": "Cantik sangat, kaki kau nampak panjang.",
+   "why": "banget→sangat, kelihatan→nampak"
+  },
+  {
+   "where": "turn 3",
+   "before": "Tapi harganya bikin stres, empat ratus ribu.",
+   "after": "Tapi harganya buat stres, seratus ringgit.",
+   "why": "bikin→buat, 사십만 루피아→백 링깃"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "근데 가격이 스트레스야, 사십만 루피아.",
+   "after": "근데 가격이 스트레스야, 백 링깃.",
+   "why": "bikin→buat, 사십만 루피아→백 링깃"
+  },
+  {
+   "where": "turn 4",
+   "before": "Mahal sih, tapi kamu udah tiga kali balik ke sini.",
+   "after": "Mahal memang mahal, tapi kau dah tiga kali datang balik sini.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kalau robek-robek begini, cocok nggak buat kuliah?",
+   "after": "Kalau koyak-koyak macam ni, sesuai tak untuk pergi kuliah?",
+   "why": "robek→koyak, cocok→sesuai"
+  },
+  {
+   "where": "turn 6",
+   "before": "Cocok aja, cuma jangan dipakai ke rumahku.",
+   "after": "Sesuailah, cuma jangan pakai ke rumah aku.",
+   "why": "cocok aja→sesuailah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lho, kenapa nggak boleh?",
+   "after": "Eh, kenapa tak boleh?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Umiku galak banget soal celana robek, bisa dijahit paksa.",
+   "after": "Umi aku garang sangat pasal seluar koyak, boleh dijahit paksa.",
+   "why": "celana robek→seluar koyak, soal→pasal, bisa→boleh"
+  },
+  {
+   "where": "turn 9",
+   "before": "Aduh, beli nggak, ya? Aku bingung banget.",
+   "after": "Aduh, beli ke tak, ya? Aku keliru sangat.",
+   "why": "bingung banget→keliru sangat"
+  },
+  {
+   "where": "turn 10",
+   "before": "Ya udah, taruh dulu, kita makan aja.",
+   "after": "Ya lah, letak dulu, kita pergi makan je.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Iya deh, mungkin memang bukan jodohku.",
+   "after": "Ya lah, mungkin memang bukan jodoh aku.",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Eh, tunggu, mbak kasirnya itu kakak kandungku, lho.",
+   "after": "Eh, tunggu, akak juruwang tu kakak kandung aku, tau.",
+   "why": "mbak kasir→akak juruwang"
+  },
+  {
+   "where": "turn 13",
+   "before": "Hah? Terus kenapa baru bilang sekarang?",
+   "after": "Hah? Habis kenapa baru cakap sekarang?",
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 14",
+   "before": "Diskon karyawan lima puluh persen, tapi cuma buat yang yakin.",
+   "after": "Diskaun pekerja lima puluh peratus, tapi untuk yang yakin je.",
+   "why": "diskon→diskaun, persen→peratus"
+  },
+  {
+   "where": "turn 15",
+   "before": "Aku yakin! Dari tadi aku yakin banget!",
+   "after": "Aku yakin! Dari tadi aku yakin sangat!",
+   "why": "banget→sangat"
+  }
+ ],
+ "doubt": [
+  "턴 3: 400,000 루피아(약 RM100) → 백 링깃으로 환산"
+ ]
+}
