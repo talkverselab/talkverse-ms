@@ -49,8 +49,8 @@ class Purchase {
   /// 단독 앱은 true(예전과 같음). `embedInit()` 이 통합 앱이면 false 로 둔다.
   static bool ownStream = true;
   static bool _restoring = false, _restoredAny = false;
-  /// 옛 평생 상품 ID(2026-11-02 첫 판) — 복원·영수증에 오면 `lang_<코드>_life` 로 친다.
-  static const _legacy = {'com.talkverse.indoUniverse.lifetime': 'lang_id_life', 'lang_id': 'lang_id_life'};
+  /// 옛 평생 상품 ID — 말레이어앱은 옛 상품이 없다(인도네시아어앱의 옛 ID 가 말레이어를 열지 않게 비워 둠, 2026-12-08).
+  static const _legacy = <String, String>{};
 
   static Plan? plan(String id) => plans.where((p) => p.id == id).firstOrNull;
 
@@ -133,7 +133,7 @@ class Purchase {
     return plan(id) != null || id.startsWith('lang_') || id.startsWith('all_') ? id : null;
   }
 
-  /// 구매 갱신 처리. 단독 앱은 스토어 스트림이 직접 부르고, 통합 앱은 공용 결제가 이 언어 상품(lang_id_*·all_*)만 골라 부른다.
+  /// 구매 갱신 처리. 단독 앱은 스토어 스트림이 직접 부르고, 통합 앱은 공용 결제가 이 언어 상품(lang_ms_*·all_*)만 골라 부른다.
   static Future<void> onPurchaseUpdates(List<PurchaseDetails> list) async {
     for (final pd in list) {
       final id = _known(pd.productID);
