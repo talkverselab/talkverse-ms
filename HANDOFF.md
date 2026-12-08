@@ -1,6 +1,12 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
 ## 지금 상태(12-08) — 다음 세션은 여기부터
+- **방향 바뀜(12-08 사용자 「말레이어앱은 인도시네아 앱을 그대로 복사하고 리뷰식으로 말레이어로 바꿔줘」)**: 새로 쓰지 않고 인도네시아어 자료를 한 줄씩 검토해 말레이어로 바꾼다. 지침 `data/review/ms_convert/GUIDE.md`(말씨·같은 꼴 다른 뜻·낱말·철자·인물/지명/음식 대응표), 편마다 바꾼 기록 `data/review/ms_convert/log/<편>.json`(before/after/why/doubt). 회화 201편 → 시험 6편(`batches/pilot.txt`) 뒤 b1~b8(25편씩, Sonnet 하위 에이전트 동시 2개).
+- 칸 이름: 턴의 목표어 문장 칸은 코드 때문에 `id` 그대로(내용은 말레이어), 편 파일 맨 위 `"lang": "ms"`. `rd`·`lemmas` 는 바꾼 뒤 도구로 다시 만든다.
+- 인물: Ayu→Aisyah · Dimas→Hafiz · Nadia 그대로 · Raka→Amir · Bu Sri→Mak Cik Rosnah · Pak Darto→Pak Cik Hamid (사용자가 바꾸라면 GUIDE 표만 고치고 다시 돌림).
+- id 의 data/dialogue_new·review·tts·reports·scripts 도 「그대로 복사」에 맞춰 옮겨 옴.
+- 빈도표(절벽구간): 말뭉치 `~/corpus/ms/ms_raw.zip`(자막 53k 파일 → 21,245편, 인니어로 보이는 1,086편 뺌, 89M 낱말), `tools/corpus/run_cliff_ms.sh` → `~/corpus/ms/full/`. 구간 끊기 `tools/freq/cliff_report_ms.py`(+`lemma_ms.py`: 사전 밖 말레이어 어근은 `data/freq/ms_roots_extra.txt`, 검수 낱말 `data/freq/ms_reviewed.json` — 아직 없음).
+- GitHub `talkverselab/talkverse-ms`(공개) 푸시함. **Actions 「Release APK」 꺼 둠**(사용자 「아직 빌드 마」 — 켤 때 `gh workflow enable "Release APK" -R talkverselab/talkverse-ms`).
 - 사용자 「아직빌드마」 → **빌드·Zealot 올리기 금지**(풀어 줄 때까지). 로컬 작업만.
 - 로컬 git 저장소 `main` 커밋 18959d9: 인도네시아어앱 `talkverse-id` 73d033a 의 코드 뼈대를 옮김(`git archive`, id 폴더는 읽기만). **GitHub 원격 없음** — 새 저장소 공개/비공개를 사용자에게 아직 못 물음(다른 언어 저장소는 공개).
 - 바꾼 것: 앱 이름 Malay Universe / 말레이 유니버스 · Dart 패키지 `malay_universe` · Android `com.talkverse.malay_universe` · iOS `com.talkverse.malayUniverse` · 서버 주소(art·script·curriculum·video·privacy)·이용권·열람 기록 lang = `ms` · 저장 접두 `ms_`.

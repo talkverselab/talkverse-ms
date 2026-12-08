@@ -1,0 +1,6 @@
+assets/data/dialogues/R0/culture/r0_culture_a1.json
+assets/data/dialogues/R1/friends/l1_01.json
+assets/data/dialogues/R1/life/r1_life_a3.json
+assets/data/dialogues/R2/love/l2_15.json
+assets/data/dialogues/R3/culture/l3_21.json
+assets/data/dialogues/R4/love/r4_love_a1.json
