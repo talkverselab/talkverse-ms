@@ -1,0 +1,127 @@
+{
+ "ep": "r1_work_a4",
+ "file": "assets/data/dialogues/R1/work/r1_work_a4.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "사무실 복사기 앞. Dimas 가 사장님께 보낼 보고서에 사진 한 장만 붙이라고 했는데…",
+   "after": "사무실 복사기 앞. Hafiz 가 사장님께 보낼 보고서에 사진 한 장만 붙이라고 했는데…",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Tolong …",
+    "dengan",
+    "kami",
+    "Baik, Pak"
+   ],
+   "after": [
+    "Tolong …",
+    "dengan",
+    "kami",
+    "Baik, Encik"
+   ],
+   "why": "Pak→Encik"
+  },
+  {
+   "where": "keep",
+   "before": [
+    "dengan",
+    "kami",
+    "baik",
+    "tidak",
+    "sudah",
+    "lihat",
+    "meN-",
+    "ter-"
+   ],
+   "after": [
+    "dengan",
+    "kami",
+    "baik",
+    "tidak",
+    "sudah",
+    "tengok",
+    "meN-",
+    "ter-"
+   ],
+   "why": "lihat→tengok"
+  },
+  {
+   "where": "turn 1",
+   "before": "Tolong kirim laporan ini dengan satu foto.",
+   "after": "Tolong hantar laporan ini dengan satu foto.",
+   "why": "kirim→hantar"
+  },
+  {
+   "where": "turn 2",
+   "before": "Baik, Pak. Foto yang mana sih?",
+   "after": "Baik, Encik. Foto yang mana?",
+   "why": "Pak→Encik, sih 삭제"
+  },
+  {
+   "where": "turn 3",
+   "before": "Foto kantor kami aja dong. Jangan yang lain.",
+   "after": "Foto pejabat kami je. Jangan yang lain.",
+   "why": "kantor→pejabat, aja dong→je"
+  },
+  {
+   "where": "turn 4",
+   "before": "Sudah terkirim, Pak.",
+   "after": "Dah dihantar, Encik.",
+   "why": "Sudah terkirim→Dah dihantar, Pak→Encik"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "ter-kirim = 보내진",
+   "after": "di-hantar = 보내진",
+   "why": "Sudah terkirim→Dah dihantar, Pak→Encik"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kenapa Bapak Bos tertawa sampai pegang perut?",
+   "after": "Kenapa bos tertawa sampai pegang perut?",
+   "why": "Bapak Bos→bos"
+  },
+  {
+   "where": "turn 6",
+   "before": "Saya tidak tahu. Coba lihat dong.",
+   "after": "Saya tak tahu. Cuba tengok.",
+   "why": "tidak→tak, Coba lihat dong→Cuba tengok"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "lihat = 보다",
+   "after": "tengok = 보다",
+   "why": "tidak→tak, Coba lihat dong→Cuba tengok"
+  },
+  {
+   "where": "turn 7",
+   "before": "Ini foto kamu tidur di meja! Kok?",
+   "after": "Ini foto awak tidur di meja! Kenapa?",
+   "why": "kamu→awak, Kok→Kenapa"
+  },
+  {
+   "where": "turn 8",
+   "before": "Itu foto kantor kami juga, kan?",
+   "after": "Itu foto pejabat kami juga, kan?",
+   "why": "kantor→pejabat"
+  }
+ ],
+ "doubt": []
+}

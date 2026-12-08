@@ -1,0 +1,99 @@
+{
+ "ep": "r1_work_a2",
+ "file": "assets/data/dialogues/R1/work/r1_work_a2.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "퇴근 무렵 사무실. Dimas 가 전화로 「자기야」라고 했는데 번호가…",
+   "after": "퇴근 무렵 사무실. Hafiz 가 전화로 「자기야」라고 했는데 번호가…",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "masih di kantor",
+    "punya pacar",
+    "salah sambung",
+    "bilang apa"
+   ],
+   "after": [
+    "masih di pejabat",
+    "ada teman wanita",
+    "salah sambung",
+    "cakap apa"
+   ],
+   "why": "kantor→pejabat, punya pacar→ada teman wanita, bilang→cakap"
+  },
+  {
+   "where": "turn 1",
+   "before": "Halo, sayang? Iya, aku masih di kantor.",
+   "after": "Helo, sayang? Ya, aku masih di pejabat.",
+   "why": "Halo→Helo, Iya→Ya, kantor→pejabat"
+  },
+  {
+   "where": "turn 2",
+   "before": "Mas Dimas punya pacar?",
+   "after": "Abang Hafiz ada teman wanita?",
+   "why": "Mas Dimas→Abang Hafiz, punya pacar→ada teman wanita"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "디마스 씨 애인 있어요?",
+   "after": "하피즈 씨 애인 있어요?",
+   "why": "Mas Dimas→Abang Hafiz, punya pacar→ada teman wanita"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "Mas = (젊은 남자) ~씨",
+   "after": "Abang = (젊은 남자) ~씨·형·오빠",
+   "why": "Mas Dimas→Abang Hafiz, punya pacar→ada teman wanita"
+  },
+  {
+   "where": "turn 3",
+   "before": "Ssst! Iya, pacar saya sih.",
+   "after": "Ssst! Ya, teman wanita saya lah.",
+   "why": "Iya→Ya, pacar→teman wanita, sih→lah"
+  },
+  {
+   "where": "turn 4",
+   "before": "Lho, itu nomor Bu Bos kok?",
+   "after": "Eh, tu nombor Puan Bos, kan?",
+   "why": "Lho→Eh, itu nomor→tu nombor, Bu→Puan, kok→kan"
+  },
+  {
+   "where": "turn 5",
+   "before": "Aduh! Nggak! Saya bilang sayang ke Bu Bos!",
+   "after": "Alamak! Tak! Saya cakap sayang kat Puan Bos!",
+   "why": "Aduh→Alamak, Nggak→Tak, bilang→cakap, ke→kat, Bu→Puan"
+  },
+  {
+   "where": "turn 6",
+   "before": "Terus, Bu Bos bilang apa?",
+   "after": "Habis tu, Puan Bos cakap apa?",
+   "why": "Terus→Habis tu, bilang→cakap"
+  },
+  {
+   "where": "turn 7",
+   "before": "Dia bilang, besok ke ruangannya. Saya mati.",
+   "after": "Dia kata, esok masuk bilik dia. Matilah saya.",
+   "why": "bilang→kata, besok ke ruangannya→esok masuk bilik dia, Saya mati→Matilah saya"
+  }
+ ],
+ "doubt": [
+  "턴 4~7: 'Bu Bos' → 'Puan Bos'(여성 사장 호칭) — 말레이시아 사무실에서 'Puan Bos'는 어색할 수 있으나 농담용 호칭으로 유지. 확신 낮음"
+ ]
+}

@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r1_work_a4",
  "island": "work",
  "kind": "short",
  "title": "사진 한 장",
  "emoji": "📸",
- "scene": "사무실 복사기 앞. Dimas 가 사장님께 보낼 보고서에 사진 한 장만 붙이라고 했는데…",
+ "scene": "사무실 복사기 앞. Hafiz 가 사장님께 보낼 보고서에 사진 한 장만 붙이라고 했는데…",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 5,
@@ -23,7 +24,7 @@
   "Tolong …",
   "dengan",
   "kami",
-  "Baik, Pak"
+  "Baik, Encik"
  ],
  "keep": [
   "dengan",
@@ -31,7 +32,7 @@
   "baik",
   "tidak",
   "sudah",
-  "lihat",
+  "tengok",
   "meN-",
   "ter-"
  ],
@@ -40,7 +41,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Tolong kirim laporan ini dengan satu foto.",
+   "id": "Tolong hantar laporan ini dengan satu foto.",
    "rd": "똘롱 끼림 라뽀란 이니 등안 사뚜 포또.",
    "ko": "이 보고서 사진 한 장 붙여서 보내 주세요.",
    "note": "dengan = ~와 함께",
@@ -78,7 +79,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Baik, Pak. Foto yang mana sih?",
+   "id": "Baik, Encik. Foto yang mana?",
    "rd": "바익, 빡. 포또 양 마나 시흐?",
    "ko": "네, 어떤 사진이요?",
    "note": "baik = 알겠다·좋다",
@@ -106,7 +107,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Foto kantor kami aja dong. Jangan yang lain.",
+   "id": "Foto pejabat kami je. Jangan yang lain.",
    "rd": "포또 깐또르 까미 아자 동. 장안 양 라인.",
    "ko": "우리 사무실 사진만요. 다른 건 안 돼요.",
    "note": "kami = 우리(듣는 사람 제외)",
@@ -139,10 +140,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Sudah terkirim, Pak.",
+   "id": "Dah dihantar, Encik.",
    "rd": "수다흐 뜨르끼림, 빡.",
    "ko": "보냈어요.",
-   "note": "ter-kirim = 보내진",
+   "note": "di-hantar = 보내진",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a4_2.jpg",
    "lemmas": [
@@ -162,7 +163,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kenapa Bapak Bos tertawa sampai pegang perut?",
+   "id": "Kenapa bos tertawa sampai pegang perut?",
    "rd": "끄나빠 바빡 보스 뜨르따와 삼빠이 쁘강 쁘룻?",
    "ko": "사장님이 왜 배를 잡고 웃으시지?",
    "note": "ter-tawa = 웃다",
@@ -200,10 +201,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Saya tidak tahu. Coba lihat dong.",
+   "id": "Saya tak tahu. Cuba tengok.",
    "rd": "사야 띠닥 따후. 쪼바 리핫 동.",
    "ko": "모르겠어요. 한번 보세요.",
-   "note": "lihat = 보다",
+   "note": "tengok = 보다",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a4_3.jpg",
    "lemmas": [
@@ -233,7 +234,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Ini foto kamu tidur di meja! Kok?",
+   "id": "Ini foto awak tidur di meja! Kenapa?",
    "rd": "이니 포또 까무 띠두르 디 메자! 꼭?",
    "ko": "이거 당신이 책상에서 자는 사진이잖아! 어떻게?",
    "note": "",
@@ -261,7 +262,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Itu foto kantor kami juga, kan?",
+   "id": "Itu foto pejabat kami juga, kan?",
    "rd": "이뚜 포또 깐또르 까미 주가, 깐?",
    "ko": "그것도 우리 사무실 사진이잖아요?",
    "note": "kan = ~잖아",

@@ -1,0 +1,115 @@
+{
+ "ep": "r1_travel_a1",
+ "file": "assets/data/dialogues/R1/travel/r1_travel_a1.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "오토바이 택시를 탔는데 Pak Darto 가 「지름길」을 안다고 한다",
+   "after": "오토바이 택시를 탔는데 Pak Cik Hamid 가 「지름길」을 안다고 한다",
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pak Darto"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pak Cik Hamid"
+   },
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Siap",
+    "Berapa menit?",
+    "Sebentar",
+    "Tenang"
+   ],
+   "after": [
+    "Okey",
+    "Berapa minit?",
+    "Sekejap",
+    "Rilek"
+   ],
+   "why": "Siap→Okey, menit→minit, Sebentar→Sekejap, Tenang→Rilek"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak, ke stasiun, ya.",
+   "after": "Pak Cik, ke stesen, ya.",
+   "why": "Pak→Pak Cik, stasiun→stesen"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Pak = 아저씨·선생님(Bapak 줄임)",
+   "after": "Pak Cik = 아저씨(나이 든 남자 호칭)",
+   "why": "Pak→Pak Cik, stasiun→stesen"
+  },
+  {
+   "where": "turn 2",
+   "before": "Siap! Saya tau jalan pintas deh.",
+   "after": "Okey! Pak cik tahu jalan pintas, betul!",
+   "why": "Siap→Okey, tau→tahu, deh→betul, 자기 호칭 pak cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Wah, bagus. Berapa menit?",
+   "after": "Wah, bagus. Berapa minit?",
+   "why": "menit→minit"
+  },
+  {
+   "where": "turn 4",
+   "before": "Sepuluh. Eh, rumah ibu! Masuk dong!",
+   "after": "Sepuluh. Eh, rumah mak! Jom masuk!",
+   "why": "ibu→mak, dong→Jom"
+  },
+  {
+   "where": "turn 5",
+   "before": "Pak… ini jalan pintas?",
+   "after": "Pak Cik… ni jalan pintas?",
+   "why": "Pak→Pak Cik, ini→ni(입말)"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sebentar! Ibu kasih kamu pisang.",
+   "after": "Sekejap! Mak bagi awak pisang.",
+   "why": "Sebentar→Sekejap, kasih→bagi, kamu→awak"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "sebentar = 잠깐만",
+   "after": "sekejap = 잠깐만",
+   "why": "Sebentar→Sekejap, kasih→bagi, kamu→awak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Saya cuma mau ke stasiun…",
+   "after": "Saya nak ke stesen je…",
+   "why": "cuma mau→nak…je"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "cuma = 그냥·~만",
+   "after": "je = 그냥·~만",
+   "why": "cuma mau→nak…je"
+  },
+  {
+   "where": "turn 8",
+   "before": "Udah! Sekarang kamu keluarga.",
+   "after": "Dah! Sekarang awak keluarga kami.",
+   "why": "Udah→Dah, kamu→awak; 노트는 그대로(원문 노트 유지)"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "tenang = 진정해·걱정 마",
+   "after": "rilek = 진정해·걱정 마",
+   "why": "Udah→Dah, kamu→awak; 노트는 그대로(원문 노트 유지)"
+  }
+ ],
+ "doubt": []
+}

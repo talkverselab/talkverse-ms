@@ -1,0 +1,109 @@
+{
+ "ep": "r1_travel_a3",
+ "file": "assets/data/dialogues/R1/travel/r1_travel_a3.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "늦어서 Pak Darto 의 오토바이 택시를 탔는데 지름길이 이상하다",
+   "after": "늦어서 Pak Cik Hamid 의 오토바이 택시를 탔는데 지름길이 이상하다",
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pak Darto"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pak Cik Hamid"
+   },
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "terlambat",
+    "Pegangan",
+    "mampir dulu",
+    "masih ada"
+   ],
+   "after": [
+    "terlambat",
+    "Pegang kuat",
+    "singgah dulu",
+    "masih ada"
+   ],
+   "why": "Pegangan→Pegang kuat, mampir→singgah"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak, ke stasiun. Saya telat banget!",
+   "after": "Pak Cik, ke stesen. Saya lambat sangat!",
+   "why": "telat banget→lambat sangat, stasiun→stesen; 노트 맞춤"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "ter- = 저절로·이미 그렇게 된",
+   "after": "lambat = 늦다",
+   "why": "telat banget→lambat sangat, stasiun→stesen; 노트 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Siap! Pegangan kuat dong!",
+   "after": "Okey! Pegang kuat-kuat lah!",
+   "why": "Siap→Okey, Pegangan kuat dong→Pegang kuat-kuat lah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pak, kok kita masuk gang?",
+   "after": "Pak Cik, kenapa kita masuk lorong?",
+   "why": "kok→kenapa, gang→lorong"
+  },
+  {
+   "where": "turn 4",
+   "before": "Jalan pintas. Saya tahu semua!",
+   "after": "Jalan pintas. Pak cik tahu semua!",
+   "why": "Saya→pak cik(자기 호칭)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Pak, ini rumah Bapak ya?",
+   "after": "Pak Cik, ni rumah pak cik ke?",
+   "why": "Bapak ya→pak cik ke"
+  },
+  {
+   "where": "turn 6",
+   "before": "Iya! Rumah saya! Mampir, istri masak seember!",
+   "after": "Ya! Rumah pak cik! Singgah lah, isteri pak cik masak sebelanga!",
+   "why": "Iya→Ya, Mampir→Singgah, istri→isteri, seember→sebelanga"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "mampir = 들르다",
+   "after": "singgah = 들르다",
+   "why": "Iya→Ya, Mampir→Singgah, istri→isteri, seember→sebelanga"
+  },
+  {
+   "where": "turn 7",
+   "before": "Pak! Kereta saya bagaimana?",
+   "after": "Pak Cik! Tren saya macam mana?",
+   "why": "Kereta(기차)→tren, bagaimana→macam mana"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "bagaimana = 어떻게",
+   "after": "macam mana = 어떻게",
+   "why": "Kereta(기차)→tren, bagaimana→macam mana"
+  },
+  {
+   "where": "turn 8",
+   "before": "Makan dulu deh, kereta masih ada!",
+   "after": "Makan dulu lah, tren masih ada!",
+   "why": "deh→lah, kereta→tren"
+  }
+ ],
+ "doubt": []
+}

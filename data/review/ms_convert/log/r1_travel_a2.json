@@ -1,0 +1,103 @@
+{
+ "ep": "r1_travel_a2",
+ "file": "assets/data/dialogues/R1/travel/r1_travel_a2.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "비가 쏟아지는 길, Pak Darto 의 오토바이 택시 뒷자리",
+   "after": "비가 쏟아지는 길, Pak Cik Hamid 의 오토바이 택시 뒷자리",
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pak Darto"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pak Cik Hamid"
+   },
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Hujan",
+    "Pakai ini",
+    "Hati-hati",
+    "Nggak usah"
+   ],
+   "after": [
+    "Hujan",
+    "Pakai ini",
+    "Hati-hati",
+    "Tak payah"
+   ],
+   "why": "Nggak usah → Tak payah"
+  },
+  {
+   "where": "turn 1",
+   "before": "Aduh, hujan deras banget!",
+   "after": "Aduh, hujan lebat sangat!",
+   "why": "deras→lebat, banget→sangat; 노트 waduh→aduh"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "waduh = 아이고",
+   "after": "aduh = 아이고",
+   "why": "deras→lebat, banget→sangat; 노트 waduh→aduh"
+  },
+  {
+   "where": "turn 2",
+   "before": "Pak, saya lupa bawa payung.",
+   "after": "Pak Cik, saya lupa bawa payung.",
+   "why": "Pak→Pak Cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Ini, pakai jas hujan saya.",
+   "after": "Nah, pakai baju hujan pak cik ni.",
+   "why": "jas hujan→baju hujan"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "jas hujan = 비옷",
+   "after": "baju hujan = 비옷",
+   "why": "jas hujan→baju hujan"
+  },
+  {
+   "where": "turn 4",
+   "before": "Terus Pak pakai apa dong?",
+   "after": "Habis tu pak cik pakai apa?",
+   "why": "Terus…dong→Habis tu"
+  },
+  {
+   "where": "turn 5",
+   "before": "Bapak kayak bebek, biasa basah! Hehe.",
+   "after": "Pak cik macam itik, dah biasa basah! Hehe.",
+   "why": "Bapak→pak cik, kayak→macam, bebek→itik"
+  },
+  {
+   "where": "turn 6",
+   "before": "Pak… makasih banyak banget.",
+   "after": "Pak Cik… terima kasih banyak-banyak.",
+   "why": "makasih banyak banget→terima kasih banyak-banyak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak usah. Bayar dua kali, ya!",
+   "after": "Tak payah. Bayar dua kali ganda, ya!",
+   "why": "Nggak usah→Tak payah, dua kali→dua kali ganda"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "nggak usah = 괜찮아·안 해도 돼",
+   "after": "tak payah = 괜찮아·안 해도 돼",
+   "why": "Nggak usah→Tak payah, dua kali→dua kali ganda"
+  }
+ ],
+ "doubt": []
+}

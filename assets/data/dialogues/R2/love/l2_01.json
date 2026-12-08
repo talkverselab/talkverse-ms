@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l2_01",
  "free": false,
  "island": "love",
@@ -14,10 +15,10 @@
  "kick": "떨린다던 Ayu, 알고 보니 아까부터 통화 버튼에 손가락을 올려놓고 있었다.",
  "expressions": [
   "ada apa",
-  "telepon yuk",
-  "jangan ketawa ya",
-  "nggak apa-apa",
-  "jangan mundur dong"
+  "jom telefon",
+  "jangan gelak ya",
+  "tak apa",
+  "jangan tarik diri lah"
  ],
  "expression_notes": [
   {
@@ -25,19 +26,19 @@
    "ko": "무슨 일이야 — 상대가 갑자기 말을 꺼낼 때 가볍게 묻는 말"
   },
   {
-   "id": "telepon yuk",
-   "ko": "전화하자 — yuk 을 붙여 같이 하자고 권할 때"
+   "id": "jom telefon",
+   "ko": "전화하자 — jom 을 붙여 같이 하자고 권할 때"
   },
   {
-   "id": "jangan ketawa ya",
+   "id": "jangan gelak ya",
    "ko": "웃지 마 — 서툰 걸 보여 주기 전에 미리 하는 말"
   },
   {
-   "id": "nggak apa-apa",
+   "id": "tak apa",
    "ko": "괜찮아 — 상대의 걱정이나 사과를 받아 줄 때"
   },
   {
-   "id": "jangan mundur dong",
+   "id": "jangan tarik diri lah",
    "ko": "빼지 마 — 하기로 한 걸 무르려는 사람을 붙잡을 때"
   }
  ],
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "{name}, sore ini kamu kosong nggak?",
+   "id": "{name}, petang ni awak free tak?",
    "rd": "{name}, 소레 이니 까무 꼬송 응각?",
    "ko": "{name}, 오늘 오후에 시간 비어?",
    "tags": [],
@@ -73,7 +74,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Kosong kok. Kenapa, ada apa?",
+   "id": "Free je. Kenapa, ada apa?",
    "rd": "꼬송 꼭. 끄나빠, 아다 아빠?",
    "ko": "비어 있어. 왜, 무슨 일인데?",
    "tags": [],
@@ -104,7 +105,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Aku pengin dengar suara kamu, telepon yuk.",
+   "id": "Aku nak dengar suara awak, jom telefon.",
    "rd": "아꾸 쁭인 등아르 수아라 까무, 뗄레뽄 육.",
    "ko": "네 목소리 듣고 싶어서. 전화하자.",
    "tags": [],
@@ -135,7 +136,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Telepon? Tanpa video kan? Aku belum siap.",
+   "id": "Telefon? Tanpa video kan? Aku belum bersedia.",
    "rd": "뗄레뽄? 딴빠 피드오 깐? 아꾸 블룸 시압.",
    "ko": "전화? 영상은 안 켜는 거지? 나 아직 준비 안 됐어.",
    "tags": [],
@@ -171,7 +172,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Tanpa video dulu deh, aku juga malu.",
+   "id": "Tanpa video dulu lah, aku pun malu.",
    "rd": "딴빠 피드오 둘루 데흐, 아꾸 주가 말루.",
    "ko": "일단 영상 없이 하자, 나도 부끄러워.",
    "tags": [],
@@ -202,9 +203,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Bahasa Indonesiaku masih campur-campur, jangan ketawa ya.",
+   "id": "Bahasa Melayu aku masih bercampur-campur, jangan gelak ya.",
    "rd": "바하사 인도느시아꾸 마시흐 짬뿌르-짬뿌르, 장안 끄따와 야.",
-   "ko": "내 인도네시아어 아직 뒤죽박죽이니까 웃지 마.",
+   "ko": "내 말레이어 아직 뒤죽박죽이니까 웃지 마.",
    "tags": [],
    "emotion": "worried",
    "lemmas": [
@@ -238,7 +239,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Nggak apa-apa, di sini juga berisik, ada pamanku.",
+   "id": "Tak apa, kat sini pun bising, ada bapa saudara aku.",
    "rd": "응각 아빠-아빠, 디 시니 주가 브리식, 아다 빠만꾸.",
    "ko": "괜찮아, 여기도 시끄러워. 삼촌이 와 계시거든.",
    "tags": [],
@@ -274,7 +275,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Aduh, aku deg-degan, rasanya mau lari aja.",
+   "id": "Aduh, aku berdebar-debar, rasa nak lari je.",
    "rd": "아두흐, 아꾸 덱-드간, 라사냐 마우 라리 아자.",
    "ko": "아, 떨려. 그냥 도망가고 싶은 기분이야.",
    "tags": [],
@@ -305,7 +306,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Jangan mundur dong, aku udah telanjur senang.",
+   "id": "Jangan tarik diri lah, aku dah terlanjur seronok.",
    "rd": "장안 문두르 동, 아꾸 우다흐 뜰란주르 스낭.",
    "ko": "이제 와서 빼지 마, 나 벌써 신났단 말이야.",
    "tags": [],
@@ -341,7 +342,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Oke, oke. Lima menit lagi aku telepon ya.",
+   "id": "Okey, okey. Lima minit lagi aku telefon ya.",
    "rd": "오께, 오께. 리마 므닛 라기 아꾸 뗄레뽄 야.",
    "ko": "알았어, 알았어. 오 분 뒤에 내가 걸게.",
    "tags": [],
@@ -377,7 +378,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Sebenarnya dari tadi jariku udah di tombol telepon.",
+   "id": "Sebenarnya dari tadi jari aku dah kat butang telefon.",
    "rd": "스브나르냐 다리 따디 자리꾸 우다흐 디 똠볼 뗄레뽄.",
    "ko": "사실 아까부터 손가락이 통화 버튼 위에 있었어.",
    "tags": [],

@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r2_life_a1",
  "free": true,
  "island": "life",
  "kind": "short",
  "title": "택배가 이웃집에",
  "emoji": "📦",
- "scene": "아파트 복도. 내 택배를 든 Bu Sri가 문을 두드린다",
+ "scene": "아파트 복도. 내 택배를 든 Mak Cik Rosnah가 문을 두드린다",
  "speakers": {
   "A": "{name}",
-  "B": "Bu Sri"
+  "B": "Mak Cik Rosnah"
  },
  "register": "polite",
  "twist": 5,
@@ -21,22 +22,22 @@
   "life"
  ],
  "expressions": [
-  "Paket",
+  "Parsel",
   "Salah alamat",
-  "Sudah dibuka"
+  "Dah dibuka"
  ],
  "region": "R2",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Paket Anda salah alamat, ini saya bawa",
+   "id": "Parsel awak salah alamat, ni mak cik bawa",
    "rd": "빠끗 안다 살라흐 알라맛, 이니 사야 바와",
    "ko": "택배가 잘못 배달됐어요, 가져왔어요",
-   "note": "paket = 택배",
+   "note": "parsel = 택배",
    "emotion": "warm",
    "tags": [
-    "expr:Paket"
+    "expr:Parsel"
    ],
    "lemmas": [
     [
@@ -64,10 +65,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Terima kasih, sudah tiga hari nunggu",
+   "id": "Terima kasih, dah tiga hari tunggu",
    "rd": "뜨리마 까시흐, 수다흐 띠가 하리 눙구",
    "ko": "감사합니다, 사흘이나 기다렸어요",
-   "note": "nunggu = 기다리다",
+   "note": "tunggu = 기다리다",
    "emotion": "happy",
    "tags": [],
    "lemmas": [
@@ -106,10 +107,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Maaf, saya kira punya saya, sudah dibuka",
+   "id": "Maaf, mak cik ingat ini parsel mak cik, dah dibuka",
    "rd": "마아프, 사야 끼라 뿌냐 사야, 수다흐 디부까",
    "ko": "죄송해요, 제 건 줄 알고 뜯어 버렸어요",
-   "note": "kira = 생각하다",
+   "note": "ingat = 생각하다",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
@@ -143,10 +144,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Nggak apa-apa, cuma buku",
+   "id": "Tak apa, buku je",
    "rd": "응각 아빠-아빠, 쭈마 부꾸",
    "ko": "괜찮아요, 책뿐이에요",
-   "note": "cuma = 단지",
+   "note": "je = ~뿐",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -170,10 +171,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Buku masak bagus, sudah saya baca semua",
+   "id": "Buku masakan bagus, dah mak cik baca semua",
    "rd": "부꾸 마삭 바구스, 수다흐 사야 바짜 스무아",
    "ko": "요리책 좋더라고요, 벌써 다 읽었어요",
-   "note": "masak = 요리",
+   "note": "masakan = 요리",
    "emotion": "happy",
    "tags": [
     "twist"
@@ -214,7 +215,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Sudah dibaca semuanya?",
+   "id": "Dah dibaca semuanya?",
    "rd": "수다흐 디바짜 스무아냐?",
    "ko": "다 읽으셨어요?",
    "note": "semuanya = 전부",
@@ -241,10 +242,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Bahkan sudah coba satu resep",
+   "id": "Malah dah cuba satu resipi",
    "rd": "바흐깐 수다흐 쪼바 사뚜 르습",
    "ko": "심지어 한 요리 해 보기까지 했어요",
-   "note": "resep = 레시피",
+   "note": "resipi = 레시피",
    "emotion": "proud",
    "tags": [],
    "lemmas": [
@@ -278,7 +279,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Cepat sekali, Bu",
+   "id": "Cepat betul, Mak Cik",
    "rd": "쯔빳 스깔리, 부",
    "ko": "정말 빠르시네요, 아줌마",
    "note": "cepat = 빠르다",
@@ -300,7 +301,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Ini hasilnya, ganti buku yang kotor",
+   "id": "Ni hasilnya, ganti buku yang kotor",
    "rd": "이니 하실냐, 간띠 부꾸 양 꼬또르",
    "ko": "이거 결과물이에요, 책 더럽힌 값으로",
    "note": "kotor = 더럽다",

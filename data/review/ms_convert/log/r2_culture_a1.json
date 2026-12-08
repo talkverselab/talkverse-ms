@@ -1,0 +1,144 @@
+{
+ "ep": "r2_culture_a1",
+ "file": "assets/data/dialogues/R2/culture/r2_culture_a1.json",
+ "turns": 9,
+ "same": 1,
+ "changes": [
+  {
+   "where": "title",
+   "before": "르바란 귀성",
+   "after": "하리 라야 귀성",
+   "why": "르바란 → 하리 라야(말레이시아 명절)"
+  },
+  {
+   "where": "scene",
+   "before": "르바란 전날 기차역. Ayu가 고향 가는 표를 구하지 못했다",
+   "after": "하리 라야 전날 기차역. Ayu가 고향 가는 표를 구하지 못했다",
+   "why": "르바란 → 하리 라야"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Mudik",
+    "Tiketnya habis",
+    "Ikut aku"
+   ],
+   "after": [
+    "Balik kampung",
+    "Tiket dah habis",
+    "Aku ikut kau"
+   ],
+   "why": "Mudik→Balik kampung, Ikut aku→Aku ikut kau(ko '같이 가도 돼?'에 맞게 바로잡음)"
+  },
+  {
+   "where": "turn 1",
+   "before": "Aku mau mudik, tapi tiketnya habis",
+   "after": "Aku nak balik kampung, tapi tiket dah habis",
+   "why": "mau mudik→nak balik kampung, tiketnya→tiket dah"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "mudik = 귀성",
+   "after": "balik kampung = 귀성",
+   "why": "mau mudik→nak balik kampung, tiketnya→tiket dah"
+  },
+  {
+   "where": "turn 1 tags",
+   "before": [
+    "expr:Mudik"
+   ],
+   "after": [
+    "expr:Balik kampung"
+   ],
+   "why": "expr 태그를 새 표현에 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kasihan deh, rumahmu di mana?",
+   "after": "Kesian, rumah kau kat mana?",
+   "why": "kasihan deh→kesian, rumahmu di mana→rumah kau kat mana"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "kasihan = 안됐다",
+   "after": "kesian = 안됐다",
+   "why": "kasihan deh→kesian, rumahmu di mana→rumah kau kat mana"
+  },
+  {
+   "where": "turn 3",
+   "before": "Di Solo, mama udah masak opor",
+   "after": "Kat Kota Bharu, mak dah masak rendang",
+   "why": "Solo→Kota Bharu, mama→mak, udah→dah, opor→rendang"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "솔로야, 엄마가 벌써 오포르 해 두셨어",
+   "after": "코타바루야, 엄마가 벌써 렌당 해 두셨어",
+   "why": "Solo→Kota Bharu, mama→mak, udah→dah, opor→rendang"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "opor = 오포르",
+   "after": "rendang = 렌당",
+   "why": "Solo→Kota Bharu, mama→mak, udah→dah, opor→rendang"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aku juga ke Solo, pakai mobil pinjam",
+   "after": "Aku pun balik Kota Bharu, guna kereta pinjam",
+   "why": "Solo→Kota Bharu, mobil→kereta, pakai→guna"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "나도 솔로 가, 빌린 차로",
+   "after": "나도 코타바루 가, 빌린 차로",
+   "why": "Solo→Kota Bharu, mobil→kereta, pakai→guna"
+  },
+  {
+   "where": "turn 5",
+   "before": "Ikut aku dong, please",
+   "after": "Aku ikut kau lah, please",
+   "why": "Ikut aku dong→Aku ikut kau lah(뜻을 ko에 맞춤)"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak apa-apa, aku bawa camilan banyak",
+   "after": "Tak apa, aku bawa banyak snek",
+   "why": "Nggak apa-apa→Tak apa, camilan→snek; 노트 camilan→snek 반영"
+  },
+  {
+   "where": "turn 8",
+   "before": "Sebenarnya aku nggak bisa nyetir",
+   "after": "Sebenarnya aku tak boleh memandu",
+   "why": "nggak bisa nyetir→tak boleh memandu"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "nyetir = 운전하다",
+   "after": "memandu = 운전하다",
+   "why": "nggak bisa nyetir→tak boleh memandu"
+  },
+  {
+   "where": "turn 9",
+   "before": "Jadi kamu cari supir ya? wkwk",
+   "after": "Jadi kau cari pemandu ya? haha",
+   "why": "kamu→kau, supir→pemandu, wkwk→haha"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "supir = 운전사",
+   "after": "pemandu = 운전사",
+   "why": "kamu→kau, supir→pemandu, wkwk→haha"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "camilan = 간식",
+   "after": "snek = 간식",
+   "why": "camilan→snek"
+  }
+ ],
+ "doubt": [
+  "턴 3·4: Solo→Kuching 매핑이지만 차로 12시간 가는 이야기라 KL에서 육로로 갈 수 있는 Kota Bharu로 바꿈(하리 라야 귀성 교통 정체 설정)",
+  "턴 5: 원문 'Ikut aku'(=날 따라와)는 ko '나도 같이 가도 돼?'와 안 맞아 'Aku ikut kau'로 바로잡음"
+ ]
+}

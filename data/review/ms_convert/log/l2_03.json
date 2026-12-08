@@ -1,0 +1,147 @@
+{
+ "ep": "l2_03",
+ "file": "assets/data/dialogues/R2/love/l2_03.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Gara-gara kamu",
+    "Justru itu",
+    "Tuh kan",
+    "lima menit lagi",
+    "Habis itu"
+   ],
+   "after": [
+    "Gara-gara awak",
+    "Sebab tulah",
+    "Tengok tu",
+    "lima minit lagi",
+    "Lepas tu"
+   ],
+   "why": "kamu→awak, Justru itu→Sebab tulah, Tuh kan→Tengok tu, menit→minit, Habis itu→Lepas tu"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "Gara-gara kamu",
+     "ko": "너 때문에 — 탓하는 척 장난칠 때도 쓰는 말"
+    },
+    {
+     "id": "Justru itu",
+     "ko": "바로 그거야 — 상대 말이 오히려 이유라고 받아칠 때"
+    },
+    {
+     "id": "Tuh kan",
+     "ko": "거봐 — 내 말이 맞았다고 짚을 때"
+    },
+    {
+     "id": "lima menit lagi",
+     "ko": "오 분만 더 — 조금만 더 있자고 조를 때"
+    },
+    {
+     "id": "Habis itu",
+     "ko": "그다음엔 — 다음 차례를 말할 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "Gara-gara awak",
+     "ko": "너 때문에 — 탓하는 척 장난칠 때도 쓰는 말"
+    },
+    {
+     "id": "Sebab tulah",
+     "ko": "바로 그거야 — 상대 말이 오히려 이유라고 받아칠 때"
+    },
+    {
+     "id": "Tengok tu",
+     "ko": "거봐 — 내 말이 맞았다고 짚을 때"
+    },
+    {
+     "id": "lima minit lagi",
+     "ko": "오 분만 더 — 조금만 더 있자고 조를 때"
+    },
+    {
+     "id": "Lepas tu",
+     "ko": "그다음엔 — 다음 차례를 말할 때"
+    }
+   ],
+   "why": "expressions 에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia, udah jam satu, kamu belum tidur?",
+   "after": "Nadia, dah pukul satu, awak belum tidur?",
+   "why": "udah jam→dah pukul, kamu→awak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Belum. Gara-gara kamu, aku jadi nggak ngantuk.",
+   "after": "Belum. Gara-gara awak, aku tak mengantuk.",
+   "why": "kamu→awak, nggak ngantuk→tak mengantuk"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kok gara-gara aku? Aku cuman cerita soal tukang nasi goreng.",
+   "after": "Kenapa gara-gara aku? Aku cuma cerita pasal penjual nasi goreng.",
+   "why": "Kok→Kenapa, cuman→cuma, soal→pasal, tukang→penjual"
+  },
+  {
+   "where": "turn 4",
+   "before": "Justru itu, ceritamu seru banget, aku jadi lapar.",
+   "after": "Sebab tulah, cerita awak best sangat, aku jadi lapar.",
+   "why": "Justru itu→Sebab tulah, ceritamu→cerita awak, seru banget→best sangat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Ya udah, tidur yuk. Nanti dimarahi bunda kamu, lho.",
+   "after": "Okeylah, jom tidur. Nanti kena marah dengan mak awak, tau.",
+   "why": "Ya udah→Okeylah, tidur yuk→jom tidur, dimarahi bunda kamu lho→kena marah dengan mak awak tau"
+  },
+  {
+   "where": "turn 6",
+   "before": "Bunda udah tidur. Bahkan suara motor di luar udah nggak ada.",
+   "after": "Mak dah tidur. Bunyi motosikal kat luar pun dah tak ada.",
+   "why": "Bunda→Mak, udah→dah, suara motor→bunyi motosikal, di luar→kat luar"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tuh kan, semua udah tidur, tinggal kita berdua.",
+   "after": "Tengok tu, semua dah tidur, tinggal kita berdua.",
+   "why": "Tuh kan→Tengok tu, udah→dah"
+  },
+  {
+   "where": "turn 8",
+   "before": "Makanya jangan kabur dulu, temani aku lima menit lagi.",
+   "after": "Sebab tulah jangan lari dulu, temankan aku lima minit lagi.",
+   "why": "Makanya→Sebab tulah, kabur→lari, temani→temankan, menit→minit"
+  },
+  {
+   "where": "turn 9",
+   "before": "Lima menit kamu tadi udah jadi dua jam.",
+   "after": "Lima minit awak tadi dah jadi dua jam.",
+   "why": "menit kamu→minit awak, udah→dah"
+  },
+  {
+   "where": "turn 10",
+   "before": "Habisnya kalau ngobrol sama kamu, waktu cepat banget.",
+   "after": "Sebab kalau sembang dengan awak, masa cepat sangat.",
+   "why": "Habisnya→Sebab, ngobrol sama kamu→sembang dengan awak, waktu→masa, banget→sangat"
+  },
+  {
+   "where": "turn 11",
+   "before": "Oke, lima menit lagi. Habis itu beneran tidur ya.",
+   "after": "Okey, lima minit lagi. Lepas tu betul-betul tidur ya.",
+   "why": "Oke→Okey, menit→minit, Habis itu→Lepas tu, beneran→betul-betul"
+  },
+  {
+   "where": "turn 12",
+   "before": "Iya... tapi kamu jangan pamit duluan ya.",
+   "after": "Ya... tapi awak jangan cakap selamat malam dulu ya.",
+   "why": "Iya→Ya, kamu→awak, pamit duluan→cakap selamat malam dulu"
+  }
+ ],
+ "doubt": []
+}

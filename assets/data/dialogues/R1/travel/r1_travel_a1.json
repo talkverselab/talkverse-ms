@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r1_travel_a1",
  "free": true,
  "island": "travel",
  "kind": "short",
  "title": "지름길",
  "emoji": "🛵",
- "scene": "오토바이 택시를 탔는데 Pak Darto 가 「지름길」을 안다고 한다",
+ "scene": "오토바이 택시를 탔는데 Pak Cik Hamid 가 「지름길」을 안다고 한다",
  "speakers": {
   "A": "{name}",
-  "B": "Pak Darto"
+  "B": "Pak Cik Hamid"
  },
  "register": "polite",
  "twist": 4,
@@ -21,20 +22,20 @@
   "travel"
  ],
  "expressions": [
-  "Siap",
-  "Berapa menit?",
-  "Sebentar",
-  "Tenang"
+  "Okey",
+  "Berapa minit?",
+  "Sekejap",
+  "Rilek"
  ],
  "region": "R1",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "id": "Pak, ke stasiun, ya.",
+   "id": "Pak Cik, ke stesen, ya.",
    "rd": "빡, 끄 스따시운, 야.",
    "ko": "아저씨, 역 가주세요.",
-   "note": "Pak = 아저씨·선생님(Bapak 줄임)",
+   "note": "Pak Cik = 아저씨(나이 든 남자 호칭)",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_1.jpg",
    "lemmas": [
@@ -49,7 +50,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Siap! Saya tau jalan pintas deh.",
+   "id": "Okey! Pak cik tahu jalan pintas, betul!",
    "rd": "시압! 사야 따우 잘란 삔따스 데흐.",
    "ko": "네! 저 지름길 알아요, 진짜.",
    "note": "jalan pintas = 지름길",
@@ -82,7 +83,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Wah, bagus. Berapa menit?",
+   "id": "Wah, bagus. Berapa minit?",
    "rd": "와, 바구스. 브라빠 므닛?",
    "ko": "와, 좋네요. 몇 분 걸려요?",
    "note": "berapa = 얼마·몇",
@@ -110,7 +111,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Sepuluh. Eh, rumah ibu! Masuk dong!",
+   "id": "Sepuluh. Eh, rumah mak! Jom masuk!",
    "rd": "스뿔루흐. 에, 루마흐 이부! 마숙 동!",
    "ko": "10분. 어, 엄마 집이야! 들어가자!",
    "note": "eh = 어(갑자기 생각났을 때)",
@@ -138,7 +139,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Pak… ini jalan pintas?",
+   "id": "Pak Cik… ni jalan pintas?",
    "rd": "빡… 이니 잘란 삔따스?",
    "ko": "아저씨… 이게 지름길이에요?",
    "note": "",
@@ -161,10 +162,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Sebentar! Ibu kasih kamu pisang.",
+   "id": "Sekejap! Mak bagi awak pisang.",
    "rd": "스븐따르! 이부 까시흐 까무 삐상.",
    "ko": "잠깐만! 엄마가 바나나 주신대.",
-   "note": "sebentar = 잠깐만",
+   "note": "sekejap = 잠깐만",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_3.jpg",
    "lemmas": [
@@ -189,10 +190,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Saya cuma mau ke stasiun…",
+   "id": "Saya nak ke stesen je…",
    "rd": "사야 쭈마 마우 끄 스따시운…",
    "ko": "저 그냥 역에 가고 싶은데요…",
-   "note": "cuma = 그냥·~만",
+   "note": "je = 그냥·~만",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_4.jpg",
    "lemmas": [
@@ -212,10 +213,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Udah! Sekarang kamu keluarga.",
+   "id": "Dah! Sekarang awak keluarga kami.",
    "rd": "우다흐! 스까랑 까무 끌루아르가.",
    "ko": "됐어! 이제 너 가족이야.",
-   "note": "tenang = 진정해·걱정 마",
+   "note": "rilek = 진정해·걱정 마",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_4.jpg",
    "lemmas": [

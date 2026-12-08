@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r1_work_a2",
  "free": true,
  "island": "work",
  "kind": "short",
  "title": "자기야",
  "emoji": "📞",
- "scene": "퇴근 무렵 사무실. Dimas 가 전화로 「자기야」라고 했는데 번호가…",
+ "scene": "퇴근 무렵 사무실. Hafiz 가 전화로 「자기야」라고 했는데 번호가…",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 5,
@@ -21,17 +22,17 @@
   "work"
  ],
  "expressions": [
-  "masih di kantor",
-  "punya pacar",
+  "masih di pejabat",
+  "ada teman wanita",
   "salah sambung",
-  "bilang apa"
+  "cakap apa"
  ],
  "region": "R1",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Halo, sayang? Iya, aku masih di kantor.",
+   "id": "Helo, sayang? Ya, aku masih di pejabat.",
    "rd": "할로, 사양? 이야, 아꾸 마시흐 디 깐또르.",
    "ko": "여보세요, 자기야? 응, 아직 회사야.",
    "note": "sayang = 자기야·사랑하는 · masih = 아직",
@@ -64,10 +65,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Mas Dimas punya pacar?",
+   "id": "Abang Hafiz ada teman wanita?",
    "rd": "마스 디마스 뿌냐 빠짜르?",
-   "ko": "디마스 씨 애인 있어요?",
-   "note": "Mas = (젊은 남자) ~씨",
+   "ko": "하피즈 씨 애인 있어요?",
+   "note": "Abang = (젊은 남자) ~씨·형·오빠",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a2_1.jpg",
    "lemmas": [
@@ -87,7 +88,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Ssst! Iya, pacar saya sih.",
+   "id": "Ssst! Ya, teman wanita saya lah.",
    "rd": "쉿! 이야, 빠짜르 사야 시흐.",
    "ko": "쉿! 응, 내 여자친구야.",
    "note": "",
@@ -110,7 +111,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Lho, itu nomor Bu Bos kok?",
+   "id": "Eh, tu nombor Puan Bos, kan?",
    "rd": "로, 이뚜 노모르 부 보스 꼭?",
    "ko": "어, 그거 사장님 번호잖아요?",
    "note": "bukan = 아니다(명사 부정)",
@@ -133,7 +134,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Aduh! Nggak! Saya bilang sayang ke Bu Bos!",
+   "id": "Alamak! Tak! Saya cakap sayang kat Puan Bos!",
    "rd": "아두흐! 응각! 사야 빌랑 사양 끄 부 보스!",
    "ko": "아이고! 아니! 사장님한테 자기야라고 했어요!",
    "note": "salah sambung = 잘못 건 전화",
@@ -166,7 +167,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Terus, Bu Bos bilang apa?",
+   "id": "Habis tu, Puan Bos cakap apa?",
    "rd": "뜨루스, 부 보스 빌랑 아빠?",
    "ko": "그래서 사장님이 뭐래요?",
    "note": "",
@@ -194,7 +195,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Dia bilang, besok ke ruangannya. Saya mati.",
+   "id": "Dia kata, esok masuk bilik dia. Matilah saya.",
    "rd": "디아 빌랑, 베속 끄 루앙안냐. 사야 마띠.",
    "ko": "내일 그 방으로 오래요. 나 죽었어.",
    "note": "dia = 그·그녀",

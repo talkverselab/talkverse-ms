@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r2_culture_a2",
  "island": "culture",
  "kind": "short",
@@ -20,7 +21,7 @@
   "culture"
  ],
  "expressions": [
-  "Undangan",
+  "Kad jemputan",
   "Datang, ya",
   "Pakai baju apa?"
  ],
@@ -29,13 +30,13 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Ini undangan kakak, datang ya",
+   "id": "Ni kad jemputan kakak aku, datang ya",
    "rd": "이니 운당안 까깍, 다땅 야",
    "ko": "이거 언니 청첩장이야, 꼭 와",
-   "note": "undangan = 청첩장",
+   "note": "kad jemputan = 청첩장",
    "emotion": "happy",
    "tags": [
-    "expr:Undangan",
+    "expr:Kad jemputan",
     "expr:Datang",
     "ya"
    ],
@@ -60,10 +61,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Tamunya berapa orang?",
+   "id": "Tetamunya berapa orang?",
    "rd": "따무냐 브라빠 오랑?",
    "ko": "하객이 몇 명이야?",
-   "note": "tamu = 하객",
+   "note": "tetamu = 하객",
    "emotion": "curious",
    "tags": [],
    "lemmas": [
@@ -87,10 +88,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Sekitar seribu lima ratus",
+   "id": "Lebih kurang seribu lima ratus",
    "rd": "스끼따르 스리부 리마 라뚜스",
    "ko": "천오백 명쯤",
-   "note": "sekitar = 대략",
+   "note": "lebih kurang = 대략",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -148,7 +149,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Nggak, kebanyakan teman orang tua",
+   "id": "Tak, kebanyakan kawan ibu bapa",
    "rd": "응각, 끄바냐깐 뜨만 오랑 뚜아",
    "ko": "아니, 대부분 부모님 지인이야",
    "note": "kebanyakan = 대부분",
@@ -214,7 +215,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Bebas, asal jangan putih",
+   "id": "Bebas, asalkan jangan putih",
    "rd": "베바스, 아살 장안 뿌띠흐",
    "ko": "자유야, 흰색만 빼",
    "note": "bebas = 자유",
@@ -246,10 +247,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Kado apa yang bagus?",
+   "id": "Hadiah apa yang bagus?",
    "rd": "까도 아빠 양 바구스?",
    "ko": "선물은 뭐가 좋아?",
-   "note": "kado = 선물",
+   "note": "hadiah = 선물",
    "emotion": "worried",
    "tags": [],
    "lemmas": [
@@ -273,7 +274,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Datang dan makan banyak, makanan tiga ribu",
+   "id": "Datang dan makan banyak, makanan untuk tiga ribu orang",
    "rd": "다땅 단 마깐 바냑, 마까난 띠가 리부",
    "ko": "와서 많이 먹어, 음식은 삼천 명분이야",
    "note": "makan = 먹다",

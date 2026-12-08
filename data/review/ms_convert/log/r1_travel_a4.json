@@ -1,0 +1,91 @@
+{
+ "ep": "r1_travel_a4",
+ "file": "assets/data/dialogues/R1/travel/r1_travel_a4.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "귀국 전날, 늘 타던 Pak Darto 의 오토바이를 마지막으로 탄다",
+   "after": "귀국 전날, 늘 타던 Pak Cik Hamid 의 오토바이를 마지막으로 탄다",
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pak Darto"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pak Cik Hamid"
+   },
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "terakhir",
+    "Terima kasih untuk semuanya",
+    "seperti anak",
+    "jangan"
+   ],
+   "after": [
+    "terakhir",
+    "Terima kasih untuk segalanya",
+    "macam anak",
+    "jangan"
+   ],
+   "why": "semuanya→segalanya, seperti anak→macam anak(입말)"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak, besok saya pulang, ini terakhir sih.",
+   "after": "Pak Cik, esok saya balik, ni yang terakhir.",
+   "why": "Pak→Pak Cik, besok→esok, sih→생략"
+  },
+  {
+   "where": "turn 2",
+   "before": "Lho, besok udah pulang Korea?",
+   "after": "Eh, esok dah balik Korea?",
+   "why": "Lho→Eh, besok→esok, udah→dah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Iya besok. Terima kasih untuk semuanya.",
+   "after": "Ya, esok. Terima kasih untuk segalanya.",
+   "why": "Iya besok→Ya, esok, semuanya→segalanya"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kamu sudah seperti anak Bapak.",
+   "after": "Awak dah macam anak pak cik.",
+   "why": "Kamu sudah seperti anak Bapak→Awak dah macam anak pak cik"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "seperti = ~같이",
+   "after": "macam = ~같이",
+   "why": "Kamu sudah seperti anak Bapak→Awak dah macam anak pak cik"
+  },
+  {
+   "where": "turn 5",
+   "before": "Pak, jangan bikin saya menangis dong.",
+   "after": "Pak Cik, jangan buat saya menangis lah.",
+   "why": "bikin→buat, dong→lah"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ambil helm kesayangan Bapak untuk kamu.",
+   "after": "Ambil topi keledar kesayangan pak cik ni untuk awak.",
+   "why": "helm→topi keledar, Bapak→pak cik, kamu→awak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Pak, ini satu-satunya! Nanti Bapak gimana?",
+   "after": "Pak Cik, ni satu-satunya! Nanti pak cik macam mana?",
+   "why": "gimana→macam mana"
+  }
+ ],
+ "doubt": []
+}

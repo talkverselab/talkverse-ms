@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r1_work_a3",
  "island": "work",
  "kind": "short",
  "title": "인사 연습",
  "emoji": "🤝",
- "scene": "고객 미팅 전날, Dimas 와 인도네시아어 인사를 연습한다",
+ "scene": "고객 미팅 전날, Hafiz 와 말레이어 인사를 연습한다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 6,
@@ -40,7 +41,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Besok kita akan bertemu dengan klien.",
+   "id": "Esok kita akan bertemu dengan klien.",
    "rd": "베속 끼따 아깐 브르뜨무 등안 끌리엔.",
    "ko": "내일 고객이랑 만날 거예요.",
    "note": "akan = ~할 것이다 · dengan = ~와",
@@ -73,7 +74,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Siap. Saya sudah menyiapkan semua, deh.",
+   "id": "Baik. Saya sudah menyiapkan semuanya.",
    "rd": "시압. 사야 수다흐 므니압깐 스무아, 데흐.",
    "ko": "준비됐어요. 저 다 준비해 놨어요.",
    "note": "meN-siap-kan = 준비하다",
@@ -101,9 +102,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Terima kasih. Bahasamu sudah bagus sekali.",
+   "id": "Terima kasih. Bahasa Melayu awak sudah bagus sekali.",
    "rd": "뜨리마 까시흐. 바하사무 수다흐 바구스 스깔리.",
-   "ko": "고마워요. 인도네시아어 진짜 잘하시네요.",
+   "ko": "고마워요. 말레이어 진짜 잘하시네요.",
    "note": "sekali = 매우",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a3_2.jpg",
@@ -139,7 +140,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Terima kasih. Saya terlalu deg-degan.",
+   "id": "Terima kasih. Saya terlalu gementar.",
    "rd": "뜨리마 까시흐. 사야 뜨르랄루 덱-드간.",
    "ko": "감사해요. 제가 너무 떨려요.",
    "note": "ter- + lalu = 너무",
@@ -172,7 +173,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Coba latihan salam sekarang, dong.",
+   "id": "Cuba berlatih salam sekarang.",
    "rd": "쪼바 라띠한 살람 스까랑, 동.",
    "ko": "지금 인사 연습해 봐요.",
    "note": "salam = 인사",
@@ -205,7 +206,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Selamat tidur, Pak! Eh, selamat datang!",
+   "id": "Selamat tidur, Encik! Eh, selamat datang!",
    "rd": "슬라맛 띠두르, 빡! 에, 슬라맛 다땅!",
    "ko": "안녕히 주무세요! 아, 어서 오세요!",
    "note": "selamat datang = 어서 오세요",
@@ -233,7 +234,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Klien pasti tidak akan tidur, deh.",
+   "id": "Klien pasti tidak akan tidur.",
    "rd": "끌리엔 빠스띠 띠닥 아깐 띠두르, 데흐.",
    "ko": "고객은 절대 안 잘 거예요.",
    "note": "",

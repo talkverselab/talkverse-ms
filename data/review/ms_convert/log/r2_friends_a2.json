@@ -1,0 +1,155 @@
+{
+ "ep": "r2_friends_a2",
+ "file": "assets/data/dialogues/R2/friends/r2_friends_a2.json",
+ "turns": 9,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "점심시간. Raka가 지난달 빌린 돈 이야기를 꺼낸다",
+   "after": "점심시간. Amir가 지난달 빌린 돈 이야기를 꺼낸다",
+   "why": "Raka → Amir"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Raka"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Amir"
+   },
+   "why": "Raka → Amir"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Utang",
+    "Kapan dibayar?",
+    "Lupa"
+   ],
+   "after": [
+    "Hutang",
+    "Bila nak dibayar?",
+    "Lupa"
+   ],
+   "why": "Utang→Hutang, Kapan dibayar→Bila nak dibayar"
+  },
+  {
+   "where": "turn 1",
+   "before": "Utang bulan lalu belum dibayar",
+   "after": "Hutang bulan lepas belum bayar lagi",
+   "why": "Utang→Hutang, lalu→lepas, belum dibayar→belum bayar lagi"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "utang = 빚",
+   "after": "hutang = 빚",
+   "why": "Utang→Hutang, lalu→lepas, belum dibayar→belum bayar lagi"
+  },
+  {
+   "where": "turn 1 tags",
+   "before": [
+    "expr:Utang"
+   ],
+   "after": [
+    "expr:Hutang"
+   ],
+   "why": "expr 태그를 새 표현에 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Utang apa? Aku lupa",
+   "after": "Hutang apa? Aku lupa",
+   "why": "Utang→Hutang"
+  },
+  {
+   "where": "turn 2 tags",
+   "before": [
+    "expr:Utang",
+    "expr:Lupa"
+   ],
+   "after": [
+    "expr:Hutang",
+    "expr:Lupa"
+   ],
+   "why": "expr 태그를 새 표현에 맞춤"
+  },
+  {
+   "where": "turn 3",
+   "before": "Waktu konser, dua ratus ribu",
+   "after": "Masa konsert, lima puluh ringgit",
+   "why": "Waktu konser→Masa konsert, 200,000 루피아→RM50(말레이시아 물가)"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "콘서트 때, 이십만",
+   "after": "콘서트 때, 오십 링깃",
+   "why": "Waktu konser→Masa konsert, 200,000 루피아→RM50(말레이시아 물가)"
+  },
+  {
+   "where": "turn 4",
+   "before": "Santai aja, nggak usah dibayar",
+   "after": "Rilek je, tak payah bayar",
+   "why": "Santai aja nggak usah→Rilek je tak payah"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "santai = 편하다",
+   "after": "rilek = 편하다",
+   "why": "Santai aja nggak usah→Rilek je tak payah"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak, aku harus bayar sekarang",
+   "after": "Tak, aku kena bayar sekarang",
+   "why": "Nggak→Tak, harus→kena"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kenapa tiba-tiba begitu?",
+   "after": "Kenapa tiba-tiba macam tu?",
+   "why": "begitu→macam tu"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sebenarnya mau pinjam dua kali lipat",
+   "after": "Sebenarnya nak pinjam dua kali ganda",
+   "why": "mau→nak, lipat→ganda"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "lipat = 배",
+   "after": "ganda = 배",
+   "why": "mau→nak, lipat→ganda"
+  },
+  {
+   "where": "turn 8",
+   "before": "Jadi total enam ratus ribu ya",
+   "after": "Jadi jumlahnya seratus lima puluh ringgit ya",
+   "why": "total→jumlah, enam ratus ribu→RM150(50+100)"
+  },
+  {
+   "where": "turn 8 ko",
+   "before": "그러면 총 육십만이야",
+   "after": "그러면 총 백오십 링깃이야",
+   "why": "total→jumlah, enam ratus ribu→RM150(50+100)"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "total = 총",
+   "after": "jumlah = 총",
+   "why": "total→jumlah, enam ratus ribu→RM150(50+100)"
+  },
+  {
+   "where": "turn 9",
+   "before": "Hitungannya tepat, makasih wkwk",
+   "after": "Kiraan tepat, terima kasih haha",
+   "why": "Hitungannya→Kiraan, makasih→terima kasih, wkwk→haha"
+  }
+ ],
+ "doubt": [
+  "금액: Rp200.000→RM50, 두 배 RM100, 합계 RM150으로 환산(원문 비율 유지)"
+ ]
+}

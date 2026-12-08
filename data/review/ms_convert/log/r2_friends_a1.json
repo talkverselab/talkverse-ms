@@ -1,0 +1,75 @@
+{
+ "ep": "r2_friends_a1",
+ "file": "assets/data/dialogues/R2/friends/r2_friends_a1.json",
+ "turns": 9,
+ "same": 1,
+ "changes": [
+  {
+   "where": "turn 1",
+   "before": "Giliran aku dong, udah lama",
+   "after": "Giliran aku lah, dah lama",
+   "why": "dong→lah, udah→dah"
+  },
+  {
+   "where": "turn 2",
+   "before": "Satu lagu lagi, ini favorit",
+   "after": "Satu lagu lagi, ni favorit",
+   "why": "ini→ni(입말)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Itu udah kelima kalinya",
+   "after": "Itu dah kali kelima",
+   "why": "udah kelima kalinya→dah kali kelima"
+  },
+  {
+   "where": "turn 4",
+   "before": "Yuk nyanyi bareng aja",
+   "after": "Jom menyanyi sama-sama je",
+   "why": "Yuk nyanyi bareng aja→Jom menyanyi sama-sama je"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "bareng = 같이",
+   "after": "sama-sama = 같이",
+   "why": "Yuk nyanyi bareng aja→Jom menyanyi sama-sama je"
+  },
+  {
+   "where": "turn 5",
+   "before": "Aku nggak tahu lagu ini",
+   "after": "Aku tak tahu lagu ni",
+   "why": "nggak→tak, ini→ni"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ikutin liriknya aja, suaramu bagus",
+   "after": "Ikut lirik je, suara kau sedap",
+   "why": "Ikutin liriknya aja→Ikut lirik je, suaramu bagus→suara kau sedap"
+  },
+  {
+   "where": "turn 8",
+   "before": "Makanya aku yang nyanyi terus",
+   "after": "Sebab tu lah aku yang menyanyi dari tadi",
+   "why": "Makanya→Sebab tu lah, nyanyi terus→menyanyi dari tadi"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "makanya = 그래서",
+   "after": "sebab tu lah = 그래서",
+   "why": "Makanya→Sebab tu lah, nyanyi terus→menyanyi dari tadi"
+  },
+  {
+   "where": "turn 9",
+   "before": "Ambil mic-nya, aku makan aja",
+   "after": "Ambil mik tu, aku makan je",
+   "why": "mic-nya→mik tu, aja→je"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "mic = 마이크",
+   "after": "mik = 마이크",
+   "why": "mic-nya→mik tu, aja→je"
+  }
+ ],
+ "doubt": []
+}

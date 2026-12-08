@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r2_friends_a1",
  "free": true,
  "island": "friends",
@@ -30,7 +31,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Giliran aku dong, udah lama",
+   "id": "Giliran aku lah, dah lama",
    "rd": "길리란 아꾸 동, 우다흐 라마",
    "ko": "이제 내 차례야, 오래 됐어",
    "note": "giliran = 차례",
@@ -59,7 +60,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Satu lagu lagi, ini favorit",
+   "id": "Satu lagu lagi, ni favorit",
    "rd": "사뚜 라구 라기, 이니 파포릿",
    "ko": "한 곡만 더, 이거 최애곡이야",
    "note": "favorit = 최애",
@@ -93,7 +94,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Itu udah kelima kalinya",
+   "id": "Itu dah kali kelima",
    "rd": "이뚜 우다흐 끌리마 깔리냐",
    "ko": "그 말 벌써 다섯 번째야",
    "note": "kelima = 다섯 번째",
@@ -120,10 +121,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Yuk nyanyi bareng aja",
+   "id": "Jom menyanyi sama-sama je",
    "rd": "육 냐니 바릉 아자",
    "ko": "같이 부르자",
-   "note": "bareng = 같이",
+   "note": "sama-sama = 같이",
    "emotion": "happy",
    "tags": [],
    "lemmas": [
@@ -142,7 +143,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Aku nggak tahu lagu ini",
+   "id": "Aku tak tahu lagu ni",
    "rd": "아꾸 응각 따후 라구 이니",
    "ko": "나 이 노래 모르는데",
    "note": "tahu = 알다",
@@ -171,7 +172,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Ikutin liriknya aja, suaramu bagus",
+   "id": "Ikut lirik je, suara kau sedap",
    "rd": "이꾸띤 리릭냐 아자, 수아라무 바구스",
    "ko": "가사만 따라 해, 네 목소리 좋아",
    "note": "lirik = 가사",
@@ -230,10 +231,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Makanya aku yang nyanyi terus",
+   "id": "Sebab tu lah aku yang menyanyi dari tadi",
    "rd": "마까냐 아꾸 양 냐니 뜨루스",
    "ko": "그래서 내가 계속 불렀던 거야",
-   "note": "makanya = 그래서",
+   "note": "sebab tu lah = 그래서",
    "emotion": "teasing",
    "tags": [],
    "lemmas": [
@@ -252,10 +253,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Ambil mic-nya, aku makan aja",
+   "id": "Ambil mik tu, aku makan je",
    "rd": "암빌 미츠-냐, 아꾸 마깐 아자",
    "ko": "마이크 가져가, 나 먹기나 할게",
-   "note": "mic = 마이크",
+   "note": "mik = 마이크",
    "emotion": "tired",
    "tags": [],
    "lemmas": [

@@ -1,0 +1,129 @@
+{
+ "ep": "r1_survival_s2",
+ "file": "assets/data/dialogues/R1/survival/r1_survival_s2.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Petugas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pegawai"
+   },
+   "why": "Petugas → Pegawai(이름 표)"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Ada yang bisa saya bantu?",
+    "tidak ada",
+    "Sudah cari?",
+    "Terima kasih"
+   ],
+   "after": [
+    "Ada yang boleh saya bantu?",
+    "tak ada",
+    "Dah cari?",
+    "Terima kasih"
+   ],
+   "why": "bisa→boleh, tidak→tak, sudah→dah"
+  },
+  {
+   "where": "keep",
+   "before": [
+    "tidak",
+    "sudah",
+    "terima kasih",
+    "dan",
+    "yang",
+    "bisa"
+   ],
+   "after": [
+    "tak",
+    "dah",
+    "terima kasih",
+    "dan",
+    "yang",
+    "boleh"
+   ],
+   "why": "말레이 표기에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Halo Kak, ada yang bisa dibantu?",
+   "after": "Helo, ada yang boleh saya bantu?",
+   "why": "Halo→Helo, bisa→boleh(bisa는 말레이어에서 '독')"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "yang = ~하는 것 · bisa = 할 수 있다",
+   "after": "yang = ~하는 것 · boleh = 할 수 있다",
+   "why": "Halo→Helo, bisa→boleh(bisa는 말레이어에서 '독')"
+  },
+  {
+   "where": "turn 2",
+   "before": "Paspor saya tidak ada! Hilang!",
+   "after": "Pasport saya tak ada! Hilang!",
+   "why": "Paspor→pasport, tidak→tak"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "tidak ada = 없다",
+   "after": "tak ada = 없다",
+   "why": "Paspor→pasport, tidak→tak"
+  },
+  {
+   "where": "turn 3",
+   "before": "Tenang, Kak. Sudah cari dan cek tas?",
+   "after": "Bertenang, cik. Dah cari dan periksa beg?",
+   "why": "Tenang→Bertenang, Kak→cik, tas→beg, cek→periksa, sudah→dah"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "sudah = 이미 ~했다",
+   "after": "dah = 이미 ~했다",
+   "why": "Tenang→Bertenang, Kak→cik, tas→beg, cek→periksa, sudah→dah"
+  },
+  {
+   "where": "turn 4",
+   "before": "Sudah. Tas saya kosong banget.",
+   "after": "Dah. Beg saya kosong sangat.",
+   "why": "sudah→dah, tas→beg, banget→sangat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Waduh, Kak! Paspornya di tangan Kakak!",
+   "after": "Alamak, cik! Pasportnya di tangan cik!",
+   "why": "Waduh→Alamak, Kakak→cik, 노트 호칭 맞춤"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "Anda = 당신(정중)",
+   "after": "cik = 아가씨·손님(정중 호칭)",
+   "why": "Waduh→Alamak, Kakak→cik, 노트 호칭 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Oh iya, ini paspor saya. Terima kasih!",
+   "after": "Oh ya, ini pasport saya. Terima kasih!",
+   "why": "Oh iya→Oh ya, paspor→pasport"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lain kali cek tangan dulu dong.",
+   "after": "Lain kali periksa tangan dulu lah.",
+   "why": "dong→lah, cek→periksa; 노트도 본문에 맞춤"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "dan = 그리고 · silakan = ~하세요",
+   "after": "lah = 권유·가볍게 나무람",
+   "why": "dong→lah, cek→periksa; 노트도 본문에 맞춤"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,147 @@
+{
+ "ep": "l2_01",
+ "file": "assets/data/dialogues/R2/love/l2_01.json",
+ "turns": 11,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "ada apa",
+    "telepon yuk",
+    "jangan ketawa ya",
+    "nggak apa-apa",
+    "jangan mundur dong"
+   ],
+   "after": [
+    "ada apa",
+    "jom telefon",
+    "jangan gelak ya",
+    "tak apa",
+    "jangan tarik diri lah"
+   ],
+   "why": "telepon yuk→jom telefon, ketawa→gelak, nggak→tak, mundur dong→tarik diri lah"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "ada apa",
+     "ko": "무슨 일이야 — 상대가 갑자기 말을 꺼낼 때 가볍게 묻는 말"
+    },
+    {
+     "id": "telepon yuk",
+     "ko": "전화하자 — yuk 을 붙여 같이 하자고 권할 때"
+    },
+    {
+     "id": "jangan ketawa ya",
+     "ko": "웃지 마 — 서툰 걸 보여 주기 전에 미리 하는 말"
+    },
+    {
+     "id": "nggak apa-apa",
+     "ko": "괜찮아 — 상대의 걱정이나 사과를 받아 줄 때"
+    },
+    {
+     "id": "jangan mundur dong",
+     "ko": "빼지 마 — 하기로 한 걸 무르려는 사람을 붙잡을 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "ada apa",
+     "ko": "무슨 일이야 — 상대가 갑자기 말을 꺼낼 때 가볍게 묻는 말"
+    },
+    {
+     "id": "jom telefon",
+     "ko": "전화하자 — jom 을 붙여 같이 하자고 권할 때"
+    },
+    {
+     "id": "jangan gelak ya",
+     "ko": "웃지 마 — 서툰 걸 보여 주기 전에 미리 하는 말"
+    },
+    {
+     "id": "tak apa",
+     "ko": "괜찮아 — 상대의 걱정이나 사과를 받아 줄 때"
+    },
+    {
+     "id": "jangan tarik diri lah",
+     "ko": "빼지 마 — 하기로 한 걸 무르려는 사람을 붙잡을 때"
+    }
+   ],
+   "why": "expressions 에 맞춤, yuk→jom 설명"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, sore ini kamu kosong nggak?",
+   "after": "{name}, petang ni awak free tak?",
+   "why": "sore→petang, kamu→awak, kosong nggak→free tak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kosong kok. Kenapa, ada apa?",
+   "after": "Free je. Kenapa, ada apa?",
+   "why": "Kosong kok→Free je"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aku pengin dengar suara kamu, telepon yuk.",
+   "after": "Aku nak dengar suara awak, jom telefon.",
+   "why": "pengin→nak, kamu→awak, Telepon yuk→jom telefon"
+  },
+  {
+   "where": "turn 4",
+   "before": "Telepon? Tanpa video kan? Aku belum siap.",
+   "after": "Telefon? Tanpa video kan? Aku belum bersedia.",
+   "why": "Telepon→Telefon, siap→bersedia"
+  },
+  {
+   "where": "turn 5",
+   "before": "Tanpa video dulu deh, aku juga malu.",
+   "after": "Tanpa video dulu lah, aku pun malu.",
+   "why": "deh→lah, juga→pun"
+  },
+  {
+   "where": "turn 6",
+   "before": "Bahasa Indonesiaku masih campur-campur, jangan ketawa ya.",
+   "after": "Bahasa Melayu aku masih bercampur-campur, jangan gelak ya.",
+   "why": "Bahasa Indonesiaku→Bahasa Melayu aku, ketawa→gelak; ko 인도네시아어→말레이어"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "내 인도네시아어 아직 뒤죽박죽이니까 웃지 마.",
+   "after": "내 말레이어 아직 뒤죽박죽이니까 웃지 마.",
+   "why": "Bahasa Indonesiaku→Bahasa Melayu aku, ketawa→gelak; ko 인도네시아어→말레이어"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak apa-apa, di sini juga berisik, ada pamanku.",
+   "after": "Tak apa, kat sini pun bising, ada bapa saudara aku.",
+   "why": "Nggak apa-apa→Tak apa, di sini juga berisik→kat sini pun bising, pamanku→bapa saudara aku"
+  },
+  {
+   "where": "turn 8",
+   "before": "Aduh, aku deg-degan, rasanya mau lari aja.",
+   "after": "Aduh, aku berdebar-debar, rasa nak lari je.",
+   "why": "deg-degan→berdebar-debar, mau→nak, aja→je"
+  },
+  {
+   "where": "turn 9",
+   "before": "Jangan mundur dong, aku udah telanjur senang.",
+   "after": "Jangan tarik diri lah, aku dah terlanjur seronok.",
+   "why": "mundur dong→tarik diri lah, udah→dah, senang(=쉽다)→seronok"
+  },
+  {
+   "where": "turn 10",
+   "before": "Oke, oke. Lima menit lagi aku telepon ya.",
+   "after": "Okey, okey. Lima minit lagi aku telefon ya.",
+   "why": "Oke→Okey, menit→minit, telepon→telefon"
+  },
+  {
+   "where": "turn 11",
+   "before": "Sebenarnya dari tadi jariku udah di tombol telepon.",
+   "after": "Sebenarnya dari tadi jari aku dah kat butang telefon.",
+   "why": "jariku→jari aku, udah→dah, di→kat, tombol→butang"
+  }
+ ],
+ "doubt": []
+}

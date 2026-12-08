@@ -1,0 +1,107 @@
+{
+ "ep": "r2_life_a2",
+ "file": "assets/data/dialogues/R2/life/r2_life_a2.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "한낮 36도. 수리기사 Pak Darto가 에어컨을 보고 고개를 젓는다",
+   "after": "한낮 36도. 수리기사 Pak Cik Hamid가 에어컨을 보고 고개를 젓는다",
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pak Darto"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pak Cik Hamid"
+   },
+   "why": "Pak Darto → Pak Cik Hamid"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Kenapa?",
+    "Harus diganti",
+    "Berapa lama?"
+   ],
+   "after": [
+    "Kenapa?",
+    "Kena diganti",
+    "Berapa lama?"
+   ],
+   "why": "Harus→Kena"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kenapa AC-nya nggak nyala?",
+   "after": "Kenapa aircond ni tak hidup?",
+   "why": "AC→aircond, nggak nyala→tak hidup"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "nyala = 켜지다",
+   "after": "hidup = 켜지다",
+   "why": "AC→aircond, nggak nyala→tak hidup"
+  },
+  {
+   "where": "turn 2",
+   "before": "Baterai remot habis, harus diganti",
+   "after": "Bateri remote dah habis, kena diganti",
+   "why": "baterai→bateri, remot→remote, harus→kena"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "baterai = 배터리",
+   "after": "bateri = 배터리",
+   "why": "baterai→bateri, remot→remote, harus→kena"
+  },
+  {
+   "where": "turn 3",
+   "before": "Maaf, cuma baterai, jauh-jauh",
+   "after": "Maaf, bateri je, jauh-jauh",
+   "why": "cuma→je"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "cuma = 단지",
+   "after": "je = 단지",
+   "why": "cuma→je"
+  },
+  {
+   "where": "turn 4",
+   "before": "Filternya juga kotor sekali, harus dicuci",
+   "after": "Filternya pun kotor sangat, kena dicuci",
+   "why": "juga→pun, sekali→sangat, harus→kena"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sambil nunggu, ada es teh?",
+   "after": "Sambil tunggu, ada teh ais?",
+   "why": "nunggu→tunggu, es teh→teh ais"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "nunggu = 기다리다",
+   "after": "tunggu = 기다리다",
+   "why": "nunggu→tunggu, es teh→teh ais"
+  },
+  {
+   "where": "turn 7",
+   "before": "Mau gula?",
+   "after": "Nak gula?",
+   "why": "Mau→Nak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Banyak, saya juga kepanasan",
+   "after": "Banyak, saya pun kepanasan",
+   "why": "juga→pun"
+  }
+ ],
+ "doubt": []
+}

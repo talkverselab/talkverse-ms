@@ -1,0 +1,177 @@
+{
+ "ep": "l2_06",
+ "file": "assets/data/dialogues/R2/love/l2_06.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 가 어떤 사람이 좋으냐고 묻는 채팅",
+   "after": "Amir 가 어떤 사람이 좋으냐고 묻는 채팅",
+   "why": "Raka → Amir"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Raka"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Amir"
+   },
+   "why": "Raka → Amir"
+  },
+  {
+   "where": "kick",
+   "before": "거울 보고 오라는 핀잔에 \"거울 속에 널 좋아하는 사람이 있더라\"로 받아친 Raka.",
+   "after": "거울 보고 오라는 핀잔에 \"거울 속에 널 좋아하는 사람이 있더라\"로 받아친 Amir.",
+   "why": "Raka → Amir"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "yang penting",
+    "Aku catat ya",
+    "Apa lagi",
+    "pede banget",
+    "Mending kamu ngaca dulu"
+   ],
+   "after": [
+    "yang penting",
+    "Aku catat ya",
+    "Apa lagi",
+    "perasan betul",
+    "Baik awak tengok cermin dulu"
+   ],
+   "why": "pede banget→perasan betul, Mending kamu ngaca dulu→Baik awak tengok cermin dulu"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "yang penting",
+     "ko": "제일 중요한 건 — 여러 조건 가운데 하나를 꼽을 때"
+    },
+    {
+     "id": "Aku catat ya",
+     "ko": "적어 둔다 — 상대 말을 기억하겠다고 장난스럽게 말할 때"
+    },
+    {
+     "id": "Apa lagi",
+     "ko": "또 뭐 있어 — 이야기를 더 끌어낼 때"
+    },
+    {
+     "id": "pede banget",
+     "ko": "자신감 넘치네 — 잘난 척하는 사람을 놀릴 때"
+    },
+    {
+     "id": "Mending kamu ngaca dulu",
+     "ko": "거울이나 먼저 봐 — 주제 파악하라고 받아칠 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "yang penting",
+     "ko": "제일 중요한 건 — 여러 조건 가운데 하나를 꼽을 때"
+    },
+    {
+     "id": "Aku catat ya",
+     "ko": "적어 둔다 — 상대 말을 기억하겠다고 장난스럽게 말할 때"
+    },
+    {
+     "id": "Apa lagi",
+     "ko": "또 뭐 있어 — 이야기를 더 끌어낼 때"
+    },
+    {
+     "id": "perasan betul",
+     "ko": "자신감 넘치네 — 잘난 척하는 사람을 놀릴 때"
+    },
+    {
+     "id": "Baik awak tengok cermin dulu",
+     "ko": "거울이나 먼저 봐 — 주제 파악하라고 받아칠 때"
+    }
+   ],
+   "why": "expressions 에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, kamu suka orang yang macam apa sih?",
+   "after": "{name}, awak suka orang yang macam mana?",
+   "why": "kamu→awak, macam apa sih→macam mana"
+  },
+  {
+   "where": "turn 2",
+   "before": "Hmm, yang penting sikapnya baik sama semua orang.",
+   "after": "Hmm, yang penting sikapnya baik dengan semua orang.",
+   "why": "sama→dengan"
+  },
+  {
+   "where": "turn 3",
+   "before": "Cuma itu? Gampang banget dong syaratnya.",
+   "after": "Itu je? Mudah sangat syaratnya.",
+   "why": "Cuma itu→Itu je, Gampang banget dong→Mudah sangat"
+  },
+  {
+   "where": "turn 4",
+   "before": "Terus yang mau jemput aku waktu hujan.",
+   "after": "Lepas tu yang sudi ambil aku masa hujan.",
+   "why": "Terus→Lepas tu, mau jemput→sudi ambil(jemput는 말레이어에서 '초대하다'), waktu→masa"
+  },
+  {
+   "where": "turn 5",
+   "before": "Oke, jemput waktu hujan. Aku catat ya.",
+   "after": "Okey, ambil masa hujan. Aku catat ya.",
+   "why": "Oke→Okey, jemput→ambil, waktu→masa"
+  },
+  {
+   "where": "turn 6",
+   "before": "Lho, kok dicatat? Terus, yang nggak bau rokok.",
+   "after": "Eh, kenapa catat? Lepas tu, yang tak bau rokok.",
+   "why": "Lho kok dicatat→Eh kenapa catat, Terus→Lepas tu, nggak→tak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aman, aku nggak merokok. Apa lagi?",
+   "after": "Lulus, aku tak merokok. Apa lagi?",
+   "why": "Aman→Lulus(통과), nggak→tak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Yang mau bawain tasku kalau lagi berat.",
+   "after": "Yang sudi bawakan beg aku bila berat.",
+   "why": "mau bawain tasku kalau lagi→sudi bawakan beg aku bila"
+  },
+  {
+   "where": "turn 9",
+   "before": "Angkat tas, jemput, sikap baik. Kok mirip aku ya?",
+   "after": "Angkat beg, ambil, sikap baik. Kenapa macam aku ya?",
+   "why": "tas→beg, jemput→ambil, Kok mirip→Kenapa macam"
+  },
+  {
+   "where": "turn 10",
+   "before": "Ih, pede banget! Mending kamu ngaca dulu deh.",
+   "after": "Eee, perasan betul! Baik awak tengok cermin dulu.",
+   "why": "Ih→Eee, pede banget→perasan betul, Mending kamu ngaca dulu deh→Baik awak tengok cermin dulu"
+  },
+  {
+   "where": "turn 11",
+   "before": "Udah. Di kaca ada manusia yang lagi suka sama kamu.",
+   "after": "Dah. Dalam cermin ada manusia yang tengah suka awak.",
+   "why": "Udah→Dah, Di kaca→Dalam cermin, lagi suka sama kamu→tengah suka awak"
+  },
+  {
+   "where": "turn 12",
+   "before": "Raka... kamu barusan bilang apa?",
+   "after": "Amir... awak cakap apa tadi?",
+   "why": "Raka→Amir, kamu barusan bilang apa→awak cakap apa tadi"
+  },
+  {
+   "where": "turn 12 ko",
+   "before": "Raka... 너 방금 뭐라고 했어?",
+   "after": "Amir... 너 방금 뭐라고 했어?",
+   "why": "Raka→Amir, kamu barusan bilang apa→awak cakap apa tadi"
+  }
+ ],
+ "doubt": []
+}

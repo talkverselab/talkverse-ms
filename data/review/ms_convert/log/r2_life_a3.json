@@ -1,0 +1,111 @@
+{
+ "ep": "r2_life_a3",
+ "file": "assets/data/dialogues/R2/life/r2_life_a3.json",
+ "turns": 9,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "새 하숙집. 주인 Bu Sri가 규칙을 하나씩 알려 준다",
+   "after": "새 하숙집. 주인 Mak Cik Rosnah가 규칙을 하나씩 알려 준다",
+   "why": "Bu Sri → Mak Cik Rosnah"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Bu Sri"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Mak Cik Rosnah"
+   },
+   "why": "Bu Sri → Mak Cik Rosnah"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Aturannya",
+    "Tidak boleh",
+    "Kalau mau"
+   ],
+   "after": [
+    "Peraturannya",
+    "Tak boleh",
+    "Kalau nak"
+   ],
+   "why": "Aturannya→Peraturannya, Tidak→Tak, mau→nak"
+  },
+  {
+   "where": "turn 1",
+   "before": "Aturannya ada beberapa, dengarkan",
+   "after": "Peraturannya ada beberapa, dengar ni",
+   "why": "Aturannya→Peraturannya, dengarkan→dengar ni"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "aturan = 규칙",
+   "after": "peraturan = 규칙",
+   "why": "Aturannya→Peraturannya, dengarkan→dengar ni"
+  },
+  {
+   "where": "turn 2",
+   "before": "Apa saja, Bu?",
+   "after": "Apa je, Mak Cik?",
+   "why": "Apa saja→Apa je, Bu→Mak Cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pintu dikunci jam sepuluh malam",
+   "after": "Pintu dikunci pukul sepuluh malam",
+   "why": "jam→pukul"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kalau pulang terlambat gimana?",
+   "after": "Kalau balik lewat macam mana?",
+   "why": "pulang terlambat gimana→balik lewat macam mana"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "terlambat = 늦다",
+   "after": "lewat = 늦다",
+   "why": "pulang terlambat gimana→balik lewat macam mana"
+  },
+  {
+   "where": "turn 5",
+   "before": "Telepon saja. Tidak boleh masak durian",
+   "after": "Telefon je. Tak boleh masak durian",
+   "why": "Telepon saja→Telefon je, Tidak→Tak"
+  },
+  {
+   "where": "turn 5 tags",
+   "before": [
+    "expr:Tidak boleh"
+   ],
+   "after": [
+    "expr:Tak boleh"
+   ],
+   "why": "expr 태그를 새 표현에 맞춤"
+  },
+  {
+   "where": "turn 7",
+   "before": "Anak kamar tiga, baunya seminggu",
+   "after": "Pelajar bilik tiga, baunya seminggu",
+   "why": "Anak kamar→Pelajar bilik"
+  },
+  {
+   "where": "turn 8",
+   "before": "Saya janji nggak akan",
+   "after": "Saya janji tak akan",
+   "why": "nggak→tak"
+  },
+  {
+   "where": "turn 9",
+   "before": "Jangan dekat-dekat dia juga",
+   "after": "Jangan dekat-dekat dengan dia juga",
+   "why": "dengan 보충"
+  }
+ ],
+ "doubt": []
+}

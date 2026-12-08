@@ -1,23 +1,24 @@
 {
+ "lang": "ms",
  "id": "l2_06",
  "free": false,
  "island": "love",
  "kind": "short",
  "title": "거울 속의 사람",
  "emoji": "💘",
- "scene": "Raka 가 어떤 사람이 좋으냐고 묻는 채팅",
+ "scene": "Amir 가 어떤 사람이 좋으냐고 묻는 채팅",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
- "kick": "거울 보고 오라는 핀잔에 \"거울 속에 널 좋아하는 사람이 있더라\"로 받아친 Raka.",
+ "kick": "거울 보고 오라는 핀잔에 \"거울 속에 널 좋아하는 사람이 있더라\"로 받아친 Amir.",
  "expressions": [
   "yang penting",
   "Aku catat ya",
   "Apa lagi",
-  "pede banget",
-  "Mending kamu ngaca dulu"
+  "perasan betul",
+  "Baik awak tengok cermin dulu"
  ],
  "expression_notes": [
   {
@@ -33,11 +34,11 @@
    "ko": "또 뭐 있어 — 이야기를 더 끌어낼 때"
   },
   {
-   "id": "pede banget",
+   "id": "perasan betul",
    "ko": "자신감 넘치네 — 잘난 척하는 사람을 놀릴 때"
   },
   {
-   "id": "Mending kamu ngaca dulu",
+   "id": "Baik awak tengok cermin dulu",
    "ko": "거울이나 먼저 봐 — 주제 파악하라고 받아칠 때"
   }
  ],
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "{name}, kamu suka orang yang macam apa sih?",
+   "id": "{name}, awak suka orang yang macam mana?",
    "rd": "{name}, 까무 수까 오랑 양 마짬 아빠 시흐?",
    "ko": "{name}, 넌 어떤 사람이 좋아?",
    "tags": [],
@@ -78,7 +79,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Hmm, yang penting sikapnya baik sama semua orang.",
+   "id": "Hmm, yang penting sikapnya baik dengan semua orang.",
    "rd": "흐므므, 양 쁜띵 시깝냐 바익 사마 스무아 오랑.",
    "ko": "음, 누구한테나 태도가 좋은 사람이 제일 중요해.",
    "tags": [],
@@ -119,7 +120,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Cuma itu? Gampang banget dong syaratnya.",
+   "id": "Itu je? Mudah sangat syaratnya.",
    "rd": "쭈마 이뚜? 감빵 방읏 동 샤랏냐.",
    "ko": "그게 다야? 조건이 엄청 쉽네.",
    "tags": [],
@@ -145,7 +146,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Terus yang mau jemput aku waktu hujan.",
+   "id": "Lepas tu yang sudi ambil aku masa hujan.",
    "rd": "뜨루스 양 마우 즘뿟 아꾸 왁뚜 후잔.",
    "ko": "그리고 비 올 때 나 데리러 와 주는 사람.",
    "tags": [],
@@ -176,7 +177,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Oke, jemput waktu hujan. Aku catat ya.",
+   "id": "Okey, ambil masa hujan. Aku catat ya.",
    "rd": "오께, 즘뿟 왁뚜 후잔. 아꾸 짜땃 야.",
    "ko": "좋아, 비 올 때 데리러 가기. 적어 둔다.",
    "tags": [],
@@ -212,7 +213,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Lho, kok dicatat? Terus, yang nggak bau rokok.",
+   "id": "Eh, kenapa catat? Lepas tu, yang tak bau rokok.",
    "rd": "로, 꼭 디짜땃? 뜨루스, 양 응각 바우 로꼭.",
    "ko": "어, 그걸 왜 적어? 그리고 담배 냄새 안 나는 사람.",
    "tags": [],
@@ -243,7 +244,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Aman, aku nggak merokok. Apa lagi?",
+   "id": "Lulus, aku tak merokok. Apa lagi?",
    "rd": "아만, 아꾸 응각 므로꼭. 아빠 라기?",
    "ko": "통과, 나 담배 안 피워. 또 뭐 있어?",
    "tags": [],
@@ -279,7 +280,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Yang mau bawain tasku kalau lagi berat.",
+   "id": "Yang sudi bawakan beg aku bila berat.",
    "rd": "양 마우 바와인 따스꾸 깔라우 라기 브랏.",
    "ko": "가방 무거울 때 들어 주는 사람.",
    "tags": [],
@@ -315,7 +316,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Angkat tas, jemput, sikap baik. Kok mirip aku ya?",
+   "id": "Angkat beg, ambil, sikap baik. Kenapa macam aku ya?",
    "rd": "앙깟 따스, 즘뿟, 시깝 바익. 꼭 미립 아꾸 야?",
    "ko": "가방 들기, 데리러 가기, 좋은 태도. 어째 나랑 비슷한데?",
    "tags": [],
@@ -356,7 +357,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Ih, pede banget! Mending kamu ngaca dulu deh.",
+   "id": "Eee, perasan betul! Baik awak tengok cermin dulu.",
    "rd": "이흐, 쁘드 방읏! 믄딩 까무 은가짜 둘루 데흐.",
    "ko": "어휴, 자신감 봐! 거울이나 먼저 보고 와.",
    "tags": [],
@@ -392,7 +393,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Udah. Di kaca ada manusia yang lagi suka sama kamu.",
+   "id": "Dah. Dalam cermin ada manusia yang tengah suka awak.",
    "rd": "우다흐. 디 까짜 아다 마누시아 양 라기 수까 사마 까무.",
    "ko": "봤어. 거울 속에 너 좋아하는 인간이 하나 있더라.",
    "tags": [],
@@ -433,9 +434,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Raka... kamu barusan bilang apa?",
+   "id": "Amir... awak cakap apa tadi?",
    "rd": "라까... 까무 바루산 빌랑 아빠?",
-   "ko": "Raka... 너 방금 뭐라고 했어?",
+   "ko": "Amir... 너 방금 뭐라고 했어?",
    "tags": [],
    "emotion": "flustered",
    "lemmas": [

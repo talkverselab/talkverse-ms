@@ -1,0 +1,141 @@
+{
+ "ep": "r2_life_a1",
+ "file": "assets/data/dialogues/R2/life/r2_life_a1.json",
+ "turns": 9,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "아파트 복도. 내 택배를 든 Bu Sri가 문을 두드린다",
+   "after": "아파트 복도. 내 택배를 든 Mak Cik Rosnah가 문을 두드린다",
+   "why": "Bu Sri → Mak Cik Rosnah"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Bu Sri"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Mak Cik Rosnah"
+   },
+   "why": "Bu Sri → Mak Cik Rosnah"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Paket",
+    "Salah alamat",
+    "Sudah dibuka"
+   ],
+   "after": [
+    "Parsel",
+    "Salah alamat",
+    "Dah dibuka"
+   ],
+   "why": "Paket→Parsel, Sudah→Dah"
+  },
+  {
+   "where": "turn 1",
+   "before": "Paket Anda salah alamat, ini saya bawa",
+   "after": "Parsel awak salah alamat, ni mak cik bawa",
+   "why": "Paket→parsel, Anda→awak, ini saya→ni mak cik"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "paket = 택배",
+   "after": "parsel = 택배",
+   "why": "Paket→parsel, Anda→awak, ini saya→ni mak cik"
+  },
+  {
+   "where": "turn 1 tags",
+   "before": [
+    "expr:Paket"
+   ],
+   "after": [
+    "expr:Parsel"
+   ],
+   "why": "expr 태그를 새 표현에 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Terima kasih, sudah tiga hari nunggu",
+   "after": "Terima kasih, dah tiga hari tunggu",
+   "why": "sudah→dah, nunggu→tunggu"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "nunggu = 기다리다",
+   "after": "tunggu = 기다리다",
+   "why": "sudah→dah, nunggu→tunggu"
+  },
+  {
+   "where": "turn 3",
+   "before": "Maaf, saya kira punya saya, sudah dibuka",
+   "after": "Maaf, mak cik ingat ini parsel mak cik, dah dibuka",
+   "why": "kira→ingat, sudah→dah"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "kira = 생각하다",
+   "after": "ingat = 생각하다",
+   "why": "kira→ingat, sudah→dah"
+  },
+  {
+   "where": "turn 4",
+   "before": "Nggak apa-apa, cuma buku",
+   "after": "Tak apa, buku je",
+   "why": "Nggak apa-apa→Tak apa, cuma→je"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "cuma = 단지",
+   "after": "je = ~뿐",
+   "why": "Nggak apa-apa→Tak apa, cuma→je"
+  },
+  {
+   "where": "turn 5",
+   "before": "Buku masak bagus, sudah saya baca semua",
+   "after": "Buku masakan bagus, dah mak cik baca semua",
+   "why": "Buku masak→Buku masakan, sudah saya→dah mak cik"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "masak = 요리",
+   "after": "masakan = 요리",
+   "why": "Buku masak→Buku masakan, sudah saya→dah mak cik"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sudah dibaca semuanya?",
+   "after": "Dah dibaca semuanya?",
+   "why": "Sudah→Dah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Bahkan sudah coba satu resep",
+   "after": "Malah dah cuba satu resipi",
+   "why": "Bahkan sudah coba→Malah dah cuba, resep→resipi"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "resep = 레시피",
+   "after": "resipi = 레시피",
+   "why": "Bahkan sudah coba→Malah dah cuba, resep→resipi"
+  },
+  {
+   "where": "turn 8",
+   "before": "Cepat sekali, Bu",
+   "after": "Cepat betul, Mak Cik",
+   "why": "sekali→betul, Bu→Mak Cik"
+  },
+  {
+   "where": "turn 9",
+   "before": "Ini hasilnya, ganti buku yang kotor",
+   "after": "Ni hasilnya, ganti buku yang kotor",
+   "why": "Ini→Ni"
+  }
+ ],
+ "doubt": []
+}

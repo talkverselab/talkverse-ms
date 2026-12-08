@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r2_friends_a2",
  "island": "friends",
  "kind": "short",
  "title": "빌려 간 돈",
  "emoji": "💸",
- "scene": "점심시간. Raka가 지난달 빌린 돈 이야기를 꺼낸다",
+ "scene": "점심시간. Amir가 지난달 빌린 돈 이야기를 꺼낸다",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "twist": 5,
@@ -20,8 +21,8 @@
   "friends"
  ],
  "expressions": [
-  "Utang",
-  "Kapan dibayar?",
+  "Hutang",
+  "Bila nak dibayar?",
   "Lupa"
  ],
  "region": "R2",
@@ -29,13 +30,13 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Utang bulan lalu belum dibayar",
+   "id": "Hutang bulan lepas belum bayar lagi",
    "rd": "우땅 불란 랄루 블룸 디바야르",
    "ko": "지난달 빚 아직 안 갚았어",
-   "note": "utang = 빚",
+   "note": "hutang = 빚",
    "emotion": "embarrassed",
    "tags": [
-    "expr:Utang"
+    "expr:Hutang"
    ],
    "lemmas": [
     [
@@ -63,13 +64,13 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Utang apa? Aku lupa",
+   "id": "Hutang apa? Aku lupa",
    "rd": "우땅 아빠? 아꾸 루빠",
    "ko": "무슨 빚? 나 잊었어",
    "note": "lupa = 잊다",
    "emotion": "confused",
    "tags": [
-    "expr:Utang",
+    "expr:Hutang",
     "expr:Lupa"
    ],
    "lemmas": [
@@ -93,9 +94,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Waktu konser, dua ratus ribu",
+   "id": "Masa konsert, lima puluh ringgit",
    "rd": "왁뚜 꼰스르, 두아 라뚜스 리부",
-   "ko": "콘서트 때, 이십만",
+   "ko": "콘서트 때, 오십 링깃",
    "note": "konser = 콘서트",
    "emotion": "neutral",
    "tags": [],
@@ -130,10 +131,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Santai aja, nggak usah dibayar",
+   "id": "Rilek je, tak payah bayar",
    "rd": "산따이 아자, 응각 우사흐 디바야르",
    "ko": "신경 쓰지 마, 안 갚아도 돼",
-   "note": "santai = 편하다",
+   "note": "rilek = 편하다",
    "emotion": "warm",
    "tags": [],
    "lemmas": [
@@ -162,7 +163,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Nggak, aku harus bayar sekarang",
+   "id": "Tak, aku kena bayar sekarang",
    "rd": "응각, 아꾸 하루스 바야르 스까랑",
    "ko": "아니, 지금 꼭 갚아야 해",
    "note": "bayar = 갚다",
@@ -196,7 +197,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Kenapa tiba-tiba begitu?",
+   "id": "Kenapa tiba-tiba macam tu?",
    "rd": "끄나빠 띠바-띠바 브기뚜?",
    "ko": "왜 갑자기 그렇게?",
    "note": "tiba-tiba = 갑자기",
@@ -218,10 +219,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Sebenarnya mau pinjam dua kali lipat",
+   "id": "Sebenarnya nak pinjam dua kali ganda",
    "rd": "스브나르냐 마우 삔잠 두아 깔리 리빳",
    "ko": "사실 두 배를 빌리려고",
-   "note": "lipat = 배",
+   "note": "ganda = 배",
    "emotion": "shy",
    "tags": [],
    "lemmas": [
@@ -260,10 +261,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Jadi total enam ratus ribu ya",
+   "id": "Jadi jumlahnya seratus lima puluh ringgit ya",
    "rd": "자디 또딸 에남 라뚜스 리부 야",
-   "ko": "그러면 총 육십만이야",
-   "note": "total = 총",
+   "ko": "그러면 총 백오십 링깃이야",
+   "note": "jumlah = 총",
    "emotion": "laughing",
    "tags": [],
    "lemmas": [
@@ -297,7 +298,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Hitungannya tepat, makasih wkwk",
+   "id": "Kiraan tepat, terima kasih haha",
    "rd": "히뚱안냐 뜨빳, 마까시흐 웍웍",
    "ko": "계산 정확하네, 고마워 ㅋㅋ",
    "note": "tepat = 정확하다",

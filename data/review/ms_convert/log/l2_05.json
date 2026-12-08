@@ -1,0 +1,147 @@
+{
+ "ep": "l2_05",
+ "file": "assets/data/dialogues/R2/love/l2_05.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "cuma dibaca doang",
+    "bingung mau balas apa",
+    "Entah ya",
+    "Jangan banyak alasan",
+    "Nah, gitu dong"
+   ],
+   "after": [
+    "cuma dibaca je",
+    "tak tahu nak balas apa",
+    "Entah lah",
+    "Jangan banyak alasan",
+    "Hah, macam tu lah"
+   ],
+   "why": "doang→je, bingung mau→tak tahu nak, Entah ya→Entah lah, Nah gitu dong→Hah macam tu lah"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "cuma dibaca doang",
+     "ko": "읽기만 하고 말다 — 답장이 없을 때 서운해하며 하는 말"
+    },
+    {
+     "id": "bingung mau balas apa",
+     "ko": "뭐라고 답할지 모르겠다 — 답이 늦은 까닭을 말할 때"
+    },
+    {
+     "id": "Entah ya",
+     "ko": "글쎄 — 딱 잘라 말하기 어려울 때"
+    },
+    {
+     "id": "Jangan banyak alasan",
+     "ko": "핑계 대지 마 — 둘러대는 사람을 몰아붙일 때"
+    },
+    {
+     "id": "Nah, gitu dong",
+     "ko": "그래, 그래야지 — 바라던 말이나 행동이 나왔을 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "cuma dibaca je",
+     "ko": "읽기만 하고 말다 — 답장이 없을 때 서운해하며 하는 말"
+    },
+    {
+     "id": "tak tahu nak balas apa",
+     "ko": "뭐라고 답할지 모르겠다 — 답이 늦은 까닭을 말할 때"
+    },
+    {
+     "id": "Entah lah",
+     "ko": "글쎄 — 딱 잘라 말하기 어려울 때"
+    },
+    {
+     "id": "Jangan banyak alasan",
+     "ko": "핑계 대지 마 — 둘러대는 사람을 몰아붙일 때"
+    },
+    {
+     "id": "Hah, macam tu lah",
+     "ko": "그래, 그래야지 — 바라던 말이나 행동이 나왔을 때"
+    }
+   ],
+   "why": "expressions 에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, kok fotoku cuma dibaca doang?",
+   "after": "{name}, kenapa foto aku cuma dibaca je?",
+   "why": "kok→kenapa, doang→je"
+  },
+  {
+   "where": "turn 2",
+   "before": "Maaf, aku bingung mau balas apa.",
+   "after": "Maaf, aku tak tahu nak balas apa.",
+   "why": "bingung mau→tak tahu nak"
+  },
+  {
+   "where": "turn 3",
+   "before": "Bingung kenapa? Fotonya jelek ya?",
+   "after": "Kenapa tak tahu? Foto tu hodoh ke?",
+   "why": "Bingung kenapa→Kenapa tak tahu, jelek ya→hodoh ke"
+  },
+  {
+   "where": "turn 4",
+   "before": "Bukan! Aku udah ngetik tujuh kali, terus kuhapus lagi.",
+   "after": "Bukan! Aku dah menaip tujuh kali, lepas tu aku padam balik.",
+   "why": "udah ngetik→dah menaip, terus kuhapus lagi→lepas tu aku padam balik"
+  },
+  {
+   "where": "turn 5",
+   "before": "Tujuh kali? Emang pesannya panjang banget ya?",
+   "after": "Tujuh kali? Memang mesejnya panjang sangat ke?",
+   "why": "Emang→Memang, pesannya→mesejnya, banget→sangat, ya→ke"
+  },
+  {
+   "where": "turn 6",
+   "before": "Entah ya... Awalnya cuma mau bilang lucu.",
+   "after": "Entah lah... Mula-mula aku cuma nak cakap comel.",
+   "why": "Entah ya→Entah lah, Awalnya→Mula-mula, mau bilang lucu→nak cakap comel(귀엽다 뜻의 lucu는 말레이어 comel)"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lucu doang? Padahal rambutku udah kuatur lama, lho.",
+   "after": "Comel je? Padahal rambut aku dah lama aku kemas, tau.",
+   "why": "Lucu doang→Comel je, rambutku udah kuatur→rambut aku dah aku kemas, lho→tau"
+  },
+  {
+   "where": "turn 8",
+   "before": "Terus aku ngetik cantik, tapi takut kamu kaget.",
+   "after": "Lepas tu aku menaip cantik, tapi takut awak terkejut.",
+   "why": "Terus→Lepas tu, ngetik→menaip, kamu kaget→awak terkejut"
+  },
+  {
+   "where": "turn 9",
+   "before": "Jangan banyak alasan. Lapor yang jujur, sekarang!",
+   "after": "Jangan banyak alasan. Laporkan dengan jujur, sekarang!",
+   "why": "Lapor yang jujur→Laporkan dengan jujur"
+  },
+  {
+   "where": "turn 10",
+   "before": "Celaka... Oke. Kamu cantik banget, kayak bintang.",
+   "after": "Alamak... Okey. Awak cantik sangat, macam bintang.",
+   "why": "Celaka(말레이어에서 욕)→Alamak, Oke→Okey, Kamu→Awak, banget→sangat, kayak→macam"
+  },
+  {
+   "where": "turn 11",
+   "before": "Nah, gitu dong. Pesan ini aku simpan ya.",
+   "after": "Hah, macam tu lah. Mesej ni aku simpan ya.",
+   "why": "Nah gitu dong→Hah macam tu lah, Pesan ini→Mesej ni"
+  },
+  {
+   "where": "turn 12",
+   "before": "Aduh, jangan disimpan dong, aku malu!",
+   "after": "Aduh, jangan simpan lah, aku malu!",
+   "why": "jangan disimpan dong→jangan simpan lah"
+  }
+ ],
+ "doubt": []
+}

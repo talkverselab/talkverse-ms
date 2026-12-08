@@ -1,0 +1,75 @@
+{
+ "ep": "r1_work_a3",
+ "file": "assets/data/dialogues/R1/work/r1_work_a3.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "고객 미팅 전날, Dimas 와 인도네시아어 인사를 연습한다",
+   "after": "고객 미팅 전날, Hafiz 와 말레이어 인사를 연습한다",
+   "why": "Dimas → Hafiz, 인도네시아어 → 말레이어"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "turn 1",
+   "before": "Besok kita akan bertemu dengan klien.",
+   "after": "Esok kita akan bertemu dengan klien.",
+   "why": "Besok→Esok"
+  },
+  {
+   "where": "turn 2",
+   "before": "Siap. Saya sudah menyiapkan semua, deh.",
+   "after": "Baik. Saya sudah menyiapkan semuanya.",
+   "why": "Siap→Baik, semua deh→semuanya"
+  },
+  {
+   "where": "turn 3",
+   "before": "Terima kasih. Bahasamu sudah bagus sekali.",
+   "after": "Terima kasih. Bahasa Melayu awak sudah bagus sekali.",
+   "why": "Bahasamu→Bahasa Melayu awak; ko 인도네시아어→말레이어"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "고마워요. 인도네시아어 진짜 잘하시네요.",
+   "after": "고마워요. 말레이어 진짜 잘하시네요.",
+   "why": "Bahasamu→Bahasa Melayu awak; ko 인도네시아어→말레이어"
+  },
+  {
+   "where": "turn 4",
+   "before": "Terima kasih. Saya terlalu deg-degan.",
+   "after": "Terima kasih. Saya terlalu gementar.",
+   "why": "deg-degan→gementar"
+  },
+  {
+   "where": "turn 5",
+   "before": "Coba latihan salam sekarang, dong.",
+   "after": "Cuba berlatih salam sekarang.",
+   "why": "Coba→Cuba, latihan→berlatih, dong 삭제"
+  },
+  {
+   "where": "turn 6",
+   "before": "Selamat tidur, Pak! Eh, selamat datang!",
+   "after": "Selamat tidur, Encik! Eh, selamat datang!",
+   "why": "Pak→Encik"
+  },
+  {
+   "where": "turn 7",
+   "before": "Klien pasti tidak akan tidur, deh.",
+   "after": "Klien pasti tidak akan tidur.",
+   "why": "deh 삭제"
+  }
+ ],
+ "doubt": []
+}

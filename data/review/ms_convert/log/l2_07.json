@@ -1,0 +1,143 @@
+{
+ "ep": "l2_07",
+ "file": "assets/data/dialogues/R2/love/l2_07.json",
+ "turns": 12,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "akhirnya kita ketemu juga",
+    "Aku kira",
+    "Mana mungkin",
+    "Di chat doang",
+    "Syukurlah kamu suka"
+   ],
+   "after": [
+    "akhirnya kita berjumpa juga",
+    "Aku ingat",
+    "Mana mungkin",
+    "Kat chat je",
+    "Syukurlah awak suka"
+   ],
+   "why": "ketemu→berjumpa, kira→ingat, Di chat doang→Kat chat je, kamu→awak"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "akhirnya kita ketemu juga",
+     "ko": "드디어 만났네 — 오래 기다린 만남에서 하는 첫마디"
+    },
+    {
+     "id": "Aku kira",
+     "ko": "~인 줄 알았어 — 짐작이 틀렸을 때"
+    },
+    {
+     "id": "Mana mungkin",
+     "ko": "그럴 리가 — 상대의 걱정을 세게 부정할 때"
+    },
+    {
+     "id": "Di chat doang",
+     "ko": "채팅에서만 — doang 으로 \"~뿐\"을 가볍게 말할 때"
+    },
+    {
+     "id": "Syukurlah kamu suka",
+     "ko": "마음에 든다니 다행이다 — 선물을 건넨 뒤에"
+    }
+   ],
+   "after": [
+    {
+     "id": "akhirnya kita berjumpa juga",
+     "ko": "드디어 만났네 — 오래 기다린 만남에서 하는 첫마디"
+    },
+    {
+     "id": "Aku ingat",
+     "ko": "~인 줄 알았어 — 짐작이 틀렸을 때"
+    },
+    {
+     "id": "Mana mungkin",
+     "ko": "그럴 리가 — 상대의 걱정을 세게 부정할 때"
+    },
+    {
+     "id": "Kat chat je",
+     "ko": "채팅에서만 — je 로 \"~뿐\"을 가볍게 말할 때"
+    },
+    {
+     "id": "Syukurlah awak suka",
+     "ko": "마음에 든다니 다행이다 — 선물을 건넨 뒤에"
+    }
+   ],
+   "why": "expressions 에 맞춤, doang→je 설명"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}? Wah, akhirnya kita ketemu juga ya!",
+   "after": "{name}? Wah, akhirnya kita berjumpa juga ya!",
+   "why": "ketemu→berjumpa"
+  },
+  {
+   "where": "turn 2",
+   "before": "Nadia! Maaf telat, tadi hujan deras banget.",
+   "after": "Nadia! Maaf lambat, tadi hujan lebat sangat.",
+   "why": "telat→lambat, deras banget→lebat sangat"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nggak apa-apa. Aku kira kamu nggak jadi datang.",
+   "after": "Tak apa. Aku ingat awak tak jadi datang.",
+   "why": "Nggak apa-apa→Tak apa, kira→ingat, kamu nggak→awak tak"
+  },
+  {
+   "where": "turn 4",
+   "before": "Mana mungkin! Aku udah latihan ngomong empat hari.",
+   "after": "Mana mungkin! Aku dah berlatih bercakap empat hari.",
+   "why": "udah latihan ngomong→dah berlatih bercakap"
+  },
+  {
+   "where": "turn 5",
+   "before": "Latihan? Padahal di chat kamu lancar banget.",
+   "after": "Berlatih? Padahal kat chat awak lancar sangat.",
+   "why": "Latihan→Berlatih, di→kat, kamu→awak, banget→sangat"
+  },
+  {
+   "where": "turn 6",
+   "before": "Di chat doang. Sekarang mulutku kaku banget.",
+   "after": "Kat chat je. Sekarang mulut aku kaku sangat.",
+   "why": "Di chat doang→Kat chat je, mulutku→mulut aku, banget→sangat"
+  },
+  {
+   "where": "turn 7",
+   "before": "Bahasa kamu bagus kok. Pintar, cepat belajarnya.",
+   "after": "Bahasa awak bagus lah. Pandai, cepat belajar.",
+   "why": "kamu→awak, kok→lah"
+  },
+  {
+   "where": "turn 8",
+   "before": "Makasih. Oh iya, ini ada hadiah kecil buat kamu.",
+   "after": "Terima kasih. Oh ya, ni ada hadiah kecil untuk awak.",
+   "why": "Makasih→Terima kasih, Oh iya→Oh ya, ini→ni, buat kamu→untuk awak"
+  },
+  {
+   "where": "turn 9",
+   "before": "Wah, gantungan kunci! Aku simpan baik-baik ya.",
+   "after": "Wah, rantai kunci! Aku simpan elok-elok ya.",
+   "why": "gantungan kunci→rantai kunci, baik-baik→elok-elok"
+  },
+  {
+   "where": "turn 10",
+   "before": "Syukurlah kamu suka. Aku deg-degan dari tadi.",
+   "after": "Syukurlah awak suka. Aku berdebar-debar dari tadi.",
+   "why": "kamu→awak, deg-degan→berdebar-debar"
+  },
+  {
+   "where": "turn 12",
+   "before": "Pantas, kopimu udah habis dua gelas!",
+   "after": "Patutlah, kopi awak dah habis dua gelas!",
+   "why": "Pantas→Patutlah, kopimu udah→kopi awak dah"
+  }
+ ],
+ "doubt": [
+  "턴 7: 'kok' → 'lah'로 처리, 뉘앙스 약간 달라짐"
+ ]
+}

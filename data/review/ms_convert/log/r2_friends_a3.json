@@ -1,0 +1,117 @@
+{
+ "ep": "r2_friends_a3",
+ "file": "assets/data/dialogues/R2/friends/r2_friends_a3.json",
+ "turns": 9,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Mulai hari ini",
+    "Capek",
+    "Habis ini"
+   ],
+   "after": [
+    "Mulai hari ini",
+    "Penat",
+    "Lepas ni"
+   ],
+   "why": "Capek→Penat, Habis ini→Lepas ni"
+  },
+  {
+   "where": "turn 1",
+   "before": "Mulai hari ini diet, ayo lari",
+   "after": "Mulai hari ini diet, jom lari",
+   "why": "ayo→jom"
+  },
+  {
+   "where": "turn 2",
+   "before": "Jam enam pagi, serius?",
+   "after": "Pukul enam pagi, serius?",
+   "why": "Jam→Pukul"
+  },
+  {
+   "where": "turn 3",
+   "before": "Tiga putaran aja, yuk",
+   "after": "Tiga pusingan je, jom",
+   "why": "putaran→pusingan, aja→je, yuk→jom"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "putaran = 바퀴",
+   "after": "pusingan = 바퀴",
+   "why": "putaran→pusingan, aja→je, yuk→jom"
+  },
+  {
+   "where": "turn 4",
+   "before": "Yakin kamu kuat?",
+   "after": "Yakin ke kau kuat?",
+   "why": "kamu→kau, ke 의문"
+  },
+  {
+   "where": "turn 5",
+   "before": "Capek, kaki nggak kuat lagi",
+   "after": "Penat, kaki dah tak larat",
+   "why": "Capek→Penat, nggak kuat lagi→dah tak larat"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "capek = 힘들다",
+   "after": "penat = 힘들다",
+   "why": "Capek→Penat, nggak kuat lagi→dah tak larat"
+  },
+  {
+   "where": "turn 5 tags",
+   "before": [
+    "expr:Capek",
+    "twist"
+   ],
+   "after": [
+    "expr:Penat",
+    "twist"
+   ],
+   "why": "expr 태그를 새 표현에 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Yuk pulang aja",
+   "after": "Jom balik je",
+   "why": "Yuk pulang aja→Jom balik je"
+  },
+  {
+   "where": "turn 7",
+   "before": "Habis ini makan bubur ayam di depan",
+   "after": "Lepas ni makan bubur ayam kat depan",
+   "why": "Habis ini→Lepas ni, di→kat"
+  },
+  {
+   "where": "turn 7 tags",
+   "before": [
+    "expr:Habis ini"
+   ],
+   "after": [
+    "expr:Lepas ni"
+   ],
+   "why": "expr 태그를 새 표현에 맞춤"
+  },
+  {
+   "where": "turn 8",
+   "before": "Diet kok makan?",
+   "after": "Diet, kenapa makan pula?",
+   "why": "Diet kok makan→Diet, kenapa makan pula"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "kok = 왜",
+   "after": "pula = 또·의외로",
+   "why": "Diet kok makan→Diet, kenapa makan pula"
+  },
+  {
+   "where": "turn 9",
+   "before": "Udah lari, harus dapat hadiah",
+   "after": "Dah lari, mesti dapat hadiah",
+   "why": "Udah→Dah, harus→mesti"
+  }
+ ],
+ "doubt": []
+}

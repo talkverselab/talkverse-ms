@@ -1,0 +1,129 @@
+{
+ "ep": "r1_survival_s3",
+ "file": "assets/data/dialogues/R1/survival/r1_survival_s3.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "앙콧(미니버스) 안. 반대 방향으로 가는 걸 알았는데 기사가 안 세워 준다",
+   "after": "미니버스 안. 반대 방향으로 가는 걸 알았는데 기사가 안 세워 준다",
+   "why": "앙콧(인니 합승 미니버스) → 일반 미니버스"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Sopir"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pemandu"
+   },
+   "why": "Sopir → Pemandu"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Kiri, Pak!",
+    "Ke mana?",
+    "harus turun",
+    "Ayo"
+   ],
+   "after": [
+    "Kiri, Pak Cik!",
+    "Ke mana?",
+    "kena turun",
+    "Jom"
+   ],
+   "why": "Pak→Pak Cik, harus→kena, Ayo→Jom"
+  },
+  {
+   "where": "keep",
+   "before": [
+    "ke",
+    "mana",
+    "harus",
+    "tidak",
+    "ayo",
+    "kalian",
+    "sekali",
+    "dan"
+   ],
+   "after": [
+    "ke",
+    "mana",
+    "kena",
+    "tak",
+    "jom",
+    "korang",
+    "sekali",
+    "dan"
+   ],
+   "why": "말레이 표현에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak, angkot ini ke mana?",
+   "after": "Pak Cik, bas mini ni pergi ke mana?",
+   "why": "angkot→bas mini; ko 앙콧 → 미니버스"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "아저씨, 이 앙콧 어디로 가요?",
+   "after": "아저씨, 이 미니버스 어디로 가요?",
+   "why": "angkot→bas mini; ko 앙콧 → 미니버스"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ke terminal. Duduk aja deh.",
+   "after": "Ke terminal. Duduk je lah.",
+   "why": "aja deh→je lah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Saya harus ke kampus, bukan terminal!",
+   "after": "Saya kena ke kampus, bukan terminal!",
+   "why": "harus→kena(입말)"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "harus = ~해야 한다 · bukan = ~이 아니다",
+   "after": "kena = ~해야 한다 · bukan = ~이 아니다",
+   "why": "harus→kena(입말)"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tidak bisa berhenti di sini, Mas.",
+   "after": "Tak boleh berhenti kat sini, dik.",
+   "why": "Tidak bisa→Tak boleh, Mas→dik"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kiri dong, Pak! Berhenti kiri!",
+   "after": "Kiri, Pak Cik! Berhenti kat kiri!",
+   "why": "dong→생략, Pak→Pak Cik, 'berhenti kiri'→'berhenti kat kiri'"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kalian mau turun? Ayo turun sekali!",
+   "after": "Korang nak turun? Jom turun sekali!",
+   "why": "kalian→korang, mau→nak, Ayo→Jom"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "kalian = 너희 · sekali = 한 번에",
+   "after": "korang = 너희(입말) · sekali = 한 번에",
+   "why": "kalian→korang, mau→nak, Ayo→Jom"
+  },
+  {
+   "where": "turn 8",
+   "before": "Mereka juga salah angkot, dan saya juga.",
+   "after": "Mereka pun salah naik bas mini, dan saya pun.",
+   "why": "juga→pun, angkot→bas mini"
+  }
+ ],
+ "doubt": [
+  "턴 5: 말레이시아 미니버스에서 'Kiri' 신호는 인니만큼 정형화돼 있지 않음 — 'Berhenti kat kiri'로 풀어 씀. 확신 낮음"
+ ]
+}

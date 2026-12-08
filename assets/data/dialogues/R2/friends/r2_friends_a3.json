@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r2_friends_a3",
  "island": "friends",
  "kind": "short",
@@ -21,15 +22,15 @@
  ],
  "expressions": [
   "Mulai hari ini",
-  "Capek",
-  "Habis ini"
+  "Penat",
+  "Lepas ni"
  ],
  "region": "R2",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Mulai hari ini diet, ayo lari",
+   "id": "Mulai hari ini diet, jom lari",
    "rd": "물라이 하리 이니 디읏, 아요 라리",
    "ko": "오늘부터 다이어트, 같이 뛰자",
    "note": "diet = 다이어트",
@@ -63,7 +64,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Jam enam pagi, serius?",
+   "id": "Pukul enam pagi, serius?",
    "rd": "잠 에남 빠기, 스리우스?",
    "ko": "새벽 여섯 시에 진심이야?",
    "note": "serius = 진심",
@@ -95,10 +96,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Tiga putaran aja, yuk",
+   "id": "Tiga pusingan je, jom",
    "rd": "띠가 뿌따란 아자, 육",
    "ko": "세 바퀴만, 가자",
-   "note": "putaran = 바퀴",
+   "note": "pusingan = 바퀴",
    "emotion": "serious",
    "tags": [],
    "lemmas": [
@@ -117,7 +118,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Yakin kamu kuat?",
+   "id": "Yakin ke kau kuat?",
    "rd": "야낀 까무 꾸앗?",
    "ko": "네가 버틸 수 있어?",
    "note": "yakin = 확신하다",
@@ -139,13 +140,13 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Capek, kaki nggak kuat lagi",
+   "id": "Penat, kaki dah tak larat",
    "rd": "짜쁙, 까끼 응각 꾸앗 라기",
    "ko": "힘들다, 다리가 더는 못 버텨",
-   "note": "capek = 힘들다",
+   "note": "penat = 힘들다",
    "emotion": "tired",
    "tags": [
-    "expr:Capek",
+    "expr:Penat",
     "twist"
    ],
    "lemmas": [
@@ -179,7 +180,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Yuk pulang aja",
+   "id": "Jom balik je",
    "rd": "육 뿔랑 아자",
    "ko": "집에 가자",
    "note": "pulang = 돌아가다",
@@ -196,13 +197,13 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Habis ini makan bubur ayam di depan",
+   "id": "Lepas ni makan bubur ayam kat depan",
    "rd": "하비스 이니 마깐 부부르 아얌 디 드빤",
    "ko": "이거 끝나고 앞에 닭죽 먹자",
    "note": "bubur = 죽",
    "emotion": "happy",
    "tags": [
-    "expr:Habis ini"
+    "expr:Lepas ni"
    ],
    "lemmas": [
     [
@@ -235,10 +236,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Diet kok makan?",
+   "id": "Diet, kenapa makan pula?",
    "rd": "디읏 꼭 마깐?",
    "ko": "다이어트하면서 왜 먹어?",
-   "note": "kok = 왜",
+   "note": "pula = 또·의외로",
    "emotion": "teasing",
    "tags": [],
    "lemmas": [
@@ -257,7 +258,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Udah lari, harus dapat hadiah",
+   "id": "Dah lari, mesti dapat hadiah",
    "rd": "우다흐 라리, 하루스 다빳 하디아흐",
    "ko": "뛰었으니 상을 받아야지",
    "note": "hadiah = 상",

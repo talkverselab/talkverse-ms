@@ -1,0 +1,127 @@
+{
+ "ep": "r1_work_a1",
+ "file": "assets/data/dialogues/R1/work/r1_work_a1.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "회사 첫 주. Dimas 가 「내일 아홉 시 회의」라고 했는데…",
+   "after": "회사 첫 주. Hafiz 가 「내일 아홉 시 회의」라고 했는데…",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Selamat pagi",
+    "jam sembilan",
+    "Lho",
+    "Nggak apa-apa"
+   ],
+   "after": [
+    "Selamat pagi",
+    "pukul sembilan",
+    "Eh",
+    "Tak apa"
+   ],
+   "why": "jam→pukul, Lho→Eh, Nggak apa-apa→Tak apa"
+  },
+  {
+   "where": "turn 1",
+   "before": "Besok rapat jam sembilan ya.",
+   "after": "Esok ada mesyuarat pukul sembilan, ya.",
+   "why": "besok→esok, rapat→mesyuarat, jam→pukul"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "rapat = 회의",
+   "after": "mesyuarat = 회의",
+   "why": "besok→esok, rapat→mesyuarat, jam→pukul"
+  },
+  {
+   "where": "turn 2",
+   "before": "Siap, Pak Dimas.",
+   "after": "Baik, Encik Hafiz.",
+   "why": "Siap→Baik, Pak Dimas→Encik Hafiz"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "네, 디마스 씨.",
+   "after": "네, 하피즈 씨.",
+   "why": "Siap→Baik, Pak Dimas→Encik Hafiz"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "Mas = (젊은 남자) ~씨·형",
+   "after": "Encik = ~씨(정중 호칭)",
+   "why": "Siap→Baik, Pak Dimas→Encik Hafiz"
+  },
+  {
+   "where": "turn 3",
+   "before": "Malam Pak! Saya udah siap.",
+   "after": "Selamat malam, Encik! Saya dah siap.",
+   "why": "Malam Pak→Selamat malam Encik, udah→dah; ko 이름"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "저녁이에요 디마스 씨! 준비됐어요.",
+   "after": "저녁이에요 하피즈 씨! 준비됐어요.",
+   "why": "Malam Pak→Selamat malam Encik, udah→dah; ko 이름"
+  },
+  {
+   "where": "turn 4",
+   "before": "Lho? Kamu di kantor jam sembilan malam?",
+   "after": "Eh? Awak ada kat pejabat pukul sembilan malam?",
+   "why": "Lho→Eh, Kamu→Awak, kantor→pejabat, jam→pukul"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kok rapatnya bukan sekarang, Pak? Saya siap banget!",
+   "after": "Kenapa mesyuarat tu bukan sekarang, Encik Hafiz? Saya dah siap sangat!",
+   "why": "Kok→Kenapa, rapatnya→mesyuarat tu, Pak Dimas→Encik Hafiz, banget→sangat"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "왜 회의가 지금이 아니에요 디마스 씨? 완전 준비됐는데!",
+   "after": "왜 회의가 지금이 아니에요 하피즈 씨? 완전 준비됐는데!",
+   "why": "Kok→Kenapa, rapatnya→mesyuarat tu, Pak Dimas→Encik Hafiz, banget→sangat"
+  },
+  {
+   "where": "turn 6",
+   "before": "Jam sembilan pagi! Pulang tidur!",
+   "after": "Pukul sembilan pagi! Balik tidur!",
+   "why": "Jam→Pukul, Pulang→Balik"
+  },
+  {
+   "where": "turn 7",
+   "before": "Oke tapi saya bawa kopi dua.",
+   "after": "Okey tapi saya bawa dua kopi.",
+   "why": "Oke→Okey"
+  },
+  {
+   "where": "turn 8",
+   "before": "Nggak apa-apa. Saya temani lima menit.",
+   "after": "Tak apa. Saya temankan awak lima minit.",
+   "why": "Nggak apa-apa→Tak apa, temani→temankan, menit→minit"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "temani = 함께 있어 주다",
+   "after": "temankan = 함께 있어 주다",
+   "why": "Nggak apa-apa→Tak apa, temani→temankan, menit→minit"
+  }
+ ],
+ "doubt": []
+}

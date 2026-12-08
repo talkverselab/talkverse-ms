@@ -1,0 +1,103 @@
+{
+ "ep": "r2_culture_a2",
+ "file": "assets/data/dialogues/R2/culture/r2_culture_a2.json",
+ "turns": 9,
+ "same": 2,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Undangan",
+    "Datang, ya",
+    "Pakai baju apa?"
+   ],
+   "after": [
+    "Kad jemputan",
+    "Datang, ya",
+    "Pakai baju apa?"
+   ],
+   "why": "Undangan→Kad jemputan"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ini undangan kakak, datang ya",
+   "after": "Ni kad jemputan kakak aku, datang ya",
+   "why": "undangan kakak→kad jemputan kakak aku"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "undangan = 청첩장",
+   "after": "kad jemputan = 청첩장",
+   "why": "undangan kakak→kad jemputan kakak aku"
+  },
+  {
+   "where": "turn 1 tags",
+   "before": [
+    "expr:Undangan",
+    "expr:Datang",
+    "ya"
+   ],
+   "after": [
+    "expr:Kad jemputan",
+    "expr:Datang",
+    "ya"
+   ],
+   "why": "expr 태그를 새 표현에 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Tamunya berapa orang?",
+   "after": "Tetamunya berapa orang?",
+   "why": "tamu→tetamu"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "tamu = 하객",
+   "after": "tetamu = 하객",
+   "why": "tamu→tetamu"
+  },
+  {
+   "where": "turn 3",
+   "before": "Sekitar seribu lima ratus",
+   "after": "Lebih kurang seribu lima ratus",
+   "why": "sekitar→lebih kurang"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "sekitar = 대략",
+   "after": "lebih kurang = 대략",
+   "why": "sekitar→lebih kurang"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak, kebanyakan teman orang tua",
+   "after": "Tak, kebanyakan kawan ibu bapa",
+   "why": "Nggak→Tak, teman→kawan, orang tua→ibu bapa"
+  },
+  {
+   "where": "turn 7",
+   "before": "Bebas, asal jangan putih",
+   "after": "Bebas, asalkan jangan putih",
+   "why": "asal→asalkan"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kado apa yang bagus?",
+   "after": "Hadiah apa yang bagus?",
+   "why": "kado→hadiah"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "kado = 선물",
+   "after": "hadiah = 선물",
+   "why": "kado→hadiah"
+  },
+  {
+   "where": "turn 9",
+   "before": "Datang dan makan banyak, makanan tiga ribu",
+   "after": "Datang dan makan banyak, makanan untuk tiga ribu orang",
+   "why": "makanan tiga ribu→makanan untuk tiga ribu orang(말레이어 자연스러움)"
+  }
+ ],
+ "doubt": []
+}

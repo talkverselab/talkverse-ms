@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_survival_s2",
  "free": true,
  "island": "survival",
@@ -8,7 +9,7 @@
  "scene": "기차역 안내 창구. 여권이 없어졌다고 뛰어왔는데…",
  "speakers": {
   "A": "{name}",
-  "B": "Petugas"
+  "B": "Pegawai"
  },
  "register": "polite",
  "twist": 5,
@@ -22,28 +23,28 @@
   "travel"
  ],
  "expressions": [
-  "Ada yang bisa saya bantu?",
-  "tidak ada",
-  "Sudah cari?",
+  "Ada yang boleh saya bantu?",
+  "tak ada",
+  "Dah cari?",
   "Terima kasih"
  ],
  "keep": [
-  "tidak",
-  "sudah",
+  "tak",
+  "dah",
   "terima kasih",
   "dan",
   "yang",
-  "bisa"
+  "boleh"
  ],
  "region": "R1",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Halo Kak, ada yang bisa dibantu?",
+   "id": "Helo, ada yang boleh saya bantu?",
    "rd": "할로 깍, 아다 양 비사 디반뚜?",
    "ko": "안녕하세요 손님, 뭘 도와드릴까요?",
-   "note": "yang = ~하는 것 · bisa = 할 수 있다",
+   "note": "yang = ~하는 것 · boleh = 할 수 있다",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s2_1.jpg",
    "lemmas": [
@@ -68,10 +69,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Paspor saya tidak ada! Hilang!",
+   "id": "Pasport saya tak ada! Hilang!",
    "rd": "빠스뽀르 사야 띠닥 아다! 힐랑!",
    "ko": "제 여권이 없어요! 잃어버렸어요!",
-   "note": "tidak ada = 없다",
+   "note": "tak ada = 없다",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s2_1.jpg",
    "lemmas": [
@@ -101,10 +102,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Tenang, Kak. Sudah cari dan cek tas?",
+   "id": "Bertenang, cik. Dah cari dan periksa beg?",
    "rd": "뜨낭, 깍. 수다흐 짜리 단 쩩 따스?",
    "ko": "진정하세요, 손님. 가방은 찾아보고 확인하셨어요?",
-   "note": "sudah = 이미 ~했다",
+   "note": "dah = 이미 ~했다",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s2_2.jpg",
    "lemmas": [
@@ -139,7 +140,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Sudah. Tas saya kosong banget.",
+   "id": "Dah. Beg saya kosong sangat.",
    "rd": "수다흐. 따스 사야 꼬송 방읏.",
    "ko": "했어요. 제 가방이 완전 비었어요.",
    "note": "kosong = 비다",
@@ -172,10 +173,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Waduh, Kak! Paspornya di tangan Kakak!",
+   "id": "Alamak, cik! Pasportnya di tangan cik!",
    "rd": "와두흐, 깍! 빠스뽀르냐 디 땅안 까깍!",
    "ko": "아이고, 손님! 여권 손에 들고 계시잖아요!",
-   "note": "Anda = 당신(정중)",
+   "note": "cik = 아가씨·손님(정중 호칭)",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s2_3.jpg",
    "lemmas": [
@@ -190,7 +191,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Oh iya, ini paspor saya. Terima kasih!",
+   "id": "Oh ya, ini pasport saya. Terima kasih!",
    "rd": "오 이야, 이니 빠스뽀르 사야. 뜨리마 까시흐!",
    "ko": "아 맞다, 이거 제 여권이네요. 고맙습니다!",
    "note": "terima kasih = 고맙습니다",
@@ -223,10 +224,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Lain kali cek tangan dulu dong.",
+   "id": "Lain kali periksa tangan dulu lah.",
    "rd": "라인 깔리 쩩 땅안 둘루 동.",
    "ko": "다음엔 손부터 확인해요.",
-   "note": "dan = 그리고 · silakan = ~하세요",
+   "note": "lah = 권유·가볍게 나무람",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s2_4.jpg",
    "lemmas": [

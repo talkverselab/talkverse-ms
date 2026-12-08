@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r2_life_a2",
  "island": "life",
  "kind": "short",
  "title": "에어컨 수리",
  "emoji": "❄️",
- "scene": "한낮 36도. 수리기사 Pak Darto가 에어컨을 보고 고개를 젓는다",
+ "scene": "한낮 36도. 수리기사 Pak Cik Hamid가 에어컨을 보고 고개를 젓는다",
  "speakers": {
   "A": "{name}",
-  "B": "Pak Darto"
+  "B": "Pak Cik Hamid"
  },
  "register": "polite",
  "twist": 5,
@@ -21,7 +22,7 @@
  ],
  "expressions": [
   "Kenapa?",
-  "Harus diganti",
+  "Kena diganti",
   "Berapa lama?"
  ],
  "region": "R2",
@@ -29,10 +30,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Kenapa AC-nya nggak nyala?",
+   "id": "Kenapa aircond ni tak hidup?",
    "rd": "끄나빠 아츠-냐 응각 냘라?",
    "ko": "에어컨이 왜 안 켜져요?",
-   "note": "nyala = 켜지다",
+   "note": "hidup = 켜지다",
    "emotion": "annoyed",
    "tags": [
     "expr:Kenapa?"
@@ -58,10 +59,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Baterai remot habis, harus diganti",
+   "id": "Bateri remote dah habis, kena diganti",
    "rd": "바뜨라이 르못 하비스, 하루스 디간띠",
    "ko": "리모컨 배터리가 다 됐어요, 갈아야 해요",
-   "note": "baterai = 배터리",
+   "note": "bateri = 배터리",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -95,10 +96,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Maaf, cuma baterai, jauh-jauh",
+   "id": "Maaf, bateri je, jauh-jauh",
    "rd": "마아프, 쭈마 바뜨라이, 자우흐-자우흐",
    "ko": "죄송해요, 고작 배터리인데 멀리서",
-   "note": "cuma = 단지",
+   "note": "je = 단지",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
@@ -122,7 +123,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Filternya juga kotor sekali, harus dicuci",
+   "id": "Filternya pun kotor sangat, kena dicuci",
    "rd": "필뜨르냐 주가 꼬또르 스깔리, 하루스 디쭈찌",
    "ko": "필터도 엄청 더러워서 씻어야 해요",
    "note": "filter = 필터",
@@ -194,10 +195,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Sambil nunggu, ada es teh?",
+   "id": "Sambil tunggu, ada teh ais?",
    "rd": "삼빌 눙구, 아다 에스 떼흐?",
    "ko": "기다리는 동안 아이스티 있어요?",
-   "note": "nunggu = 기다리다",
+   "note": "tunggu = 기다리다",
    "emotion": "happy",
    "tags": [],
    "lemmas": [
@@ -231,7 +232,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Mau gula?",
+   "id": "Nak gula?",
    "rd": "마우 굴라?",
    "ko": "설탕 넣을까요?",
    "note": "gula = 설탕",
@@ -253,7 +254,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Banyak, saya juga kepanasan",
+   "id": "Banyak, saya pun kepanasan",
    "rd": "바냑, 사야 주가 끄빠나산",
    "ko": "많이요, 저도 더워 죽겠어요",
    "note": "kepanasan = 더위",

@@ -1,0 +1,177 @@
+{
+ "ep": "l2_04",
+ "file": "assets/data/dialogues/R2/love/l2_04.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 가 아침마다 안부 문자를 보내는 이유를 묻는 채팅",
+   "after": "Hafiz 가 아침마다 안부 문자를 보내는 이유를 묻는 채팅",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "kick",
+   "before": "답장 귀찮아한다던 Dimas 가 일 분 만에 답하던 이유 — 아침마다 기다리고 있었다.",
+   "after": "답장 귀찮아한다던 Hafiz 가 일 분 만에 답하던 이유 — 아침마다 기다리고 있었다.",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Boleh dong",
+    "Kalau gitu",
+    "Bukan gitu",
+    "Sial, ketahuan",
+    "Nggak usah dibalas"
+   ],
+   "after": [
+    "Boleh lah",
+    "Kalau macam tu",
+    "Bukan macam tu",
+    "Alamak, kantoi",
+    "Tak payah balas"
+   ],
+   "why": "dong→lah, gitu→macam tu, Sial ketahuan→Alamak kantoi, Nggak usah dibalas→Tak payah balas"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "Boleh dong",
+     "ko": "당연히 되지 — 부탁을 흔쾌히 받을 때"
+    },
+    {
+     "id": "Kalau gitu",
+     "ko": "그렇다면 — 상대 말을 받아 다음 행동을 말할 때"
+    },
+    {
+     "id": "Bukan gitu",
+     "ko": "그게 아니라 — 오해를 바로잡을 때"
+    },
+    {
+     "id": "Sial, ketahuan",
+     "ko": "아, 들켰네 — 숨기던 게 드러났을 때"
+    },
+    {
+     "id": "Nggak usah dibalas",
+     "ko": "답 안 해도 돼 — 부담 주지 않으려 할 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "Boleh lah",
+     "ko": "당연히 되지 — 부탁을 흔쾌히 받을 때"
+    },
+    {
+     "id": "Kalau macam tu",
+     "ko": "그렇다면 — 상대 말을 받아 다음 행동을 말할 때"
+    },
+    {
+     "id": "Bukan macam tu",
+     "ko": "그게 아니라 — 오해를 바로잡을 때"
+    },
+    {
+     "id": "Alamak, kantoi",
+     "ko": "아, 들켰네 — 숨기던 게 드러났을 때"
+    },
+    {
+     "id": "Tak payah balas",
+     "ko": "답 안 해도 돼 — 부담 주지 않으려 할 때"
+    }
+   ],
+   "why": "expressions 에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dimas, aku boleh tanya sesuatu nggak?",
+   "after": "Hafiz, aku boleh tanya sesuatu tak?",
+   "why": "Dimas→Hafiz, nggak→tak"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Dimas, 나 뭐 하나 물어봐도 돼?",
+   "after": "Hafiz, 나 뭐 하나 물어봐도 돼?",
+   "why": "Dimas→Hafiz, nggak→tak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Boleh dong. Asal jangan soal mantan ya.",
+   "after": "Boleh lah. Asalkan jangan pasal ex ya.",
+   "why": "dong→lah, Asal→Asalkan, soal→pasal, mantan→ex"
+  },
+  {
+   "where": "turn 3",
+   "before": "Bukan. Kenapa tiap pagi kamu kirim pesan ke aku?",
+   "after": "Bukan. Kenapa setiap pagi awak hantar mesej kat aku?",
+   "why": "tiap→setiap, kamu kirim pesan ke→awak hantar mesej kat"
+  },
+  {
+   "where": "turn 4",
+   "before": "Lho, kamu keganggu? Kalau gitu aku pamit deh.",
+   "after": "Eh, awak rasa terganggu? Kalau macam tu aku minta diri lah.",
+   "why": "Lho→Eh, kamu keganggu→awak rasa terganggu, gitu→macam tu, pamit deh→minta diri lah"
+  },
+  {
+   "where": "turn 5",
+   "before": "Bukan gitu! Aku cuma penasaran niat kamu apa.",
+   "after": "Bukan macam tu! Aku cuma ingin tahu apa niat awak.",
+   "why": "gitu→macam tu, penasaran→ingin tahu, kamu→awak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Awalnya iseng. Biasanya aku malas balas pesan orang.",
+   "after": "Mula-mula saja-saja. Biasanya aku malas nak balas mesej orang.",
+   "why": "Awalnya iseng→Mula-mula saja-saja, malas balas pesan→malas nak balas mesej"
+  },
+  {
+   "where": "turn 7",
+   "before": "Terus kenapa pesanku dibalas dalam satu menit?",
+   "after": "Habis tu kenapa mesej aku dibalas dalam satu minit?",
+   "why": "Terus→Habis tu, pesanku→mesej aku, menit→minit"
+  },
+  {
+   "where": "turn 8",
+   "before": "Sial, ketahuan. Aku emang nungguin pesan kamu.",
+   "after": "Alamak, kantoi. Memang aku tunggu mesej awak.",
+   "why": "Sial ketahuan→Alamak kantoi, emang→memang, nungguin pesan kamu→tunggu mesej awak"
+  },
+  {
+   "where": "turn 9",
+   "before": "Jadi tiap pagi kamu nunggu aku bangun?",
+   "after": "Jadi setiap pagi awak tunggu aku bangun?",
+   "why": "tiap→setiap, kamu nunggu→awak tunggu"
+  },
+  {
+   "where": "turn 10",
+   "before": "Iya. Pagi tanpa kabar kamu rasanya kayak belum minum obat.",
+   "after": "Ya. Pagi tanpa khabar awak rasa macam belum makan ubat.",
+   "why": "Iya→Ya, kabar→khabar, kamu→awak, kayak→macam, minum obat→makan ubat"
+  },
+  {
+   "where": "turn 11",
+   "before": "Aduh... Sekarang aku yang nggak bisa balas apa-apa.",
+   "after": "Aduh... Sekarang aku yang tak boleh balas apa-apa.",
+   "why": "nggak bisa→tak boleh(bisa는 말레이어에서 '독')"
+  },
+  {
+   "where": "turn 12",
+   "before": "Nggak usah dibalas. Besok pagi aku kirim lagi.",
+   "after": "Tak payah balas. Esok pagi aku hantar lagi.",
+   "why": "Nggak usah dibalas→Tak payah balas, Besok→Esok, kirim→hantar"
+  }
+ ],
+ "doubt": []
+}
