@@ -13,8 +13,8 @@ Future<void> settle(WidgetTester t, Finder until) async {
 
 void main() {
   test('영상 자리: 원고 주소가 먼저, 없으면 회차 id 에서 — 지문을 붙인다', () {
-    expect(ServerLessonVideo.urlFor('L3-talk'), 'https://auth.talkverse.uk/art/video/id/sense_L3.mp4');
-    expect(ServerLessonVideo.urlFor('L3-talk', 'sense_L7'), 'https://auth.talkverse.uk/art/video/id/sense_L7.mp4');
+    expect(ServerLessonVideo.urlFor('L3-talk'), 'https://auth.talkverse.uk/art/video/ms/sense_L3.mp4');
+    expect(ServerLessonVideo.urlFor('L3-talk', 'sense_L7'), 'https://auth.talkverse.uk/art/video/ms/sense_L7.mp4');
     expect(ServerLessonVideo.urlFor('L3-talk', 'https://x/y.mp4'), 'https://x/y.mp4');
     expect(ServerLessonVideo.urlFor('L3-ref'), isNull);
     expect(ServerLessonVideo.stamped('https://x/y.mp4', 'abcdef0123456789'), 'https://x/y.mp4?v=abcdef012345');

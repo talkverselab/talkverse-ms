@@ -19,7 +19,7 @@ void main() {
       Plan('lang_id_1m', 1, 3900, listKrw: 5500),
       Plan('lang_id_3m', 3, 9000, listKrw: 12900),
       Plan('lang_id_1y', 12, 19900, listKrw: 28500),
-      Plan('lang_id_life', 0, 49000, listKrw: 69900),
+      Plan('lang_ms_life', 0, 49000, listKrw: 69900),
       Plan('all_1y', 12, 79000, listKrw: 112900, bundle: true),
       Plan('all_life', 0, 329000, bundle: true),
     ];
@@ -68,7 +68,7 @@ void main() {
     Purchase.owned.value = const {};
     expect(CurriculumService.canOpen(_d('R1', free: true)), isTrue);
     expect(CurriculumService.canOpen(_d('R1')), isFalse);
-    Purchase.owned.value = {'lang_id_life': 0};
+    Purchase.owned.value = {'lang_ms_life': 0};
     expect(CurriculumService.canOpen(_d('R1')), isTrue);
     Purchase.owned.value = const {};
   });
@@ -83,7 +83,7 @@ void main() {
     final svc = CurriculumService.instance..stages = const [CurStage('1', '1단계', '', ['a']), CurStage('2', '2단계', '', ['b'], free: false)];
     expect(svc.stageLocked('1'), isFalse);
     expect(svc.stageLocked('2'), isTrue);
-    Purchase.owned.value = {'lang_id_life': 0};
+    Purchase.owned.value = {'lang_ms_life': 0};
     expect(dialogueLocked(_d('R2')), isFalse);
     expect(svc.stageLocked('2'), isFalse);
     Purchase.owned.value = {'all_1y': DateTime.now().add(const Duration(days: 30)).millisecondsSinceEpoch};

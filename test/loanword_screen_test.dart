@@ -22,14 +22,14 @@ void main() {
     await t.pumpWidget(const MaterialApp(home: LoanwordScreen()));
     await settle(t, find.byKey(const ValueKey('loan-tab-0')));
     expect(t.takeException(), isNull);
-    expect(find.textContaining('information → informasi'), findsWidgets);
+    expect(find.textContaining('organization → organisasi'), findsWidgets);
     await t.tap(find.byKey(const ValueKey('loan-tab-0')));
     await t.pump();
     expect(find.text('informasi'), findsOneWidget);
-    expect(find.text('administrasi'), findsNothing);
+    expect(find.text('inovasi'), findsNothing);
     await t.tap(find.text('전체'));
     await t.pump();
-    expect(find.text('administrasi'), findsOneWidget);
+    expect(find.text('inovasi'), findsOneWidget);
   });
 
   testWidgets('퀴즈 — 10문제, 고르면 정답 표시, 끝나면 점수', (t) async {

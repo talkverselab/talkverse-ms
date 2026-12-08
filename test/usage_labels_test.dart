@@ -20,7 +20,7 @@ void main() {
 
   test('결제 화면 한 줄·열람 기록 언어', () {
     expect(Usage.storeRefundLine, '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.');
-    expect(Usage.lang, 'id');
+    expect(Usage.lang, 'ms');
   });
 
   test('언어감각: S5 까지 열리고 S6 부터 잠김', () {

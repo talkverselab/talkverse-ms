@@ -19,7 +19,8 @@ void main() {
   });
   test('가르치는 말(말레이어)은 목록에 없고 베트남어가 있다', () {
     final codes = [for (final l in UiLang.langs) l.$1];
-    expect(codes.contains('id'), isFalse);
+    expect(codes.contains('ms'), isFalse);
+    expect(codes.contains('id'), isTrue);
     expect(codes.contains('vi'), isTrue);
     expect(codes.length, 21);
   });

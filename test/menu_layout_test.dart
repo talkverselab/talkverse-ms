@@ -35,22 +35,22 @@ void main() {
       expect(find.text('절벽구간 단어만'), findsOneWidget);
       expect(find.text('1단원'), findsOneWidget);
       expect(find.text('#1-20'), findsOneWidget);
-      expect(find.text('능동 동사 접두사'), findsOneWidget); // 1위 meN- 의 뜻
+      expect(find.text('저'), findsWidgets); // 1위 saya 의 뜻
       await t.tap(find.textContaining('회화 단어 포함 (+'));
       await t.pump();
       await t.dragUntilVisible(find.text('회화'), find.byType(ListView).first, const Offset(-150, 0)); // 구간 칩은 가로로 스크롤된다
       await t.pump(const Duration(milliseconds: 300));
       await t.tap(find.text('회화').first);
       await t.pump(const Duration(milliseconds: 300));
-      expect(find.textContaining('회화 1-20'), findsOneWidget);
+      expect(find.textContaining('회화 1-19'), findsOneWidget);
       expect(t.takeException(), isNull);
     });
 
     testWidgets('앱 소개 ${size.width}', (t) async {
       await open(t, size, const AboutScreen());
       await t.pump();
-      expect(find.text('1-139'), findsOneWidget);
-      expect(find.text('524-2000'), findsOneWidget);
+      expect(find.text('1-112'), findsOneWidget);
+      expect(find.text('346-1922'), findsOneWidget);
       expect(t.takeException(), isNull);
     });
 
