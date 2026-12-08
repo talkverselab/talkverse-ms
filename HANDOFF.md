@@ -1,5 +1,14 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
+## 지금 상태(12-08) — 다음 세션은 여기부터
+- 사용자 「아직빌드마」 → **빌드·Zealot 올리기 금지**(풀어 줄 때까지). 로컬 작업만.
+- 로컬 git 저장소 `main` 커밋 18959d9: 인도네시아어앱 `talkverse-id` 73d033a 의 코드 뼈대를 옮김(`git archive`, id 폴더는 읽기만). **GitHub 원격 없음** — 새 저장소 공개/비공개를 사용자에게 아직 못 물음(다른 언어 저장소는 공개).
+- 바꾼 것: 앱 이름 Malay Universe / 말레이 유니버스 · Dart 패키지 `malay_universe` · Android `com.talkverse.malay_universe` · iOS `com.talkverse.malayUniverse` · 서버 주소(art·script·curriculum·video·privacy)·이용권·열람 기록 lang = `ms` · 저장 접두 `ms_`.
+- 안 옮긴 것: id 의 `data/dialogue_new`·`data/review`·`data/tts`·`data/reports`·`data/scripts`, id HANDOFF·CLAUDE_UPDATES.
+- **아직 인도네시아어 그대로인 것**(말레이어로 바꿀 차례): `assets/data/{dialogues,sentences,vocab,freq,roots,grammar,i18n_content,audio_manifest.json,script_rev.json}`, `assets/curriculum_id.json`, `assets/audio`, 파일 이름 `*_id.*`(conv_words_id·curriculum_id·rd_id·usage_catalog_id·free_mark_id·turn_lock_id·lemma_id·build_freq_id), `lib/core/constants.dart` 의 LangVariant(id 기본·ms 변이 — 말레이어 앱에서는 ms 기본으로 뒤집을지 정할 것), 화면 문구 속 「인도네시아어」, README·docs, `data/i18n`(화면 문구 번역 — 화면 언어 목록에서 ms 를 빼고 id 를 넣어야 함), `tools/write_r*_batch*.py`(id 회화 작성 스크립트 — 지울 것).
+- 서버 쪽(uk 몫, 아직 안 알림 — 정지 중): `ms` 커리큘럼·art·script 자리, 상품 `lang_ms_*`, 개인정보 페이지 `/talkverse/ms/privacy/`.
+- 다음 차례(제안): ① 말레이어 빈도표 → 절벽구간 ② L0 문장 초안 ③ 회화 L1 40 · L2 30 · L3 40 (+L4) ④ assets 를 말레이어 자료로 바꿈.
+
 - 폴더 `~/talkverse/ms`(아직 저장소 없음) · lab 계정 · screen `rc-ms-lab` · 재시작 `~/logs/rc/start_ms_lab.sh`.
 - 시작 안내 `RELAY_from_mac_control.md`(맥미니6 제어 세션). CLAUDE.md 는 만들지 않는다.
 - `~/talkverse/id` 는 인도네시아어앱 세션(`rc-id-lab`) 폴더 — **여기서 고치거나 커밋하지 않는다(읽기만).** 필요하면 이 폴더에 따로 clone.
