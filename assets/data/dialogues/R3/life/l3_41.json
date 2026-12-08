@@ -65,8 +65,13 @@
      ""
     ],
     [
-     "enaknya",
-     "enak",
+     "memang",
+     "memang",
+     ""
+    ],
+    [
+     "sesuai",
+     "sesuai",
      ""
     ],
     [
@@ -77,11 +82,6 @@
     [
      "seram",
      "seram",
-     ""
-    ],
-    [
-     "Mau",
-     "mau",
      ""
     ],
     [
@@ -105,11 +105,6 @@
    "tags": [],
    "emotion": "worried",
    "lemmas": [
-    [
-     "Mau",
-     "mau",
-     ""
-    ],
     [
      "jangan",
      "jangan",
@@ -157,8 +152,8 @@
      ""
     ],
     [
-     "dukun",
-     "dukun",
+     "bomoh",
+     "bomoh",
      ""
     ],
     [
@@ -183,17 +178,17 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Dukun",
-     "dukun",
+     "Bomoh",
+     "bomoh",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "menyembuhkan",
+     "sembuhkan",
      "sembuh",
      ""
     ],
@@ -229,23 +224,13 @@
      ""
     ],
     [
-     "diobati",
-     "obat",
+     "dirawat",
+     "rawat",
      ""
     ],
     [
-     "beliau",
-     "beliau",
-     ""
-    ],
-    [
-     "waktu",
-     "waktu",
-     ""
-    ],
-    [
-     "menderita",
-     "derita",
+     "masa",
+     "masa",
      ""
     ],
     [
@@ -270,17 +255,22 @@
    "emotion": "teasing",
    "lemmas": [
     [
+     "Lepas",
+     "lepas",
+     ""
+    ],
+    [
      "sembuh",
      "sembuh",
      ""
     ],
     [
-     "kabar",
-     "kabar",
+     "khabar",
+     "khabar",
      ""
     ],
     [
-     "disebar",
+     "disebarkan",
      "sebar",
      ""
     ],
@@ -311,8 +301,8 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "kata",
+     "kata",
      ""
     ],
     [
@@ -342,13 +332,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Emak",
-     "emak",
-     ""
-    ],
-    [
-     "pintar",
-     "pintar",
+     "bijak",
+     "bijak",
      ""
     ],
     [
@@ -403,8 +388,8 @@
      ""
     ],
     [
-     "pohon",
-     "pohon",
+     "pokok",
+     "pokok",
      ""
     ],
     [
@@ -418,8 +403,8 @@
      ""
     ],
     [
-     "warisan",
-     "waris",
+     "pusaka",
+     "pusaka",
      ""
     ],
     [
@@ -439,8 +424,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "apa",
-     "apa",
+     "mana",
+     "mana",
      ""
     ],
     [
@@ -449,13 +434,13 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
-     "arwah",
-     "arwah",
+     "roh",
+     "roh",
      ""
     ],
     [
@@ -500,8 +485,8 @@
      ""
     ],
     [
-     "pulanglah",
-     "pulang",
+     "baliklah",
+     "balik",
      ""
     ],
     [
@@ -510,8 +495,8 @@
      ""
     ],
     [
-     "magrib",
-     "magrib",
+     "maghrib",
+     "maghrib",
      ""
     ]
    ]
@@ -531,8 +516,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
@@ -541,8 +526,13 @@
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
      ""
     ]
    ]
@@ -562,8 +552,8 @@
      ""
     ],
     [
-     "kencang",
-     "kencang",
+     "laju-laju",
+     "laju",
      ""
     ],
     [
@@ -572,8 +562,8 @@
      ""
     ],
     [
-     "teriak",
-     "teriak",
+     "menjerit",
+     "jerit",
      ""
     ],
     [
@@ -587,8 +577,8 @@
      ""
     ],
     [
-     "pohon",
-     "pohon",
+     "pokok",
+     "pokok",
      ""
     ]
    ]
@@ -603,8 +593,13 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "kakek",
-     "kakek",
+     "Lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "atuk",
+     "atuk",
      ""
     ],
     [
@@ -613,8 +608,8 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -644,7 +639,7 @@
      ""
     ],
     [
-     "mengikat",
+     "ikat",
      "ikat",
      ""
     ],
@@ -659,13 +654,18 @@
      ""
     ],
     [
-     "pohon",
-     "pohon",
+     "pokok",
+     "pokok",
      ""
     ],
     [
-     "sembunyi",
-     "sembunyi",
+     "lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "menyorok",
+     "sorok",
      ""
     ]
    ]
@@ -685,13 +685,13 @@
      ""
     ],
     [
-     "jinnya",
+     "jin",
      "jin",
      ""
     ],
     [
-     "kakek",
-     "kakek",
+     "atuk",
+     "atuk",
      ""
     ],
     [

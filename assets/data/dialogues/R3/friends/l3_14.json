@@ -65,23 +65,18 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "liburan",
-     "libur",
+     "percutian",
+     "cuti",
      ""
     ],
     [
-     "sudah",
-     "sudah",
-     ""
-    ],
-    [
-     "bikin",
-     "bikin",
+     "dah",
+     "dah",
      ""
     ]
    ]
@@ -96,13 +91,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "rapi",
-     "rapi",
+     "kemas",
+     "kemas",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
@@ -116,8 +111,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -142,23 +137,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "Mestilah",
+     "mesti",
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "manfaatin",
-     "manfaatin",
+     "guna",
+     "guna",
      ""
     ],
     [
-     "waktu",
-     "waktu",
+     "masa",
+     "masa",
      ""
     ],
     [
@@ -183,8 +178,8 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "liburan",
-     "libur",
+     "percutian",
+     "cuti",
      ""
     ],
     [
@@ -198,8 +193,8 @@
      ""
     ],
     [
-     "tentara",
-     "tentara",
+     "tentera",
+     "tentera",
      ""
     ]
    ]
@@ -219,13 +214,8 @@
      ""
     ],
     [
-     "protes",
-     "protes",
-     ""
-    ],
-    [
-     "Jam",
-     "jam",
+     "bantah",
+     "bantah",
      ""
     ],
     [
@@ -239,13 +229,18 @@
      ""
     ],
     [
+     "pukul",
+     "pukul",
+     ""
+    ],
+    [
      "tujuh",
      "tujuh",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -265,8 +260,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Siap",
-     "siap",
+     "Baik",
+     "baik",
+     ""
+    ],
+    [
+     "Habis",
+     "habis",
      ""
     ],
     [
@@ -280,8 +280,8 @@
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
@@ -326,8 +326,13 @@
      ""
     ],
     [
-     "gampang",
-     "gampang",
+     "mudah",
+     "mudah",
+     ""
+    ],
+    [
+     "jatuh",
+     "jatuh",
      ""
     ],
     [
@@ -347,13 +352,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Perhatian",
-     "perhati",
+     "Prihatin",
+     "prihatin",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -362,18 +367,13 @@
      ""
     ],
     [
-     "Jam",
-     "jam",
-     ""
-    ],
-    [
      "lima",
      "lima",
      ""
     ],
     [
-     "sore",
-     "sore",
+     "petang",
+     "petang",
      ""
     ],
     [
@@ -382,8 +382,8 @@
      ""
     ],
     [
-     "pribadi",
-     "pribadi",
+     "peribadi",
+     "peribadi",
      ""
     ]
    ]
@@ -398,17 +398,12 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "nggak",
-     "nggak",
+     "payah",
+     "payah",
      ""
     ],
     [
-     "usah",
-     "usah",
-     ""
-    ],
-    [
-     "dibaca",
+     "baca",
      "baca",
      ""
     ],
@@ -434,8 +429,8 @@
      ""
     ],
     [
-     "pribadi",
-     "pribadi",
+     "peribadi",
+     "peribadi",
      ""
     ],
     [
@@ -444,13 +439,8 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "ketemu",
-     "ketemu",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
@@ -501,13 +491,8 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "ngapain",
-     "ngapain",
+     "apa",
+     "apa",
      ""
     ]
    ]
@@ -522,8 +507,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Lihat",
-     "lihat",
+     "Tengok",
+     "tengok",
      ""
     ],
     [
@@ -537,11 +522,6 @@
      ""
     ],
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "boleh",
      "boleh",
      ""
@@ -554,6 +534,11 @@
     [
      "main",
      "main",
+     ""
+    ],
+    [
+     "telefon",
+     "telefon",
      ""
     ]
    ]
@@ -568,18 +553,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "akan",
      "akan",
      ""
     ],
     [
-     "protes",
-     "protes",
+     "bantah",
+     "bantah",
      ""
     ]
    ]
@@ -609,8 +589,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -635,8 +615,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -645,13 +625,13 @@
      ""
     ],
     [
-     "sore",
-     "sore",
+     "petang",
+     "petang",
      ""
     ],
     [
-     "siap",
-     "siap",
+     "baik",
+     "baik",
      ""
     ]
    ]

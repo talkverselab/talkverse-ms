@@ -55,13 +55,13 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "foto",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ],
     [
-     "pasang",
-     "pasang",
+     "pos",
+     "pos",
      ""
     ],
     [
@@ -86,8 +86,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Foto",
-     "foto",
+     "Gambar",
+     "gambar",
      ""
     ],
     [
@@ -111,11 +111,6 @@
    "tags": [],
    "emotion": "annoyed",
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
     [
      "senyum",
      "senyum",
@@ -153,8 +148,13 @@
      ""
     ],
     [
-     "lihatnya",
-     "lihat",
+     "hati",
+     "hati",
+     ""
+    ],
+    [
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -169,28 +169,18 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "panas",
      "panas",
      ""
     ],
     [
-     "nanya",
-     "nanya",
+     "tanya",
+     "tanya",
      ""
     ],
     [
      "daripada",
      "daripada",
-     ""
-    ],
-    [
-     "penasaran",
-     "penasaran",
      ""
     ]
    ]
@@ -210,7 +200,7 @@
      ""
     ],
     [
-     "buru-buru",
+     "terburu-buru",
      "buru",
      ""
     ],
@@ -246,11 +236,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "fokus",
      "fokus",
      ""
@@ -272,7 +257,7 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "sepupuku",
+     "sepupu",
      "sepupu",
      ""
     ],
@@ -292,18 +277,13 @@
      ""
     ],
     [
-     "makanya",
-     "makanya",
+     "nampak",
+     "nampak",
      ""
     ],
     [
-     "kelihatan",
-     "lihat",
-     ""
-    ],
-    [
-     "beda",
-     "beda",
+     "lain",
+     "lain",
      ""
     ]
    ]
@@ -323,13 +303,13 @@
      ""
     ],
     [
-     "Beneran",
-     "beneran",
+     "Betul",
+     "betul",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "Kenapa",
+     "kenapa",
      ""
     ],
     [
@@ -359,8 +339,8 @@
      ""
     ],
     [
-     "bantu",
-     "bantu",
+     "tolong",
+     "tolong",
      ""
     ],
     [
@@ -369,8 +349,8 @@
      ""
     ],
     [
-     "sepatu",
-     "sepatu",
+     "kasut",
+     "kasut",
      ""
     ]
    ]
@@ -385,8 +365,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Sepatu",
-     "sepatu",
+     "Kasut",
+     "kasut",
      ""
     ],
     [
@@ -406,8 +386,23 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "keceplosan",
-     "ceplos",
+     "terlepas",
+     "lepas",
+     ""
+    ],
+    [
+     "cakap",
+     "cakap",
+     ""
+    ],
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "lupa",
+     "lupa",
      ""
     ],
     [
@@ -416,8 +411,8 @@
      ""
     ],
     [
-     "kaget",
-     "kaget",
+     "terkejut",
+     "kejut",
      ""
     ],
     [

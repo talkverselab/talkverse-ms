@@ -47,8 +47,8 @@
    "art": "assets/images/scenes/r1_love_a3_1.jpg",
    "lemmas": [
     [
-     "bilang",
-     "bilang",
+     "kata",
+     "kata",
      ""
     ],
     [
@@ -88,18 +88,13 @@
    "art": "assets/images/scenes/r1_love_a3_2.jpg",
    "lemmas": [
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "bilang",
-     "bilang",
-     ""
-    ],
-    [
-     "gitu",
-     "gitu",
+     "cakap",
+     "cakap",
      ""
     ]
    ],
@@ -119,11 +114,6 @@
      "milikku",
      "milik",
      ""
-    ],
-    [
-     "gitu",
-     "gitu",
-     ""
     ]
    ],
    "emotion": "shy"
@@ -139,18 +129,13 @@
    "art": "assets/images/scenes/r1_love_a3_3.jpg",
    "lemmas": [
     [
-     "jantungku",
+     "jantung",
      "jantung",
      ""
     ],
     [
-     "meledak",
-     "ledak",
-     ""
-    ],
-    [
-     "banget",
-     "banget",
+     "meletup",
+     "letup",
      ""
     ]
    ],
@@ -167,18 +152,18 @@
    "art": "assets/images/scenes/r1_love_a3_3.jpg",
    "lemmas": [
     [
-     "Meledak",
-     "ledak",
+     "Meletup",
+     "letup",
      ""
     ],
     [
-     "Mau",
-     "mau",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
-     "dokter",
-     "dokter",
+     "doktor",
+     "doktor",
      ""
     ]
    ],
@@ -210,8 +195,8 @@
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ]
    ],

@@ -40,8 +40,8 @@
    "art": "assets/images/scenes/r1_friends_a1_1.jpg",
    "lemmas": [
     [
-     "foto",
-     "foto",
+     "bergambar",
+     "gambar",
      ""
     ],
     [
@@ -50,7 +50,7 @@
      ""
     ],
     [
-     "lebar",
+     "lebar-lebar",
      "lebar",
      ""
     ]
@@ -68,8 +68,8 @@
    "art": "assets/images/scenes/r1_friends_a1_1.jpg",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -106,8 +106,13 @@
      ""
     ],
     [
-     "ikutan",
      "ikut",
+     "ikut",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
      ""
     ]
    ],
@@ -147,13 +152,13 @@
    "art": "assets/images/scenes/r1_friends_a1_3.jpg",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "Entah",
+     "entah",
      ""
     ],
     [
-     "tau",
-     "tau",
+     "ada",
+     "ada",
      ""
     ],
     [
@@ -179,6 +184,11 @@
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a1_3.jpg",
    "lemmas": [
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
     [
      "semua",
      "semua",
@@ -207,6 +217,11 @@
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a1_4.jpg",
    "lemmas": [
+    [
+     "dah",
+     "dah",
+     ""
+    ],
     [
      "jadi",
      "jadi",

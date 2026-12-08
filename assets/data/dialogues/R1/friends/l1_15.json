@@ -45,8 +45,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
@@ -55,8 +55,8 @@
      ""
     ],
     [
-     "ketemu",
-     "ketemu",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
@@ -81,18 +81,13 @@
      ""
     ],
     [
-     "dekat",
-     "dekat",
+     "stesen",
+     "stesen",
      ""
     ],
     [
-     "stasiun",
-     "stasiun",
-     ""
-    ],
-    [
-     "lantai",
-     "lantai",
+     "tingkat",
+     "tingkat",
      ""
     ],
     [
@@ -117,8 +112,8 @@
      ""
     ],
     [
-     "toko",
-     "toko",
+     "kedai",
+     "kedai",
      ""
     ],
     [
@@ -138,18 +133,13 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "paling",
      "paling",
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
      ""
     ],
     [
@@ -174,13 +164,18 @@
      ""
     ],
     [
-     "bohong",
-     "bohong",
+     "tipu",
+     "tipu",
      ""
     ],
     [
      "pernah",
      "pernah",
+     ""
+    ],
+    [
+     "pergi",
+     "pergi",
      ""
     ]
    ]
@@ -200,13 +195,18 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "lagi",
+     "lagi",
      ""
     ],
     [
-     "fotonya",
-     "foto",
+     "tengok",
+     "tengok",
+     ""
+    ],
+    [
+     "gambar",
+     "gambar",
      ""
     ]
    ]
@@ -226,18 +226,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "sedap",
+     "sedap",
      ""
     ],
     [
-     "enak",
-     "enak",
-     ""
-    ],
-    [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -251,11 +246,6 @@
    "tags": [],
    "emotion": "shy",
    "lemmas": [
-    [
-     "Nggak",
-     "nggak",
-     ""
-    ],
     [
      "penting",
      "penting",

@@ -55,23 +55,18 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
-     "pesawatnya",
-     "pesawat",
+     "penerbangan",
+     "terbang",
      ""
     ],
     [
-     "berangkat",
-     "berangkat",
-     ""
-    ],
-    [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -91,18 +86,28 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Dini",
-     "dini",
+     "Awal",
+     "awal",
      ""
     ],
     [
-     "hari",
-     "hari",
+     "pagi",
+     "pagi",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "Lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "kurang",
+     "kurang",
+     ""
+    ],
+    [
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -111,13 +116,18 @@
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "bandara",
-     "bandara",
+     "lapangan",
+     "lapang",
+     ""
+    ],
+    [
+     "terbang",
+     "terbang",
      ""
     ]
    ]
@@ -132,18 +142,13 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Pagi",
-     "pagi",
+     "Awalnya",
+     "awal",
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "antar",
-     "antar",
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -168,13 +173,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "usah",
-     "usah",
+     "payah",
+     "payah",
      ""
     ],
     [
@@ -183,8 +183,8 @@
      ""
     ],
     [
-     "acara",
-     "acara",
+     "majlis",
+     "majlis",
      ""
     ],
     [
@@ -193,13 +193,13 @@
      ""
     ],
     [
-     "oma",
-     "oma",
+     "nenek",
+     "nenek",
      ""
     ],
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ]
    ]
@@ -214,28 +214,28 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Acara",
-     "acara",
+     "Majlis",
+     "majlis",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "ditunda",
-     "tunda",
+     "ditangguhkan",
+     "tangguh",
      ""
     ],
     [
-     "bakal",
-     "bakal",
+     "akan",
+     "akan",
      ""
     ],
     [
-     "sepi",
-     "sepi",
+     "sunyi",
+     "sunyi",
      ""
     ],
     [
@@ -260,11 +260,6 @@
      ""
     ],
     [
-     "gitu",
-     "gitu",
-     ""
-    ],
-    [
      "nanti",
      "nanti",
      ""
@@ -275,7 +270,12 @@
      ""
     ],
     [
-     "perginya",
+     "hati",
+     "hati",
+     ""
+    ],
+    [
+     "pergi",
      "pergi",
      ""
     ]
@@ -291,23 +291,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "iya",
-     "iya",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "titip",
-     "titip",
+     "bagi",
+     "bagi",
      ""
     ],
     [
      "sesuatu",
      "sesuatu",
+     ""
+    ],
+    [
+     "bawa",
+     "bawa",
      ""
     ]
    ]
@@ -322,8 +317,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Titip",
-     "titip",
+     "Bagi",
+     "bagi",
      ""
     ],
     [
@@ -332,13 +327,23 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "Beg",
+     "beg",
+     ""
+    ],
+    [
+     "dah",
+     "dah",
      ""
     ],
     [
      "penuh",
      "penuh",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -363,8 +368,13 @@
      ""
     ],
     [
-     "pesawat",
-     "pesawat",
+     "kapal",
+     "kapal",
+     ""
+    ],
+    [
+     "terbang",
+     "terbang",
      ""
     ]
    ]
@@ -389,8 +399,13 @@
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
      ""
     ]
    ]
@@ -415,8 +430,8 @@
      ""
     ],
     [
-     "nangis",
-     "nangis",
+     "menangis",
+     "menangis",
      ""
     ],
     [
@@ -446,18 +461,18 @@
      ""
     ],
     [
-     "nyuruh",
-     "nyuruh",
-     ""
-    ],
-    [
-     "cepat",
-     "cepat",
+     "suruh",
+     "suruh",
      ""
     ],
     [
      "balik",
      "balik",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
      ""
     ]
    ]

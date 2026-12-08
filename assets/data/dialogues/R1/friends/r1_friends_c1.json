@@ -45,13 +45,8 @@
      ""
     ],
     [
-     "nanti",
-     "nanti",
-     ""
-    ],
-    [
-     "malem",
-     "malem",
+     "malam",
+     "malam",
      ""
     ],
     [
@@ -79,13 +74,13 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ],
     [
@@ -108,8 +103,8 @@
    "art": "assets/images/scenes/r1_friends_c1_2.jpg",
    "lemmas": [
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ],
     [
@@ -142,13 +137,13 @@
      ""
     ],
     [
-     "grup",
-     "grup",
+     "group",
+     "group",
      ""
     ],
     [
-     "kantor",
-     "kantor",
+     "pejabat",
+     "jabat",
      ""
     ],
     [
@@ -157,8 +152,8 @@
      ""
     ],
     [
-     "denger",
-     "denger",
+     "dengar",
+     "dengar",
      ""
     ]
    ],
@@ -200,8 +195,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -210,8 +205,13 @@
      ""
     ],
     [
-     "bagus",
-     "bagus",
+     "Sedap",
+     "sedap",
+     ""
+    ],
+    [
+     "suara",
+     "suara",
      ""
     ]
    ],
@@ -228,11 +228,6 @@
    "ui": "bubble",
    "art": "assets/images/scenes/r1_friends_c1_4.jpg",
    "lemmas": [
-    [
-     "mau",
-     "mau",
-     ""
-    ],
     [
      "pindah",
      "pindah",

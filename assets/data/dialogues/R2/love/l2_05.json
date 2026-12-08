@@ -55,18 +55,18 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "fotoku",
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "foto",
      "foto",
      ""
     ],
     [
      "dibaca",
      "baca",
-     ""
-    ],
-    [
-     "doang",
-     "doang",
      ""
     ]
    ]
@@ -86,13 +86,8 @@
      ""
     ],
     [
-     "bingung",
-     "bingung",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "tahu",
+     "tahu",
      ""
     ],
     [
@@ -117,18 +112,23 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Bingung",
-     "bingung",
-     ""
-    ],
-    [
-     "kenapa",
+     "Kenapa",
      "kenapa",
      ""
     ],
     [
-     "jelek",
-     "jelek",
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "Foto",
+     "foto",
+     ""
+    ],
+    [
+     "hodoh",
+     "hodoh",
      ""
     ]
    ]
@@ -148,13 +148,13 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "ngetik",
-     "ngetik",
+     "menaip",
+     "menaip",
      ""
     ],
     [
@@ -168,13 +168,18 @@
      ""
     ],
     [
-     "kuhapus",
-     "kuhapus",
+     "lepas",
+     "lepas",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "padam",
+     "padam",
+     ""
+    ],
+    [
+     "balik",
+     "balik",
      ""
     ]
    ]
@@ -199,8 +204,8 @@
      ""
     ],
     [
-     "pesannya",
-     "pesan",
+     "mesejnya",
+     "mesejnya",
      ""
     ],
     [
@@ -209,8 +214,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -230,18 +235,13 @@
      ""
     ],
     [
-     "mau",
-     "mau",
+     "cakap",
+     "cakap",
      ""
     ],
     [
-     "bilang",
-     "bilang",
-     ""
-    ],
-    [
-     "lucu",
-     "lucu",
+     "comel",
+     "comel",
      ""
     ]
    ]
@@ -256,33 +256,33 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Lucu",
-     "lucu",
+     "Comel",
+     "comel",
      ""
     ],
     [
-     "doang",
-     "doang",
-     ""
-    ],
-    [
-     "rambutku",
+     "rambut",
      "rambut",
      ""
     ],
     [
-     "udah",
-     "udah",
-     ""
-    ],
-    [
-     "kuatur",
-     "kuatur",
+     "dah",
+     "dah",
      ""
     ],
     [
      "lama",
      "lama",
+     ""
+    ],
+    [
+     "kemas",
+     "kemas",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -297,8 +297,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "ngetik",
-     "ngetik",
+     "Lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "menaip",
+     "menaip",
      ""
     ],
     [
@@ -312,8 +317,8 @@
      ""
     ],
     [
-     "kaget",
-     "kaget",
+     "terkejut",
+     "kejut",
      ""
     ]
    ]
@@ -343,11 +348,6 @@
      ""
     ],
     [
-     "Lapor",
-     "lapor",
-     ""
-    ],
-    [
      "jujur",
      "jujur",
      ""
@@ -369,13 +369,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Celaka",
-     "celaka",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -384,13 +384,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "kayak",
-     "kayak",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -409,16 +404,6 @@
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
-    [
-     "gitu",
-     "gitu",
-     ""
-    ],
-    [
-     "Pesan",
-     "pesan",
-     ""
-    ],
     [
      "simpan",
      "simpan",
@@ -441,7 +426,7 @@
      ""
     ],
     [
-     "disimpan",
+     "simpan",
      "simpan",
      ""
     ],

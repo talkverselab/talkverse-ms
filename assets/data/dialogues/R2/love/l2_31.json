@@ -55,18 +55,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Tiap",
+     "Setiap",
      "tiap",
      ""
     ],
     [
+     "Hari",
      "hari",
-     "hari",
-     ""
-    ],
-    [
-     "raya",
-     "raya",
      ""
     ],
     [
@@ -75,12 +70,12 @@
      ""
     ],
     [
-     "saudaraku",
+     "saudara",
      "saudara",
      ""
     ],
     [
-     "kumpul",
+     "berkumpul",
      "kumpul",
      ""
     ],
@@ -101,28 +96,23 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Ramai",
+     "Ramainya",
      "ramai",
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
      "duduk",
      "duduk",
      ""
     ],
     [
-     "kursi",
-     "kursi",
+     "kerusi",
+     "kerusi",
      ""
     ],
     [
-     "kakek",
-     "kakek",
+     "atuk",
+     "atuk",
      ""
     ]
    ]
@@ -137,11 +127,6 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "dua",
      "dua",
      ""
@@ -154,6 +139,11 @@
     [
      "orang",
      "orang",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -209,11 +199,6 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "adik",
-     "adik",
-     ""
-    ],
-    [
      "lahir",
      "lahir",
      ""
@@ -246,8 +231,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Mami",
-     "mami",
+     "Mama",
+     "mama",
      ""
     ],
     [
@@ -256,8 +241,8 @@
      ""
     ],
     [
-     "opor",
-     "opor",
+     "rendang",
+     "rendang",
      ""
     ]
    ]
@@ -272,8 +257,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "anak",
-     "anak",
+     "Lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "budak",
+     "budak",
      ""
     ],
     [
@@ -287,8 +277,8 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -303,13 +293,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "bungsu",
-     "bungsu",
+     "anak",
+     "anak",
      ""
     ],
     [
-     "kenalan",
-     "kenal",
+     "bongsu",
+     "bongsu",
+     ""
+    ],
+    [
+     "berkenalan",
+     "nal",
      ""
     ],
     [
@@ -329,8 +324,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "sahabatnya",
-     "sahabat",
+     "Helo",
+     "helo",
+     ""
+    ],
+    [
+     "kawan",
+     "kawan",
+     ""
+    ],
+    [
+     "baik",
+     "baik",
      ""
     ]
    ]
@@ -345,8 +350,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Sahabat",
-     "sahabat",
+     "Kawan",
+     "kawan",
+     ""
+    ],
+    [
+     "baik",
+     "baik",
      ""
     ],
     [
@@ -385,6 +395,11 @@
    "tags": [],
    "emotion": "flustered",
    "lemmas": [
+    [
+     "lepas",
+     "lepas",
+     ""
+    ],
     [
      "jawab",
      "jawab",

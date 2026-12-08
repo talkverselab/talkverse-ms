@@ -54,8 +54,8 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -120,8 +120,8 @@
      ""
     ],
     [
-     "kantor",
-     "kantor",
+     "pejabat",
+     "jabat",
      ""
     ],
     [
@@ -148,13 +148,13 @@
    "art": "assets/images/scenes/r1_work_a4_2.jpg",
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "terkirim",
-     "kirim",
+     "dihantar",
+     "hantar",
      ""
     ]
    ],
@@ -176,7 +176,7 @@
      ""
     ],
     [
-     "Bos",
+     "bos",
      "bos",
      ""
     ],
@@ -209,23 +209,18 @@
    "art": "assets/images/scenes/r1_work_a4_3.jpg",
    "lemmas": [
     [
-     "tidak",
-     "tidak",
-     ""
-    ],
-    [
      "tahu",
      "tahu",
      ""
     ],
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ]
    ],
@@ -255,6 +250,11 @@
      "meja",
      "meja",
      ""
+    ],
+    [
+     "Kenapa",
+     "kenapa",
+     ""
     ]
    ],
    "emotion": "shocked"
@@ -275,8 +275,8 @@
      ""
     ],
     [
-     "kantor",
-     "kantor",
+     "pejabat",
+     "jabat",
      ""
     ]
    ],

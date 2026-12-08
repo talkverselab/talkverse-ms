@@ -45,13 +45,8 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -76,13 +71,8 @@
      ""
     ],
     [
-     "olahraga",
-     "olahraga",
-     ""
-    ],
-    [
-     "mungkin",
-     "mungkin",
+     "bersenam",
+     "senam",
      ""
     ]
    ]
@@ -102,13 +92,13 @@
      ""
     ],
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "coba",
-     "coba",
+     "cuba",
+     "cuba",
      ""
     ],
     [
@@ -133,18 +123,18 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "tetap",
-     "tetap",
+     "Lepas",
+     "lepas",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "masih",
+     "masih",
      ""
     ],
     [
-     "ngantuk",
-     "ngantuk",
+     "mengantuk",
+     "antuk",
      ""
     ]
    ]
@@ -159,18 +149,13 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "mataku",
+     "mata",
      "mata",
      ""
     ],
     [
-     "tetap",
-     "tetap",
+     "masih",
+     "masih",
      ""
     ],
     [
@@ -190,22 +175,17 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "udah",
-     "udah",
-     ""
-    ],
-    [
      "cerita",
      "cerita",
      ""
     ],
     [
-     "soal",
-     "soal",
+     "pasal",
+     "pasal",
      ""
     ],
     [
-     "kerjaanku",
+     "kerja",
      "kerja",
      ""
     ]
@@ -231,13 +211,8 @@
      ""
     ],
     [
-     "langsung",
-     "langsung",
-     ""
-    ],
-    [
-     "ngantuk",
-     "ngantuk",
+     "mengantuk",
+     "antuk",
      ""
     ]
    ]
@@ -257,8 +232,8 @@
      ""
     ],
     [
-     "berhasil",
-     "hasil",
+     "berjaya",
+     "jaya",
      ""
     ]
    ]

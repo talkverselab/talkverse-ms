@@ -55,18 +55,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "kasih",
+     "kasih",
      ""
     ],
     [
-     "hadir",
-     "hadir",
+     "datang",
+     "datang",
      ""
     ],
     [
@@ -75,7 +75,7 @@
      ""
     ],
     [
-     "lukisanku",
+     "lukisan",
      "lukis",
      ""
     ]
@@ -91,13 +91,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "pasti",
-     "pasti",
+     "mesti",
+     "mesti",
      ""
     ],
     [
-     "dukung",
-     "dukung",
+     "sokong",
+     "sokong",
      ""
     ],
     [
@@ -127,7 +127,7 @@
      ""
     ],
     [
-     "kampungku",
+     "kampung",
      "kampung",
      ""
     ],
@@ -137,8 +137,8 @@
      ""
     ],
     [
-     "pakai",
-     "pakai",
+     "guna",
+     "guna",
      ""
     ],
     [
@@ -173,11 +173,6 @@
      ""
     ],
     [
-     "bikin",
-     "bikin",
-     ""
-    ],
-    [
      "hitam",
      "hitam",
      ""
@@ -204,23 +199,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Jangan",
+     "Janganlah",
      "jangan",
      ""
     ],
     [
-     "gitu",
-     "gitu",
-     ""
-    ],
-    [
      "malu",
      "malu",
-     ""
-    ],
-    [
-     "Habis",
-     "habis",
      ""
     ],
     [
@@ -260,8 +245,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -281,8 +266,8 @@
      ""
     ],
     [
-     "musiknya",
-     "musik",
+     "muziknya",
+     "muziknya",
      ""
     ],
     [
@@ -291,8 +276,8 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -312,13 +297,18 @@
      ""
     ],
     [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
      "lukisan",
      "lukis",
      ""
     ],
     [
-     "pojok",
-     "pojok",
+     "penjuru",
+     "penjuru",
      ""
     ],
     [
@@ -348,7 +338,7 @@
      ""
     ],
     [
-     "ditunjuk",
+     "tunjuk",
      "tunjuk",
      ""
     ],
@@ -368,7 +358,7 @@
      ""
     ],
     [
-     "siapa",
+     "sesiapa",
      "siapa",
      ""
     ]
@@ -394,13 +384,8 @@
      ""
     ],
     [
-     "orangnya",
      "orang",
-     ""
-    ],
-    [
-     "mirip",
-     "mirip",
+     "orang",
      ""
     ]
    ]
@@ -415,8 +400,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "wajah",
-     "wajah",
+     "muka",
+     "muka",
      ""
     ],
     [
@@ -430,12 +415,12 @@
      ""
     ],
     [
-     "mengucapkan",
-     "ucap",
+     "luahkan",
+     "luah",
      ""
     ],
     [
-     "perasaanku",
+     "perasaan",
      "asa",
      ""
     ]
@@ -451,13 +436,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "usah",
-     "usah",
+     "perlu",
+     "perlu",
      ""
     ],
     [
@@ -466,13 +446,13 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "bicara",
-     "bicara",
+     "bercakap",
+     "cakap",
      ""
     ]
    ]

@@ -47,13 +47,13 @@
    "art": "assets/images/scenes/r1_travel_a4_1.jpg",
    "lemmas": [
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ],
     [
@@ -75,18 +75,18 @@
    "art": "assets/images/scenes/r1_travel_a4_1.jpg",
    "lemmas": [
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ]
    ],
@@ -103,13 +103,8 @@
    "art": "assets/images/scenes/r1_travel_a4_2.jpg",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
@@ -123,8 +118,8 @@
      ""
     ],
     [
-     "semuanya",
-     "semua",
+     "segalanya",
+     "segala",
      ""
     ]
    ],
@@ -141,8 +136,8 @@
    "art": "assets/images/scenes/r1_travel_a4_2.jpg",
    "lemmas": [
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -169,11 +164,6 @@
      ""
     ],
     [
-     "bikin",
-     "bikin",
-     ""
-    ],
-    [
      "menangis",
      "menangis",
      ""
@@ -197,8 +187,13 @@
      ""
     ],
     [
-     "helm",
-     "helm",
+     "topi",
+     "topi",
+     ""
+    ],
+    [
+     "keledar",
+     "keledar",
      ""
     ],
     [
@@ -220,18 +215,23 @@
    "art": "assets/images/scenes/r1_travel_a4_4.jpg",
    "lemmas": [
     [
-     "satu-satunya",
+     "satu",
      "satu",
      ""
     ],
     [
-     "Nanti",
+     "nanti",
      "nanti",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
      ""
     ]
    ],

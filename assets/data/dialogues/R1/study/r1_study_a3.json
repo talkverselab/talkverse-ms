@@ -43,8 +43,8 @@
    "art": "assets/images/scenes/r1_study_a3_1.jpg",
    "lemmas": [
     [
-     "ujianmu",
-     "uji",
+     "peperiksaan",
+     "peperiksaan",
      ""
     ],
     [
@@ -53,8 +53,8 @@
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ],
@@ -71,18 +71,13 @@
    "art": "assets/images/scenes/r1_study_a3_1.jpg",
    "lemmas": [
     [
-     "Hancur",
-     "hancur",
+     "Teruk",
+     "teruk",
      ""
     ],
     [
-     "total",
-     "total",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -109,13 +104,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bilang",
-     "bilang",
+     "beritahu",
+     "beritahu",
      ""
     ]
    ],
@@ -142,13 +132,13 @@
      ""
     ],
     [
-     "pintar",
-     "pintar",
+     "pandai",
+     "pandai",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ],
@@ -170,8 +160,8 @@
      ""
     ],
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
@@ -180,13 +170,13 @@
      ""
     ],
     [
-     "guru",
-     "guru",
+     "cikgu",
+     "cikgu",
      ""
     ],
     [
-     "pribadimu",
-     "pribadi",
+     "peribadi",
+     "peribadi",
      ""
     ]
    ],
@@ -203,23 +193,13 @@
    "art": "assets/images/scenes/r1_study_a3_3.jpg",
    "lemmas": [
     [
-     "Beneran",
-     "beneran",
-     ""
-    ],
-    [
-     "Tiap",
-     "tiap",
+     "Betul",
+     "betul",
      ""
     ],
     [
      "hari",
      "hari",
-     ""
-    ],
-    [
-     "gitu",
-     "gitu",
      ""
     ]
    ],
@@ -236,7 +216,7 @@
    "art": "assets/images/scenes/r1_study_a3_4.jpg",
    "lemmas": [
     [
-     "Tiap",
+     "Setiap",
      "tiap",
      ""
     ],

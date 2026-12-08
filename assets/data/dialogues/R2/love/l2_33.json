@@ -65,23 +65,23 @@
      ""
     ],
     [
-     "mau",
-     "mau",
+     "Kawan",
+     "kawan",
      ""
     ],
     [
-     "nembak",
-     "nembak",
+     "luah",
+     "luah",
      ""
     ],
     [
-     "orang",
-     "orang",
+     "perasaan",
+     "asa",
      ""
     ],
     [
-     "pesta",
-     "pesta",
+     "parti",
+     "parti",
      ""
     ],
     [
@@ -106,13 +106,18 @@
      ""
     ],
     [
-     "cewek",
-     "cewek",
+     "Kawan",
+     "kawan",
      ""
     ],
     [
-     "cowok",
-     "cowok",
+     "perempuan",
+     "perempuan",
+     ""
+    ],
+    [
+     "lelaki",
+     "lelaki",
      ""
     ]
    ]
@@ -127,8 +132,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Cewek",
-     "cewek",
+     "Perempuan",
+     "perempuan",
      ""
     ],
     [
@@ -152,13 +157,13 @@
      ""
     ],
     [
-     "nekat",
-     "nekat",
+     "nekad",
+     "nekad",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -178,18 +183,23 @@
      ""
     ],
     [
-     "wanita",
-     "wanita",
+     "lelaki",
+     "lelaki",
      ""
     ],
     [
-     "ditembak",
-     "tembak",
+     "luah",
+     "luah",
      ""
     ],
     [
-     "pria",
-     "pria",
+     "perasaan",
+     "asa",
+     ""
+    ],
+    [
+     "perempuan",
+     "perempuan",
      ""
     ],
     [
@@ -214,13 +224,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Rahasia",
-     "rahasia",
+     "Rahsia",
+     "rahsia",
      ""
     ],
     [
-     "jelas",
-     "jelas",
+     "pasti",
+     "pasti",
      ""
     ],
     [
@@ -229,18 +239,18 @@
      ""
     ],
     [
-     "cowok",
-     "cowok",
+     "lelaki",
+     "lelaki",
      ""
     ],
     [
-     "ganteng",
-     "ganteng",
+     "kacak",
+     "kacak",
      ""
     ],
     [
-     "kantornya",
-     "kantor",
+     "pejabat",
+     "jabat",
      ""
     ]
    ]
@@ -255,13 +265,23 @@
    "emotion": "neutral",
    "lemmas": [
     [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
      "kenapa",
      "kenapa",
      ""
     ],
     [
-     "bahas",
-     "bahas",
+     "bincang",
+     "bincang",
+     ""
+    ],
+    [
+     "pasal",
+     "pasal",
      ""
     ],
     [
@@ -281,38 +301,28 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Soalnya",
-     "soal",
-     ""
-    ],
-    [
      "takut",
      "takut",
      ""
     ],
     [
-     "Kata",
+     "Kawan",
+     "kawan",
+     ""
+    ],
+    [
+     "kata",
      "kata",
      ""
     ],
     [
-     "temannya",
-     "teman",
-     ""
-    ],
-    [
-     "tenang",
-     "tenang",
+     "rilek",
+     "rilek",
      ""
     ],
     [
      "Bro",
      "bro",
-     ""
-    ],
-    [
-     "elu",
-     "elu",
      ""
     ],
     [
@@ -337,13 +347,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "undang",
-     "undang",
+     "jemput",
+     "jemput",
      ""
     ],
     [
@@ -352,8 +362,8 @@
      ""
     ],
     [
-     "pestanya",
-     "pesta",
+     "majlisnya",
+     "majlisnya",
      ""
     ]
    ]
@@ -368,27 +378,27 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "saling",
-     "saling",
+     "orang",
+     "orang",
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "berbalas",
+     "balas",
      ""
     ],
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ],
     [
-     "tiap",
+     "tiap-tiap",
      "tiap",
      ""
     ],
@@ -414,22 +424,22 @@
      ""
     ],
     [
-     "undang",
-     "undang",
+     "jemput",
+     "jemput",
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ],
     [
-     "tiap",
+     "tiap-tiap",
      "tiap",
      ""
     ],
@@ -450,13 +460,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "ketahuan",
-     "tahu",
+     "kantoi",
+     "kanto",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -467,6 +477,11 @@
     [
      "duit",
      "duit",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
      ""
     ],
     [
@@ -496,7 +511,7 @@
      ""
     ],
     [
-     "bajunya",
+     "baju",
      "baju",
      ""
     ],

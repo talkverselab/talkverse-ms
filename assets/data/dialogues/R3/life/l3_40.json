@@ -70,13 +70,13 @@
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -101,11 +101,6 @@
      ""
     ],
     [
-     "pelan-pelan",
-     "pelan",
-     ""
-    ],
-    [
      "naik",
      "naik",
      ""
@@ -113,6 +108,11 @@
     [
      "tangga",
      "tangga",
+     ""
+    ],
+    [
+     "perlahan-lahan",
+     "perlahan",
      ""
     ]
    ]
@@ -127,13 +127,13 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -163,18 +163,28 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Lembur",
-     "lembur",
+     "Kerja",
+     "kerja",
      ""
     ],
     [
-     "ketinggalan",
-     "tinggal",
+     "lebih",
+     "lebih",
      ""
     ],
     [
-     "bus",
-     "bus",
+     "masa",
+     "masa",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
      ""
     ],
     [
@@ -199,23 +209,18 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "beri",
+     "beri",
      ""
     ],
     [
-     "kasih",
-     "kasih",
+     "khabar",
+     "khabar",
      ""
     ],
     [
-     "kabar",
-     "kabar",
-     ""
-    ],
-    [
-     "khawatir",
-     "khawatir",
+     "risau",
+     "risau",
      ""
     ]
    ]
@@ -230,8 +235,8 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Baterai",
-     "baterai",
+     "Bateri",
+     "bateri",
      ""
     ],
     [
@@ -240,8 +245,13 @@
      ""
     ],
     [
-     "sebal",
-     "sebal",
+     "bengang",
+     "bengang",
+     ""
+    ],
+    [
+     "diri",
+     "diri",
      ""
     ],
     [
@@ -261,8 +271,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "sudah",
-     "sudah",
+     "apalah",
+     "apa",
      ""
     ],
     [
@@ -318,28 +328,33 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "habis",
-     "habis",
+     "baru",
+     "baru",
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "lepas",
+     "lepas",
      ""
     ],
     [
-     "sinetron",
-     "sinetron",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "suaminya",
+     "drama",
+     "drama",
+     ""
+    ],
+    [
+     "suami",
      "suami",
      ""
     ],
     [
-     "selingkuh",
-     "selingkuh",
+     "curang",
+     "curang",
      ""
     ]
    ]
@@ -354,13 +369,18 @@
    "emotion": "amused",
    "lemmas": [
     [
+     "Lepas",
+     "lepas",
+     ""
+    ],
+    [
      "tangan",
      "tangan",
      ""
     ],
     [
-     "martabak",
-     "martabak",
+     "murtabak",
+     "murtabak",
      ""
     ],
     [
@@ -380,22 +400,27 @@
    "emotion": "flustered",
    "lemmas": [
     [
+     "Shh",
+     "shh",
+     ""
+    ],
+    [
      "jangan",
      "jangan",
      ""
     ],
     [
-     "keras-keras",
-     "keras",
+     "kuat-kuat",
+     "kuat",
      ""
     ],
     [
-     "dokter",
-     "dokter",
+     "doktor",
+     "doktor",
      ""
     ],
     [
-     "melarang",
+     "larang",
      "larang",
      ""
     ],
@@ -426,8 +451,8 @@
      ""
     ],
     [
-     "ketahuan",
-     "tahu",
+     "kantoi",
+     "kanto",
      ""
     ]
    ]
@@ -442,18 +467,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "damai",
+     "berdamai",
      "damai",
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "lihat",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -493,8 +513,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -509,8 +529,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Pintar",
-     "pintar",
+     "Pandai",
+     "pandai",
      ""
     ],
     [
@@ -526,6 +546,11 @@
     [
      "potong",
      "potong",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ],
     [
@@ -550,13 +575,18 @@
      ""
     ],
     [
-     "damainya",
+     "damai",
      "damai",
      ""
     ],
     [
-     "awet",
-     "awet",
+     "tahan",
+     "tahan",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
      ""
     ]
    ]

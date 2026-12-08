@@ -60,12 +60,12 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Santai",
-     "santai",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
-     "keluarga",
+     "Keluarga",
      "keluarga",
      ""
     ],
@@ -80,8 +80,8 @@
      ""
     ],
     [
-     "ramah",
-     "ramah",
+     "mesra",
+     "mesra",
      ""
     ]
    ]
@@ -96,8 +96,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "deg-degan",
-     "deg",
+     "berdebar-debar",
+     "debar",
      ""
     ],
     [
@@ -111,7 +111,7 @@
      ""
     ],
     [
-     "tuamu",
+     "tua",
      "tua",
      ""
     ],
@@ -135,11 +135,6 @@
      "Panggil",
      "panggil",
      ""
-    ],
-    [
-     "kayak",
-     "kayak",
-     ""
     ]
    ]
   },
@@ -158,18 +153,8 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
-     ""
-    ],
-    [
-     "bokap",
-     "bokap",
-     ""
-    ],
-    [
-     "nyokap",
-     "nyokap",
+     "cakap",
+     "cakap",
      ""
     ]
    ]
@@ -184,18 +169,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "teman",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ],
     [
      "rumah",
      "rumah",
-     ""
-    ],
-    [
-     "bokap",
-     "bokap",
      ""
     ],
     [
@@ -215,23 +195,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Rumahnya",
+     "Rumah",
      "rumah",
      ""
     ],
     [
-     "adem",
-     "adem",
+     "nyaman",
+     "nyaman",
      ""
     ],
     [
-     "lapang",
-     "lapang",
+     "luas",
+     "luas",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -266,11 +246,6 @@
      ""
     ],
     [
-     "beliau",
-     "beliau",
-     ""
-    ],
-    [
      "kerja",
      "kerja",
      ""
@@ -286,8 +261,8 @@
      ""
     ],
     [
-     "kangen",
-     "kangen",
+     "rindu",
+     "rindu",
      ""
     ],
     [
@@ -363,13 +338,13 @@
      ""
     ],
     [
-     "pesiar",
-     "pesiar",
+     "persiaran",
+     "siar",
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
      ""
     ]
    ]
@@ -384,13 +359,13 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Keren",
-     "keren",
+     "Hebat",
+     "hebat",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ],
     [
@@ -399,13 +374,18 @@
      ""
     ],
     [
-     "habis",
-     "habis",
+     "baru",
+     "baru",
      ""
     ],
     [
-     "operasi",
-     "operasi",
+     "lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "pembedahan",
+     "bedah",
      ""
     ]
    ]
@@ -420,18 +400,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "sehat",
-     "sehat",
+     "sihat",
+     "sihat",
      ""
     ],
     [
-     "rawat",
-     "rawat",
+     "jaga",
+     "jaga",
      ""
     ],
     [
@@ -451,23 +431,23 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Pantas",
-     "pantas",
+     "Patutlah",
+     "patut",
      ""
     ],
     [
-     "telepon",
-     "telepon",
+     "cakap",
+     "cakap",
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "telefon",
+     "telefon",
      ""
     ],
     [
-     "putranya",
-     "putra",
+     "anak",
+     "anak",
      ""
     ],
     [
@@ -476,8 +456,8 @@
      ""
     ],
     [
-     "tampan",
-     "tampan",
+     "kacak",
+     "kacak",
      ""
     ]
    ]
@@ -492,13 +472,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "doang",
-     "doang",
-     ""
-    ],
-    [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -512,7 +487,7 @@
      ""
     ],
     [
-     "jusnya",
+     "jus",
      "jus",
      ""
     ]
@@ -528,8 +503,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -538,8 +518,8 @@
      ""
     ],
     [
-     "peci",
-     "peci",
+     "songkok",
+     "songkok",
      ""
     ],
     [
@@ -564,18 +544,13 @@
      ""
     ],
     [
-     "ngaji",
-     "ngaji",
+     "mengaji",
+     "aji",
      ""
     ],
     [
-     "adikku",
-     "adik",
-     ""
-    ],
-    [
-     "berangkat",
-     "berangkat",
+     "keluar",
+     "keluar",
      ""
     ],
     [
@@ -584,8 +559,8 @@
      ""
     ],
     [
-     "dadah",
-     "dadah",
+     "lambai",
+     "lambai",
      ""
     ]
    ]
@@ -600,8 +575,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Dadah",
-     "dadah",
+     "Babai",
+     "baba",
+     ""
+    ],
+    [
+     "kenapa",
+     "kenapa",
      ""
     ],
     [

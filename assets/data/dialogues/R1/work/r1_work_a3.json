@@ -49,8 +49,8 @@
    "art": "assets/images/scenes/r1_work_a3_1.jpg",
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -82,17 +82,22 @@
    "art": "assets/images/scenes/r1_work_a3_1.jpg",
    "lemmas": [
     [
-     "Siap",
+     "Baik",
+     "baik",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "menyiapkan",
      "siap",
      ""
     ],
     [
-     "sudah",
-     "sudah",
-     ""
-    ],
-    [
-     "semua",
+     "semuanya",
      "semua",
      ""
     ]
@@ -163,8 +168,8 @@
      ""
     ],
     [
-     "deg-degan",
-     "deg",
+     "gementar",
+     "gementar",
      ""
     ]
    ],
@@ -181,12 +186,12 @@
    "art": "assets/images/scenes/r1_work_a3_3.jpg",
    "lemmas": [
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "latihan",
+     "berlatih",
      "latih",
      ""
     ],

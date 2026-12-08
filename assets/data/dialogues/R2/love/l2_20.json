@@ -55,11 +55,6 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "tanya",
      "tanya",
      ""
@@ -70,8 +65,8 @@
      ""
     ],
     [
-     "ketawa",
-     "ketawa",
+     "gelak",
+     "gelak",
      ""
     ]
    ]
@@ -96,13 +91,18 @@
      ""
     ],
     [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
      "serius",
      "serius",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -127,13 +127,8 @@
      ""
     ],
     [
-     "Teman",
-     "teman",
-     ""
-    ],
-    [
-     "doang",
-     "doang",
+     "Kawan",
+     "kawan",
      ""
     ]
    ]
@@ -148,18 +143,23 @@
    "emotion": "flustered",
    "lemmas": [
     [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
      "tiba-tiba",
      "tiba",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "bercanda",
-     "canda",
+     "bergurau",
+     "gurau",
      ""
     ]
    ]
@@ -174,13 +174,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bercanda",
-     "canda",
+     "bergurau",
+     "gurau",
      ""
     ],
     [
@@ -189,8 +184,13 @@
      ""
     ],
     [
-     "mikirin",
-     "mikirin",
+     "fikir",
+     "fikir",
+     ""
+    ],
+    [
+     "pasal",
+     "pasal",
      ""
     ]
    ]
@@ -210,33 +210,23 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "tanya",
      "tanya",
      ""
     ],
     [
-     "langsung",
-     "langsung",
+     "masa",
+     "masa",
      ""
     ],
     [
-     "waktu",
-     "waktu",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
-     "ketemu",
-     "ketemu",
-     ""
-    ],
-    [
-     "kemarin",
-     "kemarin",
+     "semalam",
+     "malam",
      ""
     ]
    ]
@@ -251,13 +241,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "hadapan",
-     "hadap",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "Depan",
+     "depan",
      ""
     ],
     [
@@ -287,18 +272,23 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "jawabannya",
-     "jawab",
+     "Lepas",
+     "lepas",
      ""
     ],
     [
-     "jelek",
-     "jelek",
+     "jawapannya",
+     "jawapannya",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "elok",
+     "elok",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -313,13 +303,8 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "peduli",
-     "peduli",
+     "kisah",
+     "kisah",
      ""
     ],
     [
@@ -328,8 +313,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -354,13 +339,13 @@
      ""
     ],
     [
-     "menurutku",
-     "turut",
+     "pendapat",
+     "dapat",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -369,8 +354,13 @@
      ""
     ],
     [
-     "teman",
-     "teman",
+     "daripada",
+     "daripada",
+     ""
+    ],
+    [
+     "kawan",
+     "kawan",
      ""
     ]
    ]
@@ -385,23 +375,23 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Sepakat",
-     "sepakat",
+     "Setuju",
+     "tuju",
      ""
     ],
     [
-     "urusan",
-     "urus",
+     "hal",
+     "hal",
      ""
     ],
     [
-     "beres",
-     "beres",
+     "selesai",
+     "selesai",
      ""
     ],
     [
-     "pacarku",
-     "pacar",
+     "pasangan",
+     "pasang",
      ""
     ]
    ]
@@ -416,28 +406,28 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Cepat",
-     "cepat",
+     "Laju",
+     "laju",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ],
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
-     "ngajak",
-     "ngajak",
+     "ajak",
+     "ajak",
      ""
     ],
     [
-     "kawin",
-     "kawin",
+     "kahwin",
+     "kahwin",
      ""
     ]
    ]

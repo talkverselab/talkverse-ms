@@ -40,13 +40,13 @@
    "art": "assets/images/scenes/r1_work_a2_1.jpg",
    "lemmas": [
     [
-     "sayang",
-     "sayang",
+     "Helo",
+     "helo",
      ""
     ],
     [
-     "Iya",
-     "iya",
+     "sayang",
+     "sayang",
      ""
     ],
     [
@@ -55,8 +55,8 @@
      ""
     ],
     [
-     "kantor",
-     "kantor",
+     "pejabat",
+     "jabat",
      ""
     ]
    ],
@@ -73,13 +73,18 @@
    "art": "assets/images/scenes/r1_work_a2_1.jpg",
    "lemmas": [
     [
-     "punya",
-     "punya",
+     "ada",
+     "ada",
      ""
     ],
     [
-     "pacar",
-     "pacar",
+     "teman",
+     "teman",
+     ""
+    ],
+    [
+     "wanita",
+     "wanita",
      ""
     ]
    ],
@@ -96,13 +101,13 @@
    "art": "assets/images/scenes/r1_work_a2_2.jpg",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "teman",
+     "teman",
      ""
     ],
     [
-     "pacar",
-     "pacar",
+     "wanita",
+     "wanita",
      ""
     ]
    ],
@@ -119,8 +124,8 @@
    "art": "assets/images/scenes/r1_work_a2_2.jpg",
    "lemmas": [
     [
-     "nomor",
-     "nomor",
+     "nombor",
+     "nombor",
      ""
     ],
     [
@@ -142,13 +147,13 @@
    "art": "assets/images/scenes/r1_work_a2_3.jpg",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -175,13 +180,18 @@
    "art": "assets/images/scenes/r1_work_a2_3.jpg",
    "lemmas": [
     [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
      "Bos",
      "bos",
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -203,23 +213,23 @@
    "art": "assets/images/scenes/r1_work_a2_4.jpg",
    "lemmas": [
     [
-     "bilang",
-     "bilang",
+     "kata",
+     "kata",
      ""
     ],
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
-     "ruangannya",
-     "ruang",
+     "masuk",
+     "masuk",
      ""
     ],
     [
-     "mati",
-     "mati",
+     "bilik",
+     "bilik",
      ""
     ]
    ],

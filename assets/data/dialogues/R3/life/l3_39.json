@@ -70,8 +70,8 @@
      ""
     ],
     [
-     "sore",
-     "sore",
+     "petang",
+     "petang",
      ""
     ],
     [
@@ -90,8 +90,8 @@
      ""
     ],
     [
-     "pusing",
-     "pusing",
+     "pening",
+     "pening",
      ""
     ]
    ]
@@ -106,8 +106,8 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -142,8 +142,13 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "walaupun",
+     "walaupun",
+     ""
+    ],
+    [
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -157,8 +162,8 @@
      ""
     ],
     [
-     "pegal",
-     "pegal",
+     "lenguh",
+     "lenguh",
      ""
     ]
    ]
@@ -173,23 +178,23 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Tidurnya",
+     "Biasanya",
+     "biasa",
+     ""
+    ],
+    [
+     "tidur",
      "tidur",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
      "berapa",
      "berapa",
-     ""
-    ],
-    [
-     "biasanya",
-     "biasa",
      ""
     ]
    ]
@@ -204,8 +209,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Pukul",
+     "pukul",
      ""
     ],
     [
@@ -219,8 +224,8 @@
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -234,8 +239,8 @@
      ""
     ],
     [
-     "tiduran",
-     "tidur",
+     "baring",
+     "baring",
      ""
     ]
    ]
@@ -250,8 +255,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "penyebabnya",
-     "sebab",
+     "puncanya",
+     "punca",
      ""
     ],
     [
@@ -281,8 +286,8 @@
      ""
     ],
     [
-     "obatnya",
-     "obat",
+     "ubatnya",
+     "ubat",
      ""
     ]
    ]
@@ -302,23 +307,23 @@
      ""
     ],
     [
-     "koyo",
-     "koyo",
+     "koyok",
+     "koyok",
      ""
     ],
     [
-     "obat",
-     "obat",
+     "ubat",
+     "ubat",
      ""
     ],
     [
-     "pegal",
-     "pegal",
+     "lenguh",
+     "lenguh",
      ""
     ],
     [
-     "batasnya",
-     "batas",
+     "hadnya",
+     "had",
      ""
     ],
     [
@@ -374,8 +379,8 @@
      ""
     ],
     [
-     "obat",
-     "obat",
+     "ubat",
+     "ubat",
      ""
     ],
     [
@@ -394,8 +399,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -425,13 +430,13 @@
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "seru-serunya",
-     "seru",
+     "syok",
+     "syok",
      ""
     ]
    ]
@@ -451,8 +456,8 @@
      ""
     ],
     [
-     "dokter",
-     "dokter",
+     "doktor",
+     "doktor",
      ""
     ],
     [
@@ -466,8 +471,8 @@
      ""
     ],
     [
-     "tetangganya",
-     "tetangga",
+     "jirannya",
+     "jiran",
      ""
     ]
    ]
@@ -482,8 +487,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -498,11 +503,6 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Makanya",
-     "makanya",
-     ""
-    ],
-    [
      "leher",
      "leher",
      ""
@@ -513,8 +513,8 @@
      ""
     ],
     [
-     "koyo",
-     "koyo",
+     "koyok",
+     "koyok",
      ""
     ]
    ]
@@ -529,8 +529,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "koyonya",
-     "koyonya",
+     "koyoknya",
+     "koyok",
      ""
     ],
     [
@@ -565,18 +565,13 @@
      ""
     ],
     [
-     "kasih",
-     "kasih",
-     ""
-    ],
-    [
-     "bocoran",
+     "bocorkan",
      "bocor",
      ""
     ],
     [
-     "episode",
-     "episode",
+     "episod",
+     "episod",
      ""
     ],
     [

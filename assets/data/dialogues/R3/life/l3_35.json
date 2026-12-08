@@ -70,18 +70,18 @@
      ""
     ],
     [
-     "siang",
-     "siang",
-     ""
-    ],
-    [
-     "mana",
-     "mana",
+     "tengah",
+     "tengah",
      ""
     ],
     [
      "hari",
      "hari",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -96,8 +96,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Terserah",
-     "serah",
+     "Terpulang",
+     "pulang",
      ""
     ],
     [
@@ -122,23 +122,18 @@
      ""
     ],
     [
-     "terserah",
-     "serah",
+     "terpulang",
+     "pulang",
      ""
     ],
     [
-     "kemarin",
-     "kemarin",
+     "semalam",
+     "malam",
      ""
     ],
     [
-     "bilang",
-     "bilang",
-     ""
-    ],
-    [
-     "gitu",
-     "gitu",
+     "cakap",
+     "cakap",
      ""
     ]
    ]
@@ -153,18 +148,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "bakso",
-     "bakso",
+     "mi",
+     "mi",
      ""
     ],
     [
-     "ujung",
-     "ujung",
+     "bebola",
+     "bebola",
+     ""
+    ],
+    [
+     "hujung",
+     "hujung",
      ""
     ],
     [
@@ -173,8 +173,8 @@
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -189,18 +189,13 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Waktu",
+     "waktu",
      ""
     ],
     [
-     "segini",
-     "gin",
-     ""
-    ],
-    [
-     "pasti",
-     "pasti",
+     "mesti",
+     "mesti",
      ""
     ],
     [
@@ -209,13 +204,13 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
-     "antrenya",
-     "antre",
+     "beratur",
+     "atur",
      ""
     ],
     [
@@ -250,7 +245,7 @@
      ""
     ],
     [
-     "buka",
+     "dibuka",
      "buka",
      ""
     ]
@@ -271,23 +266,28 @@
      ""
     ],
     [
-     "gajian",
+     "dapat",
+     "dapat",
+     ""
+    ],
+    [
+     "gaji",
      "gaji",
      ""
     ],
     [
-     "dompetku",
+     "dompet",
      "dompet",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "tipis",
-     "tipis",
+     "nipis",
+     "nipis",
      ""
     ]
    ]
@@ -307,8 +307,8 @@
      ""
     ],
     [
-     "padang",
-     "padang",
+     "campur",
+     "campur",
      ""
     ],
     [
@@ -333,18 +333,18 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Kemarin",
-     "kemarin",
+     "Semalam",
+     "malam",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "masa",
-     "masa",
+     "makan",
+     "makan",
      ""
     ],
     [
@@ -353,8 +353,8 @@
      ""
     ],
     [
-     "padang",
-     "padang",
+     "campur",
+     "campur",
      ""
     ],
     [
@@ -374,17 +374,17 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "bikin",
-     "bikin",
+     "senarai",
+     "senarai",
      ""
     ],
     [
-     "daftar",
-     "daftar",
+     "tau",
+     "tau",
      ""
     ],
     [
-     "semuanya",
+     "semua",
      "semua",
      ""
     ],
@@ -405,23 +405,18 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Habisnya",
-     "habis",
+     "keliru",
+     "keliru",
      ""
     ],
     [
-     "bingung",
-     "bingung",
-     ""
-    ],
-    [
-     "semuanya",
+     "semua",
      "semua",
      ""
     ],
     [
-     "pengin",
-     "pengin",
+     "makan",
+     "makan",
      ""
     ]
    ]
@@ -436,8 +431,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -456,7 +451,7 @@
      ""
     ],
     [
-     "pilihanku",
+     "pilihan",
      "pilih",
      ""
     ]
@@ -477,7 +472,7 @@
      ""
     ],
     [
-     "asal",
+     "asalkan",
      "asal",
      ""
     ],
@@ -492,13 +487,13 @@
      ""
     ],
     [
-     "instan",
-     "instan",
+     "segera",
+     "segera",
      ""
     ],
     [
-     "pantry",
-     "pantry",
+     "pantri",
+     "pantri",
      ""
     ]
    ]
@@ -513,8 +508,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -523,8 +518,8 @@
      ""
     ],
     [
-     "istirahatnya",
-     "istirahat",
+     "rehat",
+     "rehat",
      ""
     ],
     [
@@ -538,8 +533,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ]
    ]
@@ -553,11 +548,6 @@
    "tags": [],
    "emotion": "worried",
    "lemmas": [
-    [
-     "ampun",
-     "ampun",
-     ""
-    ],
     [
      "jadi",
      "jadi",
@@ -590,13 +580,13 @@
      ""
     ],
     [
-     "instan",
-     "instan",
+     "segera",
+     "segera",
      ""
     ],
     [
-     "pantry",
-     "pantry",
+     "pantri",
+     "pantri",
      ""
     ],
     [

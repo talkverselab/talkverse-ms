@@ -45,13 +45,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -91,8 +91,13 @@
      ""
     ],
     [
-     "kasus",
-     "kasus",
+     "pasal",
+     "pasal",
+     ""
+    ],
+    [
+     "kes",
+     "kes",
      ""
     ],
     [
@@ -122,8 +127,8 @@
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -143,18 +148,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "nonton",
-     "nonton",
-     ""
-    ],
-    [
-     "mama",
-     "mama",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -169,11 +164,6 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Mamamu",
-     "mama",
-     ""
-    ],
-    [
      "suka",
      "suka",
      ""
@@ -181,16 +171,6 @@
     [
      "drama",
      "drama",
-     ""
-    ],
-    [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
-     "gini",
-     "gini",
      ""
     ]
    ]
@@ -210,8 +190,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -241,13 +221,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "ngapain",
-     "ngapain",
+     "Habis",
+     "habis",
      ""
     ],
     [
-     "pas",
-     "pas",
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "masa",
+     "masa",
      ""
     ],
     [
@@ -289,11 +274,6 @@
     [
      "tangan",
      "tangan",
-     ""
-    ],
-    [
-     "mama",
-     "mama",
      ""
     ]
    ]

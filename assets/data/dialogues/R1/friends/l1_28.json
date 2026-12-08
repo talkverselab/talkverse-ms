@@ -50,13 +50,13 @@
      ""
     ],
     [
-     "ulang",
-     "ulang",
+     "hari",
+     "hari",
      ""
     ],
     [
-     "tahun",
-     "tahun",
+     "jadi",
+     "jadi",
      ""
     ]
    ]
@@ -71,8 +71,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -102,8 +107,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Tenang",
-     "tenang",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
@@ -112,8 +117,8 @@
      ""
     ],
     [
-     "kelihatan",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -133,18 +138,8 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Adikku",
-     "adik",
-     ""
-    ],
-    [
-     "bilang",
-     "bilang",
-     ""
-    ],
-    [
-     "kayak",
-     "kayak",
+     "cakap",
+     "cakap",
      ""
     ]
    ]
@@ -164,13 +159,13 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ],
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -195,13 +190,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Udah",
-     "udah",
-     ""
-    ],
-    [
-     "adikku",
-     "adik",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -221,8 +211,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "adikmu",
-     "adik",
+     "Tengok",
+     "tengok",
      ""
     ],
     [
@@ -247,8 +237,8 @@
      ""
     ],
     [
-     "angka",
-     "angka",
+     "nombor",
+     "nombor",
      ""
     ],
     [
@@ -259,6 +249,11 @@
     [
      "puluh",
      "puluh",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]

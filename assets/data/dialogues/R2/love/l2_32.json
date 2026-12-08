@@ -65,11 +65,6 @@
      ""
     ],
     [
-     "lewat",
-     "lewat",
-     ""
-    ],
-    [
      "hutan",
      "hutan",
      ""
@@ -91,8 +86,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Desa",
-     "desa",
+     "Kampung",
+     "kampung",
      ""
     ],
     [
@@ -127,11 +122,6 @@
      ""
     ],
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "ada",
      "ada",
      ""
@@ -147,7 +137,7 @@
      ""
     ],
     [
-     "nenekku",
+     "nenek",
      "nenek",
      ""
     ]
@@ -163,23 +153,33 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "alamnya",
+     "Alamak",
+     "alamak",
+     ""
+    ],
+    [
+     "alam",
      "alam",
      ""
     ],
     [
-     "indah",
-     "indah",
+     "semula",
+     "mula",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "jadi",
+     "jadi",
      ""
     ],
     [
-     "kayak",
-     "kayak",
+     "cantik",
+     "cantik",
+     ""
+    ],
+    [
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -240,8 +240,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Lihat",
-     "lihat",
+     "Tengok",
+     "tengok",
      ""
     ],
     [
@@ -291,8 +291,8 @@
      ""
     ],
     [
-     "kuntul",
-     "kuntul",
+     "bangau",
+     "bangau",
      ""
     ],
     [
@@ -308,6 +308,11 @@
     [
      "kejar",
      "kejar",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
      ""
     ]
    ]
@@ -327,8 +332,8 @@
      ""
     ],
     [
-     "banyak",
-     "banyak",
+     "ramai",
+     "ramai",
      ""
     ],
     [
@@ -347,8 +352,18 @@
      ""
     ],
     [
-     "gapura",
-     "gapura",
+     "pintu",
+     "pintu",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "kampung",
+     "kampung",
      ""
     ]
    ]
@@ -363,23 +378,23 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "warga",
-     "warga",
+     "penduduk",
+     "duduk",
      ""
     ],
     [
-     "desa",
-     "desa",
+     "kampung",
+     "kampung",
      ""
     ],
     [
-     "mau",
-     "mau",
+     "orang",
+     "orang",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -394,18 +409,28 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Lihat",
-     "lihat",
+     "Tengok",
+     "tengok",
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "Apa",
+     "apa",
      ""
     ],
     [
-     "apa",
-     "apa",
+     "cakap",
+     "cakap",
+     ""
+    ],
+    [
+     "sebenarnya",
+     "benar",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
      ""
     ]
    ]
@@ -420,13 +445,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "kabarnya",
-     "kabar",
+     "berita",
+     "berita",
      ""
     ],
     [
-     "segera",
-     "segera",
+     "cepat",
+     "cepat",
      ""
     ],
     [
@@ -435,8 +460,8 @@
      ""
     ],
     [
-     "desa",
-     "desa",
+     "kampung",
+     "kampung",
      ""
     ]
    ]
@@ -451,8 +476,8 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Kabar",
-     "kabar",
+     "Berita",
+     "berita",
      ""
     ],
     [

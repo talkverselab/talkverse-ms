@@ -51,8 +51,18 @@
    "art": "assets/images/scenes/r1_survival_s3_1.jpg",
    "lemmas": [
     [
-     "angkot",
-     "angkot",
+     "bas",
+     "bas",
+     ""
+    ],
+    [
+     "mini",
+     "mini",
+     ""
+    ],
+    [
+     "pergi",
+     "pergi",
      ""
     ],
     [
@@ -97,8 +107,8 @@
    "art": "assets/images/scenes/r1_survival_s3_2.jpg",
    "lemmas": [
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -130,13 +140,8 @@
    "art": "assets/images/scenes/r1_survival_s3_2.jpg",
    "lemmas": [
     [
-     "Tidak",
-     "tidak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -175,11 +180,6 @@
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s3_3.jpg",
    "lemmas": [
-    [
-     "mau",
-     "mau",
-     ""
-    ],
     [
      "turun",
      "turun",
@@ -242,8 +242,13 @@
      ""
     ],
     [
-     "angkot",
-     "angkot",
+     "naik",
+     "naik",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
      ""
     ]
    ],

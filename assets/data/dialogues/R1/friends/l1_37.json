@@ -55,11 +55,6 @@
      ""
     ],
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "percaya",
      "percaya",
      ""
@@ -76,13 +71,13 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "selamat",
-     "selamat",
+     "tahniah",
+     "tahniah",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -97,18 +92,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Semalam",
+     "Malam",
      "malam",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "tadi",
+     "tadi",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -128,18 +123,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "mulai",
-     "mulai",
+     "Jadi",
+     "jadi",
      ""
     ],
     [
-     "kerjanya",
+     "mula",
+     "mula",
+     ""
+    ],
+    [
+     "kerja",
      "kerja",
      ""
     ],
     [
-     "kapan",
-     "kapan",
+     "bila",
+     "bila",
      ""
     ]
    ]
@@ -154,8 +154,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Senin",
-     "senin",
+     "Isnin",
+     "isnin",
      ""
     ],
     [
@@ -190,13 +190,13 @@
      ""
     ],
     [
-     "kabar",
-     "kabar",
+     "berita",
+     "berita",
      ""
     ],
     [
-     "bagus",
-     "bagus",
+     "baik",
+     "baik",
      ""
     ]
    ]
@@ -211,18 +211,18 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Bajuku",
+     "Baju",
      "baju",
      ""
     ],
     [
-     "rapi",
-     "rapi",
+     "kemas",
+     "kemas",
      ""
     ],
     [
-     "piyama",
-     "piyama",
+     "pijama",
+     "pijama",
      ""
     ]
    ]
@@ -237,18 +237,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "ketemu",
-     "ketemu",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
-     "main",
-     "main",
+     "jalan-jalan",
+     "jalan",
      ""
     ],
     [
-     "mal",
-     "mal",
+     "mall",
+     "mall",
      ""
     ]
    ]

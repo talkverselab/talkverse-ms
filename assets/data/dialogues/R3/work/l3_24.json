@@ -60,13 +60,13 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Permisi",
-     "permisi",
+     "Maaf",
+     "maaf",
      ""
     ],
     [
-     "anak",
-     "anak",
+     "pekerja",
+     "kerja",
      ""
     ],
     [
@@ -75,7 +75,12 @@
      ""
     ],
     [
-     "duduknya",
+     "tempat",
+     "tempat",
+     ""
+    ],
+    [
+     "duduk",
      "duduk",
      ""
     ]
@@ -101,8 +106,8 @@
      ""
     ],
     [
-     "silakan",
-     "sila",
+     "jemput",
+     "jemput",
      ""
     ],
     [
@@ -137,13 +142,13 @@
      ""
     ],
     [
-     "rapi",
-     "rapi",
+     "kemas",
+     "kemas",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -163,8 +168,8 @@
      ""
     ],
     [
-     "bekas",
-     "bekas",
+     "lama",
+     "lama",
      ""
     ],
     [
@@ -178,8 +183,8 @@
      ""
     ],
     [
-     "enak",
-     "enak",
+     "elok",
+     "elok",
      ""
     ],
     [
@@ -204,13 +209,13 @@
      ""
     ],
     [
-     "deg-degan",
-     "deg",
+     "berdebar-debar",
+     "debar",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
@@ -230,12 +235,12 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Santai",
-     "santai",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
-     "orang-orang",
+     "orang",
      "orang",
      ""
     ],
@@ -261,23 +266,23 @@
      ""
     ],
     [
-     "sang",
-     "sang",
-     ""
-    ],
-    [
      "bos",
      "bos",
      ""
     ],
     [
-     "galak",
-     "galak",
+     "besar",
+     "besar",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "garang",
+     "garang",
+     ""
+    ],
+    [
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -297,8 +302,8 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ]
    ]
@@ -313,8 +318,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Satpam",
-     "satpam",
+     "guard",
+     "guard",
      ""
     ],
     [
@@ -328,22 +333,22 @@
      ""
     ],
     [
-     "telat",
-     "telat",
+     "lewat",
+     "lewat",
      ""
     ],
     [
-     "semenit",
-     "menit",
+     "seminit",
+     "seminit",
      ""
     ],
     [
-     "langsung",
-     "langsung",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "ditegur",
+     "tegur",
      "tegur",
      ""
     ]
@@ -364,18 +369,18 @@
      ""
     ],
     [
-     "penampilannya",
-     "tampil",
+     "lepas",
+     "lepas",
      ""
     ],
     [
-     "kayak",
-     "kayak",
+     "mana",
+     "mana",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "rupa",
+     "rupa",
      ""
     ],
     [
@@ -410,8 +415,13 @@
      ""
     ],
     [
-     "kacamata",
-     "kacamata",
+     "cermin",
+     "cermin",
+     ""
+    ],
+    [
+     "mata",
+     "mata",
      ""
     ],
     [
@@ -439,13 +449,7 @@
    "ko": "그럼 저 같네요?",
    "tags": [],
    "emotion": "teasing",
-   "lemmas": [
-    [
-     "Kayak",
-     "kayak",
-     ""
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 13,
@@ -457,8 +461,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "jangan-jangan",
-     "jangan",
+     "entah-entah",
+     "entah",
      ""
     ],
     [
@@ -488,13 +492,13 @@
      ""
     ],
     [
-     "bergabung",
-     "gabung",
+     "menyertai",
+     "serta",
      ""
     ],
     [
-     "tim",
-     "tim",
+     "pasukan",
+     "pasu",
      ""
     ]
    ]
@@ -514,11 +518,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "tahu",
      "tahu",
      ""
@@ -535,18 +534,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Tenang",
-     "tenang",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
-     "galak",
-     "galak",
+     "garang",
+     "garang",
      ""
     ],
     [
-     "telat",
-     "telat",
+     "lewat",
+     "lewat",
      ""
     ]
    ]

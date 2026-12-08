@@ -47,8 +47,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ],
@@ -65,8 +65,13 @@
    "art": "assets/images/scenes/r1_study_a1_1.jpg",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -75,7 +80,7 @@
      ""
     ],
     [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ],
@@ -98,11 +103,6 @@
    "art": "assets/images/scenes/r1_study_a1_2.jpg",
    "lemmas": [
     [
-     "Mau",
-     "mau",
-     ""
-    ],
-    [
      "minum",
      "minum",
      ""
@@ -113,8 +113,8 @@
      ""
     ],
     [
-     "traktir",
-     "traktir",
+     "belanja",
+     "belanja",
      ""
     ]
    ],
@@ -131,13 +131,8 @@
    "art": "assets/images/scenes/r1_study_a1_2.jpg",
    "lemmas": [
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "es",
-     "es",
+     "air",
+     "air",
      ""
     ],
     [
@@ -187,11 +182,6 @@
    "art": "assets/images/scenes/r1_study_a1_3.jpg",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "kelapa",
      "kelapa",
      ""
@@ -220,13 +210,13 @@
    "art": "assets/images/scenes/r1_study_a1_4.jpg",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "es",
-     "es",
+     "air",
+     "air",
      ""
     ],
     [

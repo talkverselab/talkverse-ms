@@ -45,18 +45,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "nanti",
-     "nanti",
-     ""
-    ],
-    [
      "malam",
      "malam",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -81,13 +81,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Bisa",
-     "bisa",
-     ""
-    ],
-    [
-     "Jam",
-     "jam",
+     "Boleh",
+     "boleh",
      ""
     ],
     [
@@ -96,8 +91,8 @@
      ""
     ],
     [
-     "enaknya",
-     "enak",
+     "sesuai",
+     "sesuai",
      ""
     ]
    ]
@@ -112,13 +107,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Pukul",
+     "pukul",
      ""
     ],
     [
-     "delapan",
-     "delapan",
+     "lapan",
+     "lap",
      ""
     ],
     [
@@ -127,13 +122,13 @@
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ],
     [
-     "kantor",
-     "kantor",
+     "pejabat",
+     "jabat",
      ""
     ]
    ]
@@ -148,12 +143,12 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "siap-siap",
+     "bersiap",
      "siap",
      ""
     ],
@@ -174,23 +169,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "payah",
+     "payah",
      ""
     ],
     [
-     "usah",
-     "usah",
+     "bersolek",
+     "solek",
      ""
     ],
     [
-     "dandan",
-     "dandan",
-     ""
-    ],
-    [
-     "santai",
-     "santai",
+     "rilek",
+     "rilek",
      ""
     ]
    ]
@@ -210,18 +200,18 @@
      ""
     ],
     [
-     "dandan",
-     "dandan",
+     "bersolek",
+     "solek",
      ""
     ],
     [
-     "beresin",
-     "resin",
+     "kemas",
+     "kemas",
      ""
     ],
     [
-     "kamar",
-     "kamar",
+     "bilik",
+     "bilik",
      ""
     ]
    ]
@@ -241,13 +231,8 @@
      ""
     ],
     [
-     "soalnya",
-     "soal",
-     ""
-    ],
-    [
-     "telepon",
-     "telepon",
+     "telefon",
+     "telefon",
      ""
     ],
     [
@@ -277,8 +262,8 @@
      ""
     ],
     [
-     "berantakan",
-     "beranta",
+     "bersepah",
+     "sepah",
      ""
     ]
    ]

@@ -80,13 +80,8 @@
      ""
     ],
     [
-     "enak",
-     "enak",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "sedap",
+     "sedap",
      ""
     ]
    ]
@@ -106,7 +101,7 @@
      ""
     ],
     [
-     "sukanya",
+     "suka",
      "suka",
      ""
     ],
@@ -116,13 +111,8 @@
      ""
     ],
     [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -142,8 +132,18 @@
      ""
     ],
     [
+     "dah",
+     "dah",
+     ""
+    ],
+    [
      "bosan",
      "bosan",
+     ""
+    ],
+    [
+     "asyik",
+     "asyik",
      ""
     ],
     [
@@ -157,8 +157,8 @@
      ""
     ],
     [
-     "instan",
-     "instan",
+     "segera",
+     "segera",
      ""
     ]
    ]
@@ -173,8 +173,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Kasihan",
-     "kasihan",
+     "Kesian",
+     "kesi",
      ""
     ],
     [
@@ -183,13 +183,13 @@
      ""
     ],
     [
-     "anak",
-     "anak",
+     "penyewa",
+     "sewa",
      ""
     ],
     [
-     "kos",
-     "kos",
+     "bilik",
+     "bilik",
      ""
     ],
     [
@@ -209,18 +209,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Makanya",
-     "makanya",
+     "tulah",
+     "tulah",
      ""
     ],
     [
-     "butuh",
-     "butuh",
+     "perlukan",
+     "perlu",
      ""
     ],
     [
-     "rekomendasi",
-     "rekomendasi",
+     "cadangan",
+     "cadang",
      ""
     ]
    ]
@@ -250,23 +250,18 @@
      ""
     ],
     [
-     "cita",
-     "cita",
-     ""
-    ],
-    [
      "rasanya",
      "rasa",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "tiada",
+     "tiada",
      ""
     ],
     [
-     "lawan",
-     "lawan",
+     "tandingan",
+     "tanding",
      ""
     ]
    ]
@@ -286,8 +281,13 @@
      ""
     ],
     [
-     "penasaran",
-     "penasaran",
+     "teringin",
+     "ingin",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
      ""
     ],
     [
@@ -307,13 +307,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Dekat",
-     "dekat",
-     ""
-    ],
-    [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -332,8 +327,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ]
    ]
@@ -348,8 +343,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "nggak",
-     "nggak",
+     "kenapa",
+     "kenapa",
      ""
     ],
     [
@@ -358,12 +353,12 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
-     "warungnya",
+     "warung",
      "warung",
      ""
     ]
@@ -384,11 +379,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "ada",
      "ada",
      ""
@@ -399,18 +389,18 @@
      ""
     ],
     [
-     "namanya",
-     "nama",
+     "tanda",
+     "tanda",
      ""
     ],
     [
-     "usianya",
-     "usia",
+     "umurnya",
+     "umur",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -448,11 +438,6 @@
      "mahal",
      "mahal",
      ""
-    ],
-    [
-     "nggak",
-     "nggak",
-     ""
     ]
    ]
   },
@@ -466,18 +451,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Gratis",
-     "gratis",
+     "Percuma",
+     "percuma",
      ""
     ],
     [
-     "asal",
+     "asalkan",
      "asal",
      ""
     ],
     [
-     "habis",
-     "habis",
+     "lepas",
+     "lepas",
      ""
     ],
     [
@@ -486,18 +471,18 @@
      ""
     ],
     [
-     "piringnya",
-     "piring",
-     ""
-    ],
-    [
-     "dicuci",
-     "cuci",
+     "basuh",
+     "basuh",
      ""
     ],
     [
      "sendiri",
      "sendiri",
+     ""
+    ],
+    [
+     "pinggan",
+     "pinggan",
      ""
     ]
    ]
@@ -512,8 +497,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Gratis",
-     "gratis",
+     "Percuma",
+     "percuma",
      ""
     ],
     [
@@ -563,8 +548,8 @@
      ""
     ],
     [
-     "matang",
-     "matang",
+     "masak",
+     "masak",
      ""
     ]
    ]
@@ -584,8 +569,8 @@
      ""
     ],
     [
-     "piring",
-     "piring",
+     "pinggan",
+     "pinggan",
      ""
     ],
     [

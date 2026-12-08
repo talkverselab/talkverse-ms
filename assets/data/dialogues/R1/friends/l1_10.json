@@ -45,23 +45,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "akhir",
-     "akhir",
+     "hujung",
+     "hujung",
      ""
     ],
     [
-     "pekan",
-     "pekan",
+     "minggu",
+     "minggu",
      ""
     ],
     [
-     "kemarin",
-     "kemarin",
+     "lepas",
+     "lepas",
      ""
     ],
     [
-     "ngapain",
-     "ngapain",
+     "apa",
+     "apa",
      ""
     ]
    ]
@@ -76,8 +76,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "bantu",
-     "bantu",
+     "tolong",
+     "tolong",
      ""
     ],
     [
@@ -107,18 +107,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "bisa",
-     "bisa",
+     "reti",
+     "reti",
      ""
     ],
     [
      "masak",
      "masak",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ]
    ]
@@ -138,8 +133,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
@@ -148,8 +143,8 @@
      ""
     ],
     [
-     "asin",
-     "asin",
+     "masin",
+     "masin",
      ""
     ]
    ]
@@ -164,12 +159,17 @@
    "emotion": "amused",
    "lemmas": [
     [
+     "Lepas",
+     "lepas",
+     ""
+    ],
+    [
      "tetap",
      "tetap",
      ""
     ],
     [
-     "dimakan",
+     "makan",
      "makan",
      ""
     ]
@@ -185,13 +185,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "pesan",
-     "pesan",
+     "order",
+     "order",
      ""
     ],
     [
@@ -221,13 +216,18 @@
      ""
     ],
     [
-     "bantu",
-     "bantu",
+     "tolong",
+     "tolong",
      ""
     ],
     [
      "apa",
      "apa",
+     ""
+    ],
+    [
+     "sebenarnya",
+     "benar",
      ""
     ]
    ]
@@ -242,17 +242,17 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Bantu",
-     "bantu",
+     "Tolong",
+     "tolong",
      ""
     ],
     [
-     "habisin",
-     "habisin",
+     "habiskan",
+     "habis",
      ""
     ],
     [
-     "ayamnya",
+     "ayam",
      "ayam",
      ""
     ]

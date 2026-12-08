@@ -41,18 +41,13 @@
    "art": "assets/images/scenes/r1_life_a1_1.jpg",
    "lemmas": [
     [
-     "Mau",
-     "mau",
+     "guna",
+     "guna",
      ""
     ],
     [
-     "kantong",
-     "kantong",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "beg",
+     "beg",
      ""
     ]
    ],
@@ -67,13 +62,7 @@
    "note": "ya = 네",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a1_1.jpg",
-   "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ]
-   ],
+   "lemmas": [],
    "emotion": "neutral"
   },
   {
@@ -87,13 +76,8 @@
    "art": "assets/images/scenes/r1_life_a1_2.jpg",
    "lemmas": [
     [
-     "Struknya",
-     "struknya",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "Resitnya",
+     "resitnya",
      ""
     ],
     [
@@ -113,13 +97,7 @@
    "note": "",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a1_2.jpg",
-   "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ]
-   ],
+   "lemmas": [],
    "emotion": "neutral"
   },
   {
@@ -138,8 +116,8 @@
      ""
     ],
     [
-     "promo",
-     "promo",
+     "promosi",
+     "promosi",
      ""
     ],
     [
@@ -153,13 +131,8 @@
      ""
     ],
     [
-     "gratis",
-     "gratis",
-     ""
-    ],
-    [
-     "Mau",
-     "mau",
+     "percuma",
+     "percuma",
      ""
     ]
    ],
@@ -176,13 +149,8 @@
    "art": "assets/images/scenes/r1_life_a1_3.jpg",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "Gratis",
-     "gratis",
+     "Percuma",
+     "percuma",
      ""
     ],
     [
@@ -191,8 +159,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ],
@@ -209,23 +177,23 @@
    "art": "assets/images/scenes/r1_life_a1_4.jpg",
    "lemmas": [
     [
-     "Totalnya",
-     "total",
+     "Jumlahnya",
+     "jumlah",
      ""
     ],
     [
-     "dua",
-     "dua",
+     "lima",
+     "lima",
      ""
     ],
     [
-     "ratus",
-     "ratus",
+     "puluh",
+     "puluh",
      ""
     ],
     [
-     "ribu",
-     "ribu",
+     "ringgit",
+     "ringgit",
      ""
     ]
    ],
@@ -242,13 +210,18 @@
    "art": "assets/images/scenes/r1_life_a1_4.jpg",
    "lemmas": [
     [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
      "mahal",
      "mahal",
      ""
     ],
     [
-     "doang",
-     "doang",
+     "mineral",
+     "mineral",
      ""
     ]
    ],

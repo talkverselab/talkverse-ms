@@ -70,6 +70,11 @@
      ""
     ],
     [
+     "Pergi",
+     "pergi",
+     ""
+    ],
+    [
      "mana",
      "mana",
      ""
@@ -111,8 +116,13 @@
      ""
     ],
     [
-     "kemarin",
-     "kemarin",
+     "sejak",
+     "sejak",
+     ""
+    ],
+    [
+     "kebelakangan",
+     "belakang",
      ""
     ]
    ]
@@ -132,13 +142,8 @@
      ""
     ],
     [
-     "apanya",
-     "apa",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "konon",
+     "konon",
      ""
     ],
     [
@@ -157,8 +162,8 @@
      ""
     ],
     [
-     "sepi",
-     "sepi",
+     "senyap",
+     "senyap",
      ""
     ]
    ]
@@ -173,8 +178,8 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "HP-ku",
-     "hp",
+     "Telefon",
+     "telefon",
      ""
     ],
     [
@@ -183,18 +188,13 @@
      ""
     ],
     [
-     "got",
-     "got",
+     "parit",
+     "parit",
      ""
     ],
     [
      "mati",
      "mati",
-     ""
-    ],
-    [
-     "total",
-     "total",
      ""
     ]
    ]
@@ -209,8 +209,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "ampun",
-     "ampun",
+     "Habis",
+     "habis",
      ""
     ],
     [
@@ -219,18 +219,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "hantar",
+     "hantar",
      ""
     ],
     [
-     "langsung",
-     "langsung",
-     ""
-    ],
-    [
-     "diservis",
-     "servis",
+     "baiki",
+     "baik",
      ""
     ]
    ]
@@ -245,13 +240,13 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Biaya",
-     "biaya",
+     "Kos",
+     "kos",
      ""
     ],
     [
-     "servisnya",
-     "servis",
+     "baiki",
+     "baik",
      ""
     ],
     [
@@ -260,18 +255,23 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "nabung",
-     "nabung",
+     "simpan",
+     "simpan",
+     ""
+    ],
+    [
+     "duit",
+     "duit",
      ""
     ],
     [
@@ -291,8 +291,8 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -301,23 +301,28 @@
      ""
     ],
     [
+     "telefon",
+     "telefon",
+     ""
+    ],
+    [
      "orang",
      "orang",
      ""
     ],
     [
-     "kasih",
-     "kasih",
+     "bagi",
+     "bagi",
      ""
     ],
     [
-     "kabar",
-     "kabar",
+     "khabar",
+     "khabar",
      ""
     ],
     [
-     "dikit",
-     "dikit",
+     "sikit",
+     "sikit",
      ""
     ]
    ]
@@ -337,8 +342,8 @@
      ""
     ],
     [
-     "nomor",
-     "nomor",
+     "nombor",
+     "nombor",
      ""
     ],
     [
@@ -363,8 +368,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Nomor",
-     "nomor",
+     "Nombor",
+     "nombor",
      ""
     ],
     [
@@ -389,8 +394,8 @@
      ""
     ],
     [
-     "nomor",
-     "nomor",
+     "nombor",
+     "nombor",
      ""
     ]
    ]
@@ -415,13 +420,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "telepon",
-     "telepon",
+     "telefon",
+     "telefon",
      ""
     ]
    ]
@@ -472,8 +472,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "jelas",
-     "jelas",
+     "Mestilah",
+     "mesti",
      ""
     ],
     [
@@ -482,8 +482,8 @@
      ""
     ],
     [
-     "lebih",
-     "lebih",
+     "lagi",
+     "lagi",
      ""
     ],
     [
@@ -502,11 +502,6 @@
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
     [
      "maaf",
      "maaf",
@@ -528,8 +523,8 @@
      ""
     ],
     [
-     "dewasa",
-     "dewasa",
+     "matang",
+     "matang",
      ""
     ]
    ]
@@ -564,8 +559,8 @@
      ""
     ],
     [
-     "polisi",
-     "polisi",
+     "polis",
+     "polis",
      ""
     ]
    ]
@@ -585,8 +580,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "Nombor",
+     "nombor",
      ""
     ],
     [

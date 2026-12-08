@@ -75,13 +75,13 @@
      ""
     ],
     [
-     "kamar",
-     "kamar",
+     "bilik",
+     "bilik",
      ""
     ],
     [
-     "mati",
-     "mati",
+     "keluar",
+     "keluar",
      ""
     ]
    ]
@@ -101,8 +101,8 @@
      ""
     ],
     [
-     "kapan",
-     "kapan",
+     "bila",
+     "bila",
      ""
     ]
    ]
@@ -132,18 +132,13 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
      "takdir",
      "takdir",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ],
     [
@@ -168,8 +163,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Kamar",
-     "kamar",
+     "Bilik",
+     "bilik",
      ""
     ],
     [
@@ -183,8 +178,8 @@
      ""
     ],
     [
-     "tampaknya",
-     "tampak",
+     "nampaknya",
+     "nampaknya",
      ""
     ]
    ]
@@ -199,13 +194,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Apa",
-     "apa",
-     ""
-    ],
-    [
-     "pipanya",
-     "pipa",
+     "Paip",
+     "paip",
      ""
     ],
     [
@@ -225,8 +215,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Sebentar",
-     "sebentar",
+     "Sekejap",
+     "kejap",
      ""
     ],
     [
@@ -235,17 +225,17 @@
      ""
     ],
     [
-     "kunci",
-     "kunci",
+     "sepana",
+     "pana",
      ""
     ],
     [
-     "pipa",
-     "pipa",
+     "paip",
+     "paip",
      ""
     ],
     [
-     "alat",
+     "peralatan",
      "alat",
      ""
     ],
@@ -276,8 +266,8 @@
      ""
     ],
     [
-     "merepotkan",
-     "repot",
+     "menyusahkan",
+     "susah",
      ""
     ],
     [
@@ -297,12 +287,7 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
@@ -312,8 +297,8 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -333,18 +318,18 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ],
     [
-     "rusaknya",
-     "rusak",
+     "rosaknya",
+     "rosaknya",
      ""
     ],
     [
-     "parah",
-     "parah",
+     "teruk",
+     "teruk",
      ""
     ]
    ]
@@ -364,8 +349,8 @@
      ""
     ],
     [
-     "keran",
-     "keran",
+     "injap",
+     "injap",
      ""
     ],
     [
@@ -400,28 +385,28 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "semalam",
+     "malam",
      "malam",
      ""
     ],
     [
-     "putar",
-     "putar",
+     "tadi",
+     "tadi",
      ""
     ],
     [
-     "kira",
-     "kira",
+     "pulas",
+     "pulas",
      ""
     ],
     [
-     "bikin",
-     "bikin",
+     "ingatkan",
+     "ingat",
      ""
     ],
     [
-     "berisik",
-     "berisik",
+     "bising",
+     "bising",
      ""
     ]
    ]
@@ -436,13 +421,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "berisik",
-     "berisik",
+     "bising",
+     "bising",
      ""
     ],
     [
-     "pompa",
-     "pompa",
+     "pam",
+     "pam",
      ""
     ],
     [
@@ -451,8 +436,8 @@
      ""
     ],
     [
-     "keran",
-     "keran",
+     "injap",
+     "injap",
      ""
     ]
    ]
@@ -472,8 +457,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -488,13 +473,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Dibanding",
+     "Berbanding",
      "banding",
      ""
     ],
     [
-     "penghuni",
-     "huni",
+     "penyewa",
+     "sewa",
      ""
     ],
     [
@@ -508,13 +493,8 @@
      ""
     ],
     [
-     "panci",
-     "panci",
-     ""
-    ],
-    [
-     "mah",
-     "mah",
+     "periuk",
+     "periuk",
      ""
     ],
     [
@@ -539,8 +519,8 @@
      ""
     ],
     [
-     "penghuni",
-     "huni",
+     "penyewa",
+     "sewa",
      ""
     ],
     [
@@ -565,7 +545,7 @@
      ""
     ],
     [
-     "asal",
+     "asalkan",
      "asal",
      ""
     ],
@@ -580,8 +560,8 @@
      ""
     ],
     [
-     "keran",
-     "keran",
+     "injap",
+     "injap",
      ""
     ],
     [

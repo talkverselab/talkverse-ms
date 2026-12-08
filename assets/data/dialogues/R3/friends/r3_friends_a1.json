@@ -46,8 +46,8 @@
      ""
     ],
     [
-     "kemarin",
-     "kemarin",
+     "semalam",
+     "malam",
      ""
     ],
     [
@@ -56,8 +56,8 @@
      ""
     ],
     [
-     "soal",
-     "soal",
+     "pasal",
+     "pasal",
      ""
     ]
    ]
@@ -78,13 +78,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "ngeh",
-     "ngeh",
+     "perasan",
+     "peras",
      ""
     ]
    ]
@@ -100,8 +95,8 @@
    "tags": [],
    "lemmas": [
     [
-     "bilang",
-     "bilang",
+     "kata",
+     "kata",
      ""
     ],
     [
@@ -110,8 +105,8 @@
      ""
     ],
     [
-     "telat",
-     "telat",
+     "lambat",
+     "lambat",
      ""
     ],
     [
@@ -144,13 +139,13 @@
      ""
     ],
     [
-     "paham",
-     "paham",
+     "faham",
+     "faham",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -159,8 +154,8 @@
      ""
     ],
     [
-     "soal",
-     "soal",
+     "pasal",
+     "pasal",
      ""
     ]
    ]
@@ -183,13 +178,8 @@
      ""
     ],
     [
-     "paham",
-     "paham",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "faham",
+     "faham",
      ""
     ],
     [
@@ -228,8 +218,8 @@
      ""
     ],
     [
-     "soal",
-     "soal",
+     "pasal",
+     "pasal",
      ""
     ],
     [
@@ -260,8 +250,8 @@
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -287,11 +277,16 @@
    "tags": [],
    "lemmas": [
     [
-     "Tiap",
+     "Setiap",
      "tiap",
      ""
     ],
     [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
      "kerja",
      "kerja",
      ""
@@ -299,6 +294,11 @@
     [
      "duduk",
      "duduk",
+     ""
+    ],
+    [
+     "atas",
+     "atas",
      ""
     ],
     [
@@ -319,8 +319,13 @@
    "tags": [],
    "lemmas": [
     [
-     "keliling",
-     "keliling",
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
+     "merayau",
+     "rayau",
      ""
     ],
     [
@@ -341,13 +346,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "keluyuran",
-     "keluyur",
+     "merayau",
+     "rayau",
      ""
     ],
     [
@@ -405,8 +405,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -452,7 +452,7 @@
      ""
     ],
     [
-     "kucingnya",
+     "kucing",
      "kucing",
      ""
     ],

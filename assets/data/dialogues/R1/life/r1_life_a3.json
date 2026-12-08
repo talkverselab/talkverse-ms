@@ -39,16 +39,6 @@
    "art": "assets/images/scenes/r1_life_a3_1.jpg",
    "lemmas": [
     [
-     "Nak",
-     "nak",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "makan",
      "makan",
      ""
@@ -133,8 +123,13 @@
    "art": "assets/images/scenes/r1_life_a3_2.jpg",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -161,23 +156,13 @@
    "art": "assets/images/scenes/r1_life_a3_3.jpg",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "usah",
-     "usah",
+     "payah",
+     "payah",
      ""
     ],
     [
      "bayar",
      "bayar",
-     ""
-    ],
-    [
-     "Kayak",
-     "kayak",
      ""
     ],
     [
@@ -209,8 +194,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sekali",
+     "sekali",
      ""
     ]
    ],
@@ -227,8 +212,8 @@
    "art": "assets/images/scenes/r1_life_a3_4.jpg",
    "lemmas": [
     [
-     "kemarin",
-     "kemarin",
+     "semalam",
+     "malam",
      ""
     ],
     [
@@ -239,6 +224,16 @@
     [
      "bayar",
      "bayar",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ],

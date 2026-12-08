@@ -60,17 +60,12 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "bercerai",
+     "ceraikan",
      "cerai",
      ""
     ],
@@ -80,7 +75,7 @@
      ""
     ],
     [
-     "kekuasaan",
+     "kuasa",
      "kuasa",
      ""
     ]
@@ -96,18 +91,18 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Padahal",
-     "padahal",
+     "Walhal",
+     "walhal",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "hamil",
-     "hamil",
+     "mengandung",
+     "kandung",
      ""
     ],
     [
@@ -157,8 +152,8 @@
      ""
     ],
     [
-     "pelan-pelan",
-     "pelan",
+     "perlahan-perlahan",
+     "perlahan",
      ""
     ]
    ]
@@ -178,18 +173,18 @@
      ""
     ],
     [
-     "bocorin",
-     "bocorin",
+     "bocorkan",
+     "bocor",
+     ""
+    ],
+    [
+     "Bukan",
+     "bukan",
      ""
     ],
     [
      "janji",
      "janji",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ],
     [
@@ -214,13 +209,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Dikit",
-     "dikit",
-     ""
-    ],
-    [
-     "doang",
-     "doang",
+     "Sikit",
+     "sikit",
      ""
     ],
     [
@@ -239,8 +229,8 @@
      ""
     ],
     [
-     "mengubur",
-     "kubur",
+     "mengebumikan",
+     "bumi",
      ""
     ],
     [
@@ -251,6 +241,11 @@
     [
      "palsu",
      "palsu",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -270,8 +265,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -311,11 +306,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "tenang",
      "tenang",
      ""
@@ -333,6 +323,11 @@
     [
      "lemah",
      "lemah",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ]
    ]
@@ -352,8 +347,8 @@
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -362,8 +357,8 @@
      ""
     ],
     [
-     "kamar",
-     "kamar",
+     "bilik",
+     "bilik",
      ""
     ]
    ]
@@ -378,7 +373,7 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Jangan",
+     "Janganlah",
      "jangan",
      ""
     ],
@@ -393,8 +388,8 @@
      ""
     ],
     [
-     "sumpah",
-     "sumpah",
+     "betul-betul",
+     "betul",
      ""
     ]
    ]
@@ -414,18 +409,18 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "duluan",
-     "duluan",
+     "dulu",
+     "dulu",
      ""
     ],
     [
@@ -445,13 +440,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -460,13 +450,8 @@
      ""
     ],
     [
-     "bisa",
-     "bisa",
-     ""
-    ],
-    [
-     "bareng",
-     "bareng",
+     "boleh",
+     "boleh",
      ""
     ]
    ]
@@ -481,12 +466,12 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "Yalah",
+     "yalah",
      ""
     ],
     [
-     "mulutmu",
+     "mulut",
      "mulut",
      ""
     ],

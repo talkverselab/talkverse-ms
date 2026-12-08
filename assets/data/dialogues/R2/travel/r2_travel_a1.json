@@ -39,23 +39,23 @@
    "tags": [],
    "lemmas": [
     [
-     "Mobilnya",
-     "mobil",
-     ""
-    ],
-    [
-     "mana",
+     "Mana",
      "mana",
      ""
     ],
     [
-     "Sudah",
-     "sudah",
+     "keretanya",
+     "kereta",
      ""
     ],
     [
-     "booking",
-     "booking",
+     "Dah",
+     "dah",
+     ""
+    ],
+    [
+     "tempah",
+     "tempah",
      ""
     ]
    ]
@@ -76,28 +76,33 @@
      ""
     ],
     [
-     "mobilnya",
-     "mobil",
+     "keretanya",
+     "kereta",
      ""
     ],
     [
-     "tidak",
-     "tidak",
+     "tiada",
+     "tiada",
      ""
     ],
     [
-     "ada",
-     "ada",
+     "sedang",
+     "sedang",
      ""
     ],
     [
-     "dipakai",
-     "pakai",
+     "digunakan",
+     "guna",
      ""
     ],
     [
      "orang",
      "orang",
+     ""
+    ],
+    [
+     "lain",
+     "lain",
      ""
     ]
    ]
@@ -112,6 +117,11 @@
    "emotion": "annoyed",
    "tags": [],
    "lemmas": [
+    [
+     "dah",
+     "dah",
+     ""
+    ],
     [
      "bayar",
      "bayar",
@@ -138,18 +148,18 @@
    ],
    "lemmas": [
     [
-     "Bisa",
-     "bisa",
+     "Boleh",
+     "boleh",
      ""
     ],
     [
-     "diganti",
-     "ganti",
+     "ditukar",
+     "tukar",
      ""
     ],
     [
-     "motor",
-     "motor",
+     "motosikal",
+     "motosikal",
      ""
     ],
     [
@@ -182,8 +192,13 @@
    ],
    "lemmas": [
     [
-     "Koper",
-     "koper",
+     "Beg",
+     "beg",
+     ""
+    ],
+    [
+     "bagasi",
+     "bagasi",
      ""
     ],
     [
@@ -214,13 +229,23 @@
    "tags": [],
    "lemmas": [
     [
-     "Tenang",
-     "tenang",
+     "Jangan",
+     "jangan",
      ""
     ],
     [
-     "kulkas",
-     "kulkas",
+     "risau",
+     "risau",
+     ""
+    ],
+    [
+     "peti",
+     "peti",
+     ""
+    ],
+    [
+     "sejuk",
+     "sejuk",
      ""
     ],
     [
@@ -246,8 +271,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Bagaimana",
-     "bagaimana",
+     "mana",
+     "mana",
      ""
     ],
     [
@@ -305,8 +330,8 @@
      ""
     ],
     [
-     "pelan-pelan",
-     "pelan",
+     "perlahan-lahan",
+     "perlahan",
      ""
     ]
    ]

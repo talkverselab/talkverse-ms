@@ -65,18 +65,13 @@
      ""
     ],
     [
-     "rapi",
-     "rapi",
+     "kemas",
+     "kemas",
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -101,11 +96,6 @@
      ""
     ],
     [
-     "Mau",
-     "mau",
-     ""
-    ],
-    [
      "pasar",
      "pasar",
      ""
@@ -116,13 +106,13 @@
      ""
     ],
     [
-     "dagang",
-     "dagang",
+     "jual",
+     "jual",
      ""
     ],
     [
-     "kue",
-     "kue",
+     "kuih",
+     "kuih",
      ""
     ]
    ]
@@ -137,23 +127,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "kira",
-     "kira",
+     "ingat",
+     "ingat",
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "ketemu",
-     "ketemu",
-     ""
-    ],
-    [
-     "presiden",
-     "presiden",
+     "jumpa",
+     "jumpa",
      ""
     ]
    ]
@@ -168,13 +148,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "bisa",
-     "bisa",
+     "pandai",
+     "pandai",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -204,13 +189,13 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Lihat",
-     "lihat",
+     "Nampak",
+     "nampak",
      ""
     ],
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -229,8 +214,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -250,7 +235,7 @@
      ""
     ],
     [
-     "disentuh",
+     "sentuh",
      "sentuh",
      ""
     ],
@@ -260,6 +245,11 @@
      ""
     ],
     [
+     "dah",
+     "dah",
+     ""
+    ],
+    [
      "larang",
      "larang",
      ""
@@ -270,13 +260,8 @@
      ""
     ],
     [
-     "anak",
-     "anak",
-     ""
-    ],
-    [
-     "kos",
-     "kos",
+     "penyewa",
+     "sewa",
      ""
     ]
    ]
@@ -291,23 +276,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Siap",
-     "siap",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "Baik",
+     "baik",
      ""
     ],
     [
      "berani",
      "berani",
-     ""
-    ],
-    [
-     "Mau",
-     "mau",
      ""
     ],
     [
@@ -342,8 +317,8 @@
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
@@ -368,7 +343,12 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "mangganya",
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
+     "mangga",
      "mangga",
      ""
     ],
@@ -399,8 +379,8 @@
      ""
     ],
     [
-     "coba",
-     "coba",
+     "cuba",
+     "cuba",
      ""
     ],
     [
@@ -425,18 +405,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "jadi",
-     "jadi",
+     "rasa",
+     "rasa",
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "enak",
-     "enak",
+     "segan",
+     "segan",
      ""
     ]
    ]
@@ -451,12 +426,7 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
@@ -471,8 +441,8 @@
      ""
     ],
     [
-     "pohonnya",
-     "pohon",
+     "pokoknya",
+     "pokok",
      ""
     ]
    ]
@@ -487,8 +457,13 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "ternyata",
-     "nyata",
+     "Alamak",
+     "alamak",
+     ""
+    ],
+    [
+     "rupa-rupanya",
+     "rupa",
      ""
     ],
     [
@@ -497,8 +472,18 @@
      ""
     ],
     [
-     "maunya",
-     "mau",
+     "udang",
+     "udang",
+     ""
+    ],
+    [
+     "sebalik",
+     "balik",
+     ""
+    ],
+    [
+     "batu",
+     "batu",
      ""
     ]
    ]
@@ -518,8 +503,13 @@
      ""
     ],
     [
-     "kos",
-     "kos",
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "sewa",
+     "sewa",
      ""
     ]
    ]

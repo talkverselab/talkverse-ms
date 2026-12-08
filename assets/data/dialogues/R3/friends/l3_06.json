@@ -65,8 +65,8 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Permisi",
-     "permisi",
+     "Maaf",
+     "maaf",
      ""
     ],
     [
@@ -75,8 +75,8 @@
      ""
     ],
     [
-     "stasiun",
-     "stasiun",
+     "stesen",
+     "stesen",
      ""
     ],
     [
@@ -101,23 +101,18 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "stasiun",
-     "stasiun",
+     "stesen",
+     "stesen",
      ""
     ],
     [
-     "lurus",
-     "lurus",
+     "jalan",
+     "jalan",
      ""
     ],
     [
      "nanti",
      "nanti",
-     ""
-    ],
-    [
-     "lewat",
-     "lewat",
      ""
     ],
     [
@@ -157,18 +152,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "agak",
      "agak",
      ""
     ],
     [
-     "buru-buru",
-     "buru",
+     "tergesa-gesa",
+     "gesa",
      ""
     ]
    ]
@@ -193,11 +183,6 @@
      ""
     ],
     [
-     "sekitar",
-     "sekitar",
-     ""
-    ],
-    [
      "lima",
      "lima",
      ""
@@ -208,8 +193,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ]
    ]
@@ -224,6 +209,11 @@
    "emotion": "worried",
    "lemmas": [
     [
+     "Alamak",
+     "alamak",
+     ""
+    ],
+    [
      "lima",
      "lima",
      ""
@@ -234,23 +224,23 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ],
     [
-     "Kereta",
-     "kereta",
+     "Tren",
+     "tren",
      ""
     ],
     [
-     "istri",
-     "istri",
+     "isteri",
+     "isteri",
      ""
     ],
     [
-     "sebentar",
-     "sebentar",
+     "sekejap",
+     "kejap",
      ""
     ],
     [
@@ -270,18 +260,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "mau",
-     "mau",
+     "ambil",
+     "ambil",
      ""
     ],
     [
-     "jemput",
-     "jemput",
-     ""
-    ],
-    [
-     "istri",
-     "istri",
+     "isteri",
+     "isteri",
      ""
     ],
     [
@@ -306,18 +291,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "hari",
      "hari",
      ""
     ],
     [
-     "khusus",
-     "khusus",
+     "istimewa",
+     "istimewa",
      ""
     ],
     [
@@ -326,13 +306,13 @@
      ""
     ],
     [
-     "kenalan",
-     "kenal",
+     "berkenalan",
+     "nal",
      ""
     ],
     [
-     "stasiun",
-     "stasiun",
+     "stesen",
+     "stesen",
      ""
     ]
    ]
@@ -352,13 +332,13 @@
      ""
     ],
     [
-     "romantis",
-     "romantis",
+     "romantik",
+     "romantik",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -373,13 +353,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Romantis",
-     "romantis",
+     "Romantik",
+     "romantik",
      ""
     ],
     [
-     "apanya",
-     "apa",
+     "konon",
+     "konon",
      ""
     ],
     [
@@ -388,7 +368,7 @@
      ""
     ],
     [
-     "salah",
+     "tersalah",
      "salah",
      ""
     ],
@@ -398,12 +378,22 @@
      ""
     ],
     [
-     "kursi",
-     "kursi",
+     "kerusi",
+     "kerusi",
      ""
     ],
     [
-     "dimarahi",
+     "lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "kena",
+     "kena",
+     ""
+    ],
+    [
+     "marah",
      "marah",
      ""
     ]
@@ -419,13 +409,18 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "dimarahi",
+     "kena",
+     "kena",
+     ""
+    ],
+    [
+     "marah",
      "marah",
      ""
     ],
     [
-     "malah",
-     "malah",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -439,8 +434,8 @@
      ""
     ],
     [
-     "istri",
-     "istri",
+     "isteri",
+     "isteri",
      ""
     ]
    ]
@@ -460,8 +455,8 @@
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -481,8 +476,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "anter",
-     "anter",
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -532,8 +527,8 @@
      ""
     ],
     [
-     "sekali",
-     "sekali",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -558,13 +553,13 @@
      ""
     ],
     [
-     "salah",
+     "tersalah",
      "salah",
      ""
     ],
     [
-     "kursi",
-     "kursi",
+     "kerusi",
+     "kerusi",
      ""
     ],
     [
@@ -589,18 +584,18 @@
      ""
     ],
     [
-     "salah",
+     "cukuplah",
+     "cukup",
+     ""
+    ],
+    [
+     "tersalah",
      "salah",
      ""
     ],
     [
      "jalan",
      "jalan",
-     ""
-    ],
-    [
-     "cukup",
-     "cukup",
      ""
     ]
    ]

@@ -42,11 +42,6 @@
    "art": "assets/images/scenes/r1_survival_s1_1.jpg",
    "lemmas": [
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "pesan",
      "pesan",
      ""
@@ -98,13 +93,8 @@
    "art": "assets/images/scenes/r1_survival_s1_2.jpg",
    "lemmas": [
     [
-     "Pedas",
      "pedas",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "pedas",
      ""
     ]
    ],
@@ -121,8 +111,8 @@
    "art": "assets/images/scenes/r1_survival_s1_2.jpg",
    "lemmas": [
     [
-     "Sedikit",
-     "sedikit",
+     "Sikit",
+     "sikit",
      ""
     ]
    ],
@@ -139,22 +129,17 @@
    "art": "assets/images/scenes/r1_survival_s1_3.jpg",
    "lemmas": [
     [
-     "Siap",
-     "siap",
+     "Baik",
+     "baik",
      ""
     ],
     [
-     "Sedikit",
-     "sedikit",
+     "terlebih",
+     "lebih",
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "kebanyakan",
+     "banyak",
      "banyak",
      ""
     ]
@@ -177,8 +162,8 @@
      ""
     ],
     [
-     "sedikit",
-     "sedikit",
+     "sikit",
+     "sikit",
      ""
     ]
    ],
@@ -195,8 +180,8 @@
    "art": "assets/images/scenes/r1_survival_s1_4.jpg",
    "lemmas": [
     [
-     "sedikit",
-     "sedikit",
+     "sikit",
+     "sikit",
      ""
     ],
     [
@@ -218,23 +203,23 @@
    "art": "assets/images/scenes/r1_survival_s1_4.jpg",
    "lemmas": [
     [
-     "Es",
-     "es",
-     ""
-    ],
-    [
-     "teh",
+     "Teh",
      "teh",
      ""
     ],
     [
-     "manis",
-     "manis",
+     "ais",
+     "ais",
      ""
     ],
     [
      "tiga",
      "tiga",
+     ""
+    ],
+    [
+     "tolong",
+     "tolong",
      ""
     ]
    ],

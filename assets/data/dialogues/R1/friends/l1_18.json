@@ -55,13 +55,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ]
    ]
@@ -81,8 +76,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -112,13 +107,23 @@
      ""
     ],
     [
-     "kerjaan",
+     "kerja",
      "kerja",
      ""
     ],
     [
-     "besok",
-     "besok",
+     "Jumpa",
+     "jumpa",
+     ""
+    ],
+    [
+     "esok",
+     "esok",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
      ""
     ]
    ]
@@ -138,13 +143,18 @@
      ""
     ],
     [
-     "aneh",
-     "aneh",
+     "pelik",
+     "pelik",
      ""
     ],
     [
-     "malah",
-     "malah",
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "rasa",
+     "rasa",
      ""
     ],
     [
@@ -169,18 +179,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "ketemu",
-     "ketemu",
+     "jumpa",
+     "jumpa",
      ""
     ]
    ]
@@ -197,11 +197,6 @@
     [
      "Bukan",
      "bukan",
-     ""
-    ],
-    [
-     "gitu",
-     "gitu",
      ""
     ],
     [
@@ -231,13 +226,13 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "ampun",
-     "ampun",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -246,8 +241,13 @@
      ""
     ],
     [
-     "telat",
-     "telat",
+     "lambat",
+     "lambat",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -262,13 +262,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Siap",
-     "siap",
+     "Baik",
+     "baik",
      ""
     ],
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [

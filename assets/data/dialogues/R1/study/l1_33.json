@@ -45,13 +45,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Permisi",
-     "permisi",
+     "Maaf",
+     "maaf",
      ""
     ],
     [
-     "guru",
-     "guru",
+     "cikgu",
+     "cikgu",
+     ""
+    ],
+    [
+     "Ajar",
+     "ajar",
      ""
     ],
     [
@@ -60,7 +65,7 @@
      ""
     ],
     [
-     "bahasamu",
+     "bahasa",
      "bahasa",
      ""
     ]
@@ -86,12 +91,12 @@
      ""
     ],
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ],
     [
-     "suaraku",
+     "suara",
      "suara",
      ""
     ]
@@ -107,8 +112,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -122,12 +127,12 @@
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "latihan",
+     "berlatih",
      "latih",
      ""
     ]
@@ -153,18 +158,18 @@
      ""
     ],
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "bicara",
-     "bicara",
+     "cakap",
+     "cakap",
      ""
     ],
     [
-     "pelan-pelan",
-     "pelan",
+     "perlahan-lahan",
+     "perlahan",
      ""
     ]
    ]
@@ -184,13 +189,13 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "benar",
-     "benar",
+     "betul",
+     "betul",
      ""
     ]
    ]
@@ -210,8 +215,8 @@
      ""
     ],
     [
-     "artinya",
-     "arti",
+     "maksudnya",
+     "maksud",
      ""
     ],
     [
@@ -231,18 +236,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "salah",
      "salah",
      ""
     ],
     [
-     "emang",
-     "emang",
+     "memang",
+     "memang",
      ""
     ],
     [
@@ -262,8 +262,13 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "Dah",
+     "dah",
+     ""
+    ],
+    [
+     "pergi",
+     "pergi",
      ""
     ],
     [

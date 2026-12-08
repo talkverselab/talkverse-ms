@@ -50,8 +50,8 @@
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
@@ -71,12 +71,7 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "demamku",
+     "demam",
      "demam",
      ""
     ],
@@ -86,8 +81,13 @@
      ""
     ],
     [
-     "semalam",
      "malam",
+     "malam",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
      ""
     ]
    ]
@@ -102,18 +102,23 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "minum",
-     "minum",
+     "makan",
+     "makan",
      ""
     ],
     [
-     "obat",
-     "obat",
+     "ubat",
+     "ubat",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -128,13 +133,13 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "tugasku",
-     "tugas",
+     "kerja",
+     "kerja",
      ""
     ],
     [
@@ -159,8 +164,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Tugas",
-     "tugas",
+     "Kerja",
+     "kerja",
      ""
     ],
     [
@@ -190,8 +195,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "senang",
-     "senang",
+     "gembira",
+     "gembira",
      ""
     ],
     [
@@ -211,8 +216,13 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "Mestilah",
+     "mesti",
+     ""
+    ],
+    [
+     "kenapa",
+     "kenapa",
      ""
     ],
     [
@@ -237,13 +247,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Ketahuan",
-     "tahu",
-     ""
-    ],
-    [
-     "Iya",
-     "iya",
+     "Kantoi",
+     "kanto",
      ""
     ],
     [

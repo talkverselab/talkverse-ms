@@ -51,8 +51,8 @@
    "art": "assets/images/scenes/r1_love_a4_1.jpg",
    "lemmas": [
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -74,8 +74,8 @@
    "art": "assets/images/scenes/r1_love_a4_1.jpg",
    "lemmas": [
     [
-     "Sendiri",
-     "sendiri",
+     "Sorang",
+     "sorang",
      ""
     ]
    ],
@@ -92,13 +92,8 @@
    "art": "assets/images/scenes/r1_love_a4_2.jpg",
    "lemmas": [
     [
-     "nonton",
-     "nonton",
-     ""
-    ],
-    [
-     "bareng",
-     "bareng",
+     "tengok",
+     "tengok",
      ""
     ]
    ],
@@ -137,13 +132,18 @@
      ""
     ],
     [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
      "Gila",
      "gila",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ]
    ],
@@ -165,8 +165,8 @@
      ""
     ],
     [
-     "sekali",
-     "sekali",
+     "sangat",
+     "sangat",
      ""
     ]
    ],
@@ -183,18 +183,8 @@
    "art": "assets/images/scenes/r1_love_a4_4.jpg",
    "lemmas": [
     [
-     "tak",
-     "tak",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [

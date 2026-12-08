@@ -50,13 +50,13 @@
      ""
     ],
     [
-     "deras",
-     "deras",
+     "lebat",
+     "lebat",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -71,13 +71,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Enak",
-     "enak",
+     "Best",
+     "best",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -86,8 +86,13 @@
      ""
     ],
     [
-     "siang",
-     "siang",
+     "tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
      ""
     ]
    ]
@@ -102,28 +107,33 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Enak",
-     "enak",
+     "Best",
+     "best",
      ""
     ],
     [
-     "apanya",
+     "apa",
      "apa",
      ""
     ],
     [
-     "suara",
-     "suara",
+     "bunyi",
+     "bunyi",
      ""
     ],
     [
-     "petirnya",
-     "petir",
+     "guruh",
+     "guruh",
      ""
     ],
     [
-     "keras",
-     "keras",
+     "kuat",
+     "kuat",
+     ""
+    ],
+    [
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -148,13 +158,18 @@
      ""
     ],
     [
-     "jendela",
-     "jendela",
+     "tingkap",
+     "tingkap",
      ""
     ],
     [
      "dulu",
      "dulu",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -221,7 +236,12 @@
    "emotion": "shout",
    "lemmas": [
     [
-     "Jemuranku",
+     "Kain",
+     "kain",
+     ""
+    ],
+    [
+     "jemuran",
      "jemur",
      ""
     ],
@@ -247,13 +267,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "sudah",
-     "sudah",
+     "Habislah",
+     "habis",
      ""
     ],
     [
-     "jelas",
-     "jelas",
+     "mesti",
+     "mesti",
      ""
     ],
     [

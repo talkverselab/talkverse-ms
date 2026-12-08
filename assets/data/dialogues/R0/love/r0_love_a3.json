@@ -39,8 +39,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -49,8 +49,8 @@
      ""
     ],
     [
-     "waktu",
-     "waktu",
+     "masa",
+     "masa",
      ""
     ]
    ]
@@ -69,6 +69,16 @@
      "Kenapa",
      "kenapa",
      ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
     ]
    ]
   },
@@ -83,18 +93,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "film",
-     "film",
-     ""
-    ],
-    [
-     "bareng",
-     "bareng",
+     "filem",
+     "filem",
      ""
     ]
    ]
@@ -113,8 +118,8 @@
    ],
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Pukul",
+     "pukul",
      ""
     ],
     [
@@ -140,8 +145,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Pukul",
+     "pukul",
      ""
     ],
     [
@@ -169,13 +174,13 @@
    ],
    "lemmas": [
     [
-     "Film",
-     "film",
+     "Filem",
+     "filem",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [

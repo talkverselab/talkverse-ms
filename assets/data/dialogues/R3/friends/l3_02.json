@@ -65,13 +65,13 @@
      ""
     ],
     [
-     "Lagi",
-     "lagi",
+     "Tengah",
+     "tengah",
      ""
     ],
     [
-     "jalan",
-     "jalan",
+     "bersiar-siar",
+     "siar",
      ""
     ]
    ]
@@ -88,11 +88,6 @@
     [
      "Pagi",
      "pagi",
-     ""
-    ],
-    [
-     "Iya",
-     "iya",
      ""
     ],
     [
@@ -132,12 +127,12 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Pantas",
-     "pantas",
+     "Patutlah",
+     "patut",
      ""
     ],
     [
-     "jalannya",
+     "jalan",
      "jalan",
      ""
     ],
@@ -147,13 +142,8 @@
      ""
     ],
     [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
-     "jenderal",
-     "jenderal",
+     "jeneral",
+     "jeneral",
      ""
     ]
    ]
@@ -168,26 +158,31 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "jenderal",
-     "jenderal",
+     "jeneral",
+     "jeneral",
      ""
     ],
     [
-     "pensiun",
-     "pensiun",
+     "bersara",
+     "sara",
      ""
     ],
     [
-     "mungkin",
-     "mungkin",
+     "kut",
+     "kut",
      ""
     ],
     [
-     "semalam",
+     "malam",
      "malam",
      ""
     ],
     [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
      "lampu",
      "lampu",
      ""
@@ -203,13 +198,8 @@
      ""
     ],
     [
+     "menyala",
      "nyala",
-     "nyala",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ]
    ]
@@ -224,23 +214,28 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "guna",
+     "guna",
      ""
     ],
     [
-     "pakai",
-     "pakai",
+     "lampu",
+     "lampu",
      ""
     ],
     [
-     "senter",
-     "senter",
+     "suluh",
+     "suluh",
+     ""
+    ],
+    [
+     "telefon",
+     "telefon",
      ""
     ]
    ]
@@ -265,12 +260,22 @@
      ""
     ],
     [
+     "ketua",
+     "ketua",
+     ""
+    ],
+    [
+     "kampung",
+     "kampung",
+     ""
+    ],
+    [
      "cepat",
      "cepat",
      ""
     ],
     [
-     "diperbaiki",
+     "dibaiki",
      "baik",
      ""
     ]
@@ -286,8 +291,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -296,8 +306,8 @@
      ""
     ],
     [
-     "kue",
-     "kue",
+     "kek",
+     "kek",
      ""
     ]
    ]
@@ -317,13 +327,13 @@
      ""
     ],
     [
-     "pelan-pelan",
-     "pelan",
+     "perlahan-lahan",
+     "perlahan",
      ""
     ],
     [
-     "istri",
-     "istri",
+     "isteri",
+     "isteri",
      ""
     ]
    ]
@@ -343,13 +353,13 @@
      ""
     ],
     [
-     "acara",
-     "acara",
+     "apa",
+     "apa",
      ""
     ],
     [
-     "apa",
-     "apa",
+     "hari",
+     "hari",
      ""
     ]
    ]
@@ -379,13 +389,13 @@
      ""
     ],
     [
-     "pernikahan",
-     "nikah",
+     "perkahwinan",
+     "perkahwinan",
      ""
     ],
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -425,18 +435,13 @@
      ""
     ],
     [
-     "Tiap",
-     "tiap",
-     ""
-    ],
-    [
      "beli",
      "beli",
      ""
     ],
     [
-     "kue",
-     "kue",
+     "kek",
+     "kek",
      ""
     ]
    ]
@@ -451,7 +456,7 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Tiap",
+     "Setiap",
      "tiap",
      ""
     ],
@@ -507,8 +512,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "romantis",
-     "romantis",
+     "romantik",
+     "romantik",
      ""
     ]
    ]
@@ -528,8 +533,8 @@
      ""
     ],
     [
-     "romantis",
-     "romantis",
+     "romantik",
+     "romantik",
      ""
     ],
     [

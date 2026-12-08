@@ -75,13 +75,8 @@
      ""
     ],
     [
-     "acara",
-     "acara",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "program",
+     "program",
      ""
     ]
    ]
@@ -101,8 +96,8 @@
      ""
     ],
     [
-     "emangnya",
-     "emang",
+     "kenapa",
+     "kenapa",
      ""
     ],
     [
@@ -137,18 +132,8 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "bikin",
-     "bikin",
-     ""
-    ],
-    [
-     "syukuran",
-     "syukur",
+     "kenduri",
+     "kenduri",
      ""
     ],
     [
@@ -168,8 +153,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "selamat",
-     "selamat",
+     "tahniah",
+     "tahniah",
      ""
     ],
     [
@@ -194,18 +179,13 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "payah",
+     "payah",
      ""
     ],
     [
-     "usah",
-     "usah",
-     ""
-    ],
-    [
-     "repot-repot",
-     "repot",
+     "susah-susah",
+     "susah",
      ""
     ],
     [
@@ -216,6 +196,11 @@
     [
      "diri",
      "diri",
+     ""
+    ],
+    [
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -240,13 +225,13 @@
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "minimal",
-     "minimal",
+     "sekurang-kurangnya",
+     "kurang",
      ""
     ],
     [
@@ -255,8 +240,8 @@
      ""
     ],
     [
-     "kembang",
-     "kembang",
+     "bunga",
+     "bunga",
      ""
     ],
     [
@@ -286,12 +271,12 @@
      ""
     ],
     [
-     "resep",
-     "resep",
+     "resipi",
+     "resipi",
      ""
     ],
     [
-     "ciptaanku",
+     "ciptaan",
      "cipta",
      ""
     ],
@@ -306,8 +291,13 @@
      ""
     ],
     [
-     "kaget",
-     "kaget",
+     "terkejut",
+     "kejut",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -322,7 +312,7 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "musuhan",
+     "bermusuh",
      "musuh",
      ""
     ],
@@ -348,18 +338,23 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "baikan",
+     "berbaik",
      "baik",
      ""
     ],
     [
-     "tenang",
-     "tenang",
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "risau",
+     "risau",
      ""
     ]
    ]
@@ -374,8 +369,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Acaranya",
-     "acara",
+     "Majlis",
+     "majlis",
      ""
     ],
     [
@@ -384,8 +379,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -394,18 +389,18 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "balik",
+     "balik",
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "lewat",
+     "lewat",
      ""
     ],
     [
@@ -425,8 +420,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Pukul",
+     "pukul",
      ""
     ],
     [
@@ -435,13 +430,13 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "selesai",
-     "selesai",
+     "habis",
+     "habis",
      ""
     ]
    ]
@@ -456,8 +451,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ],
     [
@@ -482,13 +482,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "minimarket",
-     "minimarket",
+     "kedai",
+     "kedai",
      ""
     ],
     [
-     "lurus",
-     "lurus",
+     "serbaneka",
+     "serbaneka",
      ""
     ],
     [
@@ -507,8 +507,8 @@
      ""
     ],
     [
-     "nomor",
-     "nomor",
+     "nombor",
+     "nombor",
      ""
     ],
     [
@@ -538,8 +538,8 @@
      ""
     ],
     [
-     "nomor",
-     "nomor",
+     "nombor",
+     "nombor",
      ""
     ],
     [
@@ -548,8 +548,8 @@
      ""
     ],
     [
-     "persis",
-     "persis",
+     "betul-betul",
+     "betul",
      ""
     ],
     [
@@ -558,7 +558,7 @@
      ""
     ],
     [
-     "rumahku",
+     "rumah",
      "rumah",
      ""
     ]
@@ -584,8 +584,8 @@
      ""
     ],
     [
-     "tetanggaan",
-     "tetangga",
+     "jiran",
+     "jiran",
      ""
     ],
     [
@@ -605,28 +605,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "bunganya",
+     "bunga",
      ""
     ],
     [
-     "kembangnya",
-     "kembang",
-     ""
-    ],
-    [
-     "tinggal",
-     "tinggal",
-     ""
-    ],
-    [
-     "kuoper",
-     "kuoper",
-     ""
-    ],
-    [
-     "lewat",
-     "lewat",
+     "hulur",
+     "hulur",
      ""
     ],
     [

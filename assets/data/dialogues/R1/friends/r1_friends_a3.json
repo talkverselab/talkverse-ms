@@ -47,8 +47,8 @@
    "art": "assets/images/scenes/r1_friends_a3_1.jpg",
    "lemmas": [
     [
-     "mau",
-     "mau",
+     "pergi",
+     "pergi",
      ""
     ],
     [
@@ -57,8 +57,8 @@
      ""
     ],
     [
-     "malem",
-     "malem",
+     "malam",
+     "malam",
      ""
     ]
    ],
@@ -85,11 +85,6 @@
      ""
     ],
     [
-     "Mau",
-     "mau",
-     ""
-    ],
-    [
      "ikut",
      "ikut",
      ""
@@ -108,23 +103,13 @@
    "art": "assets/images/scenes/r1_friends_a3_2.jpg",
    "lemmas": [
     [
-     "Mau",
-     "mau",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "gak",
-     "gak",
-     ""
-    ],
-    [
-     "punya",
-     "punya",
+     "ada",
+     "ada",
      ""
     ],
     [
@@ -146,18 +131,13 @@
    "art": "assets/images/scenes/r1_friends_a3_2.jpg",
    "lemmas": [
     [
-     "Enggak",
-     "enggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
     [
-     "traktir",
-     "traktir",
+     "belanja",
+     "belanja",
      ""
     ]
    ],
@@ -174,18 +154,13 @@
    "art": "assets/images/scenes/r1_friends_a3_3.jpg",
    "lemmas": [
     [
-     "Benar",
-     "benar",
+     "Betul",
+     "betul",
      ""
     ],
     [
-     "makan",
-     "makan",
-     ""
-    ],
-    [
-     "sate",
-     "sate",
+     "Satay",
+     "satay",
      ""
     ],
     [
@@ -194,13 +169,18 @@
      ""
     ],
     [
-     "es",
-     "es",
+     "cucuk",
+     "cucuk",
      ""
     ],
     [
      "teh",
      "teh",
+     ""
+    ],
+    [
+     "ais",
+     "ais",
      ""
     ],
     [
@@ -227,8 +207,8 @@
      ""
     ],
     [
-     "sendiri",
-     "sendiri",
+     "sorang",
+     "sorang",
      ""
     ]
    ],
@@ -245,8 +225,8 @@
    "art": "assets/images/scenes/r1_friends_a3_4.jpg",
    "lemmas": [
     [
-     "sendiri",
-     "sendiri",
+     "sorang",
+     "sorang",
      ""
     ],
     [

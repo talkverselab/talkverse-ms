@@ -45,7 +45,7 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "jualan",
+     "jual",
      "jual",
      ""
     ],
@@ -65,8 +65,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -86,13 +86,8 @@
      ""
     ],
     [
-     "pasti",
-     "pasti",
-     ""
-    ],
-    [
-     "tuan",
-     "tuan",
+     "mesti",
+     "mesti",
      ""
     ],
     [
@@ -112,18 +107,13 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "pembeli",
+     "beli",
      ""
     ],
     [
-     "pembelinya",
-     "bel",
-     ""
-    ],
-    [
-     "laki-laki",
-     "laki",
+     "lelaki",
+     "lelaki",
      ""
     ],
     [
@@ -137,8 +127,8 @@
      ""
     ],
     [
-     "antre",
-     "antre",
+     "beratur",
+     "atur",
      ""
     ],
     [
@@ -158,13 +148,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Rahasianya",
-     "rahasia",
+     "Apa",
+     "apa",
      ""
     ],
     [
-     "apa",
-     "apa",
+     "rahsianya",
+     "rahsianya",
      ""
     ],
     [
@@ -173,8 +163,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -189,8 +179,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Pokoknya",
-     "pokok",
+     "Pendek",
+     "pendek",
+     ""
+    ],
+    [
+     "kata",
+     "kata",
      ""
     ],
     [
@@ -225,11 +220,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "tahan",
      "tahan",
      ""
@@ -261,23 +251,18 @@
      ""
     ],
     [
-     "Gitu",
-     "gitu",
-     ""
-    ],
-    [
-     "teriaknya",
-     "teriak",
-     ""
-    ],
-    [
-     "tiap",
+     "Tiap",
      "tiap",
      ""
     ],
     [
      "hari",
      "hari",
+     ""
+    ],
+    [
+     "jerit",
+     "jerit",
      ""
     ]
    ]
@@ -292,8 +277,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -302,12 +287,12 @@
      ""
     ],
     [
-     "asal",
+     "asalkan",
      "asal",
      ""
     ],
     [
-     "temani",
+     "temankan",
      "teman",
      ""
     ]

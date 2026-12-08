@@ -48,8 +48,8 @@
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
      ""
     ]
    ]
@@ -84,7 +84,7 @@
    ],
    "lemmas": [
     [
-     "Pesan",
+     "pesan",
      "pesan",
      ""
     ],
@@ -94,12 +94,12 @@
      ""
     ],
     [
-     "Mau",
-     "mau",
+     "Mahu",
+     "mahu",
      ""
     ],
     [
-     "pilih",
+     "pilihkan",
      "pilih",
      ""
     ]
@@ -118,8 +118,8 @@
    ],
    "lemmas": [
     [
-     "Rekomendasi",
-     "rekomendasi",
+     "Cadangan",
+     "cadang",
      ""
     ]
    ]
@@ -140,8 +140,13 @@
      ""
     ],
     [
-     "seledri",
-     "seledri",
+     "daun",
+     "daun",
+     ""
+    ],
+    [
+     "sup",
+     "sup",
      ""
     ]
    ]
@@ -160,13 +165,13 @@
    ],
    "lemmas": [
     [
-     "tahu",
-     "tahu",
+     "mana",
+     "mana",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "tahu",
+     "tahu",
      ""
     ],
     [
@@ -175,8 +180,13 @@
      ""
     ],
     [
-     "seledri",
-     "seledri",
+     "daun",
+     "daun",
+     ""
+    ],
+    [
+     "sup",
+     "sup",
      ""
     ]
    ]
@@ -192,8 +202,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Lihat",
-     "lihat",
+     "Nampak",
+     "nampak",
      ""
     ],
     [
@@ -207,8 +217,8 @@
      ""
     ],
     [
-     "dipisah",
-     "pisah",
+     "asingkan",
+     "asing",
      ""
     ]
    ]
@@ -224,8 +234,13 @@
    "tags": [],
    "lemmas": [
     [
-     "lihat",
-     "lihat",
+     "asyik",
+     "asyik",
+     ""
+    ],
+    [
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -241,13 +256,13 @@
    "tags": [],
    "lemmas": [
     [
-     "mama",
-     "mama",
+     "kedai",
+     "kedai",
      ""
     ],
     [
-     "warungnya",
-     "warung",
+     "makan",
+     "makan",
      ""
     ]
    ]

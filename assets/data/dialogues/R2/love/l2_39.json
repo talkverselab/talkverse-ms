@@ -55,8 +55,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "pamanku",
-     "paman",
+     "bapa",
+     "bapa",
+     ""
+    ],
+    [
+     "saudara",
+     "saudara",
+     ""
+    ],
+    [
+     "Salam",
+     "salam",
      ""
     ],
     [
@@ -86,8 +96,8 @@
      ""
     ],
     [
-     "sore",
-     "sore",
+     "petang",
+     "petang",
      ""
     ]
    ]
@@ -102,28 +112,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Teteh",
-     "teteh",
-     ""
-    ],
-    [
-     "kakak",
-     "kakak",
-     ""
-    ],
-    [
-     "sepupuku",
+     "sepupu",
      "sepupu",
      ""
     ],
     [
-     "panggilan",
-     "panggil",
-     ""
-    ],
-    [
-     "bukan",
-     "bukan",
+     "saudara",
+     "saudara",
      ""
     ]
    ]
@@ -200,18 +195,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Kang",
-     "kang",
-     ""
-    ],
-    [
      "mengapa",
      "mengapa",
-     ""
-    ],
-    [
-     "adikmu",
-     "adik",
      ""
     ],
     [
@@ -236,23 +221,18 @@
      ""
     ],
     [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
      "buku",
      "buku",
      ""
     ],
     [
-     "pelajaran",
-     "pelajaran",
+     "teks",
+     "teks",
      ""
     ],
     [
-     "anak",
-     "anak",
+     "budak",
+     "budak",
      ""
     ],
     [
@@ -272,18 +252,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
      "pakai",
      "pakai",
-     ""
-    ],
-    [
-     "jas",
-     "jas",
      ""
     ],
     [
@@ -313,8 +288,8 @@
      ""
     ],
     [
-     "dokter",
-     "dokter",
+     "doktor",
+     "doktor",
      ""
     ],
     [
@@ -339,13 +314,13 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
-     "cing",
-     "cing",
+     "bro",
+     "bro",
      ""
     ],
     [
@@ -370,13 +345,13 @@
      ""
     ],
     [
-     "gaul",
-     "gaul",
+     "slang",
+     "slang",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -401,12 +376,7 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "keluargamu",
+     "keluarga",
      "keluarga",
      ""
     ],
@@ -416,7 +386,7 @@
      ""
     ],
     [
-     "suka",
+     "sukakan",
      "suka",
      ""
     ]

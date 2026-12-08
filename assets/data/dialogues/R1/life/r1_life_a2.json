@@ -46,11 +46,6 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "makan",
      "makan",
      ""
@@ -74,13 +69,13 @@
    "art": "assets/images/scenes/r1_life_a2_1.jpg",
    "lemmas": [
     [
-     "Apa",
+     "Apa-apa",
      "apa",
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
      ""
     ]
    ],
@@ -97,12 +92,12 @@
    "art": "assets/images/scenes/r1_life_a2_2.jpg",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "apa",
+     "apa-apa",
      "apa",
      ""
     ]
@@ -125,8 +120,8 @@
      ""
     ],
     [
-     "tahu",
-     "tahu",
+     "tauhu",
+     "tauhu",
      ""
     ],
     [
@@ -186,12 +181,12 @@
    "art": "assets/images/scenes/r1_life_a2_3.jpg",
    "lemmas": [
     [
-     "bilang",
-     "bilang",
+     "kata",
+     "kata",
      ""
     ],
     [
-     "apa",
+     "apa-apa",
      "apa",
      ""
     ]
@@ -209,8 +204,8 @@
    "art": "assets/images/scenes/r1_life_a2_4.jpg",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -219,13 +214,8 @@
      ""
     ],
     [
-     "liat",
-     "liat",
-     ""
-    ],
-    [
-     "doang",
-     "doang",
+     "tengok",
+     "tengok",
      ""
     ]
    ],

@@ -60,17 +60,17 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "beneran",
-     "beneran",
+     "betul-betul",
+     "betul",
      ""
     ],
     [
-     "lupa",
+     "terlupa",
      "lupa",
      ""
     ],
@@ -91,8 +91,8 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "nunggu",
-     "nunggu",
+     "tunggu",
+     "tunggu",
      ""
     ],
     [
@@ -127,18 +127,28 @@
      ""
     ],
     [
+     "Janji",
+     "janji",
+     ""
+    ],
+    [
+     "dah",
+     "dah",
+     ""
+    ],
+    [
      "tulis",
      "tulis",
      ""
     ],
     [
-     "lupa",
+     "terlupa",
      "lupa",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -163,18 +173,13 @@
      ""
     ],
     [
-     "khawatir",
-     "khawatir",
+     "risau",
+     "risau",
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "dapat",
+     "dapat",
      ""
     ],
     [
@@ -194,8 +199,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Ponselku",
-     "ponselku",
+     "Telefon",
+     "telefon",
      ""
     ],
     [
@@ -204,28 +209,18 @@
      ""
     ],
     [
-     "Isi",
-     "isi",
-     ""
-    ],
-    [
-     "pesanmu",
-     "pesan",
-     ""
-    ],
-    [
      "baru",
      "baru",
      ""
     ],
     [
-     "kubaca",
-     "kubaca",
+     "baca",
+     "baca",
      ""
     ],
     [
-     "barusan",
-     "barusan",
+     "tadi",
+     "tadi",
      ""
     ]
    ]
@@ -240,18 +235,23 @@
    "emotion": "annoyed",
    "lemmas": [
     [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
      "sekarang",
      "sekarang",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ],
     [
-     "Mau",
-     "mau",
+     "bagi",
+     "bagi",
      ""
     ],
     [
@@ -281,11 +281,6 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "ada",
      "ada",
      ""
@@ -311,8 +306,8 @@
      ""
     ],
     [
-     "omonganku",
-     "omong",
+     "kata-kata",
+     "kata",
      ""
     ]
    ]
@@ -327,28 +322,18 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Kemarin",
-     "kemarin",
+     "Hari",
+     "hari",
      ""
     ],
     [
-     "gitu",
-     "gitu",
+     "berjaya",
+     "jaya",
      ""
     ],
     [
-     "sukses",
-     "sukses",
-     ""
-    ],
-    [
-     "bikin",
-     "bikin",
-     ""
-    ],
-    [
-     "nunggu",
-     "nunggu",
+     "menunggu",
+     "tunggu",
      ""
     ]
    ]
@@ -368,13 +353,23 @@
      ""
     ],
     [
-     "beda",
-     "beda",
+     "lain",
+     "lain",
+     ""
+    ],
+    [
+     "paling",
+     "paling",
      ""
     ],
     [
      "utama",
      "utama",
+     ""
+    ],
+    [
+     "bagi",
+     "bagi",
      ""
     ]
    ]
@@ -394,13 +389,23 @@
      ""
     ],
     [
+     "masa",
+     "masa",
+     ""
+    ],
+    [
      "belum",
      "belum",
      ""
     ],
     [
-     "maafin",
-     "maafin",
+     "maafkan",
+     "maaf",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
      ""
     ]
    ]
@@ -415,18 +420,23 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "harus",
-     "harus",
+     "Habis",
+     "habis",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "dimaafin",
-     "dimaafin",
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "dimaafkan",
+     "maaf",
      ""
     ]
    ]
@@ -441,12 +451,12 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Telepon",
-     "telepon",
+     "Telefon",
+     "telefon",
      ""
     ],
     [
-     "tiap",
+     "tiap-tiap",
      "tiap",
      ""
     ],

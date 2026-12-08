@@ -45,8 +45,8 @@
      ""
     ],
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ]
    ]
@@ -62,13 +62,8 @@
    "tags": [],
    "lemmas": [
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -89,8 +84,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Kangen",
-     "kangen",
+     "Rindu",
+     "rindu",
      ""
     ],
     [
@@ -101,6 +96,11 @@
     [
      "hati",
      "hati",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -123,13 +123,13 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
-     "hapus",
-     "hapus",
+     "padamlah",
+     "padam",
      ""
     ]
    ]
@@ -148,8 +148,8 @@
    ],
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -209,8 +209,13 @@
      ""
     ],
     [
-     "punya",
-     "punya",
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "telefon",
+     "telefon",
      ""
     ]
    ]
@@ -254,6 +259,11 @@
     "expr:Untuk siapa?"
    ],
    "lemmas": [
+    [
+     "Lepas",
+     "lepas",
+     ""
+    ],
     [
      "siapa",
      "siapa",

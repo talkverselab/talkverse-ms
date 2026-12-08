@@ -60,8 +60,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "kapan",
-     "kapan",
+     "bila",
+     "bila",
      ""
     ],
     [
@@ -70,8 +70,8 @@
      ""
     ],
     [
-     "anggota",
-     "anggota",
+     "ahli",
+     "ahli",
      ""
     ]
    ]
@@ -86,8 +86,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -106,8 +106,8 @@
      ""
     ],
     [
-     "kaget",
-     "kaget",
+     "terkejut",
+     "kejut",
      ""
     ]
    ]
@@ -132,8 +132,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "Kenapa",
+     "kenapa",
      ""
     ],
     [
@@ -142,8 +142,8 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ]
    ]
@@ -158,8 +158,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "soalnya",
-     "soal",
+     "Yalah",
+     "yalah",
      ""
     ],
     [
@@ -235,11 +235,6 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Makanya",
-     "makanya",
-     ""
-    ],
-    [
      "sekarang",
      "sekarang",
      ""
@@ -252,11 +247,6 @@
     [
      "depan",
      "depan",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
      ""
     ],
     [
@@ -276,23 +266,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "pantas",
-     "pantas",
+     "patutlah",
+     "patut",
      ""
     ],
     [
-     "Mau",
-     "mau",
-     ""
-    ],
-    [
-     "kelihatan",
-     "lihat",
-     ""
-    ],
-    [
-     "kayak",
-     "kayak",
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -312,18 +292,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "mesti",
+     "mesti",
      ""
     ],
     [
-     "harus",
-     "harus",
-     ""
-    ],
-    [
-     "bagus",
-     "bagus",
+     "cantik",
+     "cantik",
      ""
     ],
     [
@@ -332,8 +307,8 @@
      ""
     ],
     [
-     "sisi",
-     "sisi",
+     "sudut",
+     "sudut",
      ""
     ]
    ]
@@ -348,13 +323,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "sudah",
-     "sudah",
+     "Okeylah",
+     "okeylah",
      ""
     ],
     [
-     "mulai",
-     "mulai",
+     "mula",
+     "mula",
      ""
     ],
     [
@@ -368,8 +343,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ],
     [
@@ -389,13 +364,18 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Bentar",
-     "bentar",
+     "Kejap",
+     "kejap",
      ""
     ],
     [
-     "foto",
-     "foto",
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "gambar",
+     "gambar",
      ""
     ],
     [
@@ -404,8 +384,8 @@
      ""
     ],
     [
-     "kaca",
-     "kaca",
+     "cermin",
+     "cermin",
      ""
     ],
     [
@@ -430,13 +410,13 @@
      ""
     ],
     [
-     "keringetan",
-     "keringetan",
+     "berpeluh",
+     "peluh",
      ""
     ],
     [
-     "sekali",
-     "sekali",
+     "langsung",
+     "langsung",
      ""
     ]
    ]
@@ -451,22 +431,17 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Justru",
-     "justru",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "berpeluh",
+     "peluh",
      ""
     ],
     [
-     "keringetan",
-     "keringetan",
-     ""
-    ],
-    [
-     "bajuku",
+     "baju",
      "baju",
      ""
     ],
@@ -476,13 +451,13 @@
      ""
     ],
     [
-     "fotonya",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ],
     [
-     "jelek",
-     "jelek",
+     "hodoh",
+     "hodoh",
      ""
     ]
    ]
@@ -502,13 +477,23 @@
      ""
     ],
     [
-     "olahraga",
-     "olahraga",
+     "datang",
+     "datang",
      ""
     ],
     [
-     "foto",
-     "foto",
+     "bersenam",
+     "senam",
+     ""
+    ],
+    [
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "gambar",
+     "gambar",
      ""
     ]
    ]
@@ -523,13 +508,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Dua-duanya",
+     "Kedua-duanya",
      "dua",
      ""
     ],
     [
-     "fotonya",
-     "foto",
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "gambar",
+     "gambar",
      ""
     ],
     [
@@ -538,13 +528,8 @@
      ""
     ],
     [
-     "olahraganya",
-     "olahraga",
-     ""
-    ],
-    [
-     "menyusul",
-     "susul",
+     "bersenam",
+     "senam",
      ""
     ]
    ]
@@ -559,13 +544,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Menyusul",
-     "susul",
-     ""
-    ],
-    [
-     "kapan",
-     "kapan",
+     "bila",
+     "bila",
      ""
     ],
     [
@@ -615,8 +595,8 @@
      ""
     ],
     [
-     "foto",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ]
    ]

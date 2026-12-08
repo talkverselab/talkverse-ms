@@ -73,13 +73,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -88,8 +83,8 @@
      ""
     ],
     [
-     "sekali",
-     "sekali",
+     "langsung",
+     "langsung",
      ""
     ]
    ]
@@ -120,8 +115,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ],
     [
@@ -147,8 +142,8 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -157,8 +152,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ],
     [
@@ -169,6 +164,11 @@
     [
      "puluh",
      "puluh",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ]
    ]
@@ -189,8 +189,8 @@
      ""
     ],
     [
-     "benar",
-     "benar",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -199,7 +199,7 @@
      ""
     ],
     [
-     "langitnya",
+     "langit",
      "langit",
      ""
     ],
@@ -288,11 +288,6 @@
    "tags": [],
    "lemmas": [
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "bosan",
      "bosan",
      ""
@@ -325,18 +320,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "senyum",
+     "senyuman",
      "senyum",
      ""
     ],
     [
-     "tamu",
-     "tamu",
+     "pelancong",
+     "lancong",
      ""
     ],
     [
@@ -350,8 +340,8 @@
      ""
     ],
     [
-     "berbeda",
-     "beda",
+     "berbeza",
+     "berbeza",
      ""
     ]
    ]

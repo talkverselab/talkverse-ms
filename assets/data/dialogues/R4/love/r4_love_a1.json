@@ -39,13 +39,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
-     "resmi",
-     "resmi",
+     "rasmi",
+     "rasmi",
      ""
     ],
     [
@@ -59,18 +59,13 @@
      ""
     ],
     [
-     "istri",
-     "istri",
+     "isteri",
+     "isteri",
      ""
     ],
     [
      "masih",
      "masih",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ],
     [
@@ -91,13 +86,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Amplop",
-     "amplop",
+     "Sampul",
+     "sampul",
      ""
     ],
     [
-     "tua",
-     "tua",
+     "surat",
+     "surat",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
      ""
     ],
     [
@@ -138,8 +138,8 @@
      ""
     ],
     [
-     "ketemu",
-     "ketemu",
+     "jumpa",
+     "jumpa",
      ""
     ]
    ]
@@ -160,8 +160,8 @@
      ""
     ],
     [
-     "ngobrol",
-     "ngobrol",
+     "sembang",
+     "sembang",
      ""
     ],
     [
@@ -170,13 +170,18 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ],
     [
-     "halte",
-     "halte",
+     "perhentian",
+     "henti",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
      ""
     ]
    ]
@@ -197,8 +202,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ],
     [
@@ -207,8 +212,8 @@
      ""
     ],
     [
-     "nulis",
-     "nulis",
+     "tulis",
+     "tulis",
      ""
     ],
     [
@@ -217,8 +222,8 @@
      ""
     ],
     [
-     "lembar",
-     "lembar",
+     "helai",
+     "helai",
      ""
     ]
    ]
@@ -239,18 +244,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "pernah",
      "pernah",
      ""
     ],
     [
-     "dikasih",
-     "kasih",
+     "bagi",
+     "bagi",
      ""
     ]
    ]
@@ -281,8 +281,8 @@
      ""
     ],
     [
-     "kabur",
-     "kabur",
+     "lari",
+     "lari",
      ""
     ]
    ]
@@ -305,18 +305,18 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "kabur",
-     "kabur",
+     "lari",
+     "lari",
      ""
     ],
     [
@@ -342,8 +342,8 @@
      ""
     ],
     [
-     "bacain",
-     "bacain",
+     "bacakan",
+     "baca",
      ""
     ],
     [
@@ -364,8 +364,8 @@
    "tags": [],
    "lemmas": [
     [
-     "dengerin",
-     "dengerin",
+     "dengar",
+     "dengar",
      ""
     ]
    ]
@@ -383,8 +383,8 @@
    ],
    "lemmas": [
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
@@ -393,13 +393,13 @@
      ""
     ],
     [
-     "bus",
-     "bus",
+     "bas",
+     "bas",
      ""
     ],
     [
-     "nikah",
-     "nikah",
+     "kahwin",
+     "kahwin",
      ""
     ]
    ]
@@ -416,11 +416,6 @@
     "expr:Tak pernah kusangka"
    ],
    "lemmas": [
-    [
-     "Tak",
-     "tak",
-     ""
-    ],
     [
      "pernah",
      "pernah",
@@ -459,13 +454,18 @@
    "tags": [],
    "lemmas": [
     [
-     "nunggu",
-     "nunggu",
+     "tunggu",
+     "tunggu",
      ""
     ],
     [
-     "halte",
-     "halte",
+     "perhentian",
+     "henti",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
      ""
     ],
     [
@@ -508,13 +508,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
-     "nunggu",
-     "nunggu",
+     "tunggu",
+     "tunggu",
      ""
     ],
     [
@@ -523,8 +523,8 @@
      ""
     ],
     [
-     "ujung",
-     "ujung",
+     "hujung",
+     "hujung",
      ""
     ],
     [

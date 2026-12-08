@@ -45,13 +45,18 @@
      ""
     ],
     [
-     "paspor",
-     "paspor",
+     "pasport",
+     "pasport",
      ""
     ],
     [
-     "pesawat",
-     "pesawat",
+     "kapal",
+     "kapal",
+     ""
+    ],
+    [
+     "terbang",
+     "terbang",
      ""
     ],
     [
@@ -84,18 +89,23 @@
    ],
    "lemmas": [
     [
-     "Tenang",
+     "Bertenang",
      "tenang",
      ""
     ],
     [
-     "kali",
+     "Kali",
      "kali",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "terakhir",
+     "akhir",
+     ""
+    ],
+    [
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -116,23 +126,28 @@
    "tags": [],
    "lemmas": [
     [
+     "Atas",
      "atas",
-     "atas",
      ""
     ],
     [
-     "koper",
-     "koper",
+     "beg",
+     "beg",
      ""
     ],
     [
-     "konter",
-     "konter",
+     "kaunter",
+     "kaunter",
      ""
     ],
     [
-     "check-in",
-     "check",
+     "daftar",
+     "daftar",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
      ""
     ]
    ]
@@ -148,18 +163,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Kopernya",
-     "koper",
+     "Begnya",
+     "begnya",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "dititipkan",
-     "titip",
+     "diserahkan",
+     "serah",
      ""
     ]
    ]
@@ -175,8 +190,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -185,18 +200,18 @@
      ""
     ],
     [
-     "paspor",
-     "paspor",
-     ""
-    ],
-    [
-     "ikut",
-     "ikut",
+     "pasport",
+     "pasport",
      ""
     ],
     [
      "masuk",
      "masuk",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
      ""
     ]
    ]
@@ -219,8 +234,8 @@
      ""
     ],
     [
-     "bagian",
-     "bagi",
+     "bahagian",
+     "bahagian",
      ""
     ],
     [
@@ -246,18 +261,13 @@
    "tags": [],
    "lemmas": [
     [
-     "nggak",
-     "nggak",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
-     "ketemu",
-     "ketemu",
-     ""
-    ],
-    [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -285,8 +295,8 @@
      ""
     ],
     [
-     "polisi",
-     "polisi",
+     "polis",
+     "polis",
      ""
     ],
     [
@@ -295,8 +305,8 @@
      ""
     ],
     [
-     "darurat",
-     "darurat",
+     "kecemasan",
+     "cemas",
      ""
     ],
     [
@@ -317,18 +327,18 @@
    "tags": [],
    "lemmas": [
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "makan",
-     "makan",
+     "ambil",
+     "ambil",
      ""
     ],
     [
-     "waktu",
-     "waktu",
+     "masa",
+     "masa",
      ""
     ],
     [
@@ -359,8 +369,13 @@
      ""
     ],
     [
-     "telepon",
-     "telepon",
+     "telefon",
+     "telefon",
+     ""
+    ],
+    [
+     "bahagian",
+     "bahagian",
      ""
     ],
     [
@@ -381,13 +396,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Ketemu",
-     "ketemu",
+     "Pasport",
+     "pasport",
      ""
     ],
     [
-     "paspornya",
-     "paspor",
+     "dah",
+     "dah",
+     ""
+    ],
+    [
+     "jumpa",
+     "jumpa",
      ""
     ]
    ]
@@ -403,13 +423,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Ketemu",
-     "ketemu",
+     "Jumpa",
+     "jumpa",
      ""
     ],
     [
-     "koper",
-     "koper",
+     "beg",
+     "beg",
      ""
     ],
     [
@@ -418,8 +438,13 @@
      ""
     ],
     [
-     "pesawat",
-     "pesawat",
+     "kapal",
+     "kapal",
+     ""
+    ],
+    [
+     "terbang",
+     "terbang",
      ""
     ],
     [
@@ -443,13 +468,7 @@
    "note": "nak ke = ~로 가다",
    "emotion": "shocked",
    "tags": [],
-   "lemmas": [
-    [
-     "mau",
-     "mau",
-     ""
-    ]
-   ]
+   "lemmas": []
   }
  ],
  "written_by": "x"

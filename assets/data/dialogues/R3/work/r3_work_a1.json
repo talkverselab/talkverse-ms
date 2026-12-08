@@ -46,8 +46,8 @@
      ""
     ],
     [
-     "kinerja",
-     "kinerja",
+     "prestasi",
+     "prestasi",
      ""
     ],
     [
@@ -100,13 +100,13 @@
    "tags": [],
    "lemmas": [
     [
-     "bicara",
-     "bicara",
+     "bincang",
+     "bincang",
      ""
     ],
     [
-     "soal",
-     "soal",
+     "pasal",
+     "pasal",
      ""
     ],
     [
@@ -149,8 +149,8 @@
      ""
     ],
     [
-     "persen",
-     "persen",
+     "peratus",
+     "atus",
      ""
     ]
    ]
@@ -168,18 +168,13 @@
    ],
    "lemmas": [
     [
-     "Alasan",
-     "alas",
+     "Apa",
+     "apa",
      ""
     ],
     [
-     "spesifiknya",
-     "spesifik",
-     ""
-    ],
-    [
-     "apa",
-     "apa",
+     "khususnya",
+     "khusus",
      ""
     ]
    ]
@@ -195,18 +190,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Proyek",
-     "proyek",
+     "Projek",
+     "projek",
      ""
     ],
     [
-     "ekspor",
-     "ekspor",
+     "eksport",
+     "eksport",
      ""
     ],
     [
-     "pegang",
-     "pegang",
+     "kendalikan",
+     "kendali",
      ""
     ],
     [
@@ -225,8 +220,8 @@
      ""
     ],
     [
-     "lipat",
-     "lipat",
+     "ganda",
+     "ganda",
      ""
     ]
    ]
@@ -242,13 +237,23 @@
    "tags": [],
    "lemmas": [
     [
-     "Lembur",
-     "lembur",
+     "Kerja",
+     "kerja",
      ""
     ],
     [
-     "sering",
-     "sering",
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "masa",
+     "masa",
+     ""
+    ],
+    [
+     "kerap",
+     "kerap",
      ""
     ]
    ]
@@ -263,11 +268,6 @@
    "emotion": "tired",
    "tags": [],
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
     [
      "hampir",
      "hampir",
@@ -296,13 +296,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Justru",
-     "justru",
+     "Kerja",
+     "kerja",
      ""
     ],
     [
-     "lembur",
-     "lembur",
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "masa",
+     "masa",
      ""
     ],
     [
@@ -365,28 +370,28 @@
      ""
     ],
     [
-     "persen",
-     "persen",
+     "peratus",
+     "atus",
      ""
     ],
     [
-     "plus",
-     "plus",
+     "tambah",
+     "tambah",
      ""
     ],
     [
-     "rekrut",
-     "rekrut",
+     "ambil",
+     "ambil",
      ""
     ],
     [
-     "satu",
-     "satu",
-     ""
-    ],
-    [
+     "seorang",
      "orang",
-     "orang",
+     ""
+    ],
+    [
+     "pekerja",
+     "kerja",
      ""
     ]
    ]
@@ -402,13 +407,13 @@
    "tags": [],
    "lemmas": [
     [
-     "dengar",
-     "dengar",
+     "salah",
+     "salah",
      ""
     ],
     [
-     "benar",
-     "benar",
+     "dengar",
+     "dengar",
      ""
     ]
    ]
@@ -424,23 +429,23 @@
    "tags": [],
    "lemmas": [
     [
-     "Benar",
-     "benar",
+     "Betul",
+     "betul",
      ""
     ],
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [

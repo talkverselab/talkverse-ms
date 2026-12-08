@@ -55,13 +55,8 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "ngomong",
-     "ngomong",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -70,8 +65,8 @@
      ""
     ],
     [
-     "sulit",
-     "sulit",
+     "susah",
+     "susah",
      ""
     ]
    ]
@@ -86,13 +81,13 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Ngomong",
-     "ngomong",
+     "Cakap",
+     "cakap",
      ""
     ],
     [
-     "dengerin",
-     "dengerin",
+     "dengar",
+     "dengar",
      ""
     ]
    ]
@@ -107,8 +102,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -148,18 +143,8 @@
      ""
     ],
     [
-     "hal",
-     "hal",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "omongin",
-     "omongin",
+     "cakap",
+     "cakap",
      ""
     ]
    ]
@@ -174,18 +159,18 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "Betul",
+     "betul",
      ""
     ],
     [
-     "ambil",
-     "ambil",
+     "tarik",
+     "tarik",
      ""
     ],
     [
-     "napas",
-     "napas",
+     "nafas",
+     "nafas",
      ""
     ],
     [
@@ -210,11 +195,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "akan",
      "akan",
      ""
@@ -236,8 +216,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -246,12 +226,7 @@
      ""
     ],
     [
-     "gini",
-     "gini",
-     ""
-    ],
-    [
-     "nasinya",
+     "nasi",
      "nasi",
      ""
     ],
@@ -261,8 +236,13 @@
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -277,18 +257,18 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "gitu",
-     "gitu",
+     "blah",
+     "blah",
      ""
     ],
     [
-     "cabut",
-     "cabut",
+     "dulu",
+     "dulu",
      ""
     ],
     [
-     "ngantuk",
-     "ngantuk",
+     "mengantuk",
+     "antuk",
      ""
     ]
    ]
@@ -308,17 +288,17 @@
      ""
     ],
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "kangen",
-     "kangen",
+     "rindu",
+     "rindu",
      ""
     ],
     [
-     "tiap",
+     "tiap-tiap",
      "tiap",
      ""
     ],
@@ -344,8 +324,8 @@
      ""
     ],
     [
-     "muter-muter",
-     "muter",
+     "berpusing-pusing",
+     "pusing",
      ""
     ]
    ]
@@ -365,8 +345,8 @@
      ""
     ],
     [
-     "selesai",
-     "selesai",
+     "habis",
+     "habis",
      ""
     ],
     [
@@ -396,12 +376,12 @@
      ""
     ],
     [
-     "taruhan",
+     "pertaruhan",
      "taruh",
      ""
     ],
     [
-     "diriku",
+     "diri",
      "diri",
      ""
     ],

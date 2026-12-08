@@ -40,8 +40,8 @@
    "art": "assets/images/scenes/r1_travel_a1_1.jpg",
    "lemmas": [
     [
-     "stasiun",
-     "stasiun",
+     "stesen",
+     "stesen",
      ""
     ]
    ],
@@ -58,13 +58,13 @@
    "art": "assets/images/scenes/r1_travel_a1_1.jpg",
    "lemmas": [
     [
-     "Siap",
-     "siap",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "tau",
-     "tau",
+     "tahu",
+     "tahu",
      ""
     ],
     [
@@ -75,6 +75,11 @@
     [
      "pintas",
      "pintas",
+     ""
+    ],
+    [
+     "betul",
+     "betul",
      ""
     ]
    ],
@@ -101,8 +106,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ]
    ],
@@ -129,7 +134,7 @@
      ""
     ],
     [
-     "Masuk",
+     "masuk",
      "masuk",
      ""
     ]
@@ -170,13 +175,13 @@
    "art": "assets/images/scenes/r1_travel_a1_3.jpg",
    "lemmas": [
     [
-     "Sebentar",
-     "sebentar",
+     "Sekejap",
+     "kejap",
      ""
     ],
     [
-     "kasih",
-     "kasih",
+     "bagi",
+     "bagi",
      ""
     ],
     [
@@ -198,13 +203,8 @@
    "art": "assets/images/scenes/r1_travel_a1_4.jpg",
    "lemmas": [
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "stasiun",
-     "stasiun",
+     "stesen",
+     "stesen",
      ""
     ]
    ],
@@ -221,8 +221,8 @@
    "art": "assets/images/scenes/r1_travel_a1_4.jpg",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [

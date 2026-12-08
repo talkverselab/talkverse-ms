@@ -50,13 +50,8 @@
      ""
     ],
     [
-     "ada",
-     "ada",
-     ""
-    ],
-    [
-     "foto",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ],
     [
@@ -84,11 +79,6 @@
      "namanya",
      "nama",
      ""
-    ],
-    [
-     "Lucu",
-     "lucu",
-     ""
     ]
    ]
   },
@@ -102,18 +92,23 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Lucu",
-     "lucu",
+     "Comel",
+     "comel",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -138,16 +133,6 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "turun-turun",
      "turun",
      ""
@@ -164,17 +149,17 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "kapan",
-     "kapan",
+     "Habis",
+     "habis",
      ""
     ],
     [
-     "mau",
-     "mau",
+     "bila",
+     "bila",
      ""
     ],
     [
-     "turunnya",
+     "turun",
      "turun",
      ""
     ]
@@ -190,13 +175,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "dikasih",
-     "kasih",
+     "bagi",
+     "bagi",
      ""
     ],
     [
@@ -231,13 +216,8 @@
      ""
     ],
     [
-     "kucingnya",
      "kucing",
-     ""
-    ],
-    [
-     "lagi",
-     "lagi",
+     "kucing",
      ""
     ],
     [

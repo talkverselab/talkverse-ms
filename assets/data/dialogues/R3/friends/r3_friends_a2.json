@@ -56,11 +56,6 @@
      "kafe",
      "kafe",
      ""
-    ],
-    [
-     "bareng",
-     "bareng",
-     ""
     ]
    ]
   },
@@ -75,17 +70,12 @@
    "tags": [],
    "lemmas": [
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
-     "gitu",
-     "gitu",
-     ""
-    ],
-    [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ],
@@ -112,8 +102,8 @@
      ""
     ],
     [
-     "beda",
-     "beda",
+     "lain",
+     "lain",
      ""
     ],
     [
@@ -127,8 +117,8 @@
      ""
     ],
     [
-     "bisnis",
-     "bisnis",
+     "perniagaan",
+     "niaga",
      ""
     ]
    ]
@@ -151,7 +141,7 @@
      ""
     ],
     [
-     "awalnya",
+     "awal",
      "awal",
      ""
     ],
@@ -175,8 +165,8 @@
    ],
    "lemmas": [
     [
-     "bagi",
-     "bagi",
+     "bahagi",
+     "bahagi",
      ""
     ],
     [
@@ -195,8 +185,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -229,8 +219,8 @@
      ""
     ],
     [
-     "kapan",
-     "kapan",
+     "bila",
+     "bila",
      ""
     ],
     [
@@ -263,11 +253,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "banyak",
      "banyak",
      ""
@@ -278,8 +263,8 @@
      ""
     ],
     [
-     "gratis",
-     "gratis",
+     "percuma",
+     "percuma",
      ""
     ]
    ]
@@ -295,8 +280,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Gratis",
-     "gratis",
+     "Percuma",
+     "percuma",
      ""
     ],
     [
@@ -322,8 +307,8 @@
    "tags": [],
    "lemmas": [
     [
-     "garasi",
-     "garasi",
+     "garaj",
+     "garaj",
      ""
     ],
     [
@@ -361,8 +346,8 @@
    "tags": [],
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -371,13 +356,8 @@
      ""
     ],
     [
-     "bahkan",
-     "bahkan",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "siap",
+     "siap",
      ""
     ],
     [
@@ -432,13 +412,8 @@
    ],
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "pikir-pikir",
-     "pikir",
+     "fikir-fikir",
+     "fikir",
      ""
     ],
     [

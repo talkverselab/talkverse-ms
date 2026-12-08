@@ -39,8 +39,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -49,18 +49,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
-     "ketemu",
-     "ketemu",
-     ""
-    ],
-    [
-     "kelihatan",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -86,8 +81,8 @@
      ""
     ],
     [
-     "kabar",
-     "kabar",
+     "khabar",
+     "khabar",
      ""
     ]
    ]
@@ -167,18 +162,13 @@
      ""
     ],
     [
-     "mau",
-     "mau",
+     "jelaskan",
+     "jelas",
      ""
     ],
     [
-     "jelasin",
-     "jelasin",
-     ""
-    ],
-    [
-     "soal",
-     "soal",
+     "pasal",
+     "pasal",
      ""
     ],
     [
@@ -204,13 +194,8 @@
      ""
     ],
     [
-     "stasiun",
-     "stasiun",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "stesen",
+     "stesen",
      ""
     ],
     [
@@ -238,8 +223,8 @@
      ""
     ],
     [
-     "waktu",
-     "waktu",
+     "masa",
+     "masa",
      ""
     ],
     [
@@ -270,13 +255,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "nyamperin",
-     "nyamperin",
+     "datang",
+     "datang",
      ""
     ]
    ]
@@ -292,8 +272,8 @@
    "tags": [],
    "lemmas": [
     [
-     "lihat",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -302,8 +282,8 @@
      ""
     ],
     [
-     "peron",
-     "peron",
+     "platform",
+     "platform",
      ""
     ]
    ]
@@ -318,6 +298,11 @@
    "emotion": "moved",
    "tags": [],
    "lemmas": [
+    [
+     "Lepas",
+     "lepas",
+     ""
+    ],
     [
      "kenapa",
      "kenapa",
@@ -348,11 +333,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "jadi",
      "jadi",
      ""
@@ -375,13 +355,13 @@
    "tags": [],
    "lemmas": [
     [
-     "harusnya",
-     "harus",
+     "sepatutnya",
+     "patut",
      ""
     ],
     [
-     "putusin",
-     "putusin",
+     "putuskan",
+     "putus",
      ""
     ]
    ]
@@ -397,8 +377,8 @@
    "tags": [],
    "lemmas": [
     [
-     "benar",
-     "benar",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -407,8 +387,8 @@
      ""
     ],
     [
-     "terlambat",
-     "lambat",
+     "lewat",
+     "lewat",
      ""
     ],
     [

@@ -70,8 +70,18 @@
      ""
     ],
     [
-     "kereta",
-     "kereta",
+     "buah",
+     "buah",
+     ""
+    ],
+    [
+     "tangan",
+     "tangan",
+     ""
+    ],
+    [
+     "tren",
+     "tren",
      ""
     ],
     [
@@ -106,18 +116,23 @@
      ""
     ],
     [
-     "stasiunnya",
-     "stasiun",
-     ""
-    ],
-    [
-     "dekat",
-     "dekat",
+     "stesennya",
+     "stesennya",
      ""
     ],
     [
      "siapa",
      "siapa",
+     ""
+    ],
+    [
+     "buah",
+     "buah",
+     ""
+    ],
+    [
+     "tangannya",
+     "tangan",
      ""
     ]
    ]
@@ -131,11 +146,6 @@
    "tags": [],
    "emotion": "polite",
    "lemmas": [
-    [
-     "nggak",
-     "nggak",
-     ""
-    ],
     [
      "terlalu",
      "terlalu",
@@ -189,8 +199,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Bagus",
-     "bagus",
+     "Cantik",
+     "cantik",
      ""
     ],
     [
@@ -201,11 +211,6 @@
     [
      "akal",
      "akal",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ]
    ]
@@ -220,23 +225,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Dua",
-     "dua",
+     "Lapan",
+     "lap",
      ""
     ],
     [
-     "ratus",
-     "ratus",
+     "puluh",
+     "puluh",
      ""
     ],
     [
-     "ribu",
-     "ribu",
+     "ringgit",
+     "ringgit",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -245,8 +250,13 @@
      ""
     ],
     [
-     "langganan",
+     "pelanggan",
      "langgan",
+     ""
+    ],
+    [
+     "tetap",
+     "tetap",
      ""
     ]
    ]
@@ -287,13 +297,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Makanya",
-     "makanya",
+     "tulah",
+     "tulah",
      ""
     ],
     [
-     "kasih",
-     "kasih",
+     "bagi",
+     "bagi",
      ""
     ],
     [
@@ -302,8 +312,13 @@
      ""
     ],
     [
-     "langganan",
+     "pelanggan",
      "langgan",
+     ""
+    ],
+    [
+     "tetap",
+     "tetap",
      ""
     ],
     [
@@ -328,23 +343,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "pintar",
-     "pintar",
+     "pandai",
+     "pandai",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ],
     [
-     "jualannya",
-     "jual",
-     ""
-    ],
-    [
-     "sudah",
-     "sudah",
+     "berniaga",
+     "niaga",
      ""
     ],
     [
@@ -364,22 +374,17 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Mau",
-     "mau",
-     ""
-    ],
-    [
      "dibungkus",
      "bungkus",
      ""
     ],
     [
-     "kado",
-     "kado",
+     "hadiah",
+     "hadiah",
      ""
     ],
     [
-     "sekalian",
+     "sekali",
      "sekali",
      ""
     ],
@@ -389,8 +394,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ]
    ]
@@ -415,8 +420,8 @@
      ""
     ],
     [
-     "kereta",
-     "kereta",
+     "tren",
+     "tren",
      ""
     ]
    ]
@@ -436,8 +441,8 @@
      ""
     ],
     [
-     "penginapan",
-     "inap",
+     "homestay",
+     "homestay",
      ""
     ],
     [
@@ -498,7 +503,7 @@
      ""
     ],
     [
-     "punya",
+     "kepunyaan",
      "punya",
      ""
     ],
@@ -519,18 +524,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Jangan-jangan",
-     "jangan",
+     "Entah-entah",
+     "entah",
      ""
     ],
     [
-     "stasiunnya",
-     "stasiun",
+     "stesen",
+     "stesen",
      ""
     ],
     [
-     "punya",
-     "punya",
+     "milik",
+     "milik",
      ""
     ],
     [
@@ -560,8 +565,13 @@
      ""
     ],
     [
-     "dicicil",
-     "cicil",
+     "bayar",
+     "bayar",
+     ""
+    ],
+    [
+     "ansuran",
+     "ansuran",
      ""
     ]
    ]

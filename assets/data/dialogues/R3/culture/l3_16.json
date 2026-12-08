@@ -70,13 +70,8 @@
      ""
     ],
     [
-     "acara",
-     "acara",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "rancangan",
+     "rancang",
      ""
     ]
    ]
@@ -96,8 +91,18 @@
      ""
     ],
     [
-     "antar",
-     "antar",
+     "Tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -142,8 +147,8 @@
      ""
     ],
     [
-     "film",
-     "film",
+     "filem",
+     "filem",
      ""
     ],
     [
@@ -157,6 +162,11 @@
      ""
     ],
     [
+     "pasal",
+     "pasal",
+     ""
+    ],
+    [
      "chef",
      "chef",
      ""
@@ -167,8 +177,8 @@
      ""
     ],
     [
-     "bagus",
-     "bagus",
+     "best",
+     "best",
      ""
     ]
    ]
@@ -183,23 +193,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "film",
-     "film",
+     "filem",
+     "filem",
      ""
     ],
     [
-     "mau",
-     "mau",
+     "ajak",
+     "ajak",
      ""
     ],
     [
-     "ngajak",
-     "ngajak",
-     ""
-    ],
-    [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -213,16 +218,6 @@
    "tags": [],
    "emotion": "shy",
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
     [
      "beli",
      "beli",
@@ -250,18 +245,13 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ]
    ]
@@ -276,22 +266,7 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "gitu",
-     "gitu",
-     ""
-    ],
-    [
-     "sudah",
-     "sudah",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ]
@@ -307,13 +282,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Soalnya",
-     "soal",
-     ""
-    ],
-    [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -348,13 +318,8 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -379,18 +344,13 @@
      ""
     ],
     [
-     "mau",
-     "mau",
+     "ajak",
+     "ajak",
      ""
     ],
     [
-     "ngajak",
-     "ngajak",
-     ""
-    ],
-    [
-     "keduluan",
-     "keduluan",
+     "dulu",
+     "dulu",
      ""
     ]
    ]
@@ -405,23 +365,23 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "ampun",
-     "ampun",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "lemas",
-     "lemas",
+     "lemah",
+     "lemah",
      ""
     ],
     [
-     "duluan",
-     "duluan",
+     "lutut",
+     "lutut",
      ""
     ],
     [
@@ -446,28 +406,18 @@
      ""
     ],
     [
-     "Habis",
-     "habis",
+     "comel",
+     "comel",
      ""
     ],
     [
-     "mukamu",
-     "muka",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "lucu",
-     "lucu",
-     ""
-    ],
-    [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "pas",
-     "pas",
+     "masa",
+     "masa",
      ""
     ],
     [
@@ -497,8 +447,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -512,8 +462,8 @@
      ""
     ],
     [
-     "taksi",
-     "taksi",
+     "teksi",
+     "teks",
      ""
     ]
    ]
@@ -528,8 +478,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Pukul",
+     "pukul",
      ""
     ],
     [
@@ -543,8 +493,8 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -563,8 +513,8 @@
      ""
     ],
     [
-     "jemput",
-     "jemput",
+     "ambil",
+     "ambil",
      ""
     ]
    ]
@@ -579,17 +529,27 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Siap",
-     "siap",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "kenalan",
-     "kenal",
+     "Sekali",
+     "sekali",
      ""
     ],
     [
-     "nenekmu",
+     "gus",
+     "gus",
+     ""
+    ],
+    [
+     "berkenalan",
+     "nal",
+     ""
+    ],
+    [
+     "nenek",
      "nenek",
      ""
     ]
@@ -610,8 +570,8 @@
      ""
     ],
     [
-     "siap-siap",
-     "siap",
+     "bersedia",
+     "sedia",
      ""
     ],
     [
@@ -630,8 +590,8 @@
      ""
     ],
     [
-     "piring",
-     "piring",
+     "pinggan",
+     "pinggan",
      ""
     ]
    ]

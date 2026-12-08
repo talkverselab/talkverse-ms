@@ -76,8 +76,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Sate",
-     "sate",
+     "Satay",
+     "satay",
      ""
     ],
     [
@@ -86,13 +86,13 @@
      ""
     ],
     [
-     "cinta",
-     "cinta",
+     "suka",
+     "suka",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -107,17 +107,12 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "nggak",
-     "nggak",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "bisa",
-     "bisa",
-     ""
-    ],
-    [
-     "dimakan",
+     "makan",
      "makan",
      ""
     ]
@@ -138,13 +133,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "kuat",
-     "kuat",
+     "tahan",
+     "tahan",
      ""
     ]
    ]
@@ -159,8 +149,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Masa",
-     "masa",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -169,13 +159,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ]
    ]
@@ -190,22 +175,17 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "Mulut",
+     "mulut",
      ""
     ],
     [
-     "langsung",
-     "langsung",
-     ""
-    ],
-    [
-     "kebakaran",
+     "terbakar",
      "bakar",
      ""
     ]
@@ -221,8 +201,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Mulai",
-     "mulai",
+     "Mula",
+     "mula",
      ""
     ],
     [
@@ -252,8 +232,8 @@
      ""
     ],
     [
-     "siapin",
-     "siapin",
+     "sediakan",
+     "sedia",
      ""
     ],
     [

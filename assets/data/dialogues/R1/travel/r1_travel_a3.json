@@ -39,18 +39,18 @@
    "art": "assets/images/scenes/r1_travel_a3_1.jpg",
    "lemmas": [
     [
-     "stasiun",
-     "stasiun",
+     "stesen",
+     "stesen",
      ""
     ],
     [
-     "telat",
-     "telat",
+     "lambat",
+     "lambat",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ],
@@ -67,12 +67,17 @@
    "art": "assets/images/scenes/r1_travel_a3_1.jpg",
    "lemmas": [
     [
-     "Siap",
-     "siap",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "kuat",
+     "Pegang",
+     "pegang",
+     ""
+    ],
+    [
+     "kuat-kuat",
      "kuat",
      ""
     ]
@@ -90,13 +95,18 @@
    "art": "assets/images/scenes/r1_travel_a3_2.jpg",
    "lemmas": [
     [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
      "masuk",
      "masuk",
      ""
     ],
     [
-     "gang",
-     "gang",
+     "lorong",
+     "lorong",
      ""
     ]
    ],
@@ -164,18 +174,13 @@
    "art": "assets/images/scenes/r1_travel_a3_3.jpg",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "Rumah",
      "rumah",
      ""
     ],
     [
-     "istri",
-     "istri",
+     "isteri",
+     "isteri",
      ""
     ],
     [
@@ -184,8 +189,8 @@
      ""
     ],
     [
-     "seember",
-     "ember",
+     "banyak",
+     "banyak",
      ""
     ]
    ],
@@ -202,13 +207,13 @@
    "art": "assets/images/scenes/r1_travel_a3_4.jpg",
    "lemmas": [
     [
-     "Kereta",
-     "kereta",
+     "Tren",
+     "tren",
      ""
     ],
     [
-     "bagaimana",
-     "bagaimana",
+     "mana",
+     "mana",
      ""
     ]
    ],
@@ -235,8 +240,8 @@
      ""
     ],
     [
-     "kereta",
-     "kereta",
+     "tren",
+     "tren",
      ""
     ],
     [

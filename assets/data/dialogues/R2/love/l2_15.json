@@ -55,8 +55,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "taruh",
-     "taruh",
+     "letak",
+     "letak",
      ""
     ]
    ]
@@ -81,13 +81,13 @@
      ""
     ],
     [
-     "enak",
-     "enak",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sedap",
+     "sedap",
      ""
     ]
    ]
@@ -102,23 +102,28 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Resep",
-     "resep",
+     "Resipi",
+     "resipi",
      ""
     ],
     [
-     "mbah",
-     "mbah",
+     "nenek",
+     "nenek",
      ""
     ],
     [
-     "awalnya",
-     "awal",
+     "mula-mula",
+     "mula",
      ""
     ],
     [
-     "hancur",
-     "hancur",
+     "teruk",
+     "teruk",
+     ""
+    ],
+    [
+     "betul",
+     "betul",
      ""
     ]
    ]
@@ -133,23 +138,23 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Hancur",
-     "hancur",
+     "Teruk",
+     "teruk",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ],
     [
-     "kelihatannya",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
-     "bagus",
-     "bagus",
+     "elok",
+     "elok",
      ""
     ]
    ]
@@ -164,8 +169,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "percobaan",
-     "coba",
+     "percubaan",
+     "percubaan",
      ""
     ],
     [
@@ -190,22 +195,22 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Kasihan",
-     "kasihan",
+     "Kesian",
+     "kesi",
      ""
     ],
     [
-     "coba",
-     "coba",
+     "cuba",
+     "cuba",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "jarinya",
+     "jari",
      "jari",
      ""
     ]
@@ -221,28 +226,28 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
     [
+     "Cuba",
+     "cuba",
+     ""
+    ],
+    [
      "dulu",
      "dulu",
      ""
     ],
     [
-     "deg-degan",
-     "deg",
+     "berdebar-debar",
+     "debar",
      ""
     ]
    ]
@@ -293,13 +298,23 @@
      ""
     ],
     [
-     "ambilin",
-     "ambilin",
+     "Terlalu",
+     "terlalu",
      ""
     ],
     [
-     "minum",
-     "minum",
+     "pedas",
+     "pedas",
+     ""
+    ],
+    [
+     "ambilkan",
+     "ambil",
+     ""
+    ],
+    [
+     "air",
+     "air",
      ""
     ]
    ]
@@ -314,8 +329,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ],
     [
@@ -340,8 +360,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Beneran",
-     "beneran",
+     "Betul",
+     "betul",
      ""
     ],
     [
@@ -381,8 +401,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Berarti",
-     "arti",
+     "Maknanya",
+     "makna",
      ""
     ],
     [
@@ -391,8 +411,8 @@
      ""
     ],
     [
-     "habisin",
-     "habisin",
+     "habiskan",
+     "habis",
      ""
     ],
     [

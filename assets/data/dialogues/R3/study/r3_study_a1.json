@@ -38,8 +38,8 @@
    "tags": [],
    "lemmas": [
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -53,13 +53,13 @@
      ""
     ],
     [
-     "skripsi",
-     "skripsi",
+     "tesis",
+     "tesis",
      ""
     ],
     [
-     "selesai",
-     "selesai",
+     "habis",
+     "habis",
      ""
     ]
    ]
@@ -119,8 +119,8 @@
      ""
     ],
     [
-     "paragraf",
-     "paragraf",
+     "perenggan",
+     "perenggan",
      ""
     ],
     [
@@ -203,11 +203,6 @@
      "data",
      "data",
      ""
-    ],
-    [
-     "Nak",
-     "nak",
-     ""
     ]
    ]
   },
@@ -223,6 +218,11 @@
     "twist"
    ],
    "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
     [
      "apa",
      "apa",
@@ -251,8 +251,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Kalimatnya",
-     "kalimat",
+     "Ayatnya",
+     "ayat",
      ""
     ],
     [
@@ -330,8 +330,8 @@
      ""
     ],
     [
-     "mulai",
-     "mulai",
+     "bermula",
+     "mula",
      ""
     ],
     [
@@ -340,13 +340,18 @@
      ""
     ],
     [
-     "jendela",
-     "jendela",
+     "tingkap",
+     "tingkap",
      ""
     ],
     [
      "kelihatan",
      "lihat",
+     ""
+    ],
+    [
+     "jelas",
+     "jelas",
      ""
     ]
    ]
@@ -367,8 +372,13 @@
      ""
     ],
     [
-     "kalimatnya",
-     "kalimat",
+     "jadikan",
+     "jadi",
+     ""
+    ],
+    [
+     "ayatnya",
+     "ayat",
      ""
     ],
     [
@@ -394,13 +404,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Skripsi",
-     "skripsi",
+     "Baiki",
+     "baik",
      ""
     ],
     [
-     "perbaiki",
-     "baik",
+     "tesis",
+     "tesis",
      ""
     ],
     [
@@ -448,12 +458,17 @@
    "tags": [],
    "lemmas": [
     [
-     "penasaran",
-     "penasaran",
+     "ingin",
+     "ingin",
      ""
     ],
     [
-     "akhir",
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "pengakhiran",
      "akhir",
      ""
     ],

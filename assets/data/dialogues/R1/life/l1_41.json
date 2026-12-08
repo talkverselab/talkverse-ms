@@ -50,8 +50,13 @@
      ""
     ],
     [
-     "siang",
-     "siang",
+     "tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
      ""
     ],
     [
@@ -148,8 +153,8 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Mohon",
-     "mohon",
+     "Sila",
+     "sila",
      ""
     ],
     [
@@ -163,8 +168,8 @@
      ""
     ],
     [
-     "memeriksa",
-     "periksa",
+     "menyemak",
+     "semak",
      ""
     ],
     [
@@ -184,11 +189,6 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "adalah",
-     "adalah",
-     ""
-    ],
-    [
      "hadiah",
      "hadiah",
      ""
@@ -199,8 +199,8 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -225,8 +225,8 @@
      ""
     ],
     [
-     "paket",
-     "paket",
+     "bungkusan",
+     "bungkus",
      ""
     ],
     [
@@ -235,13 +235,13 @@
      ""
     ],
     [
-     "diantar",
-     "antar",
+     "dihantar",
+     "hantar",
      ""
     ],
     [
-     "kurir",
-     "kurir",
+     "kurier",
+     "kurier",
      ""
     ],
     [

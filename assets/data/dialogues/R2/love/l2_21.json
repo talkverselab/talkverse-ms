@@ -65,7 +65,7 @@
      ""
     ],
     [
-     "tidurnya",
+     "tidur",
      "tidur",
      ""
     ],
@@ -91,23 +91,23 @@
      ""
     ],
     [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
      "kaku",
      "kaku",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
-     "ngomong",
-     "ngomong",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -127,13 +127,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Habisnya",
-     "habis",
-     ""
-    ],
-    [
-     "bingung",
-     "bingung",
+     "keliru",
+     "keliru",
      ""
     ],
     [
@@ -142,8 +137,8 @@
      ""
     ],
     [
-     "manggil",
-     "manggil",
+     "panggil",
+     "panggil",
      ""
     ],
     [
@@ -163,13 +158,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "manggil",
-     "manggil",
+     "panggil",
+     "panggil",
      ""
     ],
     [
@@ -191,11 +181,6 @@
     [
      "Sayang",
      "sayang",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ],
     [
@@ -225,18 +210,13 @@
      ""
     ],
     [
-     "ikut",
-     "ikut",
-     ""
-    ],
-    [
      "malu",
      "malu",
      ""
     ],
     [
-     "sehat",
-     "sehat",
+     "sihat",
+     "sihat",
      ""
     ]
    ]
@@ -251,23 +231,23 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Sehat",
-     "sehat",
+     "Sihat",
+     "sihat",
      ""
     ],
     [
-     "semalam",
+     "malam",
      "malam",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "tadi",
+     "tadi",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -287,23 +267,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "guling-guling",
-     "guling",
-     ""
-    ],
-    [
-     "kayak",
-     "kayak",
+     "golek-golek",
+     "golek",
      ""
     ],
     [
      "bayi",
      "bayi",
-     ""
-    ],
-    [
-     "subuh",
-     "subuh",
      ""
     ]
    ]
@@ -343,8 +313,8 @@
      ""
     ],
     [
-     "deg-degan",
-     "deg",
+     "debaran",
+     "debar",
      ""
     ]
    ]
@@ -364,13 +334,8 @@
      ""
     ],
     [
-     "lewat",
-     "lewat",
-     ""
-    ],
-    [
-     "toko",
-     "toko",
+     "kedai",
+     "kedai",
      ""
     ],
     [
@@ -379,7 +344,7 @@
      ""
     ],
     [
-     "ingat",
+     "teringat",
      "ingat",
      ""
     ]
@@ -395,7 +360,12 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "ingat",
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "teringat",
      "ingat",
      ""
     ],
@@ -421,18 +391,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Soalnya",
-     "soal",
-     ""
-    ],
-    [
      "sejak",
      "sejak",
      ""
     ],
     [
-     "kemarin",
-     "kemarin",
+     "semalam",
+     "malam",
      ""
     ],
     [
@@ -446,8 +411,8 @@
      ""
     ],
     [
-     "ngingetin",
-     "ngingetin",
+     "mengingatkan",
+     "ingat",
      ""
     ]
    ]

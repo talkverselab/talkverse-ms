@@ -60,13 +60,18 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Permisi",
-     "permisi",
+     "Tumpang",
+     "tumpang",
      ""
     ],
     [
-     "Kursi",
-     "kursi",
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "Kerusi",
+     "kerusi",
      ""
     ],
     [
@@ -91,8 +96,8 @@
      ""
     ],
     [
-     "silakan",
-     "sila",
+     "jemputlah",
+     "jemput",
      ""
     ],
     [
@@ -117,18 +122,8 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "baru",
      "baru",
-     ""
-    ],
-    [
-     "tadi",
-     "tadi",
      ""
     ],
     [
@@ -137,8 +132,13 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -158,8 +158,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Rencananya",
-     "rencana",
+     "Rancangannya",
+     "rancang",
      ""
     ],
     [
@@ -178,8 +178,8 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -199,8 +199,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "bisa",
-     "bisa",
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -220,8 +225,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "terjebak",
-     "jebak",
+     "terperangkap",
+     "perangkap",
+     ""
+    ],
+    [
+     "pedas",
+     "pedas",
+     ""
+    ],
+    [
+     "memang",
+     "memang",
      ""
     ],
     [
@@ -235,8 +250,8 @@
      ""
     ],
     [
-     "ramah-ramah",
-     "ramah",
+     "mesra-mesra",
+     "mesra",
      ""
     ]
    ]
@@ -251,23 +266,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "jadi",
-     "jadi",
-     ""
-    ],
-    [
      "takut",
      "takut",
      ""
     ],
     [
-     "ikut",
-     "ikut",
+     "terperangkap",
+     "perangkap",
      ""
     ],
     [
-     "terjebak",
-     "jebak",
+     "sekali",
+     "sekali",
      ""
     ]
    ]
@@ -287,8 +297,8 @@
      ""
     ],
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -297,12 +307,12 @@
      ""
     ],
     [
-     "lanjut",
-     "lanjut",
+     "sambung",
+     "sambung",
      ""
     ],
     [
-     "jalan",
+     "perjalanan",
      "jalan",
      ""
     ],
@@ -349,18 +359,13 @@
      ""
     ],
     [
-     "bus",
-     "bus",
+     "bas",
+     "bas",
      ""
     ],
     [
      "pagi",
      "pagi",
-     ""
-    ],
-    [
-     "lanjut",
-     "lanjut",
      ""
     ]
    ]
@@ -380,8 +385,8 @@
      ""
     ],
     [
-     "bus",
-     "bus",
+     "bas",
+     "bas",
      ""
     ],
     [
@@ -390,8 +395,8 @@
      ""
     ],
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
      ""
     ]
    ]
@@ -406,8 +411,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Serius",
-     "serius",
+     "Betul",
+     "betul",
      ""
     ],
     [
@@ -416,8 +421,8 @@
      ""
     ],
     [
-     "bus",
-     "bus",
+     "bas",
+     "bas",
      ""
     ]
    ]
@@ -432,22 +437,17 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Kayaknya",
-     "kayak",
+     "Rasanya",
+     "rasa",
      ""
     ],
     [
-     "iya",
-     "iya",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "lagi",
-     "lagi",
-     ""
-    ],
-    [
-     "mencatat",
+     "catat",
      "catat",
      ""
     ],
@@ -483,13 +483,8 @@
      ""
     ],
     [
-     "ingin",
-     "ingin",
-     ""
-    ],
-    [
-     "temui",
-     "temu",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
@@ -498,7 +493,7 @@
      ""
     ],
     [
-     "siapa",
+     "Siapa",
      "siapa",
      ""
     ]
@@ -513,11 +508,6 @@
    "tags": [],
    "emotion": "shy",
    "lemmas": [
-    [
-     "langsung",
-     "langsung",
-     ""
-    ],
     [
      "masuk",
      "masuk",
@@ -540,13 +530,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Masuk",
+     "Masuklah",
      "masuk",
      ""
     ],
     [
-     "Nomor",
-     "nomor",
+     "Nombor",
+     "nombor",
      ""
     ],
     [

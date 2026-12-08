@@ -45,23 +45,23 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Grup",
-     "grup",
+     "Group",
+     "group",
      ""
     ],
     [
-     "keluargaku",
+     "keluarga",
      "keluarga",
      ""
     ],
     [
-     "ramai",
-     "ramai",
+     "riuh",
+     "riuh",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
@@ -86,13 +86,13 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
-     "foto",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ],
     [
@@ -122,8 +122,8 @@
      ""
     ],
     [
-     "mobil",
-     "mobil",
+     "kereta",
+     "kereta",
      ""
     ],
     [
@@ -143,18 +143,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "sungguh",
-     "sungguh",
+     "betul",
+     "betul",
      ""
     ],
     [
-     "pasti",
-     "pasti",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "mesti",
+     "mesti",
      ""
     ],
     [
@@ -173,11 +168,6 @@
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
     [
      "tulis",
      "tulis",
@@ -200,6 +190,11 @@
    "emotion": "amused",
    "lemmas": [
     [
+     "Lepas",
+     "lepas",
+     ""
+    ],
+    [
      "jawab",
      "jawab",
      ""
@@ -210,8 +205,8 @@
      ""
     ],
     [
-     "grup",
-     "grup",
+     "group",
+     "group",
      ""
     ]
    ]
@@ -241,23 +236,18 @@
      ""
     ],
     [
-     "Nak",
-     "nak",
-     ""
-    ],
-    [
      "bukan",
      "bukan",
      ""
     ],
     [
-     "mobil",
-     "mobil",
+     "kereta",
+     "kereta",
      ""
     ],
     [
-     "gratis",
-     "gratis",
+     "percuma",
+     "percuma",
      ""
     ]
    ]
@@ -272,8 +262,18 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "berarti",
-     "arti",
+     "Alah",
+     "alah",
+     ""
+    ],
+    [
+     "maknanya",
+     "makna",
+     ""
+    ],
+    [
+     "kena",
+     "kena",
      ""
     ],
     [

@@ -65,6 +65,11 @@
    "emotion": "neutral",
    "lemmas": [
     [
+     "telefon",
+     "telefon",
+     ""
+    ],
+    [
      "isinya",
      "isi",
      ""
@@ -72,11 +77,6 @@
     [
      "game",
      "game",
-     ""
-    ],
-    [
-     "doang",
-     "doang",
      ""
     ],
     [
@@ -92,11 +92,6 @@
     [
      "berguna",
      "guna",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ]
    ]
@@ -121,13 +116,13 @@
      ""
     ],
     [
-     "ahli",
-     "ahli",
+     "pakar",
+     "pakar",
      ""
     ],
     [
-     "soal",
-     "soal",
+     "bab",
+     "bab",
      ""
     ]
    ]
@@ -142,13 +137,13 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "sering",
-     "sering",
+     "selalu",
+     "selalu",
      ""
     ],
     [
-     "nyasar",
-     "nyasar",
+     "sesat",
+     "sesat",
      ""
     ],
     [
@@ -157,13 +152,13 @@
      ""
     ],
     [
-     "transportasi",
-     "transportasi",
+     "pengangkutan",
+     "angkut",
      ""
     ],
     [
-     "umum",
-     "umum",
+     "awam",
+     "awam",
      ""
     ]
    ]
@@ -178,12 +173,12 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Pakai",
-     "pakai",
+     "Guna",
+     "guna",
      ""
     ],
     [
-     "ikonnya",
+     "ikon",
      "ikon",
      ""
     ],
@@ -193,23 +188,23 @@
      ""
     ],
     [
-     "bus",
-     "bus",
+     "bas",
+     "bas",
      ""
     ],
     [
-     "kereta",
-     "kereta",
-     ""
-    ],
-    [
-     "ada",
-     "ada",
+     "tren",
+     "tren",
      ""
     ],
     [
      "semua",
      "semua",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
      ""
     ]
    ]
@@ -224,23 +219,23 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "mantap",
-     "mantap",
+     "best",
+     "best",
      ""
     ],
     [
-     "ngatur",
-     "ngatur",
+     "urus",
+     "urus",
      ""
     ],
     [
-     "uang",
-     "uang",
+     "duit",
+     "duit",
      ""
     ],
     [
-     "jajan",
-     "jajan",
+     "poket",
+     "poket",
      ""
     ]
    ]
@@ -260,13 +255,13 @@
      ""
     ],
     [
-     "Tiap",
-     "tiap",
+     "kali",
+     "kali",
      ""
     ],
     [
-     "belanja",
-     "belanja",
+     "beli",
+     "beli",
      ""
     ],
     [
@@ -280,12 +275,12 @@
      ""
     ],
     [
-     "kelihatan",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
-     "borosnya",
+     "boros",
      "boros",
      ""
     ],
@@ -311,8 +306,8 @@
      ""
     ],
     [
-     "kayaknya",
-     "kayak",
+     "rasanya",
+     "rasa",
      ""
     ],
     [
@@ -321,13 +316,13 @@
      ""
     ],
     [
-     "siap",
-     "siap",
+     "bersedia",
+     "sedia",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -342,8 +337,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Harus",
-     "harus",
+     "Kena",
+     "kena",
      ""
     ],
     [
@@ -352,12 +347,12 @@
      ""
     ],
     [
-     "pasangin",
-     "pasangin",
+     "pasang",
+     "pasang",
      ""
     ],
     [
-     "sekalian",
+     "sekali",
      "sekali",
      ""
     ]
@@ -388,6 +383,11 @@
      ""
     ],
     [
+     "telefon",
+     "telefon",
+     ""
+    ],
+    [
      "dulu",
      "dulu",
      ""
@@ -409,8 +409,8 @@
      ""
     ],
     [
-     "layar",
-     "layar",
+     "skrin",
+     "skrin",
      ""
     ],
     [
@@ -440,13 +440,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "anu",
-     "anu",
+     "err",
+     "err",
      ""
     ],
     [
-     "kemarin",
-     "kemarin",
+     "semalam",
+     "malam",
      ""
     ],
     [
@@ -455,8 +455,8 @@
      ""
     ],
     [
-     "libur",
-     "libur",
+     "cuti",
+     "cuti",
      ""
     ]
    ]
@@ -471,8 +471,8 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "rata-rata",
-     "rata",
+     "purata",
+     "purata",
      ""
     ],
     [
@@ -517,8 +517,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "ketahuan",
-     "tahu",
+     "kantoi",
+     "kanto",
      ""
     ],
     [
@@ -527,12 +527,12 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
-     "siapa-siapa",
+     "sesiapa",
      "siapa",
      ""
     ]
@@ -548,8 +548,8 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -568,8 +568,13 @@
      ""
     ],
     [
-     "ngunci",
-     "ngunci",
+     "kunci",
+     "kunci",
+     ""
+    ],
+    [
+     "telefon",
+     "telefon",
      ""
     ]
    ]
@@ -597,16 +602,6 @@
      "lama",
      "lama",
      ""
-    ],
-    [
-     "Satu",
-     "satu",
-     ""
-    ],
-    [
-     "jam",
-     "jam",
-     ""
     ]
    ]
   },
@@ -625,13 +620,13 @@
      ""
     ],
     [
-     "jadwal",
-     "jadwal",
+     "jadual",
+     "jadual",
      ""
     ],
     [
-     "bus",
-     "bus",
+     "bas",
+     "bas",
      ""
     ]
    ]

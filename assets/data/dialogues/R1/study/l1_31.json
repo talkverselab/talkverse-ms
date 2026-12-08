@@ -50,13 +50,13 @@
      ""
     ],
     [
-     "cek",
-     "cek",
+     "semak",
+     "semak",
      ""
     ],
     [
-     "kalimatku",
-     "kalimat",
+     "ayat",
+     "ayat",
      ""
     ]
    ]
@@ -76,6 +76,11 @@
      ""
     ],
     [
+     "pasal",
+     "pasal",
+     ""
+    ],
+    [
      "apa",
      "apa",
      ""
@@ -92,7 +97,12 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "pagiku",
+     "Pasal",
+     "pasal",
+     ""
+    ],
+    [
+     "pagi",
      "pagi",
      ""
     ],
@@ -107,7 +117,7 @@
      ""
     ],
     [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ]
@@ -128,18 +138,13 @@
      ""
     ],
     [
-     "Tiap",
-     "tiap",
-     ""
-    ],
-    [
      "pagi",
      "pagi",
      ""
     ],
     [
-     "bikin",
-     "bikin",
+     "bina",
+     "bina",
      ""
     ],
     [
@@ -190,8 +195,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "harusnya",
-     "harus",
+     "sepatutnya",
+     "patut",
      ""
     ],
     [
@@ -221,8 +226,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -242,18 +247,18 @@
      ""
     ],
     [
-     "rumahnya",
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "rumah",
      "rumah",
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "kubeli",
-     "kubeli",
+     "tau",
+     "tau",
      ""
     ]
    ]

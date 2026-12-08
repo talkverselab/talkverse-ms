@@ -42,8 +42,13 @@
    ],
    "lemmas": [
     [
-     "undangan",
-     "undang",
+     "kad",
+     "kad",
+     ""
+    ],
+    [
+     "jemputan",
+     "jemput",
      ""
     ],
     [
@@ -69,8 +74,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Tamunya",
-     "tamu",
+     "Tetamunya",
+     "tetamu",
      ""
     ],
     [
@@ -96,8 +101,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Sekitar",
-     "sekitar",
+     "Lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "kurang",
+     "kurang",
      ""
     ],
     [
@@ -157,28 +167,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "kebanyakan",
      "banyak",
      ""
     ],
     [
-     "teman",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ],
     [
-     "orang",
-     "orang",
-     ""
-    ],
-    [
-     "tua",
-     "tua",
+     "bapa",
+     "bapa",
      ""
     ]
    ]
@@ -228,7 +228,7 @@
      ""
     ],
     [
-     "asal",
+     "asalkan",
      "asal",
      ""
     ],
@@ -255,8 +255,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Kado",
-     "kado",
+     "Hadiah",
+     "hadiah",
      ""
     ],
     [
@@ -304,6 +304,11 @@
     [
      "ribu",
      "ribu",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
      ""
     ]
    ]

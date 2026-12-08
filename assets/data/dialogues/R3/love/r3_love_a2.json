@@ -48,13 +48,13 @@
      ""
     ],
     [
-     "ayah",
-     "ayah",
+     "panggil",
+     "panggil",
      ""
     ],
     [
-     "dipanggil",
-     "panggil",
+     "ayah",
+     "ayah",
      ""
     ]
    ]
@@ -80,12 +80,12 @@
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "hati-hati",
+     "berhati-hati",
      "hati",
      ""
     ]
@@ -109,7 +109,12 @@
      ""
     ],
     [
-     "kerjaan",
+     "pasal",
+     "pasal",
+     ""
+    ],
+    [
+     "kerja",
      "kerja",
      ""
     ],
@@ -148,6 +153,11 @@
      ""
     ],
     [
+     "pasal",
+     "pasal",
+     ""
+    ],
+    [
      "gaji",
      "gaji",
      ""
@@ -167,6 +177,11 @@
     [
      "Senyum",
      "senyum",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ],
     [
@@ -204,13 +219,13 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -228,8 +243,13 @@
    ],
    "lemmas": [
     [
-     "Pokoknya",
-     "pokok",
+     "Pendek",
+     "pendek",
+     ""
+    ],
+    [
+     "kata",
+     "kata",
      ""
     ],
     [
@@ -243,8 +263,8 @@
      ""
     ],
     [
-     "tes",
-     "tes",
+     "ujian",
+     "uji",
      ""
     ],
     [
@@ -265,18 +285,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Tesnya",
-     "tes",
-     ""
-    ],
-    [
-     "ada",
+     "Ada",
      "ada",
      ""
     ],
     [
      "berapa",
      "berapa",
+     ""
+    ],
+    [
+     "ujian",
+     "uji",
      ""
     ]
    ]
@@ -299,6 +319,11 @@
     [
      "Makan",
      "makan",
+     ""
+    ],
+    [
+     "main",
+     "main",
      ""
     ],
     [
@@ -334,13 +359,8 @@
    "tags": [],
    "lemmas": [
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "reti",
+     "reti",
      ""
     ],
     [
@@ -393,6 +413,11 @@
    "tags": [],
    "lemmas": [
     [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
      "siapa",
      "siapa",
      ""
@@ -420,13 +445,13 @@
      ""
     ],
     [
-     "bagus",
-     "bagus",
+     "hebat",
+     "hebat",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]

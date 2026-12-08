@@ -38,7 +38,7 @@
    "tags": [],
    "lemmas": [
     [
-     "mikrofonnya",
+     "Mikrofonnya",
      "mikrofon",
      ""
     ],
@@ -48,8 +48,8 @@
      ""
     ],
     [
-     "nyala",
-     "nyala",
+     "terbuka",
+     "buka",
      ""
     ],
     [
@@ -70,13 +70,13 @@
    "tags": [],
    "lemmas": [
     [
-     "kapan",
-     "kapan",
+     "bila",
+     "bila",
      ""
     ],
     [
-     "Bisa",
-     "bisa",
+     "Boleh",
+     "boleh",
      ""
     ],
     [
@@ -102,13 +102,13 @@
    "tags": [],
    "lemmas": [
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
-     "rapatnya",
-     "rapat",
+     "mesyuarat",
+     "mesyuarat",
      ""
     ],
     [
@@ -156,13 +156,18 @@
    "tags": [],
    "lemmas": [
     [
-     "bos",
+     "Bos",
      "bos",
      ""
     ],
     [
      "dengar",
      "dengar",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ],
     [
@@ -190,8 +195,8 @@
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -247,6 +252,11 @@
      "Setuju",
      "tuju",
      ""
+    ],
+    [
+     "Betul",
+     "betul",
+     ""
     ]
    ]
   },
@@ -261,11 +271,6 @@
    "tags": [],
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "mulai",
      "mulai",
      ""
@@ -281,8 +286,8 @@
      ""
     ],
     [
-     "rapat",
-     "rapat",
+     "mesyuarat",
+     "mesyuarat",
      ""
     ],
     [
@@ -296,8 +301,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ]
    ]

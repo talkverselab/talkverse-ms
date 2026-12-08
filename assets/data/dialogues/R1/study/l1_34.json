@@ -45,11 +45,6 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "enaknya",
-     "enak",
-     ""
-    ],
-    [
      "makan",
      "makan",
      ""
@@ -57,6 +52,11 @@
     [
      "apa",
      "apa",
+     ""
+    ],
+    [
+     "sedap",
+     "sedap",
      ""
     ]
    ]
@@ -81,18 +81,23 @@
      ""
     ],
     [
-     "uduk",
-     "uduk",
+     "lemak",
+     "lemak",
      ""
     ],
     [
-     "ketoprak",
-     "ketoprak",
+     "roti",
+     "roti",
      ""
     ],
     [
-     "soto",
-     "soto",
+     "canai",
+     "canai",
+     ""
+    ],
+    [
+     "laksa",
+     "laksa",
      ""
     ]
    ]
@@ -107,7 +112,7 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Maksudnya",
+     "Maksud",
      "maksud",
      ""
     ],
@@ -138,8 +143,8 @@
      ""
     ],
     [
-     "uduk",
-     "uduk",
+     "lemak",
+     "lemak",
      ""
     ],
     [
@@ -148,7 +153,7 @@
      ""
     ],
     [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ],
@@ -169,18 +174,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Tiap",
+     "Setiap",
      "tiap",
      ""
     ],
     [
      "pagi",
      "pagi",
-     ""
-    ],
-    [
-     "Nggak",
-     "nggak",
      ""
     ],
     [
@@ -200,23 +200,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "Tengok",
+     "tengok",
      ""
     ],
     [
-     "Lihat",
-     "lihat",
+     "gambarnya",
+     "gambar",
      ""
     ],
     [
-     "fotonya",
-     "foto",
-     ""
-    ],
-    [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -241,18 +236,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
-     "fotonya",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ]
    ]

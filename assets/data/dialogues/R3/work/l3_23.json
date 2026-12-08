@@ -60,8 +60,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "nomor",
-     "nomor",
+     "nombor",
+     "nombor",
      ""
     ],
     [
@@ -106,8 +106,8 @@
      ""
     ],
     [
-     "jawabannya",
-     "jawab",
+     "jawapannya",
+     "jawapannya",
      ""
     ]
    ]
@@ -122,8 +122,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "nomor",
-     "nomor",
+     "nombor",
+     "nombor",
      ""
     ],
     [
@@ -132,7 +132,7 @@
      ""
     ],
     [
-     "soal",
+     "soalan",
      "soal",
      ""
     ],
@@ -174,13 +174,13 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "kompak",
-     "kompak",
+     "serasi",
+     "serasi",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
@@ -200,8 +200,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Berarti",
-     "arti",
+     "Maknanya",
+     "makna",
      ""
     ],
     [
@@ -215,13 +215,8 @@
      ""
     ],
     [
-     "bareng",
-     "bareng",
-     ""
-    ],
-    [
-     "berhasil",
-     "hasil",
+     "berjaya",
+     "jaya",
      ""
     ]
    ]
@@ -236,6 +231,11 @@
    "emotion": "excited",
    "lemmas": [
     [
+     "Mari",
+     "mari",
+     ""
+    ],
+    [
      "peluk",
      "peluk",
      ""
@@ -246,8 +246,8 @@
      ""
     ],
     [
-     "teman",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ],
     [
@@ -272,8 +272,8 @@
      ""
     ],
     [
-     "senang",
-     "senang",
+     "gembira",
+     "gembira",
      ""
     ],
     [
@@ -287,7 +287,7 @@
      ""
     ],
     [
-     "lulusnya",
+     "lulus",
      "lulus",
      ""
     ],
@@ -308,8 +308,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Minimal",
-     "minimal",
+     "Minimum",
+     "minimum",
      ""
     ],
     [
@@ -323,8 +323,8 @@
      ""
     ],
     [
-     "aman",
-     "aman",
+     "selamat",
+     "selamat",
      ""
     ]
    ]
@@ -339,13 +339,23 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "esai",
-     "esai",
+     "Lepas",
+     "lepas",
      ""
     ],
     [
-     "halaman",
-     "halaman",
+     "esei",
+     "esei",
+     ""
+    ],
+    [
+     "muka",
+     "muka",
+     ""
+    ],
+    [
+     "surat",
+     "surat",
      ""
     ],
     [
@@ -375,8 +385,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Halaman",
-     "halaman",
+     "Muka",
+     "muka",
+     ""
+    ],
+    [
+     "surat",
+     "surat",
      ""
     ],
     [
@@ -385,7 +400,7 @@
      ""
     ],
     [
-     "ada",
+     "Ada",
      "ada",
      ""
     ]
@@ -406,8 +421,8 @@
      ""
     ],
     [
-     "nilainya",
-     "nilai",
+     "markahnya",
+     "markah",
      ""
     ],
     [
@@ -421,8 +436,8 @@
      ""
     ],
     [
-     "persen",
-     "persen",
+     "peratus",
+     "atus",
      ""
     ]
    ]
@@ -437,18 +452,18 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "ampun",
-     "ampun",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
-     "pantas",
-     "pantas",
+     "patut",
+     "patut",
      ""
     ],
     [
-     "selesai",
-     "selesai",
+     "siap",
+     "siap",
      ""
     ],
     [
@@ -473,18 +488,23 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Pelukannya",
+     "pulangkan",
+     "pulang",
+     ""
+    ],
+    [
+     "pelukan",
      "peluk",
      ""
     ],
     [
-     "kembalikan",
-     "kembali",
+     "tadi",
+     "tadi",
      ""
     ],
     [
-     "menghibur",
-     "hibur",
+     "memujuk",
+     "pujuk",
      ""
     ]
    ]
@@ -509,8 +529,18 @@
      ""
     ],
     [
-     "butuh",
-     "butuh",
+     "sikit",
+     "sikit",
+     ""
+    ],
+    [
+     "memang",
+     "memang",
+     ""
+    ],
+    [
+     "perlu",
+     "perlu",
      ""
     ]
    ]

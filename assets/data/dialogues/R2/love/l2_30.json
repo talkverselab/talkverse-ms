@@ -60,13 +60,13 @@
      ""
     ],
     [
-     "ketemu",
-     "ketemu",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
-     "tanggal",
-     "tanggal",
+     "tarikh",
+     "tarikh",
      ""
     ],
     [
@@ -86,13 +86,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "akhir",
-     "akhir",
+     "hujung",
+     "hujung",
      ""
     ],
     [
@@ -106,13 +106,8 @@
      ""
     ],
     [
-     "cocok",
-     "cocok",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "sesuai",
+     "sesuai",
      ""
     ]
    ]
@@ -127,8 +122,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Cocok",
-     "cocok",
+     "Sesuai",
+     "sesuai",
      ""
     ],
     [
@@ -137,7 +132,7 @@
      ""
     ],
     [
-     "tugas",
+     "tugasan",
      "tugas",
      ""
     ],
@@ -147,8 +142,8 @@
      ""
     ],
     [
-     "kota",
-     "kota",
+     "bandar",
+     "bandar",
      ""
     ]
    ]
@@ -163,22 +158,17 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "repot",
-     "repot",
+     "susah",
+     "susah",
      ""
     ],
     [
-     "diundur",
-     "undur",
+     "ditangguhkan",
+     "tangguh",
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ]
@@ -245,13 +235,8 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "ngapain",
-     "ngapain",
+     "apa",
+     "apa",
      ""
     ]
    ]
@@ -271,8 +256,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -286,8 +271,8 @@
      ""
     ],
     [
-     "catatan",
-     "catat",
+     "nota",
+     "nota",
      ""
     ]
    ]
@@ -302,18 +287,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "ditulis",
+     "tulis",
      "tulis",
      ""
     ],
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "bacain",
-     "bacain",
+     "bacakan",
+     "baca",
      ""
     ],
     [
@@ -333,8 +318,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Nomor",
-     "nomor",
+     "Nombor",
+     "nombor",
      ""
     ],
     [
@@ -348,13 +333,18 @@
      ""
     ],
     [
-     "pelan-pelan",
-     "pelan",
+     "perlahan-lahan",
+     "perlahan",
      ""
     ],
     [
-     "bandara",
-     "bandara",
+     "lapangan",
+     "lapang",
+     ""
+    ],
+    [
+     "terbang",
+     "terbang",
      ""
     ]
    ]
@@ -369,8 +359,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "nomor",
-     "nomor",
+     "nombor",
+     "nombor",
      ""
     ],
     [
@@ -395,18 +385,13 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Foto",
-     "foto",
+     "Bergambar",
+     "gambar",
      ""
     ],
     [
-     "bareng",
-     "bareng",
-     ""
-    ],
-    [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -415,8 +400,8 @@
      ""
     ],
     [
-     "kemarin",
-     "kemarin",
+     "semalam",
+     "malam",
      ""
     ]
    ]
@@ -431,18 +416,18 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Sisanya",
-     "sisa",
+     "lain",
+     "lain",
      ""
     ],
     [
-     "rahasia",
-     "rahasia",
+     "rahsia",
+     "rahsia",
      ""
     ],
     [
-     "kaget",
-     "kaget",
+     "terkejut",
+     "kejut",
      ""
     ],
     [

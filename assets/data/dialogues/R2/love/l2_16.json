@@ -55,8 +55,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -65,8 +65,13 @@
      ""
     ],
     [
-     "cek",
-     "cek",
+     "keledar",
+     "keledar",
+     ""
+    ],
+    [
+     "periksa",
+     "periksa",
      ""
     ],
     [
@@ -91,8 +96,8 @@
      ""
     ],
     [
-     "belum",
-     "belum",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -106,8 +111,8 @@
      ""
     ],
     [
-     "motor",
-     "motor",
+     "motosikal",
+     "motosikal",
      ""
     ],
     [
@@ -132,8 +137,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Gampang",
-     "gampang",
+     "Senang",
+     "senang",
      ""
     ],
     [
@@ -142,7 +147,12 @@
      ""
     ],
     [
-     "pegangan",
+     "lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "berpegang",
      "pegang",
      ""
     ]
@@ -158,7 +168,7 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Pegangan",
+     "Pegang",
      "pegang",
      ""
     ],
@@ -189,8 +199,8 @@
      ""
     ],
     [
-     "aman",
-     "aman",
+     "selamat",
+     "selamat",
      ""
     ]
    ]
@@ -215,8 +225,13 @@
      ""
     ],
     [
-     "ngebut",
-     "ngebut",
+     "bawa",
+     "bawa",
+     ""
+    ],
+    [
+     "laju-laju",
+     "laju",
      ""
     ],
     [
@@ -225,8 +240,8 @@
      ""
     ],
     [
-     "arah",
-     "arah",
+     "arus",
+     "arus",
      ""
     ]
    ]
@@ -241,13 +256,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Tenang",
-     "tenang",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
-     "motor",
-     "motor",
+     "motosikal",
+     "motosikal",
      ""
     ],
     [
@@ -256,23 +271,28 @@
      ""
     ],
     [
-     "pesawat",
-     "pesawat",
+     "kapal",
+     "kapal",
      ""
     ],
     [
-     "Untung",
-     "untung",
+     "terbang",
+     "terbang",
      ""
     ],
     [
-     "jalannya",
+     "baik",
+     "baik",
+     ""
+    ],
+    [
+     "jalan",
      "jalan",
      ""
     ],
     [
-     "sepi",
-     "sepi",
+     "lengang",
+     "lengang",
      ""
     ]
    ]
@@ -287,18 +307,18 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "anginnya",
+     "angin",
      "angin",
      ""
     ],
     [
-     "dingin",
-     "dingin",
+     "sejuk",
+     "sejuk",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
@@ -318,18 +338,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Makanya",
-     "makanya",
-     ""
-    ],
-    [
-     "pegangan",
+     "pegang",
      "pegang",
      ""
     ],
     [
-     "erat",
-     "erat",
+     "kuat-kuat",
+     "kuat",
      ""
     ],
     [
@@ -365,23 +380,28 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Ketahuan",
-     "tahu",
+     "Kantoi",
+     "kanto",
      ""
     ],
     [
-     "jantungku",
+     "jantung",
      "jantung",
      ""
     ],
     [
-     "deg-degannya",
-     "deg",
+     "berdebar-debar",
+     "debar",
      ""
     ],
     [
-     "parah",
-     "parah",
+     "teruk",
+     "teruk",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -396,8 +416,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Kerasa",
-     "rasa",
+     "Terasa",
+     "asa",
      ""
     ],
     [

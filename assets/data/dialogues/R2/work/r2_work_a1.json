@@ -56,8 +56,8 @@
      ""
     ],
     [
-     "kantor",
-     "kantor",
+     "pejabat",
+     "jabat",
      ""
     ]
    ]
@@ -125,18 +125,18 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "siap",
-     "siap",
+     "sedia",
+     "sedia",
      ""
     ],
     [
-     "dipakai",
-     "pakai",
+     "digunakan",
+     "guna",
      ""
     ]
    ]
@@ -154,7 +154,7 @@
    ],
    "lemmas": [
     [
-     "siapa",
+     "Siapa",
      "siapa",
      ""
     ],
@@ -164,13 +164,13 @@
      ""
     ],
     [
-     "kepala",
-     "kepala",
+     "ketua",
+     "ketua",
      ""
     ],
     [
-     "tim",
-     "tim",
+     "pasukan",
+     "pasu",
      ""
     ]
    ]
@@ -213,18 +213,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Tadi",
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "tadi",
      "tadi",
      ""
     ],
     [
-     "pagi",
-     "pagi",
-     ""
-    ],
-    [
-     "kira",
-     "kira",
+     "ingat",
+     "ingat",
      ""
     ],
     [
@@ -233,8 +233,8 @@
      ""
     ],
     [
-     "petugas",
-     "tugas",
+     "pekerja",
+     "kerja",
      ""
     ],
     [
@@ -260,13 +260,13 @@
      ""
     ],
     [
-     "kasih",
-     "kasih",
+     "bagi",
+     "bagi",
      ""
     ],
     [
-     "uang",
-     "uang",
+     "duit",
+     "duit",
      ""
     ],
     [
@@ -292,13 +292,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "kasih",
-     "kasih",
+     "bagi",
+     "bagi",
      ""
     ],
     [
@@ -307,8 +302,8 @@
      ""
     ],
     [
-     "motor",
-     "motor",
+     "motosikal",
+     "motosikal",
      ""
     ]
    ]
@@ -352,8 +347,8 @@
      ""
     ],
     [
-     "sungkan",
-     "sungkan",
+     "segan",
+     "segan",
      ""
     ]
    ]

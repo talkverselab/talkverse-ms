@@ -96,8 +96,8 @@
      ""
     ],
     [
-     "nungguin",
-     "nungguin",
+     "tunggu",
+     "tunggu",
      ""
     ],
     [
@@ -117,13 +117,13 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Sumpah",
-     "sumpah",
+     "Betul",
+     "betul",
      ""
     ],
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -134,6 +134,11 @@
     [
      "pagi",
      "pagi",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -148,23 +153,23 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
     [
-     "gini",
-     "gini",
+     "asyik",
+     "asyik",
      ""
     ],
     [
-     "selisih",
-     "selisih",
+     "tersilap",
+     "silap",
+     ""
+    ],
+    [
+     "masa",
+     "masa",
      ""
     ]
    ]
@@ -179,13 +184,13 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "Betul",
+     "betul",
      ""
     ],
     [
-     "Kemarin",
-     "kemarin",
+     "Semalam",
+     "malam",
      ""
     ],
     [
@@ -194,8 +199,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -246,7 +251,12 @@
      ""
     ],
     [
-     "dipisah",
+     "Rasa",
+     "rasa",
+     ""
+    ],
+    [
+     "dipisahkan",
      "pisah",
      ""
     ],
@@ -256,8 +266,8 @@
      ""
     ],
     [
-     "waktu",
-     "waktu",
+     "masa",
+     "masa",
      ""
     ]
    ]
@@ -272,18 +282,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "bayangin",
-     "bayangin",
+     "bayangkan",
+     "bayang",
      ""
     ],
     [
-     "misalnya",
-     "misal",
+     "katakan",
+     "kata",
      ""
     ],
     [
@@ -308,13 +318,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "ngapain",
-     "ngapain",
+     "Lepas",
+     "lepas",
      ""
     ],
     [
-     "gitu",
-     "gitu",
+     "apa",
+     "apa",
      ""
     ]
    ]
@@ -334,8 +344,8 @@
      ""
     ],
     [
-     "bareng",
-     "bareng",
+     "bagi",
+     "bagi",
      ""
     ],
     [
@@ -365,12 +375,12 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Aneh",
-     "aneh",
+     "Peliknya",
+     "pelik",
      ""
     ],
     [
-     "pagiku",
+     "pagi",
      "pagi",
      ""
     ],
@@ -391,13 +401,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Makanya",
-     "makanya",
-     ""
-    ],
-    [
-     "ponselku",
-     "ponselku",
+     "telefon",
+     "telefon",
      ""
     ],
     [
@@ -413,6 +418,11 @@
     [
      "jam",
      "jam",
+     ""
+    ],
+    [
+     "Satu",
+     "satu",
      ""
     ]
    ]

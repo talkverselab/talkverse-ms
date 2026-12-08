@@ -45,23 +45,23 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "foto",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ],
     [
-     "pantainya",
+     "pantai",
      "pantai",
      ""
     ],
     [
-     "bagus",
-     "bagus",
+     "cantik",
+     "cantik",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -76,8 +76,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -86,8 +91,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -102,18 +107,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "lagi",
-     "lagi",
-     ""
-    ],
-    [
-     "liburan",
-     "libur",
+     "bercuti",
+     "cut",
      ""
     ]
    ]
@@ -128,18 +128,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "foto",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ],
     [
      "tahun",
      "tahun",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ]
    ]
@@ -175,18 +175,13 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "kamar",
-     "kamar",
+     "bilik",
+     "bilik",
      ""
     ],
     [
-     "angin",
-     "angin",
-     ""
-    ],
-    [
-     "mati",
-     "mati",
+     "rosak",
+     "rosak",
      ""
     ]
    ]
@@ -201,18 +196,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Mau",
-     "mau",
-     ""
-    ],
-    [
-     "telepon",
-     "telepon",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "telefon",
+     "telefon",
      ""
     ],
     [
@@ -232,8 +217,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Terserah",
-     "serah",
+     "Suka",
+     "suka",
+     ""
+    ],
+    [
+     "hati",
+     "hati",
      ""
     ],
     [

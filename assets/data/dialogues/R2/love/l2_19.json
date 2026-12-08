@@ -65,8 +65,8 @@
      ""
     ],
     [
-     "ngomong",
-     "ngomong",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -91,8 +91,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "pakai",
-     "pakai",
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "minta",
+     "minta",
      ""
     ],
     [
@@ -103,6 +108,11 @@
     [
      "segala",
      "segala",
+     ""
+    ],
+    [
+     "Cakap",
+     "cakap",
      ""
     ]
    ]
@@ -122,8 +132,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -132,8 +142,13 @@
      ""
     ],
     [
-     "pusing",
-     "pusing",
+     "asyik",
+     "asyik",
+     ""
+    ],
+    [
+     "pening",
+     "pening",
      ""
     ]
    ]
@@ -148,8 +163,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Pusing",
-     "pusing",
+     "Pening",
+     "pening",
      ""
     ],
     [
@@ -158,18 +173,18 @@
      ""
     ],
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "minum",
-     "minum",
+     "makan",
+     "makan",
      ""
     ],
     [
-     "obat",
-     "obat",
+     "ubat",
+     "ubat",
      ""
     ]
    ]
@@ -194,22 +209,22 @@
      ""
     ],
     [
-     "gara-gara",
-     "gara",
+     "asyik",
+     "asyik",
      ""
     ],
     [
-     "mikirin",
-     "mikirin",
+     "fikir",
+     "fikir",
      ""
     ],
     [
-     "satu",
-     "satu",
+     "pasal",
+     "pasal",
      ""
     ],
     [
-     "orang",
+     "seorang",
      "orang",
      ""
     ]
@@ -238,11 +253,6 @@
      "kenal",
      "kenal",
      ""
-    ],
-    [
-     "nggak",
-     "nggak",
-     ""
     ]
    ]
   },
@@ -261,8 +271,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -297,11 +307,6 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "pinjam",
      "pinjam",
      ""
@@ -333,7 +338,7 @@
      ""
     ],
     [
-     "latihan",
+     "berlatih",
      "latih",
      ""
     ],
@@ -359,23 +364,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Pelan-pelan",
-     "pelan",
+     "Perlahan-lahan",
+     "perlahan",
      ""
     ],
     [
-     "Mau",
-     "mau",
-     ""
-    ],
-    [
-     "rekam",
-     "rekam",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "rakam",
+     "rakam",
      ""
     ],
     [
@@ -400,8 +395,8 @@
      ""
     ],
     [
-     "direkam",
-     "rekam",
+     "rakam",
+     "rakam",
      ""
     ],
     [
@@ -426,17 +421,17 @@
      ""
     ],
     [
-     "kira",
-     "kira",
+     "sangka",
+     "sangka",
      ""
     ],
     [
-     "tanda-tandanya",
+     "tanda-tanda",
      "tanda",
      ""
     ],
     [
-     "perasaanku",
+     "perasaan",
      "asa",
      ""
     ]

@@ -44,8 +44,13 @@
    "art": "assets/images/scenes/r1_study_a2_1.jpg",
    "lemmas": [
     [
-     "diem",
-     "diem",
+     "diam",
+     "diam",
+     ""
+    ],
+    [
+     "perpustakaan",
+     "pustaka",
      ""
     ]
    ],
@@ -61,11 +66,6 @@
    "tags": [],
    "art": "assets/images/scenes/r1_study_a2_1.jpg",
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
     [
      "maaf",
      "maaf",
@@ -113,18 +113,13 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "pengen",
-     "ken",
-     ""
-    ],
-    [
-     "kabur",
-     "kabur",
+     "lari",
+     "lari",
      ""
     ]
    ],
@@ -141,13 +136,18 @@
    "art": "assets/images/scenes/r1_study_a2_3.jpg",
    "lemmas": [
     [
-     "lucu",
-     "lucu",
+     "comel",
+     "comel",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
+     ""
+    ],
+    [
+     "bila",
+     "bila",
      ""
     ],
     [
@@ -169,8 +169,8 @@
    "art": "assets/images/scenes/r1_study_a2_3.jpg",
    "lemmas": [
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [

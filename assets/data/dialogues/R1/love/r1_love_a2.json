@@ -42,18 +42,13 @@
    "art": "assets/images/scenes/r1_love_a2_1.jpg",
    "lemmas": [
     [
-     "punya",
-     "punya",
+     "ada",
+     "ada",
      ""
     ],
     [
-     "pacar",
-     "pacar",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "pasangan",
+     "pasang",
      ""
     ]
    ],
@@ -70,13 +65,8 @@
    "art": "assets/images/scenes/r1_love_a2_1.jpg",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "punya",
-     "punya",
+     "ada",
+     "ada",
      ""
     ],
     [
@@ -98,8 +88,8 @@
    "art": "assets/images/scenes/r1_love_a2_2.jpg",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "ada",
+     "ada",
      ""
     ],
     [
@@ -131,8 +121,8 @@
      ""
     ],
     [
-     "punya",
-     "punya",
+     "ada",
+     "ada",
      ""
     ]
    ],
@@ -154,17 +144,17 @@
      ""
     ],
     [
-     "nungguin",
-     "nungguin",
+     "tunggu",
+     "tunggu",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat-sangat",
+     "sangat",
      ""
     ],
     [
-     "kopiku",
+     "kopi",
      "kopi",
      ""
     ]
@@ -182,18 +172,13 @@
    "art": "assets/images/scenes/r1_love_a2_3.jpg",
    "lemmas": [
     [
-     "Kopimu",
+     "Kopi",
      "kopi",
      ""
     ],
     [
-     "udah",
-     "udah",
-     ""
-    ],
-    [
-     "datang",
-     "datang",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -215,8 +200,8 @@
    "art": "assets/images/scenes/r1_love_a2_4.jpg",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -225,13 +210,8 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
-     ""
-    ],
-    [
-     "gitu",
-     "gitu",
+     "tengok",
+     "tengok",
      ""
     ]
    ],
@@ -248,12 +228,12 @@
    "art": "assets/images/scenes/r1_love_a2_4.jpg",
    "lemmas": [
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "kopimu",
+     "kopi",
      "kopi",
      ""
     ]

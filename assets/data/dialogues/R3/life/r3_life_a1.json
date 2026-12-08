@@ -44,23 +44,18 @@
      ""
     ],
     [
-     "habis",
-     "habis",
+     "tamat",
+     "tamat",
      ""
     ],
     [
-     "akhir",
-     "akhir",
+     "hujung",
+     "hujung",
      ""
     ],
     [
      "bulan",
      "bulan",
-     ""
-    ],
-    [
-     "Nak",
-     "nak",
      ""
     ]
    ]
@@ -76,23 +71,18 @@
    "tags": [],
    "lemmas": [
     [
-     "mau",
-     "mau",
+     "lanjutkan",
+     "lanjut",
      ""
     ],
     [
-     "perpanjang",
-     "panjang",
-     ""
-    ],
-    [
-     "satu",
-     "satu",
-     ""
-    ],
-    [
+     "setahun",
      "tahun",
-     "tahun",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
      ""
     ]
    ]
@@ -128,8 +118,8 @@
      ""
     ],
     [
-     "persen",
-     "persen",
+     "peratus",
+     "atus",
      ""
     ]
    ]
@@ -179,13 +169,13 @@
    ],
    "lemmas": [
     [
-     "Biaya",
-     "biaya",
+     "Kos",
+     "kos",
      ""
     ],
     [
-     "listrik",
-     "listrik",
+     "elektrik",
+     "elektrik",
      ""
     ],
     [
@@ -194,13 +184,13 @@
      ""
     ],
     [
-     "naik",
-     "naik",
+     "semua",
+     "semua",
      ""
     ],
     [
-     "semua",
-     "semua",
+     "naik",
+     "naik",
      ""
     ]
    ]
@@ -218,13 +208,13 @@
    ],
    "lemmas": [
     [
-     "Bisa",
-     "bisa",
+     "Boleh",
+     "boleh",
      ""
     ],
     [
-     "dinegosiasikan",
-     "negosiasi",
+     "dirunding",
+     "runding",
      ""
     ]
    ]
@@ -240,23 +230,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Nak",
-     "nak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "pandai",
+     "pandai",
      ""
     ],
     [
      "masak",
      "masak",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ]
    ]
@@ -299,13 +279,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Istri",
-     "istri",
+     "Isteri",
+     "isteri",
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ],
     [
@@ -336,8 +316,8 @@
    "tags": [],
    "lemmas": [
     [
-     "butuh",
-     "butuh",
+     "perlukan",
+     "perlu",
      ""
     ],
     [
@@ -383,11 +363,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "naik",
      "naik",
      ""
@@ -427,7 +402,7 @@
    "tags": [],
    "lemmas": [
     [
-     "Asal",
+     "Asalkan",
      "asal",
      ""
     ],
@@ -442,8 +417,8 @@
      ""
     ],
     [
-     "instan",
-     "instan",
+     "segera",
+     "segera",
      ""
     ],
     [

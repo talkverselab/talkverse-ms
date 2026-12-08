@@ -50,13 +50,8 @@
      ""
     ],
     [
-     "olahraga",
-     "olahraga",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "sukan",
+     "sukan",
      ""
     ]
    ]
@@ -110,11 +105,6 @@
      "Betul",
      "betul",
      ""
-    ],
-    [
-     "banget",
-     "banget",
-     ""
     ]
    ]
   },
@@ -133,13 +123,13 @@
      ""
     ],
     [
-     "disuruh",
-     "suruh",
+     "doktor",
+     "doktor",
      ""
     ],
     [
-     "dokter",
-     "dokter",
+     "suruh",
+     "suruh",
      ""
     ]
    ]
@@ -154,13 +144,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "gitu",
-     "gitu",
+     "Jauh",
+     "jauh",
      ""
     ],
     [
-     "jauh",
-     "jauh",
+     "larinya",
+     "lari",
      ""
     ]
    ]
@@ -175,13 +165,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "warung",
-     "warung",
+     "kedai",
+     "kedai",
      ""
     ],
     [
      "depan",
      "depan",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ],
     [
@@ -227,13 +222,18 @@
      ""
     ],
     [
-     "gorengan",
+     "pisang",
+     "pisang",
+     ""
+    ],
+    [
+     "goreng",
      "goreng",
      ""
     ],
     [
-     "butuh",
-     "butuh",
+     "perlu",
+     "perlu",
      ""
     ],
     [

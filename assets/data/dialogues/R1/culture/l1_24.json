@@ -45,18 +45,18 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "libur",
-     "libur",
+     "cuti",
+     "cuti",
      ""
     ],
     [
-     "biasanya",
-     "biasa",
+     "selalunya",
+     "selalu",
      ""
     ],
     [
-     "ngapain",
-     "ngapain",
+     "apa",
+     "apa",
      ""
     ]
    ]
@@ -71,8 +71,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Rebahan",
-     "rebah",
+     "Baring",
+     "baring",
      ""
     ],
     [
@@ -97,11 +97,6 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "keluar",
      "keluar",
      ""
@@ -112,8 +107,8 @@
      ""
     ],
     [
-     "sekali",
-     "sekali",
+     "langsung",
+     "langsung",
      ""
     ]
    ]
@@ -154,13 +149,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
      "tahun",
      "tahun",
+     ""
+    ],
+    [
+     "lepas",
+     "lepas",
      ""
     ]
    ]
@@ -175,18 +175,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "besok",
-     "besok",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "esok",
+     "esok",
      ""
     ],
     [
@@ -206,13 +196,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "tumben",
-     "tumben",
+     "jarang",
+     "jarang",
      ""
     ],
     [
-     "Mau",
-     "mau",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -237,13 +227,18 @@
      ""
     ],
     [
+     "pintu",
+     "pintu",
+     ""
+    ],
+    [
      "ambil",
      "ambil",
      ""
     ],
     [
-     "paket",
-     "paket",
+     "parcel",
+     "parcel",
      ""
     ]
    ]

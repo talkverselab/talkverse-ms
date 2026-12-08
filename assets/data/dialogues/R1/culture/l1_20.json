@@ -55,13 +55,8 @@
      ""
     ],
     [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
-     "apa",
-     "apa",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -86,8 +81,8 @@
      ""
     ],
     [
-     "galau",
-     "galau",
+     "jiwang",
+     "jiwang",
      ""
     ],
     [
@@ -107,8 +102,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "habis",
-     "habis",
+     "baru",
+     "baru",
      ""
     ],
     [
@@ -117,8 +112,13 @@
      ""
     ],
     [
-     "pacar",
-     "pacar",
+     "teman",
+     "teman",
+     ""
+    ],
+    [
+     "lelaki",
+     "lelaki",
      ""
     ]
    ]
@@ -133,18 +133,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Pacar",
-     "pacar",
+     "Teman",
+     "teman",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "lelaki",
+     "lelaki",
      ""
     ],
     [
-     "punya",
-     "punya",
+     "ada",
+     "ada",
      ""
     ]
    ]
@@ -158,6 +158,11 @@
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
+    [
+     "Habis",
+     "habis",
+     ""
+    ],
     [
      "kenapa",
      "kenapa",
@@ -190,12 +195,12 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Enak",
-     "enak",
+     "Best",
+     "best",
      ""
     ],
     [
-     "didengar",
+     "dengar",
      "dengar",
      ""
     ],
@@ -215,8 +220,8 @@
      ""
     ],
     [
-     "hangat",
-     "hangat",
+     "panas",
+     "panas",
      ""
     ]
    ]
@@ -231,18 +236,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "jadi",
-     "jadi",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "coba",
-     "coba",
+     "cuba",
+     "cuba",
      ""
     ]
    ]
@@ -257,8 +252,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Siapin",
-     "siapin",
+     "Sediakan",
+     "sedia",
      ""
     ],
     [

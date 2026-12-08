@@ -65,23 +65,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "dulu",
-     "dulu",
+     "mari",
+     "mari",
      ""
     ],
     [
-     "mau",
-     "mau",
+     "kejap",
+     "kejap",
      ""
     ],
     [
-     "kenalin",
-     "kenalin",
+     "kenalkan",
+     "kenal",
      ""
     ],
     [
-     "temanku",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ]
    ]
@@ -96,8 +96,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Teman",
-     "teman",
+     "Kawan",
+     "kawan",
      ""
     ],
     [
@@ -132,18 +132,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "kawan",
+     "kawan",
      ""
     ],
     [
-     "teman",
-     "teman",
-     ""
-    ],
-    [
-     "spesial",
-     "spesial",
+     "istimewa",
+     "istimewa",
      ""
     ],
     [
@@ -157,8 +152,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -173,18 +168,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Teman",
-     "teman",
+     "Kawan",
+     "kawan",
      ""
     ],
     [
-     "spesial",
-     "spesial",
+     "istimewa",
+     "istimewa",
      ""
     ],
     [
-     "calon",
-     "calon",
+     "bakal",
+     "bakal",
      ""
     ]
    ]
@@ -199,8 +194,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Hus",
-     "hus",
+     "Shh",
+     "shh",
      ""
     ],
     [
@@ -209,8 +204,13 @@
      ""
     ],
     [
-     "Teman",
-     "teman",
+     "Kawan",
+     "kawan",
+     ""
+    ],
+    [
+     "sejak",
+     "sejak",
      ""
     ],
     [
@@ -219,18 +219,13 @@
      ""
     ],
     [
-     "suster",
-     "suster",
+     "jururawat",
+     "jururawat",
      ""
     ],
     [
      "klinik",
      "klinik",
-     ""
-    ],
-    [
-     "dekat",
-     "dekat",
      ""
     ]
    ]
@@ -245,8 +240,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Suster",
-     "suster",
+     "Jururawat",
+     "jururawat",
      ""
     ],
     [
@@ -255,8 +250,8 @@
      ""
     ],
     [
-     "apotek",
-     "apotek",
+     "farmasi",
+     "farmasi",
      ""
     ]
    ]
@@ -271,12 +266,12 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "Kenapa",
+     "kenapa",
      ""
     ],
     [
-     "mukamu",
+     "muka",
      "muka",
      ""
     ],
@@ -307,23 +302,33 @@
      ""
     ],
     [
-     "disuntik",
+     "lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "kena",
+     "kena",
+     ""
+    ],
+    [
+     "suntik",
      "suntik",
      ""
     ],
     [
-     "teriak",
-     "teriak",
+     "menjerit",
+     "jerit",
      ""
     ],
     [
-     "kencang",
-     "kencang",
+     "kuat",
+     "kuat",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -348,13 +353,13 @@
      ""
     ],
     [
-     "pasien",
-     "pasien",
+     "pesakit",
+     "sakit",
      ""
     ],
     [
-     "teriak",
-     "teriak",
+     "menjerit",
+     "jerit",
      ""
     ]
    ]
@@ -379,8 +384,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -410,8 +415,8 @@
      ""
     ],
     [
-     "kaget",
-     "kaget",
+     "terkejut",
+     "kejut",
      ""
     ]
    ]
@@ -426,13 +431,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ],
     [
-     "Bilang",
-     "bilang",
+     "Cakap",
+     "cakap",
      ""
     ],
     [
@@ -462,18 +467,18 @@
      ""
     ],
     [
-     "dikit",
-     "dikit",
+     "sikit",
+     "sikit",
      ""
     ],
     [
-     "makanannya",
+     "makanan",
      "makan",
      ""
     ],
     [
-     "gratis",
-     "gratis",
+     "percuma",
+     "percuma",
      ""
     ]
    ]
@@ -488,8 +493,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -503,13 +508,13 @@
      ""
     ],
     [
-     "soal",
-     "soal",
+     "pasal",
+     "pasal",
      ""
     ],
     [
-     "suntik",
-     "suntik",
+     "suntikan",
+     "sunti",
      ""
     ]
    ]
@@ -524,18 +529,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Telat",
-     "telat",
+     "Lambat",
+     "lambat",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ]
    ]

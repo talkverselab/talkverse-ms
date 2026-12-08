@@ -50,7 +50,7 @@
      ""
     ],
     [
-     "kenal",
+     "perkenalan",
      "kenal",
      ""
     ]
@@ -66,13 +66,18 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "senang",
-     "senang",
+     "Helo",
+     "helo",
      ""
     ],
     [
-     "kenalan",
-     "kenal",
+     "gembira",
+     "gembira",
+     ""
+    ],
+    [
+     "berkenalan",
+     "nal",
      ""
     ]
    ]
@@ -92,18 +97,18 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "oke",
-     "oke",
+     "bagus",
+     "bagus",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -118,23 +123,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
      ""
     ],
     [
-     "masih",
-     "masih",
-     ""
-    ],
-    [
-     "kurang",
-     "kurang",
-     ""
-    ],
-    [
-     "ngerti",
-     "ngerti",
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -143,8 +138,13 @@
      ""
     ],
     [
-     "hal",
-     "hal",
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "faham",
+     "faham",
      ""
     ]
    ]
@@ -159,23 +159,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
     [
-     "belajarnya",
+     "belajar",
      "ajar",
      ""
     ],
     [
-     "pelan-pelan",
-     "pelan",
+     "perlahan-lahan",
+     "perlahan",
      ""
     ]
    ]
@@ -189,11 +184,6 @@
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
-    [
-     "iya",
-     "iya",
-     ""
-    ],
     [
      "maksudnya",
      "maksud",
@@ -216,23 +206,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "bisa",
-     "bisa",
-     ""
-    ],
-    [
-     "langsung",
-     "langsung",
+     "mana",
+     "mana",
      ""
     ],
     [
      "tahu",
      "tahu",
-     ""
-    ],
-    [
-     "jadi",
-     "jadi",
      ""
     ],
     [
@@ -257,8 +237,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Ternyata",
-     "nyata",
+     "Rupa-rupanya",
+     "rupa",
      ""
     ],
     [
@@ -267,13 +247,13 @@
      ""
     ],
     [
-     "kamusnya",
+     "kamus",
      "kamus",
      ""
     ],
     [
-     "benar",
-     "benar",
+     "betul",
+     "betul",
      ""
     ]
    ]

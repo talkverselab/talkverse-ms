@@ -43,18 +43,13 @@
    "art": "assets/images/scenes/r1_love_a1_1.jpg",
    "lemmas": [
     [
-     "Kursinya",
-     "kursi",
+     "Kerusi",
+     "kerusi",
      ""
     ],
     [
      "kosong",
      "kosong",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ]
    ],
@@ -70,11 +65,6 @@
    "tags": [],
    "art": "assets/images/scenes/r1_love_a1_1.jpg",
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
     [
      "kosong",
      "kosong",
@@ -94,8 +84,13 @@
    "art": "assets/images/scenes/r1_love_a1_2.jpg",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
      ""
     ]
    ],
@@ -112,18 +107,23 @@
    "art": "assets/images/scenes/r1_love_a1_2.jpg",
    "lemmas": [
     [
-     "Lumayan",
-     "lumayan",
+     "Boleh",
+     "boleh",
      ""
     ],
     [
-     "enak",
-     "enak",
+     "tahan",
+     "tahan",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sedap",
+     "sedap",
+     ""
+    ],
+    [
+     "sangat",
+     "sangat",
      ""
     ]
    ],
@@ -142,6 +142,11 @@
     [
      "Tiap",
      "tiap",
+     ""
+    ],
+    [
+     "datang",
+     "datang",
      ""
     ],
     [
@@ -168,6 +173,11 @@
    "art": "assets/images/scenes/r1_love_a1_3.jpg",
    "lemmas": [
     [
+     "habis",
+     "habis",
+     ""
+    ],
+    [
      "apa",
      "apa",
      ""
@@ -191,8 +201,8 @@
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
      ""
     ]
    ],

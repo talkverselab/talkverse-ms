@@ -65,8 +65,8 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "taplak",
-     "taplak",
+     "alas",
+     "alas",
      ""
     ],
     [
@@ -101,18 +101,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "gede",
-     "gede",
+     "besar",
+     "besar",
      ""
     ],
     [
-     "seratus",
-     "ratus",
-     ""
-    ],
-    [
-     "lima",
-     "lima",
+     "tujuh",
+     "tujuh",
      ""
     ],
     [
@@ -121,8 +116,13 @@
      ""
     ],
     [
-     "ribu",
-     "ribu",
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "ringgit",
+     "ringgit",
      ""
     ]
    ]
@@ -142,18 +142,13 @@
      ""
     ],
     [
-     "Bisa",
-     "bisa",
+     "Boleh",
+     "boleh",
      ""
     ],
     [
      "kurang",
      "kurang",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ]
    ]
@@ -188,8 +183,8 @@
      ""
     ],
     [
-     "pabrik",
-     "pabrik",
+     "kilang",
+     "kilang",
      ""
     ]
    ]
@@ -204,8 +199,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Sembilan",
-     "sembilan",
+     "Empat",
+     "empat",
      ""
     ],
     [
@@ -214,8 +209,13 @@
      ""
     ],
     [
-     "ribu",
-     "ribu",
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "ringgit",
+     "ringgit",
      ""
     ],
     [
@@ -266,23 +266,23 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Seratus",
-     "ratus",
+     "Lima",
+     "lima",
      ""
     ],
     [
-     "ribu",
-     "ribu",
+     "puluh",
+     "puluh",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "ringgit",
+     "ringgit",
      ""
     ],
     [
-     "nawar",
-     "nawar",
+     "tawar",
+     "tawar",
      ""
     ],
     [
@@ -325,6 +325,11 @@
      "hari",
      "hari",
      ""
+    ],
+    [
+     "tau",
+     "tau",
+     ""
     ]
    ]
   },
@@ -338,13 +343,13 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Jadi",
-     "jadi",
+     "Habis",
+     "habis",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "Jadi",
+     "jadi",
      ""
     ],
     [
@@ -364,23 +369,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Justru",
-     "justru",
-     ""
-    ],
-    [
      "penglaris",
      "laris",
      ""
     ],
     [
-     "kasih",
-     "kasih",
+     "bagi",
+     "bagi",
      ""
     ],
     [
-     "delapan",
-     "delapan",
+     "empat",
+     "empat",
      ""
     ],
     [
@@ -389,8 +389,8 @@
      ""
     ],
     [
-     "ribu",
-     "ribu",
+     "ringgit",
+     "ringgit",
      ""
     ]
    ]
@@ -405,8 +405,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "malah",
-     "malah",
+     "kenapa",
+     "kenapa",
      ""
     ],
     [
@@ -417,6 +417,11 @@
     [
      "murah",
      "murah",
+     ""
+    ],
+    [
+     "daripada",
+     "daripada",
      ""
     ],
     [
@@ -441,8 +446,8 @@
      ""
     ],
     [
-     "nawarnya",
-     "nawarnya",
+     "tawar",
+     "tawar",
      ""
     ],
     [
@@ -456,8 +461,8 @@
      ""
     ],
     [
-     "senang",
-     "senang",
+     "gembira",
+     "gembira",
      ""
     ]
    ]
@@ -487,8 +492,8 @@
      ""
     ],
     [
-     "teman",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ]
    ]
@@ -503,8 +508,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "intinya",
-     "inti",
+     "intipatinya",
+     "intipati",
      ""
     ],
     [
@@ -524,8 +529,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "ternyata",
-     "nyata",
+     "rupa-rupanya",
+     "rupa",
      ""
     ],
     [

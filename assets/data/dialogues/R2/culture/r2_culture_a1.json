@@ -40,18 +40,23 @@
    ],
    "lemmas": [
     [
-     "mau",
-     "mau",
+     "balik",
+     "balik",
      ""
     ],
     [
-     "mudik",
-     "mudik",
+     "kampung",
+     "kampung",
      ""
     ],
     [
-     "tiketnya",
      "tiket",
+     "tiket",
+     ""
+    ],
+    [
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -72,12 +77,12 @@
    "tags": [],
    "lemmas": [
     [
-     "Kasihan",
-     "kasihan",
+     "Kesian",
+     "kesi",
      ""
     ],
     [
-     "rumahmu",
+     "rumah",
      "rumah",
      ""
     ],
@@ -99,13 +104,8 @@
    "tags": [],
    "lemmas": [
     [
-     "mama",
-     "mama",
-     ""
-    ],
-    [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -114,8 +114,8 @@
      ""
     ],
     [
-     "opor",
-     "opor",
+     "rendang",
+     "rendang",
      ""
     ]
    ]
@@ -131,13 +131,18 @@
    "tags": [],
    "lemmas": [
     [
-     "pakai",
-     "pakai",
+     "balik",
+     "balik",
      ""
     ],
     [
-     "mobil",
-     "mobil",
+     "guna",
+     "guna",
+     ""
+    ],
+    [
+     "kereta",
+     "kereta",
      ""
     ],
     [
@@ -160,7 +165,7 @@
    ],
    "lemmas": [
     [
-     "Ikut",
+     "ikut",
      "ikut",
      ""
     ],
@@ -214,12 +219,7 @@
    "tags": [],
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
@@ -229,13 +229,13 @@
      ""
     ],
     [
-     "camilan",
-     "camil",
+     "banyak",
+     "banyak",
      ""
     ],
     [
-     "banyak",
-     "banyak",
+     "snek",
+     "snek",
      ""
     ]
    ]
@@ -256,18 +256,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "bisa",
-     "bisa",
-     ""
-    ],
-    [
-     "nyetir",
-     "nyetir",
+     "memandu",
+     "pandu",
      ""
     ]
    ]
@@ -293,8 +288,8 @@
      ""
     ],
     [
-     "supir",
-     "supir",
+     "pemandu",
+     "pandu",
      ""
     ]
    ]

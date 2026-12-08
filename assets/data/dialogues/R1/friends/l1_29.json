@@ -45,23 +45,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "fotonya",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ],
     [
-     "bagus",
-     "bagus",
+     "cantik",
+     "cantik",
      ""
     ],
     [
-     "bahagia",
-     "bahagia",
+     "gembira",
+     "gembira",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -76,17 +76,22 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
      ""
     ],
     [
-     "kamar",
-     "kamar",
+     "kasih",
+     "kasih",
      ""
     ],
     [
-     "baruku",
+     "bilik",
+     "bilik",
+     ""
+    ],
+    [
+     "baru",
      "baru",
      ""
     ]
@@ -102,18 +107,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Kamarnya",
-     "kamar",
+     "Bilik",
+     "bilik",
      ""
     ],
     [
-     "rapi",
-     "rapi",
+     "kemas",
+     "kemas",
      ""
     ],
     [
-     "iri",
-     "iri",
+     "cemburu",
+     "cemburu",
      ""
     ]
    ]
@@ -128,18 +133,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Soalnya",
-     "soal",
+     "kemas",
+     "kemas",
      ""
     ],
     [
-     "rapi",
-     "rapi",
-     ""
-    ],
-    [
-     "foto",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ]
    ]
@@ -159,8 +159,8 @@
      ""
     ],
     [
-     "berantakan",
-     "beranta",
+     "bersepah",
+     "sepah",
      ""
     ]
    ]
@@ -185,8 +185,8 @@
      ""
     ],
     [
-     "kudorong",
-     "kudorong",
+     "tolak",
+     "tolak",
      ""
     ],
     [
@@ -211,23 +211,23 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Pantas",
-     "pantas",
+     "Patutlah",
+     "patut",
      ""
     ],
     [
-     "tumpukan",
-     "tumpu",
+     "longgokan",
+     "longgok",
      ""
     ],
     [
-     "bajunya",
+     "baju",
      "baju",
      ""
     ],
     [
-     "kelihatan",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -247,13 +247,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "bakal",
-     "bakal",
-     ""
-    ],
-    [
-     "kuhapus",
-     "kuhapus",
+     "padam",
+     "padam",
      ""
     ],
     [

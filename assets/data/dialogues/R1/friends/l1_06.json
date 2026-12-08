@@ -91,8 +91,8 @@
      ""
     ],
     [
-     "diam",
-     "diam",
+     "senyap",
+     "senyap",
      ""
     ]
    ]
@@ -112,13 +112,13 @@
      ""
     ],
     [
-     "kemarin-kemarin",
-     "kemarin",
+     "beberapa",
+     "beberapa",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "hari",
+     "hari",
      ""
     ],
     [
@@ -127,8 +127,8 @@
      ""
     ],
     [
-     "waktu",
-     "waktu",
+     "masa",
+     "masa",
      ""
     ]
    ]
@@ -148,8 +148,8 @@
      ""
     ],
     [
-     "kira",
-     "kira",
+     "sangka",
+     "sangka",
      ""
     ],
     [
@@ -169,13 +169,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "nungguin",
-     "nungguin",
+     "tunggu",
+     "tunggu",
      ""
     ]
    ]
@@ -190,18 +185,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "berharap",
      "harap",
      ""
     ],
     [
-     "sedikit",
-     "sedikit",
+     "sikit",
+     "sikit",
      ""
     ]
    ]
@@ -216,12 +206,12 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Sedikit",
-     "sedikit",
+     "Sikit",
+     "sikit",
      ""
     ],
     [
-     "seberapa",
+     "berapa",
      "berapa",
      ""
     ],
@@ -242,8 +232,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Cek",
-     "cek",
+     "Tengok",
+     "tengok",
      ""
     ],
     [
@@ -252,7 +242,7 @@
      ""
     ],
     [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ],
@@ -262,8 +252,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ]
    ]

@@ -63,8 +63,8 @@
    "art": "assets/images/scenes/r1_friends_a2_1.jpg",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -73,13 +73,8 @@
      ""
     ],
     [
-     "bagus",
-     "bagus",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "sedap",
+     "sedap",
      ""
     ]
    ],
@@ -152,13 +147,18 @@
      ""
     ],
     [
-     "tetangga",
-     "tetangga",
+     "jiran",
+     "jiran",
      ""
     ],
     [
-     "ketok",
-     "ketok",
+     "asyik",
+     "asyik",
+     ""
+    ],
+    [
+     "ketuk",
+     "ketuk",
      ""
     ]
    ],
@@ -175,13 +175,13 @@
    "art": "assets/images/scenes/r1_friends_a2_3.jpg",
    "lemmas": [
     [
-     "bilang",
-     "bilang",
+     "kata",
+     "kata",
      ""
     ],
     [
-     "harus",
-     "harus",
+     "mesti",
+     "mesti",
      ""
     ],
     [
@@ -203,28 +203,18 @@
    "art": "assets/images/scenes/r1_friends_a2_4.jpg",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "bisa",
-     "bisa",
-     ""
-    ],
-    [
-     "Lebih",
-     "lebih",
-     ""
-    ],
-    [
-     "kenceng",
-     "kenceng",
-     ""
-    ],
-    [
+     "Lagi",
      "lagi",
-     "lagi",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
      ""
     ]
    ],

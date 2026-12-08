@@ -45,13 +45,13 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "ngantuk",
-     "ngantuk",
+     "mengantuk",
+     "antuk",
      ""
     ]
    ]
@@ -66,8 +66,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -76,8 +76,8 @@
      ""
     ],
     [
-     "lanjut",
-     "lanjut",
+     "sambung",
+     "sambung",
      ""
     ]
    ]
@@ -92,8 +92,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -128,11 +128,6 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "ngomong-ngomong",
-     "ngomong",
-     ""
-    ],
-    [
      "tadi",
      "tadi",
      ""
@@ -159,13 +154,8 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "katanya",
      "kata",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "kata",
      ""
     ],
     [
@@ -185,8 +175,8 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Belum",
-     "belum",
+     "Tadi",
+     "tadi",
      ""
     ],
     [
@@ -197,11 +187,6 @@
     [
      "tanya",
      "tanya",
-     ""
-    ],
-    [
-     "tadi",
-     "tadi",
      ""
     ]
    ]
@@ -226,8 +211,8 @@
      ""
     ],
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -261,11 +246,6 @@
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
     [
      "satu",
      "satu",

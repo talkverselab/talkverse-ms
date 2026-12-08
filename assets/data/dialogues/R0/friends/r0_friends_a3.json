@@ -46,8 +46,13 @@
      ""
     ],
     [
-     "fotokan",
-     "foto",
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "gambar",
+     "gambar",
      ""
     ]
    ]
@@ -101,13 +106,13 @@
      ""
     ],
     [
-     "ekspresi",
-     "ekspresi",
+     "muka",
+     "muka",
      ""
     ],
     [
-     "jelek",
-     "jelek",
+     "best",
+     "best",
      ""
     ]
    ]
@@ -123,13 +128,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "capek",
-     "capek",
+     "penat",
+     "penat",
      ""
     ]
    ]

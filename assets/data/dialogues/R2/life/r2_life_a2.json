@@ -45,13 +45,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "aircond",
+     "aircond",
      ""
     ],
     [
-     "nyala",
-     "nyala",
+     "hidup",
+     "hidup",
      ""
     ]
    ]
@@ -67,13 +67,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Baterai",
-     "baterai",
+     "Bateri",
+     "bateri",
      ""
     ],
     [
-     "remot",
-     "remot",
+     "remote",
+     "remote",
+     ""
+    ],
+    [
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -82,8 +87,8 @@
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -109,8 +114,8 @@
      ""
     ],
     [
-     "baterai",
-     "baterai",
+     "bateri",
+     "bateri",
      ""
     ],
     [
@@ -141,13 +146,13 @@
      ""
     ],
     [
-     "sekali",
-     "sekali",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -208,8 +213,8 @@
      ""
     ],
     [
-     "nunggu",
-     "nunggu",
+     "tunggu",
+     "tunggu",
      ""
     ],
     [
@@ -218,13 +223,13 @@
      ""
     ],
     [
-     "es",
-     "es",
+     "teh",
+     "teh",
      ""
     ],
     [
-     "teh",
-     "teh",
+     "ais",
+     "ais",
      ""
     ]
    ]
@@ -239,11 +244,6 @@
    "emotion": "warm",
    "tags": [],
    "lemmas": [
-    [
-     "Mau",
-     "mau",
-     ""
-    ],
     [
      "gula",
      "gula",

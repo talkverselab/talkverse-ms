@@ -71,12 +71,12 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Lagi",
-     "lagi",
+     "Tengah",
+     "tengah",
      ""
     ],
     [
-     "jalan",
+     "perjalanan",
      "jalan",
      ""
     ]
@@ -97,8 +97,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -118,8 +118,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Pukul",
+     "pukul",
      ""
     ],
     [
@@ -143,8 +143,8 @@
      ""
     ],
     [
-     "kantor",
-     "kantor",
+     "pejabat",
+     "jabat",
      ""
     ]
    ]
@@ -159,13 +159,13 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Pulang",
-     "pulang",
+     "Balik",
+     "balik",
      ""
     ],
     [
-     "sendirian",
-     "sendiri",
+     "seorang",
+     "orang",
      ""
     ]
    ]
@@ -180,13 +180,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "terima",
+     "terima",
      ""
     ],
     [
-     "makasih",
-     "makasih",
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -211,18 +211,23 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "ampun",
-     "ampun",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
-     "kelewatan",
-     "lewat",
+     "terlepas",
+     "lepas",
      ""
     ],
     [
-     "halte",
-     "halte",
+     "perhentian",
+     "henti",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
      ""
     ]
    ]
@@ -247,18 +252,13 @@
      ""
     ],
     [
-     "baru",
-     "baru",
-     ""
-    ],
-    [
      "nanti",
      "nanti",
      ""
     ],
     [
-     "chat",
-     "chat",
+     "sembang",
+     "sembang",
      ""
     ],
     [

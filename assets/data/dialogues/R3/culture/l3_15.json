@@ -75,18 +75,23 @@
      ""
     ],
     [
-     "earphone",
-     "earphone",
+     "fon",
+     "fon",
      ""
     ],
     [
-     "Lagi",
-     "lagi",
+     "telinga",
+     "telinga",
      ""
     ],
     [
-     "dengerin",
-     "dengerin",
+     "Tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "dengar",
+     "dengar",
      ""
     ],
     [
@@ -106,28 +111,23 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Ada",
-     "ada",
+     "Rahsia",
+     "rahsia",
      ""
     ],
     [
-     "pasti",
-     "pasti",
+     "mesti",
+     "mesti",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "akan",
+     "akan",
      ""
     ],
     [
-     "bakal",
-     "bakal",
-     ""
-    ],
-    [
-     "nyangka",
-     "nyangka",
+     "sangka",
+     "sangka",
      ""
     ]
    ]
@@ -142,13 +142,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Pasti",
-     "pasti",
+     "Mesti",
+     "mesti",
      ""
     ],
     [
-     "musik",
-     "musik",
+     "muzik",
+     "muzik",
      ""
     ],
     [
@@ -157,8 +157,8 @@
      ""
     ],
     [
-     "teriak-teriak",
-     "teriak",
+     "menjerit-jerit",
+     "jerit",
      ""
     ]
    ]
@@ -183,8 +183,8 @@
      ""
     ],
     [
-     "dengerin",
-     "dengerin",
+     "dengar",
+     "dengar",
      ""
     ],
     [
@@ -209,8 +209,8 @@
      ""
     ],
     [
-     "lawas",
-     "lawas",
+     "lama",
+     "lama",
      ""
     ]
    ]
@@ -235,13 +235,8 @@
      ""
     ],
     [
-     "kesukaan",
-     "suka",
-     ""
-    ],
-    [
-     "budeku",
-     "bude",
+     "kegemaran",
+     "gemar",
      ""
     ],
     [
@@ -261,18 +256,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Bude",
-     "bude",
+     "selalu",
+     "selalu",
      ""
     ],
     [
-     "sering",
-     "sering",
-     ""
-    ],
-    [
-     "ceritain",
-     "ceritain",
+     "ceritakan",
+     "cerita",
      ""
     ]
    ]
@@ -287,28 +277,28 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "Dulu",
      "dulu",
      ""
     ],
     [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ],
     [
-     "diajak",
-     "ajak",
+     "kali",
+     "kali",
      ""
     ],
     [
-     "belanja",
-     "belanja",
+     "ikut",
+     "ikut",
+     ""
+    ],
+    [
+     "pergi",
+     "pergi",
      ""
     ],
     [
@@ -317,17 +307,12 @@
      ""
     ],
     [
-     "bude",
-     "bude",
+     "mesti",
+     "mesti",
      ""
     ],
     [
-     "selalu",
-     "selalu",
-     ""
-    ],
-    [
-     "nyanyi",
+     "menyanyi",
      "nyanyi",
      ""
     ],
@@ -348,8 +333,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Pantas",
-     "pantas",
+     "Patutlah",
+     "patut",
      ""
     ],
     [
@@ -358,8 +343,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -368,8 +353,8 @@
      ""
     ],
     [
-     "kangen",
-     "kangen",
+     "rindu",
+     "rindu",
      ""
     ]
    ]
@@ -384,8 +369,8 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Banget",
-     "banget",
+     "Betul",
+     "betul",
      ""
     ],
     [
@@ -404,7 +389,7 @@
      ""
     ],
     [
-     "karunku",
+     "karun",
      "karun",
      ""
     ]
@@ -420,7 +405,7 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "matamu",
+     "mata",
      "mata",
      ""
     ],
@@ -430,8 +415,8 @@
      ""
     ],
     [
-     "nangis",
-     "nangis",
+     "menangis",
+     "menangis",
      ""
     ]
    ]
@@ -446,18 +431,18 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "masuk",
+     "masuk",
      ""
     ],
     [
-     "kelilipan",
-     "kelilip",
+     "habuk",
+     "habuk",
      ""
     ],
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -466,8 +451,8 @@
      ""
     ],
     [
-     "dengerin",
-     "dengerin",
+     "dengar",
+     "dengar",
      ""
     ],
     [
@@ -492,8 +477,8 @@
      ""
     ],
     [
-     "ketawa",
-     "ketawa",
+     "gelak",
+     "gelak",
      ""
     ],
     [
@@ -518,18 +503,18 @@
    "emotion": "excited",
    "lemmas": [
     [
+     "Tengok",
+     "tengok",
+     ""
+    ],
+    [
      "nyanyi",
      "nyanyi",
      ""
     ],
     [
-     "bareng",
-     "bareng",
-     ""
-    ],
-    [
-     "bagian",
-     "bagi",
+     "bahagian",
+     "bahagian",
      ""
     ]
    ]
@@ -544,8 +529,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -554,12 +539,12 @@
      ""
     ],
     [
-     "protes",
-     "protes",
+     "komplen",
+     "komplen",
      ""
     ],
     [
-     "suaraku",
+     "suara",
      "suara",
      ""
     ],
@@ -580,23 +565,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Tenang",
-     "tenang",
+     "Rilekslah",
+     "rileks",
      ""
     ],
     [
-     "suaraku",
+     "suara",
      "suara",
      ""
     ],
     [
-     "lebih",
-     "lebih",
+     "lagi",
+     "lagi",
      ""
     ],
     [
-     "parah",
-     "parah",
+     "teruk",
+     "teruk",
      ""
     ]
    ]

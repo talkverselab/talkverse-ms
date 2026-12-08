@@ -76,8 +76,8 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Menurut",
-     "turut",
+     "pendapat",
+     "dapat",
      ""
     ],
     [
@@ -86,8 +86,8 @@
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -112,13 +112,8 @@
      ""
     ],
     [
-     "emang",
-     "emang",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "memang",
+     "memang",
      ""
     ],
     [
@@ -138,28 +133,18 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Kemarin",
-     "kemarin",
+     "Semalam",
+     "malam",
      ""
     ],
     [
-     "tega",
-     "tega",
+     "hati",
+     "hati",
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "ngomong",
-     "ngomong",
-     ""
-    ],
-    [
-     "gitu",
-     "gitu",
+     "cakap",
+     "cakap",
      ""
     ]
    ]
@@ -179,8 +164,13 @@
      ""
     ],
     [
-     "kayak",
-     "kayak",
+     "Malam",
+     "malam",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
      ""
     ],
     [
@@ -189,13 +179,8 @@
      ""
     ],
     [
-     "mondar-mandir",
-     "mondar",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "mundar-mandir",
+     "mundar",
      ""
     ],
     [
@@ -220,8 +205,8 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -246,18 +231,23 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "berarti",
-     "arti",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
-     "harus",
-     "harus",
+     "maknanya",
+     "makna",
      ""
     ],
     [
-     "pindah",
-     "pindah",
+     "kena",
+     "kena",
+     ""
+    ],
+    [
+     "alih",
+     "alih",
      ""
     ],
     [
@@ -266,7 +256,7 @@
      ""
     ],
     [
-     "pintumu",
+     "pintu",
      "pintu",
      ""
     ]
@@ -287,13 +277,8 @@
      ""
     ],
     [
-     "bercanda",
-     "canda",
-     ""
-    ],
-    [
-     "Coba",
-     "coba",
+     "main-main",
+     "main",
      ""
     ],
     [
@@ -323,8 +308,8 @@
      ""
     ],
     [
-     "martabak",
-     "martabak",
+     "murtabak",
+     "murtabak",
      ""
     ],
     [
@@ -333,7 +318,7 @@
      ""
     ],
     [
-     "ketinggalan",
+     "tertinggal",
      "tinggal",
      ""
     ]
@@ -349,7 +334,7 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Kunciku",
+     "Kunci",
      "kunci",
      ""
     ],
@@ -359,7 +344,7 @@
      ""
     ],
     [
-     "cari-cari",
+     "cari",
      "cari",
      ""
     ]
@@ -375,8 +360,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Bukain",
-     "bukain",
+     "Bukakan",
+     "buka",
      ""
     ],
     [
@@ -395,8 +380,8 @@
      ""
     ],
     [
-     "galak",
-     "galak",
+     "garang",
+     "garang",
      ""
     ]
    ]
@@ -421,13 +406,13 @@
      ""
     ],
     [
-     "martabaknya",
-     "martabak",
+     "murtabak",
+     "murtabak",
      ""
     ],
     [
-     "duluan",
-     "duluan",
+     "dulu",
+     "dulu",
      ""
     ]
    ]

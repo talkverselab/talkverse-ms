@@ -49,18 +49,23 @@
    "art": "assets/images/scenes/r1_friends_a4_1.jpg",
    "lemmas": [
     [
-     "mau",
-     "mau",
+     "Mari",
+     "mari",
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "beritahu",
+     "beritahu",
      ""
     ],
     [
-     "rahasia",
-     "rahasia",
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "rahsia",
+     "rahsia",
      ""
     ]
    ],
@@ -77,13 +82,8 @@
    "art": "assets/images/scenes/r1_friends_a4_1.jpg",
    "lemmas": [
     [
-     "Rahasia",
-     "rahasia",
-     ""
-    ],
-    [
-     "tak",
-     "tak",
+     "Rahsia",
+     "rahsia",
      ""
     ],
     [
@@ -115,12 +115,12 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "beritahu",
+     "beritahu",
      ""
     ],
     [
-     "siapa-siapa",
+     "sesiapa",
      "siapa",
      ""
     ]
@@ -181,8 +181,8 @@
      ""
     ],
     [
-     "duluan",
-     "duluan",
+     "dulu",
+     "dulu",
      ""
     ]
    ],
@@ -204,8 +204,8 @@
      ""
     ],
     [
-     "Benar",
-     "benar",
+     "Betul",
+     "betul",
      ""
     ]
    ],
@@ -255,8 +255,8 @@
      ""
     ],
     [
-     "rahasia",
-     "rahasia",
+     "rahsia",
+     "rahsia",
      ""
     ]
    ],

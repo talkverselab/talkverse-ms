@@ -45,13 +45,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ],
     [
@@ -81,13 +81,13 @@
      ""
     ],
     [
-     "kereta",
-     "kereta",
+     "naik",
+     "naik",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ],
     [
@@ -117,8 +117,13 @@
      ""
     ],
     [
-     "siang",
-     "siang",
+     "tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
      ""
     ],
     [
@@ -138,23 +143,18 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "makan",
      "makan",
      ""
     ],
     [
-     "siang",
-     "siang",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "hari",
+     "hari",
      ""
     ],
     [
@@ -174,8 +174,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "butuh",
-     "butuh",
+     "perlu",
+     "perlu",
      ""
     ],
     [
@@ -184,8 +184,8 @@
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sedap-sedap",
+     "sedap",
      ""
     ]
    ]
@@ -200,11 +200,6 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Makanya",
-     "makanya",
-     ""
-    ],
-    [
      "tadi",
      "tadi",
      ""
@@ -215,8 +210,8 @@
      ""
     ],
     [
-     "martabak",
-     "martabak",
+     "murtabak",
+     "murtabak",
      ""
     ],
     [
@@ -241,13 +236,18 @@
      ""
     ],
     [
-     "siapa",
-     "siapa",
+     "Satu",
+     "satu",
      ""
     ],
     [
-     "satunya",
-     "satu",
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
      ""
     ]
    ]
@@ -261,11 +261,6 @@
    "tags": [],
    "emotion": "amused",
    "lemmas": [
-    [
-     "Sebentar",
-     "sebentar",
-     ""
-    ],
     [
      "lagi",
      "lagi",

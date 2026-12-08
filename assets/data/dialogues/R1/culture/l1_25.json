@@ -50,13 +50,8 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "jalan-jalan",
-     "jalan",
+     "bercuti",
+     "cut",
      ""
     ],
     [
@@ -81,13 +76,8 @@
      ""
     ],
     [
-     "sepi",
-     "sepi",
-     ""
-    ],
-    [
-     "bikin",
-     "bikin",
+     "sunyi",
+     "sunyi",
      ""
     ],
     [
@@ -112,8 +102,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "sering",
-     "sering",
+     "selalu",
+     "selalu",
      ""
     ],
     [
@@ -148,8 +138,8 @@
      ""
     ],
     [
-     "uang",
-     "uang",
+     "duit",
+     "duit",
      ""
     ]
    ]
@@ -164,13 +154,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "pengin",
-     "pengin",
-     ""
-    ],
-    [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -190,18 +175,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "gitu",
-     "gitu",
-     ""
-    ],
-    [
      "pergi",
      "pergi",
-     ""
-    ],
-    [
-     "bareng",
-     "bareng",
      ""
     ]
    ]
@@ -221,8 +196,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -252,8 +227,8 @@
      ""
     ],
     [
-     "es",
-     "es",
+     "air",
+     "air",
      ""
     ],
     [

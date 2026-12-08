@@ -40,8 +40,8 @@
    ],
    "lemmas": [
     [
-     "Utang",
-     "utang",
+     "Hutang",
+     "hutang",
      ""
     ],
     [
@@ -50,13 +50,23 @@
      ""
     ],
     [
+     "lepas",
+     "lepas",
+     ""
+    ],
+    [
      "belum",
      "belum",
      ""
     ],
     [
-     "dibayar",
      "bayar",
+     "bayar",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
      ""
     ]
    ]
@@ -75,8 +85,8 @@
    ],
    "lemmas": [
     [
-     "Utang",
-     "utang",
+     "Hutang",
+     "hutang",
      ""
     ],
     [
@@ -102,28 +112,28 @@
    "tags": [],
    "lemmas": [
     [
-     "Waktu",
-     "waktu",
+     "Masa",
+     "masa",
      ""
     ],
     [
-     "konser",
-     "konser",
+     "konsert",
+     "konsert",
      ""
     ],
     [
-     "dua",
-     "dua",
+     "lima",
+     "lima",
      ""
     ],
     [
-     "ratus",
-     "ratus",
+     "puluh",
+     "puluh",
      ""
     ],
     [
-     "ribu",
-     "ribu",
+     "ringgit",
+     "ringgit",
      ""
     ]
    ]
@@ -139,22 +149,17 @@
    "tags": [],
    "lemmas": [
     [
-     "Santai",
-     "santai",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "payah",
+     "payah",
      ""
     ],
     [
-     "usah",
-     "usah",
-     ""
-    ],
-    [
-     "dibayar",
+     "bayar",
      "bayar",
      ""
     ]
@@ -173,13 +178,8 @@
    ],
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -232,11 +232,6 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "pinjam",
      "pinjam",
      ""
@@ -252,8 +247,8 @@
      ""
     ],
     [
-     "lipat",
-     "lipat",
+     "ganda",
+     "ganda",
      ""
     ]
    ]
@@ -274,23 +269,28 @@
      ""
     ],
     [
-     "total",
-     "total",
+     "jumlahnya",
+     "jumlah",
      ""
     ],
     [
-     "enam",
-     "enam",
-     ""
-    ],
-    [
-     "ratus",
+     "seratus",
      "ratus",
      ""
     ],
     [
-     "ribu",
-     "ribu",
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "ringgit",
+     "ringgit",
      ""
     ]
    ]
@@ -306,8 +306,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Hitungannya",
-     "hitung",
+     "Kiraan",
+     "kira",
      ""
     ],
     [
@@ -316,8 +316,13 @@
      ""
     ],
     [
-     "makasih",
-     "makasih",
+     "terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
      ""
     ]
    ]

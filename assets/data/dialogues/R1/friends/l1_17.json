@@ -45,8 +45,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -66,13 +66,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Tenang",
-     "tenang",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ]
    ]
@@ -92,18 +92,13 @@
      ""
     ],
     [
-     "dekat",
-     "dekat",
-     ""
-    ],
-    [
      "air",
      "air",
      ""
     ],
     [
-     "mancur",
-     "mancur",
+     "pancut",
+     "pancut",
      ""
     ]
    ]
@@ -144,8 +139,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "mana",
+     "mana",
      ""
     ],
     [
@@ -165,18 +160,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
      "orang",
      "orang",
      ""
     ],
     [
-     "hilang",
-     "hilang",
+     "sesat",
+     "sesat",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -191,13 +186,18 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "ngapain",
-     "ngapain",
+     "apa",
+     "apa",
      ""
     ],
     [
      "Cepat",
      "cepat",
+     ""
+    ],
+    [
+     "datang",
+     "datang",
      ""
     ]
    ]
@@ -212,13 +212,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [

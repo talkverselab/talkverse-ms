@@ -70,13 +70,13 @@
      ""
     ],
     [
-     "siang",
-     "siang",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "hari",
+     "hari",
      ""
     ],
     [
@@ -90,13 +90,8 @@
      ""
     ],
     [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -116,8 +111,13 @@
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
+     ""
+    ],
+    [
+     "video",
+     "video",
      ""
     ],
     [
@@ -157,11 +157,6 @@
      ""
     ],
     [
-     "punya",
-     "punya",
-     ""
-    ],
-    [
      "kelebihan",
      "lebih",
      ""
@@ -183,8 +178,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Bedanya",
-     "beda",
+     "Bezanya",
+     "bezanya",
      ""
     ],
     [
@@ -198,8 +193,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -224,13 +219,13 @@
      ""
     ],
     [
-     "kencang",
-     "kencang",
+     "laju",
+     "laju",
      ""
     ],
     [
-     "cocok",
-     "cocok",
+     "sesuai",
+     "sesuai",
      ""
     ],
     [
@@ -255,11 +250,6 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "edit",
      "edit",
      ""
@@ -270,13 +260,13 @@
      ""
     ],
     [
-     "tugas",
+     "tugasan",
      "tugas",
      ""
     ],
     [
-     "menggunung",
-     "gunung",
+     "bertimbun",
+     "timbun",
      ""
     ]
    ]
@@ -296,13 +286,18 @@
      ""
     ],
     [
-     "toh",
-     "toh",
+     "lagipun",
+     "lagi",
      ""
     ],
     [
-     "awet",
-     "awet",
+     "tahan",
+     "tahan",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
      ""
     ]
    ]
@@ -317,8 +312,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Tumben",
-     "tumben",
+     "Jarang-jarang",
+     "jarang",
      ""
     ],
     [
@@ -332,8 +327,8 @@
      ""
     ],
     [
-     "nyaranin",
-     "nyaranin",
+     "cadangkan",
+     "cadang",
      ""
     ],
     [
@@ -363,7 +358,12 @@
      ""
     ],
     [
-     "ketipu",
+     "kena",
+     "kena",
+     ""
+    ],
+    [
+     "tipu",
      "tipu",
      ""
     ],
@@ -373,13 +373,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "tega",
-     "tega",
+     "hati",
+     "hati",
      ""
     ]
    ]
@@ -399,13 +394,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "udah",
-     "udah",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -471,13 +461,13 @@
      ""
     ],
     [
-     "malah",
-     "malah",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "diusir",
-     "usir",
+     "halau",
+     "halau",
      ""
     ]
    ]
@@ -512,13 +502,18 @@
      ""
     ],
     [
-     "satu",
-     "satu",
+     "dua",
+     "dua",
      ""
     ],
     [
-     "juta",
-     "juta",
+     "ratus",
+     "ratus",
+     ""
+    ],
+    [
+     "ringgit",
+     "ringgit",
      ""
     ]
    ]
@@ -533,18 +528,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Serius",
-     "serius",
+     "Betul",
+     "betul",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "dimarahin",
-     "dimarahin",
+     "marah",
+     "marah",
      ""
     ],
     [
@@ -564,12 +559,12 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Asal",
+     "Asalkan",
      "asal",
      ""
     ],
     [
-     "carinya",
+     "cari",
      "cari",
      ""
     ],
@@ -600,13 +595,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "ketemu",
-     "ketemu",
+     "jumpa",
+     "jumpa",
      ""
     ]
    ]

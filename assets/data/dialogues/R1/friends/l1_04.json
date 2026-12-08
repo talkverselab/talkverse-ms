@@ -55,6 +55,11 @@
      ""
     ],
     [
+     "Kerja",
+     "kerja",
+     ""
+    ],
+    [
      "apa",
      "apa",
      ""
@@ -76,13 +81,13 @@
      ""
     ],
     [
-     "mahasiswa",
-     "mahasiswa",
+     "pelajar",
+     "pelajar",
      ""
     ],
     [
-     "sendiri",
-     "sendiri",
+     "universiti",
+     "universiti",
      ""
     ]
    ]
@@ -97,23 +102,28 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "fotografer",
-     "fotografer",
+     "jurugambar",
+     "jurugambar",
      ""
     ],
     [
-     "seringnya",
-     "sering",
+     "selalunya",
+     "selalu",
      ""
     ],
     [
-     "foto",
-     "foto",
+     "ambil",
+     "ambil",
      ""
     ],
     [
-     "pernikahan",
-     "nikah",
+     "gambar",
+     "gambar",
+     ""
+    ],
+    [
+     "kahwin",
+     "kahwin",
      ""
     ]
    ]
@@ -128,13 +138,18 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "keren",
-     "keren",
+     "hebat",
+     "hebat",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "Kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -149,13 +164,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Rasa",
-     "rasa",
-     ""
-    ],
-    [
-     "capeknya",
-     "capek",
+     "Penat",
+     "penat",
      ""
     ],
     [
@@ -164,13 +174,13 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -200,13 +210,18 @@
      ""
     ],
     [
-     "fotoin",
-     "fotoin",
+     "ambil",
+     "ambil",
      ""
     ],
     [
-     "pernikahan",
-     "nikah",
+     "gambar",
+     "gambar",
+     ""
+    ],
+    [
+     "kahwin",
+     "kahwin",
      ""
     ]
    ]
@@ -226,23 +241,28 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "pasangannya",
+     "Dah",
+     "dah",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "bakal",
+     "bakal",
+     ""
+    ],
+    [
+     "pasangan",
      "pasang",
-     ""
-    ],
-    [
-     "sudah",
-     "sudah",
-     ""
-    ],
-    [
-     "ada",
-     "ada",
      ""
     ]
    ]
@@ -267,13 +287,13 @@
      ""
     ],
     [
-     "urus",
-     "urus",
+     "nanti",
+     "nanti",
      ""
     ],
     [
-     "nanti",
-     "nanti",
+     "uruskan",
+     "urus",
      ""
     ]
    ]

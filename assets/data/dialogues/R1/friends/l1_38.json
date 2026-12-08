@@ -50,13 +50,13 @@
      ""
     ],
     [
-     "sial",
-     "sial",
+     "malang",
+     "malang",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -92,18 +92,23 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Busku",
-     "bus",
+     "tertinggal",
+     "tinggal",
      ""
     ],
     [
-     "lewat",
-     "lewat",
+     "bas",
+     "bas",
      ""
     ],
     [
-     "telat",
-     "telat",
+     "lepas",
+     "lepas",
+     ""
+    ],
+    [
+     "lambat",
+     "lambat",
      ""
     ]
    ]
@@ -118,7 +123,7 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "bosmu",
+     "bos",
      "bos",
      ""
     ],
@@ -149,13 +154,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "dapat",
+     "dapat",
      ""
     ],
     [
@@ -175,23 +175,28 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Tenang",
-     "tenang",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
-     "hariku",
+     "hari",
      "hari",
      ""
     ],
     [
-     "lebih",
-     "lebih",
+     "lagi",
+     "lagi",
      ""
     ],
     [
-     "parah",
-     "parah",
+     "teruk",
+     "teruk",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -206,12 +211,7 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Masa",
-     "masa",
-     ""
-    ],
-    [
-     "kenapa",
+     "Kenapa",
      "kenapa",
      ""
     ]
@@ -227,23 +227,23 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Celanaku",
-     "celana",
+     "Seluar",
+     "seluar",
      ""
     ],
     [
-     "robek",
-     "robek",
+     "koyak",
+     "koyak",
      ""
     ],
     [
-     "belum",
-     "belum",
+     "tukar",
+     "tukar",
      ""
     ],
     [
-     "ganti",
-     "ganti",
+     "lagi",
+     "lagi",
      ""
     ],
     [

@@ -45,18 +45,23 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "videonya",
+     "video",
      "video",
      ""
     ],
     [
-     "lucu",
-     "lucu",
+     "kelakar",
+     "kelakar",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
+     ""
+    ],
+    [
+     "Perut",
+     "perut",
      ""
     ],
     [
@@ -97,13 +102,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "Siapa",
+     "siapa",
      ""
     ],
     [
-     "Siapa",
-     "siapa",
+     "sebenarnya",
+     "benar",
      ""
     ],
     [
@@ -128,23 +133,23 @@
      ""
     ],
     [
-     "coba",
-     "coba",
+     "cuba",
+     "cuba",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "bajunya",
+     "baju",
      "baju",
      ""
     ],
     [
-     "baik-baik",
-     "baik",
+     "betul-betul",
+     "betul",
      ""
     ]
    ]
@@ -180,23 +185,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "sekarang",
      "sekarang",
      ""
     ],
     [
-     "belum",
-     "belum",
-     ""
-    ],
-    [
-     "kembali",
-     "kembali",
+     "balik",
+     "balik",
      ""
     ]
    ]
@@ -211,18 +206,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "berani",
+     "Berani",
      "berani",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ]
    ]
@@ -237,18 +232,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Makanya",
-     "makanya",
+     "simpan",
+     "simpan",
      ""
     ],
     [
-     "jaga",
-     "jaga",
-     ""
-    ],
-    [
-     "rahasia",
-     "rahasia",
+     "rahsia",
+     "rahsia",
      ""
     ]
    ]

@@ -45,13 +45,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "kangen",
-     "kangen",
+     "rindu",
+     "rindu",
      ""
     ],
     [
-     "artinya",
-     "arti",
+     "maksudnya",
+     "maksud",
      ""
     ],
     [
@@ -71,28 +71,28 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Artinya",
-     "arti",
+     "Maksudnya",
+     "maksud",
      ""
     ],
     [
-     "rindu",
-     "rindu",
+     "miss",
+     "miss",
      ""
     ],
     [
-     "Dapat",
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "dapat",
      "dapat",
      ""
     ],
     [
+     "perkataan",
      "kata",
-     "kata",
-     ""
-    ],
-    [
-     "mana",
-     "mana",
      ""
     ]
    ]
@@ -107,13 +107,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "chat",
-     "chat",
+     "mesej",
+     "mesej",
      ""
     ],
     [
-     "kemarin",
-     "kemarin",
+     "semalam",
+     "malam",
      ""
     ]
    ]
@@ -133,8 +133,8 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ]
    ]
@@ -149,13 +149,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Emang",
-     "emang",
+     "Sebenarnya",
+     "benar",
      ""
     ],
     [
-     "harusnya",
-     "harus",
+     "patutnya",
+     "patut",
      ""
     ],
     [
@@ -175,18 +175,18 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "kucingku",
+     "kucing",
      "kucing",
      ""
     ],
     [
-     "maksudku",
+     "maksud",
      "maksud",
      ""
     ],
     [
-     "temanku",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ]
    ]
@@ -201,23 +201,28 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Aman",
-     "aman",
+     "Jangan",
+     "jangan",
      ""
     ],
     [
-     "chatnya",
-     "chatnya",
+     "risau",
+     "risau",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "mesej",
+     "mesej",
      ""
     ],
     [
-     "kusimpan",
-     "kusimpan",
+     "dah",
+     "dah",
+     ""
+    ],
+    [
+     "simpan",
+     "simpan",
      ""
     ]
    ]
@@ -237,7 +242,7 @@
      ""
     ],
     [
-     "disimpan",
+     "simpan",
      "simpan",
      ""
     ],

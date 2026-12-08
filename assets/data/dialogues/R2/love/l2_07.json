@@ -60,8 +60,8 @@
      ""
     ],
     [
-     "ketemu",
-     "ketemu",
+     "berjumpa",
+     "jumpa",
      ""
     ]
    ]
@@ -81,8 +81,8 @@
      ""
     ],
     [
-     "telat",
-     "telat",
+     "lambat",
+     "lambat",
      ""
     ],
     [
@@ -96,13 +96,13 @@
      ""
     ],
     [
-     "deras",
-     "deras",
+     "lebat",
+     "lebat",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -117,18 +117,13 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
     [
-     "kira",
-     "kira",
+     "ingat",
+     "ingat",
      ""
     ],
     [
@@ -163,18 +158,18 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "latihan",
+     "berlatih",
      "latih",
      ""
     ],
     [
-     "ngomong",
-     "ngomong",
+     "bercakap",
+     "cakap",
      ""
     ],
     [
@@ -199,7 +194,7 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Latihan",
+     "Berlatih",
      "latih",
      ""
     ],
@@ -214,8 +209,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -235,17 +230,12 @@
      ""
     ],
     [
-     "doang",
-     "doang",
-     ""
-    ],
-    [
      "Sekarang",
      "sekarang",
      ""
     ],
     [
-     "mulutku",
+     "mulut",
      "mulut",
      ""
     ],
@@ -255,8 +245,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -281,17 +271,12 @@
      ""
     ],
     [
-     "Pintar",
-     "pintar",
-     ""
-    ],
-    [
      "cepat",
      "cepat",
      ""
     ],
     [
-     "belajarnya",
+     "belajar",
      "ajar",
      ""
     ]
@@ -307,13 +292,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
      ""
     ],
     [
-     "iya",
-     "iya",
+     "kasih",
+     "kasih",
      ""
     ],
     [
@@ -343,8 +328,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "gantungan",
-     "gantung",
+     "rantai",
+     "rantai",
      ""
     ],
     [
@@ -358,8 +343,8 @@
      ""
     ],
     [
-     "baik-baik",
-     "baik",
+     "elok-elok",
+     "elok",
      ""
     ]
    ]
@@ -384,8 +369,8 @@
      ""
     ],
     [
-     "deg-degan",
-     "deg",
+     "berdebar-debar",
+     "debar",
      ""
     ],
     [
@@ -441,18 +426,18 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Pantas",
-     "pantas",
+     "Patutlah",
+     "patut",
      ""
     ],
     [
-     "kopimu",
+     "kopi",
      "kopi",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [

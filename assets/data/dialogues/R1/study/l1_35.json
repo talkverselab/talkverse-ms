@@ -45,23 +45,23 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ],
     [
-     "suaramu",
+     "suara",
      "suara",
      ""
     ],
     [
-     "cepat",
-     "cepat",
+     "laju",
+     "laju",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -76,13 +76,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Masa",
-     "masa",
-     ""
-    ],
-    [
-     "ngomong",
-     "ngomong",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -128,18 +123,13 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "tempatnya",
+     "tempat",
      "tempat",
      ""
     ],
     [
-     "ramai",
-     "ramai",
+     "bising",
+     "bising",
      ""
     ],
     [
@@ -164,8 +154,8 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -174,8 +164,8 @@
      ""
     ],
     [
-     "pelan",
-     "pelan",
+     "perlahan",
+     "perlahan",
      ""
     ]
    ]
@@ -190,8 +180,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -200,7 +190,7 @@
      ""
     ],
     [
-     "kedengaran",
+     "dengar",
      "dengar",
      ""
     ],
@@ -236,8 +226,8 @@
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
@@ -256,11 +246,6 @@
    "tags": [],
    "emotion": "shy",
    "lemmas": [
-    [
-     "Iya",
-     "iya",
-     ""
-    ],
     [
      "penting",
      "penting",

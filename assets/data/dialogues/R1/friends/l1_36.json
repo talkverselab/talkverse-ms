@@ -45,8 +45,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "besok",
-     "besok",
+     "esok",
+     "esok",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
      ""
     ],
     [
@@ -66,13 +71,18 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Makasih",
-     "makasih",
+     "Terima",
+     "terima",
      ""
     ],
     [
-     "gugup",
-     "gugup",
+     "kasih",
+     "kasih",
+     ""
+    ],
+    [
+     "gementar",
+     "gementar",
      ""
     ],
     [
@@ -92,13 +102,13 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "pintar",
-     "pintar",
+     "pandai",
+     "pandai",
      ""
     ],
     [
-     "tentu",
-     "tentu",
+     "mestilah",
+     "mesti",
      ""
     ],
     [
@@ -117,11 +127,6 @@
    "tags": [],
    "emotion": "sad",
    "lemmas": [
-    [
-     "Kalo",
-     "kalo",
-     ""
-    ],
     [
      "gagal",
      "gagal",
@@ -154,8 +159,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -229,6 +234,11 @@
      "apa",
      "apa",
      ""
+    ],
+    [
+     "sebenarnya",
+     "benar",
+     ""
     ]
    ]
   },
@@ -247,18 +257,18 @@
      ""
     ],
     [
-     "motor",
-     "motor",
+     "lesen",
+     "lesen",
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "motosikal",
+     "motosikal",
      ""
     ],
     [
-     "tau",
-     "tau",
+     "tahu",
+     "tahu",
      ""
     ]
    ]

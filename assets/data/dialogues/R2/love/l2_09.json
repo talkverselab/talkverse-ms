@@ -55,8 +55,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Filmnya",
-     "film",
+     "Filem",
+     "filem",
      ""
     ],
     [
@@ -65,8 +65,8 @@
      ""
     ],
     [
-     "nangis",
-     "nangis",
+     "menangis",
+     "menangis",
      ""
     ],
     [
@@ -91,12 +91,22 @@
      ""
     ],
     [
-     "bingung",
-     "bingung",
+     "cakap",
+     "cakap",
      ""
     ],
     [
-     "ceritanya",
+     "keliru",
+     "keliru",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "cerita",
      "cerita",
      ""
     ],
@@ -117,18 +127,13 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Bingung",
-     "bingung",
+     "Keliru",
+     "keliru",
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "ngerti",
-     "ngerti",
+     "faham",
+     "faham",
      ""
     ],
     [
@@ -158,13 +163,13 @@
      ""
     ],
     [
-     "sering",
-     "sering",
+     "kerap",
+     "kerap",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
@@ -178,8 +183,8 @@
      ""
     ],
     [
-     "layar",
-     "layar",
+     "skrin",
+     "skrin",
      ""
     ]
    ]
@@ -199,7 +204,7 @@
      ""
     ],
     [
-     "ada",
+     "Ada",
      "ada",
      ""
     ],
@@ -220,23 +225,23 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "nangisnya",
-     "nangisnya",
+     "Cara",
+     "cara",
      ""
     ],
     [
-     "manis",
-     "manis",
+     "menangis",
+     "menangis",
+     ""
+    ],
+    [
+     "comel",
+     "comel",
      ""
     ],
     [
      "jadi",
      "jadi",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
      ""
     ],
     [
@@ -256,8 +261,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Ih",
-     "ih",
+     "Ish",
+     "ish",
      ""
     ],
     [
@@ -271,13 +276,18 @@
      ""
     ],
     [
-     "mukaku",
+     "muka",
      "muka",
      ""
     ],
     [
-     "nangis",
-     "nangis",
+     "bila",
+     "bila",
+     ""
+    ],
+    [
+     "menangis",
+     "menangis",
      ""
     ]
    ]
@@ -292,8 +302,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "adalah",
+     "adalah",
      ""
     ],
     [
@@ -323,23 +333,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "jadi",
      "jadi",
      ""
     ],
     [
-     "punya",
-     "punya",
-     ""
-    ],
-    [
-     "utang",
-     "utang",
+     "berhutang",
+     "hutang",
      ""
     ]
    ]
@@ -354,28 +354,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "ntar",
-     "ntar",
+     "nanti",
+     "nanti",
      ""
     ],
     [
-     "traktir",
-     "traktir",
+     "belanja",
+     "belanja",
      ""
     ],
     [
      "makan",
      "makan",
-     ""
-    ],
-    [
-     "Mau",
-     "mau",
      ""
     ],
     [
@@ -395,23 +390,23 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "payah",
+     "payah",
      ""
     ],
     [
-     "usah",
-     "usah",
+     "kena",
+     "kena",
      ""
     ],
     [
-     "mesti",
-     "mesti",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "wayang",
+     "wayang",
      ""
     ],
     [
@@ -441,18 +436,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "utang",
-     "utang",
-     ""
-    ],
-    [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
-     "gini",
-     "gini",
+     "hutang",
+     "hutang",
      ""
     ],
     [

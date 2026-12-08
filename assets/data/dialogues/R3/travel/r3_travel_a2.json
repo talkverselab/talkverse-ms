@@ -41,13 +41,13 @@
    ],
    "lemmas": [
     [
-     "mau",
-     "mau",
+     "asam",
+     "asam",
      ""
     ],
     [
-     "gudeg",
-     "gudeg",
+     "pedas",
+     "pedas",
      ""
     ],
     [
@@ -61,8 +61,13 @@
      ""
     ],
     [
-     "toko",
-     "toko",
+     "pergi",
+     "pergi",
+     ""
+    ],
+    [
+     "kedai",
+     "kedai",
      ""
     ],
     [
@@ -105,8 +110,8 @@
      ""
     ],
     [
-     "turis",
-     "turis",
+     "pelancong",
+     "lancong",
      ""
     ],
     [
@@ -115,8 +120,8 @@
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
      ""
     ]
    ]
@@ -132,8 +137,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Bawa",
+     "Bawalah",
      "bawa",
+     ""
+    ],
+    [
+     "kedai",
+     "kedai",
      ""
     ],
     [
@@ -161,13 +171,8 @@
      ""
     ],
     [
-     "gang",
-     "gang",
-     ""
-    ],
-    [
-     "Nak",
-     "nak",
+     "lorong",
+     "lorong",
      ""
     ]
    ]
@@ -207,18 +212,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Sedikit",
-     "sedikit",
+     "Sikit",
+     "sikit",
      ""
     ],
     [
      "lagi",
      "lagi",
-     ""
-    ],
-    [
-     "lewat",
-     "lewat",
      ""
     ],
     [
@@ -239,18 +239,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Tarifnya",
-     "tarif",
+     "Tambangnya",
+     "tambang",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "lumayan",
-     "lumayan",
+     "agak",
+     "agak",
      ""
     ],
     [
@@ -300,8 +300,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Pemiliknya",
-     "milik",
+     "Tauke",
+     "tauke",
+     ""
+    ],
+    [
+     "kedai",
+     "kedai",
      ""
     ],
     [
@@ -322,13 +327,8 @@
    "tags": [],
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "istri",
-     "istri",
+     "isteri",
+     "isteri",
      ""
     ]
    ]
@@ -344,8 +344,8 @@
    "tags": [],
    "lemmas": [
     [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
      ""
     ],
     [
@@ -371,13 +371,8 @@
    "tags": [],
    "lemmas": [
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "enak",
-     "enak",
+     "sedap",
+     "sedap",
      ""
     ],
     [
@@ -386,8 +381,8 @@
      ""
     ],
     [
-     "gratis",
-     "gratis",
+     "percuma",
+     "percuma",
      ""
     ]
    ]

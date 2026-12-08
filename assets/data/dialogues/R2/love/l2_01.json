@@ -55,18 +55,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "sore",
-     "sore",
+     "petang",
+     "petang",
      ""
     ],
     [
-     "kosong",
-     "kosong",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
+     "free",
+     "free",
      ""
     ]
    ]
@@ -81,8 +76,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Kosong",
-     "kosong",
+     "Free",
+     "free",
      ""
     ],
     [
@@ -112,11 +107,6 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "pengin",
-     "pengin",
-     ""
-    ],
-    [
      "dengar",
      "dengar",
      ""
@@ -127,8 +117,8 @@
      ""
     ],
     [
-     "telepon",
-     "telepon",
+     "telefon",
+     "telefon",
      ""
     ]
    ]
@@ -143,8 +133,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Telepon",
-     "telepon",
+     "Telefon",
+     "telefon",
      ""
     ],
     [
@@ -163,8 +153,8 @@
      ""
     ],
     [
-     "siap",
-     "siap",
+     "bersedia",
+     "sedia",
      ""
     ]
    ]
@@ -220,7 +210,7 @@
      ""
     ],
     [
-     "campur-campur",
+     "bercampur-campur",
      "campur",
      ""
     ],
@@ -230,8 +220,8 @@
      ""
     ],
     [
-     "ketawa",
-     "ketawa",
+     "gelak",
+     "gelak",
      ""
     ]
    ]
@@ -246,18 +236,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
     [
-     "berisik",
-     "berisik",
+     "bising",
+     "bising",
      ""
     ],
     [
@@ -266,8 +251,13 @@
      ""
     ],
     [
-     "pamanku",
-     "paman",
+     "bapa",
+     "bapa",
+     ""
+    ],
+    [
+     "saudara",
+     "saudara",
      ""
     ]
    ]
@@ -282,18 +272,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "deg-degan",
-     "deg",
+     "berdebar-debar",
+     "debar",
      ""
     ],
     [
-     "rasanya",
      "rasa",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "rasa",
      ""
     ],
     [
@@ -318,23 +303,28 @@
      ""
     ],
     [
-     "mundur",
-     "mundur",
+     "tarik",
+     "tarik",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "diri",
+     "diri",
      ""
     ],
     [
-     "telanjur",
-     "telanjur",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "senang",
-     "senang",
+     "terlanjur",
+     "lanjur",
+     ""
+    ],
+    [
+     "seronok",
+     "seronok",
      ""
     ]
    ]
@@ -349,8 +339,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
@@ -359,8 +349,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ],
     [
@@ -369,8 +359,8 @@
      ""
     ],
     [
-     "telepon",
-     "telepon",
+     "telefon",
+     "telefon",
      ""
     ]
    ]
@@ -395,23 +385,23 @@
      ""
     ],
     [
-     "jariku",
+     "jari",
      "jari",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "tombol",
-     "tombol",
+     "butang",
+     "butang",
      ""
     ],
     [
-     "telepon",
-     "telepon",
+     "telefon",
+     "telefon",
      ""
     ]
    ]

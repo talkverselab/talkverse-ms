@@ -55,8 +55,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "dikasih",
-     "kasih",
+     "dapat",
+     "dapat",
      ""
     ],
     [
@@ -65,7 +65,7 @@
      ""
     ],
     [
-     "sukanya",
+     "suka",
      "suka",
      ""
     ],
@@ -85,6 +85,11 @@
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
     [
      "tiba-tiba",
      "tiba",
@@ -112,11 +117,6 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "ada",
      "ada",
      ""
@@ -127,8 +127,13 @@
      ""
     ],
     [
-     "penasaran",
-     "penasaran",
+     "ingin",
+     "ingin",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
      ""
     ]
    ]
@@ -158,8 +163,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "memang",
+     "memang",
      ""
     ],
     [
@@ -215,7 +220,7 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Kadang",
+     "Kadang-kadang",
      "kadang",
      ""
     ],
@@ -230,13 +235,13 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "senang",
-     "senang",
+     "gembira",
+     "gembira",
      ""
     ]
    ]
@@ -256,13 +261,13 @@
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ],
     [
-     "tas",
-     "tas",
+     "beg",
+     "beg",
      ""
     ],
     [
@@ -282,18 +287,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "idenya",
-     "ide",
-     ""
-    ],
-    [
      "banyak",
      "banyak",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "betul",
+     "betul",
+     ""
+    ],
+    [
+     "idea",
+     "idea",
      ""
     ],
     [
@@ -313,13 +318,18 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "temanku",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ],
     [
-     "tahunnya",
-     "tahun",
+     "Hari",
+     "hari",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
      ""
     ],
     [
@@ -344,18 +354,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "kayak",
-     "kayak",
+     "kenapa",
+     "kenapa",
      ""
     ],
     [
-     "ulang",
-     "ulang",
+     "hari",
+     "hari",
      ""
     ],
     [
-     "tahunku",
-     "tahun",
+     "jadi",
+     "jadi",
      ""
     ]
    ]
@@ -375,13 +385,13 @@
      ""
     ],
     [
-     "teman",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -401,13 +411,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Bilang",
-     "bilang",
+     "Cakap",
+     "cakap",
      ""
     ],
     [
-     "temanmu",
-     "teman",
+     "kawan",
+     "kawan",
      ""
     ],
     [

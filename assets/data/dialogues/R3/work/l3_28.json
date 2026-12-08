@@ -65,13 +65,8 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Permisi",
-     "permisi",
-     ""
-    ],
-    [
-     "apa",
-     "apa",
+     "Maaf",
+     "maaf",
      ""
     ],
     [
@@ -85,8 +80,8 @@
      ""
     ],
     [
-     "lowongan",
-     "lowong",
+     "kekosongan",
+     "kosong",
      ""
     ],
     [
@@ -111,13 +106,13 @@
      ""
     ],
     [
-     "paruh",
+     "separuh",
      "paruh",
      ""
     ],
     [
-     "waktu",
-     "waktu",
+     "masa",
+     "masa",
      ""
     ],
     [
@@ -183,13 +178,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "bukan",
+     "bukan",
      ""
     ],
     [
-     "bikin",
-     "bikin",
+     "setakat",
+     "takat",
      ""
     ],
     [
@@ -198,13 +193,13 @@
      ""
     ],
     [
-     "toilet",
-     "toilet",
+     "tandas",
+     "tandas",
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -224,22 +219,17 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
     [
-     "pilih-pilih",
+     "memilih",
      "pilih",
      ""
     ],
     [
-     "kerjaan",
+     "kerja",
      "kerja",
      ""
     ]
@@ -255,18 +245,18 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "sepi",
-     "sepi",
+     "lengang",
+     "lengang",
      ""
     ],
     [
-     "anak",
-     "anak",
+     "pekerja",
+     "kerja",
      ""
     ],
     [
@@ -288,6 +278,11 @@
      "bosan",
      "bosan",
      ""
+    ],
+    [
+     "tau",
+     "tau",
+     ""
     ]
    ]
   },
@@ -301,23 +296,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "sambil",
-     "sambil",
-     ""
-    ],
-    [
-     "menghafal",
+     "hafal",
      "hafal",
      ""
     ],
     [
      "menu",
      "menu",
+     ""
+    ],
+    [
+     "sambil",
+     "sambil",
      ""
     ]
    ]
@@ -368,13 +363,13 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Kasih",
-     "kasih",
+     "Bagi",
+     "bagi",
      ""
     ],
     [
-     "coba",
-     "coba",
+     "cuba",
+     "cuba",
      ""
     ],
     [
@@ -399,13 +394,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Sebentar",
-     "sebentar",
+     "Sekejap",
+     "kejap",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "nampak",
+     "nampak",
      ""
     ],
     [
@@ -414,13 +409,13 @@
      ""
     ],
     [
-     "beo",
-     "beo",
+     "bayan",
+     "bayan",
      ""
     ],
     [
-     "pojok",
-     "pojok",
+     "sudut",
+     "sudut",
      ""
     ]
    ]
@@ -435,11 +430,6 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "tadi",
      "tadi",
      ""
@@ -450,8 +440,8 @@
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ]
    ]
@@ -471,8 +461,8 @@
      ""
     ],
     [
-     "teriak",
-     "teriak",
+     "menjerit",
+     "jerit",
      ""
     ],
     [
@@ -502,8 +492,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "berarti",
-     "arti",
+     "maknanya",
+     "makna",
      ""
     ],
     [
@@ -512,12 +502,17 @@
      ""
     ],
     [
-     "wawancara",
-     "wawancara",
+     "temu",
+     "temu",
      ""
     ],
     [
-     "burungnya",
+     "duga",
+     "duga",
+     ""
+    ],
+    [
+     "burung",
      "burung",
      ""
     ]
@@ -543,7 +538,7 @@
      ""
     ],
     [
-     "sebenarnya",
+     "sebenar",
      "benar",
      ""
     ]
@@ -564,13 +559,13 @@
      ""
     ],
     [
-     "mulai",
-     "mulai",
+     "mula",
+     "mula",
      ""
     ],
     [
-     "kapan",
-     "kapan",
+     "bila",
+     "bila",
      ""
     ]
    ]
@@ -585,8 +580,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [

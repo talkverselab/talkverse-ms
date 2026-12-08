@@ -60,8 +60,8 @@
      ""
     ],
     [
-     "lomba",
-     "lomba",
+     "pertandingan",
+     "tanding",
      ""
     ],
     [
@@ -70,18 +70,18 @@
      ""
     ],
     [
-     "tambang",
-     "tambang",
+     "tali",
+     "tali",
      ""
     ],
     [
-     "segera",
-     "segera",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "mulai",
-     "mulai",
+     "mula",
+     "mula",
      ""
     ]
    ]
@@ -96,8 +96,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "rakyat",
-     "rakyat",
+     "orang",
+     "orang",
      ""
     ],
     [
@@ -132,11 +132,6 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "main",
      "main",
      ""
@@ -152,8 +147,13 @@
      ""
     ],
     [
-     "sarung",
-     "sarung",
+     "kain",
+     "kain",
+     ""
+    ],
+    [
+     "pelikat",
+     "likat",
      ""
     ]
    ]
@@ -168,8 +168,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Lucu",
-     "lucu",
+     "Kelakar",
+     "kelakar",
      ""
     ],
     [
@@ -183,8 +183,8 @@
      ""
     ],
     [
-     "tim",
-     "tim",
+     "pasukan",
+     "pasu",
      ""
     ],
     [
@@ -193,8 +193,8 @@
      ""
     ],
     [
-     "tambang",
-     "tambang",
+     "tali",
+     "tali",
      ""
     ]
    ]
@@ -209,7 +209,7 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "kaptennya",
+     "kapten",
      "kapten",
      ""
     ],
@@ -219,7 +219,7 @@
      ""
     ],
     [
-     "belakangku",
+     "belakang",
      "belakang",
      ""
     ],
@@ -229,7 +229,7 @@
      ""
     ],
     [
-     "kuat",
+     "kuat-kuat",
      "kuat",
      ""
     ]
@@ -245,23 +245,23 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Siap",
-     "siap",
+     "Baik",
+     "baik",
      ""
     ],
     [
-     "hormat",
-     "hormat",
-     ""
-    ],
-    [
-     "dulu",
-     "dulu",
+     "tabik",
+     "tabik",
      ""
     ],
     [
      "bendera",
      "bendera",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
      ""
     ]
    ]
@@ -286,8 +286,8 @@
      ""
     ],
     [
-     "kakekku",
-     "kakek",
+     "datuk",
+     "datuk",
      ""
     ],
     [
@@ -296,8 +296,8 @@
      ""
     ],
     [
-     "membela",
-     "bela",
+     "mempertahankan",
+     "tahan",
      ""
     ],
     [
@@ -317,8 +317,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Pantas",
-     "pantas",
+     "Patutlah",
+     "patut",
      ""
     ],
     [
@@ -327,8 +327,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -348,8 +348,8 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "Kini",
-     "kini",
+     "Sekarang",
+     "sekarang",
      ""
     ],
     [
@@ -368,18 +368,13 @@
      ""
     ],
     [
-     "kerupuk",
-     "kerupuk",
+     "sekaleng",
+     "kaleng",
      ""
     ],
     [
-     "satu",
-     "satu",
-     ""
-    ],
-    [
-     "kaleng",
-     "kaleng",
+     "keropok",
+     "keropok",
      ""
     ]
    ]
@@ -396,16 +391,6 @@
     [
      "kalah",
      "kalah",
-     ""
-    ],
-    [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
      ""
     ],
     [
@@ -440,23 +425,13 @@
      ""
     ],
     [
-     "bareng",
-     "bareng",
-     ""
-    ],
-    [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
      "kotor",
      "kotor",
-     ""
-    ],
-    [
-     "pula",
-     "pula",
      ""
     ]
    ]
@@ -473,11 +448,6 @@
     [
      "Jatuh",
      "jatuh",
-     ""
-    ],
-    [
-     "bareng",
-     "bareng",
      ""
     ],
     [

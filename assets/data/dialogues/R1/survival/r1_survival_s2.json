@@ -49,17 +49,22 @@
    "art": "assets/images/scenes/r1_survival_s2_1.jpg",
    "lemmas": [
     [
+     "Helo",
+     "helo",
+     ""
+    ],
+    [
      "ada",
      "ada",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
-     "dibantu",
+     "bantu",
      "bantu",
      ""
     ]
@@ -77,13 +82,8 @@
    "art": "assets/images/scenes/r1_survival_s2_1.jpg",
    "lemmas": [
     [
-     "Paspor",
-     "paspor",
-     ""
-    ],
-    [
-     "tidak",
-     "tidak",
+     "Pasport",
+     "pasport",
      ""
     ],
     [
@@ -110,13 +110,13 @@
    "art": "assets/images/scenes/r1_survival_s2_2.jpg",
    "lemmas": [
     [
-     "Tenang",
+     "Bertenang",
      "tenang",
      ""
     ],
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -125,13 +125,13 @@
      ""
     ],
     [
-     "cek",
-     "cek",
+     "periksa",
+     "periksa",
      ""
     ],
     [
-     "tas",
-     "tas",
+     "beg",
+     "beg",
      ""
     ]
    ],
@@ -148,13 +148,13 @@
    "art": "assets/images/scenes/r1_survival_s2_2.jpg",
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "Tas",
-     "tas",
+     "Beg",
+     "beg",
      ""
     ],
     [
@@ -163,8 +163,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ],
@@ -180,6 +180,11 @@
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s2_3.jpg",
    "lemmas": [
+    [
+     "Alamak",
+     "alamak",
+     ""
+    ],
     [
      "tangan",
      "tangan",
@@ -199,13 +204,8 @@
    "art": "assets/images/scenes/r1_survival_s2_3.jpg",
    "lemmas": [
     [
-     "iya",
-     "iya",
-     ""
-    ],
-    [
-     "paspor",
-     "paspor",
+     "pasport",
+     "pasport",
      ""
     ],
     [
@@ -242,8 +242,8 @@
      ""
     ],
     [
-     "cek",
-     "cek",
+     "periksa",
+     "periksa",
      ""
     ],
     [

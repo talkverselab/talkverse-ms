@@ -45,8 +45,8 @@
      ""
     ],
     [
-     "sore",
-     "sore",
+     "petang",
+     "petang",
      ""
     ],
     [
@@ -57,11 +57,6 @@
     [
      "puasa",
      "puasa",
-     ""
-    ],
-    [
-     "bareng-bareng",
-     "bareng",
      ""
     ]
    ]
@@ -76,11 +71,6 @@
    "emotion": "nervous",
    "tags": [],
    "lemmas": [
-    [
-     "nggak",
-     "nggak",
-     ""
-    ],
     [
      "puasa",
      "puasa",
@@ -111,11 +101,6 @@
    ],
    "lemmas": [
     [
-     "Justru",
-     "justru",
-     ""
-    ],
-    [
      "buka",
      "buka",
      ""
@@ -126,8 +111,8 @@
      ""
     ],
     [
-     "berbagi",
-     "bagi",
+     "berkongsi",
+     "kongsi",
      ""
     ]
    ]
@@ -148,18 +133,13 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "makan",
      "makan",
      ""
     ],
     [
-     "sekali",
-     "sekali",
+     "langsung",
+     "langsung",
      ""
     ]
    ]
@@ -224,8 +204,13 @@
      ""
     ],
     [
-     "siang",
-     "siang",
+     "tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
      ""
     ],
     [
@@ -239,7 +224,7 @@
      ""
     ],
     [
-     "depanmu",
+     "depan",
      "depan",
      ""
     ]
@@ -258,12 +243,7 @@
    ],
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
@@ -278,8 +258,13 @@
      ""
     ],
     [
-     "bagian",
-     "bagi",
+     "sebahagian",
+     "sebahagian",
+     ""
+    ],
+    [
+     "daripada",
+     "daripada",
      ""
     ],
     [
@@ -300,6 +285,11 @@
    "tags": [],
    "lemmas": [
     [
+     "Nanti",
+     "nanti",
+     ""
+    ],
+    [
      "bawa",
      "bawa",
      ""
@@ -307,11 +297,6 @@
     [
      "apa",
      "apa",
-     ""
-    ],
-    [
-     "nanti",
-     "nanti",
      ""
     ]
    ]
@@ -354,8 +339,8 @@
      ""
     ],
     [
-     "harus",
-     "harus",
+     "mesti",
+     "mesti",
      ""
     ],
     [
@@ -386,12 +371,12 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
-     "buka",
+     "berbuka",
      "buka",
      ""
     ],
@@ -423,23 +408,18 @@
    "tags": [],
    "lemmas": [
     [
-     "coba",
-     "coba",
+     "Boleh",
+     "boleh",
      ""
     ],
     [
-     "bikin",
-     "bikin",
+     "cuba",
+     "cuba",
      ""
     ],
     [
      "sendiri",
      "sendiri",
-     ""
-    ],
-    [
-     "boleh",
-     "boleh",
      ""
     ]
    ]
@@ -455,8 +435,8 @@
    "tags": [],
    "lemmas": [
     [
-     "resep",
-     "resep",
+     "resipi",
+     "resipi",
      ""
     ],
     [
@@ -470,8 +450,8 @@
      ""
     ],
     [
-     "ajarin",
-     "ajarin",
+     "ajar",
+     "ajar",
      ""
     ]
    ]

@@ -55,8 +55,8 @@
      ""
     ],
     [
-     "sepatu",
-     "sepatu",
+     "kasut",
+     "kasut",
      ""
     ],
     [
@@ -65,13 +65,13 @@
      ""
     ],
     [
-     "teras",
-     "teras",
+     "beranda",
+     "beranda",
      ""
     ],
     [
-     "rapi",
-     "rapi",
+     "kemas",
+     "kemas",
      ""
     ]
    ]
@@ -91,8 +91,8 @@
      ""
     ],
     [
-     "paham",
-     "paham",
+     "faham",
+     "faham",
      ""
     ],
     [
@@ -122,6 +122,11 @@
      ""
     ],
     [
+     "bahawa",
+     "bahawa",
+     ""
+    ],
+    [
      "semua",
      "semua",
      ""
@@ -148,8 +153,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "sepatu",
-     "sepatu",
+     "kasut",
+     "kasut",
      ""
     ],
     [
@@ -163,8 +168,8 @@
      ""
     ],
     [
-     "milik",
-     "milik",
+     "punya",
+     "punya",
      ""
     ]
    ]
@@ -179,13 +184,8 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "Namun",
-     "namun",
-     ""
-    ],
-    [
-     "sepatu",
-     "sepatu",
+     "kasut",
+     "kasut",
      ""
     ],
     [
@@ -204,8 +204,8 @@
      ""
     ],
     [
-     "kamarmu",
-     "kamar",
+     "bilik",
+     "bilik",
      ""
     ]
    ]
@@ -282,13 +282,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Pantas",
-     "pantas",
+     "Patutlah",
+     "patut",
      ""
     ],
     [
-     "sepatunya",
-     "sepatu",
+     "kasutnya",
+     "kasut",
      ""
     ],
     [
@@ -297,8 +297,8 @@
      ""
     ],
     [
-     "sekali",
-     "sekali",
+     "sangat",
+     "sangat",
      ""
     ]
    ]

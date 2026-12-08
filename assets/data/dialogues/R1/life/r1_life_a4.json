@@ -47,8 +47,8 @@
    "art": "assets/images/scenes/r1_life_a4_1.jpg",
    "lemmas": [
     [
-     "bantu",
-     "bantu",
+     "tolong",
+     "tolong",
      ""
     ],
     [
@@ -70,13 +70,8 @@
    "art": "assets/images/scenes/r1_life_a4_1.jpg",
    "lemmas": [
     [
-     "tak",
-     "tak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "pandai",
+     "pandai",
      ""
     ],
     [
@@ -98,8 +93,8 @@
    "art": "assets/images/scenes/r1_life_a4_2.jpg",
    "lemmas": [
     [
-     "Gampang",
-     "gampang",
+     "Senang",
+     "senang",
      ""
     ],
     [
@@ -131,8 +126,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ],

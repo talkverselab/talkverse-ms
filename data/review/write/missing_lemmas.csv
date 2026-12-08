@@ -1,1130 +1,1002 @@
 lemma,surface,count,example
-depan,depan,25,"Sampai warung depan, terus berhenti."
-soal,Soalnya,23,Soalnya saya suka sekali nasi goreng.
-minggu,seminggu,22,Suka. Aku lari lima kali seminggu.
-serius,Serius,22,Serius? Itu saja tujuannya?
-pernah,pernah,20,"Jangan bohong, kamu pernah ke sana?"
-nama,nama,19,Siapa nama kamu?
-waktu,waktu,19,Besok ada waktu?
-makanya,Makanya,19,Makanya tadi aku beli martabak dua.
-cerita,cerita,19,"Jangan cerita, aku makin lapar."
-ketemu,ketemu,17,"Ayu, besok malam ketemu di mana?"
-hmm,Hmm,15,"Hmm, aneh. Kok aku malah lega?"
-langsung,langsung,14,Nggak bisa. Mulutku langsung kebakaran.
-telepon,telepon,14,"Bagus, soalnya aku telepon sekarang."
-baju,bajunya,14,"Pantas, tumpukan bajunya kelihatan di cermin."
-pantai,pantai,13,"Ke pantai yang sepi, bikin hati tenang."
-pelan,pelan-pelan,13,"Nggak apa-apa, belajarnya pelan-pelan aja ya."
-merah,merah,13,"Tetapi sepatu merah itu bukan milik saya, Bu."
-siang,siang,12,"Enak dong, bisa tidur siang."
-pantas,Pantas,12,"Pantas, tumpukan bajunya kelihatan di cermin."
-bulan,bulan,12,Utang bulan lalu belum dibayar
-belah,sebelah,11,"Raka, tetangga sebelah"
-maksud,Maksudnya,11,Maksudnya teh! Mau?
-bus,Bus,11,Bus ini ke mana?
-sering,sering,11,"Kamu sering ke pantai, ya?"
-malah,malah,11,"Enggak kok, saya malah masih sering salah."
-kucing,kucing,11,Itu kucing Kakak yang ada di foto profil?
-nenek,nenek,11,"Pagi. Kok kaku banget sih, kayak ngomong sama nenek."
-lapar,lapar,10,Aku lapar banget
-paling,paling,10,{name} paling suka makanan apa?
-ayam,ayam,10,Sate ayam. Aku cinta banget!
-bahasa,Bahasa,10,"Bahasa Indonesianya sudah oke banget, ya!"
-ampun,ampun,10,"Ya ampun, saya kelewatan halte!"
-lewat,kelewatan,10,"Ya ampun, saya kelewatan halte!"
-kapan,kapan,10,"Terus, kapan dia mau turunnya?"
-kira,kira,10,Serius? Aku kira kamu marah.
-acara,acara,10,Hari ini ada acara apa?
-bakso,bakso,10,"Eh, akhirnya temanku traktir bakso!"
-toko,toko,10,Yang di atas toko buku itu?
-jatuh,jatuh,10,Kan! Yang jatuh di kolam itu.
-kabar,kabar,10,Panik kenapa? Ini kan kabar bagus.
-sepatu,sepatu,10,"Anak-anak, mohon sepatu disimpan supaya teras rapi."
-emang,Emang,10,Emang harusnya buat siapa?
-deg,deg-degan,10,Terima kasih. Saya terlalu deg-degan.
-jujur,jujur,10,"Jangan banyak alasan. Lapor yang jujur, sekarang!"
-hampir,hampir,10,"Aduh, hampir kena. Makasih ya, Dimas."
-berani,berani,9,Seram dong! Kamu berani nonton sendiri?
-hadiah,hadiah,9,Beli gorengan. Kakiku butuh hadiah.
-tujuh,tujuh,9,"Jam tujuh malam, ini baru balik kantor."
-tiba,Tiba-tiba,9,Tiba-tiba ada kerjaan. Ketemu besok aja ya?
-kamar,kamar,9,Siapa yang dandan? Aku beresin kamar.
-motor,motor,9,Ujian SIM motor. Kamu nggak tau?
-ngomong,ngomong-ngomong,9,"Eh, ngomong-ngomong, tadi kamu makan apa?"
-asal,asal,9,"Besok aku beli, asal kamu temani."
-nunggu,nunggu,9,"Terima kasih, sudah tiga hari nunggu"
-tim,tim,9,Lucu! Terus siapa yang pimpin tim tarik tambang kita?
-air,Air,8,"Air, Bu!"
-belas,belas,8,Lima belas ribu ya
-lagu,lagu,8,Nadia suka lagu yang kayak apa?
-sambil,sambil,8,Enak didengar sambil minum teh hangat.
-ngapain,ngapain,8,Terus kamu ngapain pas adegan seram?
-cukup,cukup,8,Boleh! Tabunganmu udah cukup?
-alas,alasan,8,"{name}, apa alasan belajar bahasa Indonesia?"
-obat,obat,8,Udah minum obat? Istirahat ya.
-dompet,dompet,8,"Lho, kok bisa lupa dompet?"
-buku,buku,8,Yang di atas toko buku itu?
-kaki,kaki,8,"Baru turun bus, lalu jalan kaki."
-rapi,rapi,8,"Kamarnya rapi ya, aku iri."
-pinjam,pinjam,8,"Wah, sungguh? Abang kamu pasti mau pinjam."
-arti,berarti,8,"Yah, berarti kita jalan kaki lagi!"
-kunci,dikunci,8,Pintu dikunci jam sepuluh malam
-penasaran,penasaran,8,Bukan gitu! Aku cuma penasaran niat kamu apa.
-kaget,kaget,8,"Terus aku ngetik cantik, tapi takut kamu kaget."
-catat,catat,8,"Oke, jemput waktu hujan. Aku catat ya."
-hafal,hafal,8,"Pantas kamu hafal banget. Jadi kangen, ya?"
-level,level,8,"Yakin, Kak? Pedasnya ada level satu sampai lima."
-capek,capek,7,Udah capek nih
-atas,Atas,7,Atas nama siapa?
-seram,Seram,7,Seram dong! Kamu berani nonton sendiri?
-masa,Masa,7,Masa? Sambal biasa aja nggak bisa?
-warung,warung,7,"Sampai warung depan, terus berhenti."
-chat,chat,7,"Yuk, turun dulu aja, baru nanti chat lagi."
-mi,Mi,7,Mi goreng. Rasanya enak banget.
-ngantuk,ngantuk,7,Terus tetap nggak ngantuk?
-biru,biru,7,"Kamu pakai jaket biru, kan?"
-bosan,bosan,7,Mau aku telepon biar nggak bosan?
-alamat,alamatnya,7,"Baik, Kak. Apakah Anda ingin mengubah alamatnya?"
-teriak,teriaknya,7,"Mari, Kak, mari! Gitu teriaknya tiap hari."
-aman,Aman,7,"Aman, chatnya udah kusimpan, kok."
-kasihan,Kasihan,7,"Kasihan deh, rumahmu di mana?"
-kakak,kakak,7,"Ini undangan kakak, datang ya"
-sore,sore,7,"{name}, sore ini kamu kosong nggak?"
-justru,Justru,7,"Justru itu, ceritamu seru banget, aku jadi lapar."
-bingung,bingung,7,"Maaf, aku bingung mau balas apa."
-berat,berat,7,Yang mau bawain tasku kalau lagi berat.
-muka,mukaku,7,"Ih, bodoh! Aku benci mukaku kalau nangis."
-persen,persen,7,"Itu gara-gara panas, seribu persen bukan gara-gara kamu!"
-kampung,kampungku,7,"{name}, sini! Teman-teman kampungku udah nunggu dari tadi."
-canda,bercanda,7,"Lho, kok tiba-tiba? Kamu lagi bercanda ya?"
-murah,murah,7,"Bisa diganti motor, lebih murah dan cepat"
-instan,instan,6,Mie instan cuma satu
-ulang,ulang,6,"Selamat ulang tahun, Bu"
-film,film,6,Nonton film bareng
-gini,gini,6,Mamamu suka drama kayak gini?
-olahraga,olahraga,6,Raka suka olahraga nggak?
-libur,libur,6,"Nadia, kalau libur biasanya ngapain?"
-tuju,tujuannya,6,Serius? Itu saja tujuannya?
-balik,balik,6,"Jam tujuh malam, ini baru balik kantor."
-keren,keren,6,"Wah, keren! Kerjanya gimana, sih?"
+lepas,lepas,57,"Sampai kedai depan, lepas tu berhenti."
+pukul,Pukul,40,Pukul berapa? Boleh
+tau,tau,37,"Jangan buka tingkap dulu, tau."
+kasih,kasih,31,"Terima kasih, Pak Cik"
+balik,balik,30,"Pukul tujuh malam, baru balik dari pejabat."
+masa,masa,28,Esok ada masa?
+depan,depan,27,"Sampai kedai depan, lepas tu berhenti."
+telefon,telefon,26,"Bagus, sebab aku telefon sekarang."
+gambar,gambar,23,Tolong ambil gambar aku
+minggu,seminggu,23,Suka. Aku lari lima kali seminggu.
+pernah,pernah,21,"Jangan tipu, kau pernah pergi sana?"
+nampak,nampak,21,"Rilek, kau masih nampak muda."
+mi,Mi,20,Mi segera cuma satu
+pasal,pasal,20,"Drama detektif, pasal kes pembunuhan."
+serius,Serius,20,Serius? Itu je tujuannya?
+cerita,cerita,20,"Jangan cerita, aku makin lapar."
+ringgit,ringgit,19,Dua puluh ringgit
+nama,nama,18,Siapa nama awak?
+memang,memang,17,"Tengok tu, kau memang selalu macam ni."
+rilek,Rilek,17,"Rilek, aku pun dah kat sini."
+bas,Bas,16,Bas ini ke mana?
+kedai,kedai,16,"Sampai kedai depan, lepas tu berhenti."
+alamak,Alamak,16,"Alamak, saya terlepas perhentian bas!"
+sikit,sikit,16,"Tak juga lah, cuma berharap sikit."
+bila,bila,15,"Habis tu, bila dia nak turun?"
+hmm,Hmm,15,"Hmm, pelik. Kenapa aku rasa lega pula?"
+patut,Patutlah,15,"Patutlah, longgokan baju nampak kat cermin."
+baju,baju,15,"Patutlah, longgokan baju nampak kat cermin."
+maksud,Maksudnya,14,Maksudnya teh! Nak?
+perlahan,perlahan-lahan,14,"Tak apa, belajar perlahan-lahan je."
+kampung,kampung,14,"Aku nak balik kampung, tapi tiket dah habis"
+muka,muka,13,"Lagi, muka tak best"
+pantai,pantai,13,"Ke pantai yang sunyi, buat hati tenang."
+jabat,pejabat,13,"Pukul tujuh malam, baru balik dari pejabat."
+susah,Susah,13,Susah gila. Masakan aku terlalu masin.
+mesej,mesej,13,Jadi! Aku hantar mesej suara ya.
+nenek,nenek,13,Resipi nenek aku. Tapi mula-mula teruk betul.
+air,Air,12,"Air, Mak Cik!"
+cantik,cantik,12,Nama awak cantik sangat
+motosikal,motosikal,12,Naik motosikal je
+payah,payah,12,"Tak payah bersolek, rilek je."
+asyik,asyik,12,Kenapa jiran asyik ketuk?
+merah,merah,12,"Tapi kasut merah tu bukan saya punya, Cik."
+bulan,bulan,12,Hutang bulan lepas belum bayar lagi
+belah,sebelah,11,"Amir, jiran sebelah"
+paling,paling,11,{name} paling suka makanan apa?
+hadiah,hadiah,11,Beli pisang goreng. Kaki aku perlu hadiah.
+hebat,hebat,11,"Wah, hebat! Kerja tu macam mana?"
+kucing,kucing,11,Itu kucing awak dalam gambar profil?
+bebola,bebola,11,"Eh, akhirnya kawan aku belanja mi bebola!"
+kemas,kemas,11,Siapa nak bersolek? Aku kemas bilik.
+bilik,bilik,11,Siapa nak bersolek? Aku kemas bilik.
+jatuh,jatuh,11,Kan! Yang jatuh dalam kolam tu.
+lapar,lapar,10,Aku lapar sangat
+best,best,10,"Lagi, muka tak best"
+laju,laju,10,Motosikal lebih laju
+ayam,ayam,10,Satay ayam. Aku suka gila!
+bahasa,Bahasa,10,Bahasa Melayu awak dah bagus sangat!
+tujuh,tujuh,10,"Pukul tujuh malam, baru balik dari pejabat."
+sesuai,sesuai,10,Boleh! Paling sesuai pukul berapa?
+tiba,Tiba-tiba,10,"Tiba-tiba ada kerja. Jumpa esok je, boleh?"
+simpan,simpan,10,"Sebab tu, simpan rahsia ni ya."
+kasut,kasut,10,"Anak-anak, mohon kasut disimpan supaya beranda kemas."
+kejap,Sekejap,10,Sekejap! Mak bagi awak pisang.
+jujur,jujur,10,"Jangan banyak alasan. Laporkan dengan jujur, sekarang!"
+hampir,hampir,10,"Aduh, hampir kena. Terima kasih, Hafiz."
+sewa,penyewa,10,"Ha, tu dia. Jangan sentuh dulu, ya. Mak Cik dah larang semua penyewa."
+kaki,kaki,9,Jom jalan kaki je.
+atas,Atas,9,Atas nama siapa?
+teman,teman,9,"Eh, kau baru putus dengan teman lelaki?"
+berani,berani,9,Seram lah! Kau berani tengok sendiri?
+tolak,bertolak,9,Hah? Tadi kau tulis dah bertolak!
+pandai,pandai,9,"Kau kan pandai, mestilah lulus."
+teruk,teruk,9,"Rilek, hari aku lagi teruk, tau."
+debar,berdebar-debar,9,"Aduh, aku berdebar-debar, rasa nak lari je."
+kejut,terkejut,9,"Lepas tu aku menaip cantik, tapi takut awak terkejut."
+pasu,pasukan,9,Kelakar! Lepas tu siapa pimpin pasukan tarik tali kita?
+penat,penat,8,Dah penat ni
+belas,belas,8,Lima belas ringgit ya
+lagu,lagu,8,Nadia suka lagu yang macam mana?
+sambil,sambil,8,Best dengar sambil minum teh panas.
+sedia,Sediakan,8,Sediakan tisu dulu ya.
+cukup,cukup,8,Boleh! Simpanan kau dah cukup?
+tuju,tujuannya,8,Serius? Itu je tujuannya?
+comel,Comel,8,Comel sangat! Macam mana boleh atas kepala?
+kanto,Kantoi,8,"Kantoi lah. Ya, aku tidur."
+dompet,dompet,8,"Eh, macam mana boleh lupa dompet?"
+buku,buku,8,Yang atas kedai buku tu?
+pinjam,pinjam,8,"Wah, betul ke? Abang kau mesti nak pinjam."
+asal,asalkan,8,"Esok aku beli, asalkan kau temankan."
+kunci,dikunci,8,Pintu dikunci pukul sepuluh malam
+daripada,daripada,8,Bukan. Aku lebih kerap tengok sebelah daripada skrin.
+agak,agak,8,Itu hak awak lah... tapi aku agak kecewa.
+terbang,terbang,8,"Rilek, ni motosikal, bukan kapal terbang. Nasib baik jalan lengang."
+sejak,sejak,8,"Sebab sejak semalam, semua yang indah mengingatkan awak."
+hafal,hafal,8,"Patutlah kau hafal sangat. Jadi rindu, ya?"
+segera,segera,7,Mi segera cuma satu
+seram,Seram,7,Seram lah! Kau berani tengok sendiri?
+cuti,cuti,7,"Nadia, kalau cuti selalunya buat apa?"
+langsung,langsung,7,Tak keluar rumah langsung?
+helo,Helo,7,"Helo Ayu, gembira berkenalan dengan awak juga."
+ubat,ubat,7,Dah makan ubat? Berehat tau.
+antuk,mengantuk,7,Lepas tu masih tak mengantuk?
+ajak,ajak,7,"{name}, Sabtu aku nak ajak kau tengok wayang."
+biru,biru,7,"Kau pakai jaket biru, kan?"
+video,video,7,"{name}, malam nanti boleh video call?"
+bosan,bosan,7,Nak aku telefon supaya kau tak bosan?
+khabar,khabar,7,"Amir, apa khabar? Dah lama gila!"
+alamat,alamatnya,7,Baik. Adakah anda ingin mengubah alamatnya?
+jerit,jerit,7,"Mari, Kak, mari! Tiap hari dia jerit."
+kakak,kakak,7,"Ni kad jemputan kakak aku, datang ya"
+catat,catat,7,"Okey, ambil masa hujan. Aku catat ya."
+berat,berat,7,Yang sudi bawakan beg aku bila berat.
+atus,peratus,7,"Tu sebab panas, seribu peratus bukan sebab awak!"
+kapal,kapal,7,"Rilek, ni motosikal, bukan kapal terbang. Nasib baik jalan lengang."
+murah,murah,7,"Boleh ditukar dengan motosikal, lebih murah dan cepat"
+tahap,Tahap,7,"Tahap lima lah, saya kan kuat makan pedas."
+jemput,Jemput,6,Jemput minum teh
+lelaki,lelaki,6,"Eh, kau baru putus dengan teman lelaki?"
+faham,faham,6,"Terima kasih, tapi banyak lagi saya tak faham."
 sesuatu,sesuatu,6,"Eh, tunggu. Aku lupa sesuatu."
-luar,luar,6,Jemuranku masih di luar!
-sibuk,sibuk,6,Kenapa? Tadi siang sibuk ya?
-susah,Susah,6,Susah banget. Punyaku terlalu asin.
-tugas,tugasku,6,"Udah, tapi tugasku masih banyak."
-kafe,kafe,6,"Di kafe dekat stasiun, lantai tiga."
-video,video,6,"{name}, nanti malam bisa video call?"
-santai,santai,6,"Nggak usah dandan, santai aja."
-tua,tua,6,Makasih! Tapi aku takut makin tua.
-adik,Adikku,6,Adikku bilang aku kayak tante-tante.
-pertama,pertama,6,Banyak. Tapi yang pertama kan kamu.
-simpan,disimpan,6,"Anak-anak, mohon sepatu disimpan supaya teras rapi."
-panjang,panjang,6,"Iya, pembelinya laki-laki, perempuan, semua antre panjang."
-kangen,kangen,6,"Nadia, kangen itu artinya apa?"
-permisi,Permisi,6,"Permisi, guru! Ajarin salam bahasamu, dong."
-yakin,yakin,6,"Nih, aku yakin ini udah benar."
-putih,putih,6,"Bebas, asal jangan putih"
-resep,resep,6,Bahkan sudah coba satu resep
-pohon,pohon,6,"Aduh, anginnya kencang, pohon aja sampai goyang!"
-repot,repot-repot,6,"Aduh, repot-repot. Padahal aku nggak apa-apa kok."
-dikit,dikit,6,"Cuma demam dikit. Masuk dulu, ruang tamunya berantakan."
-agak,agak,6,Itu hak kamu sih... tapi aku agak kecewa.
-cocok,cocok,6,Aku bisa akhir bulan depan. Kamu cocok nggak?
-hijau,hijau,6,Dua puluh? Terus yang pakai baju hijau siapa?
-batik,batik,5,"Ini batik, Hari Jumat"
-kanan,kanan,5,Pakai tangan kanan ya
-mangga,mangga,5,Setengah mangga aja
-cantik,cantik,5,Nama kamu cantik banget
-tamu,tamu,5,Gratis untuk tamu
-mama,mama,5,Nggak. Aku nonton sama mama.
-pas,pas,5,Terus kamu ngapain pas adegan seram?
-pengin,pengin,5,Sama. Aku juga pengin lihat laut.
-makin,makin,5,Kok bisa langsung tahu? Saya jadi makin malu.
-nikah,pernikahan,5,"Saya fotografer, seringnya foto pernikahan."
-martabak,martabak,5,Makanya tadi aku beli martabak dua.
-sembuh,sembuh,5,"Tugas nanti aja, biar cepat sembuh."
-aneh,aneh,5,"Hmm, aneh. Kok aku malah lega?"
-serah,Terserah,5,"Terserah, tapi aku belum mandi."
-bakal,bakal,5,Aduh! Fotonya bakal kuhapus sekarang!
-gara,gara-gara,5,"Tiga kali, gara-gara tiang kecil."
-celana,Celanaku,5,"Celanaku robek, belum ganti sampai sekarang."
-mohon,Mohon,5,"Mohon tunggu, saya sedang memeriksa pesanan Anda."
-ramai,ramai,5,Grup keluargaku ramai banget pagi ini.
-mobil,mobil,5,Bukan. Om aku beli mobil baru!
-subuh,subuh,5,Pokoknya dia tahan berdiri dari subuh.
-gilir,Giliran,5,"Giliran aku dong, udah lama"
-enam,enam,5,Jadi total enam ratus ribu ya
-ketawa,ketawa,5,"Bahasa Indonesiaku masih campur-campur, jangan ketawa ya."
-ngajak,ngajak,5,Tempat rahasia? Kok tiba-tiba ngajak aku sih?
-mirip,mirip,5,"Soalnya senyum baristanya mirip kamu, aku jadi ingat terus."
-demi,demi,5,Hah? Jadi kamu sering ke sana demi barista itu?
-awal,Awalnya,5,Awalnya iseng. Biasanya aku malas balas pesan orang.
-syarat,syaratnya,5,Cuma itu? Gampang banget dong syaratnya.
-jemput,jemput,5,Terus yang mau jemput aku waktu hujan.
-empat,empat,5,Mana mungkin! Aku udah latihan ngomong empat hari.
-nangis,nangis,5,Filmnya hebat ya! Aku sampai nangis tadi.
-taruh,taruh,5,"Nah, ini dia. Aku taruh di sini ya."
-pesawat,pesawat,5,"Tenang, ini motor, bukan pesawat. Untung jalannya sepi."
-tolak,tolak,5,"Hmm, ayam goreng sih nggak pernah aku tolak."
-dengerin,dengerin,5,Ngomong aja. Aku dengerin kok.
-sejak,sejak,5,"Soalnya sejak kemarin, semua yang indah ngingetin kamu."
-gunung,Gunung,5,"Gunung capek, Raka. Di pantai tinggal duduk, minum kelapa muda."
-lamar,lamaran,5,"Itu lamaran, bukan? Aku pikir-pikir dulu, ya."
-kos,kos,5,"Nah, itu. Jangan disentuh dulu, ya. Ibu larang semua anak kos."
-memang,memang,5,"Iya deh, mungkin memang bukan jodohku."
-langgan,langganan,5,"Dua ratus ribu, itu sudah harga langganan."
+luar,luar,6,Kain jemuran aku masih kat luar!
+sibuk,sibuk,6,Kenapa? Tadi tengah hari sibuk ke?
+hujung,hujung,6,"Amir, hujung minggu lepas buat apa je?"
+kafe,kafe,6,"Kat kafe dekat stesen, tingkat tiga."
+cermin,cermin,6,"Patutlah, longgokan baju nampak kat cermin."
+pertama,pertama,6,Ramai. Tapi yang pertama kan kau.
+sorang,sorang,6,Sepuluh? Untuk kau sorang?
+mari,Mari,6,Mari sini. Aku nak beritahu satu rahsia.
+kereta,kereta,6,Bukan. Pak Su aku beli kereta baru!
+rindu,rindu,6,"Nadia, rindu tu maksudnya apa?"
+klien,klien,6,Esok kita akan bertemu dengan klien.
+kesi,Kesian,6,"Kesian, rumah kau kat mana?"
+pusing,pusingan,6,"Tiga pusingan je, jom"
+alas,alasan,6,"Jangan banyak alasan. Laporkan dengan jujur, sekarang!"
+empat,empat,6,Mana mungkin! Aku dah berlatih bercakap empat hari.
+awal,awal,6,Sama. Aku malah datang sejam lebih awal.
+pokok,pokok,6,"Aduh, angin kuat, pokok pun sampai bergoyang!"
+asa,Terasa,6,Terasa... dari belakang ni.
+bunga,bunga,6,Kalau gelang macam mana? Atau beg? Atau bunga?
+hijau,hijau,6,Dua puluh? Lepas tu yang pakai baju hijau siapa?
+bahagian,Bahagian,6,Bahagian awak dah siap?
+batik,batik,5,"Ini batik, Hari Jumaat"
+kanan,kanan,5,"Guna tangan kanan, ya"
+mangga,mangga,5,Separuh mangga je
+seronok,Seronok,5,Seronok kenal awak. Awak siapa?
+filem,filem,5,Jom tengok filem sama-sama
+suruh,suruh,5,Sebenarnya doktor yang suruh.
+jarang,Jarang,5,Jarang. Bulan ni baru sekali.
+pintu,pintu,5,"Ke depan pintu, ambil parcel."
+makin,makin,5,Macam mana awak tahu? Saya makin malu.
+chat,chat,5,Tengok chat setiap lima minit.
+murtabak,murtabak,5,Sebab tu tadi aku beli murtabak dua.
+sembuh,sembuh,5,"Kerja tu nanti je, supaya cepat sembuh."
+pelik,pelik,5,"Hmm, pelik. Kenapa aku rasa lega pula?"
+lulus,lulus,5,"Kau kan pandai, mestilah lulus."
+berita,berita,5,Panik kenapa? Ni kan berita baik.
+tukar,tukar,5,"Seluar aku koyak, tak tukar lagi sampai sekarang."
+ramai,Ramai,5,Ramai. Tapi yang pertama kan kau.
+entah,Entah,5,"Entah! Anjing pun ada, seratus orang!"
+beritahu,beritahu,5,Mari sini. Aku nak beritahu satu rahsia.
+cara,caranya,5,"Betul. Bagaimana caranya, jika boleh tahu?"
+sedang,sedang,5,"Sila tunggu, saya sedang menyemak pesanan anda."
+bungkus,bungkusan,5,"Maaf, bungkusan anda sedang dihantar oleh kurier sekarang."
+periksa,diperiksa,5,"Mohon diperiksa dahulu agar tidak salah, Mak Cik."
+makna,maknanya,5,"Alah, maknanya kita kena jalan kaki lagi!"
+perempuan,perempuan,5,"Ya, pembeli lelaki, perempuan, semua beratur panjang."
+atur,beratur,5,"Ya, pembeli lelaki, perempuan, semua beratur panjang."
+panjang,panjang,5,"Ya, pembeli lelaki, perempuan, semua beratur panjang."
+risau,risau,5,"Jangan risau, mesej tu aku dah simpan."
+yakin,yakin,5,"Nah, aku yakin ini dah betul."
+mulai,Mulai,5,Mulai esok aku jadi cikgu peribadi kau lah.
+ganda,ganda,5,"Tak payah. Bayar dua kali ganda, ya!"
+putih,putih,5,"Bebas, asalkan jangan putih"
+gilir,Giliran,5,"Giliran aku lah, dah lama"
+resipi,resipi,5,Malah dah cuba satu resipi
+saudara,saudara,5,"Tak apa, kat sini pun bising, ada bapa saudara aku."
+tulah,tulah,5,"Sebab tulah, cerita awak best sangat, aku jadi lapar."
+syarat,syaratnya,5,Itu je? Mudah sangat syaratnya.
+keliru,keliru,5,"Jujur cakap, aku keliru dengan jalan cerita dari awal."
+yalah,Yalah,5,"Yalah, percaya. Aku mandi dulu ya."
+gurau,bergurau,5,"Eh, kenapa tiba-tiba? Awak tengah bergurau ke?"
+utama,utama,5,Kali ni lain. Awak yang paling utama bagi aku.
+benda,benda,5,Kenapa? Ada benda pelik kat muka aku?
+bab,bab,5,"Banyak. Tanya je, aku kan pakar bab macam ni."
+langgan,pelanggan,5,"Lapan puluh ringgit, tu dah harga pelanggan tetap."
 data,data,5,"Kalau boleh saya jelaskan, data masih kurang."
-jelek,jelek,4,"Lagi, ekspresi jelek"
-lilin,Lilinnya,4,Lilinnya banyak sekali
+surat,surat,5,Perlu laporan polis dan surat kecemasan kedutaan.
+keledar,keledar,4,Ada topi keledar?
+lilin,Lilin,4,Lilin banyak sangat
 hotel,hotel,4,Ini hotel Mawar?
-lancar,lancar,4,"Belajarnya cepat sekali, sudah lancar begini."
-demam,demamku,4,"Iya, demamku naik dari semalam."
-buru,buru-buru,4,Tadi pagi buru-buru. Kamu makan apa?
-jahat,Jahat,4,"Jahat! Tapi berhasil, kan?"
-masalah,masalah,4,Nggak masalah. Kamu udah di mana?
-berangkat,berangkat,4,Hah? Tadi kamu tulis udah berangkat!
-cuci,cuci,4,"Siap. Bos lagi cuci mangkuk, nih."
-mangkuk,mangkuk,4,"Siap. Bos lagi cuci mangkuk, nih."
-lulus,lulus,4,"Kamu kan pintar, tentu aja lulus."
-panik,panik,4,"Senin depan. Tapi aku panik, nih."
-parah,parah,4,"Tenang, hariku lebih parah, kok."
-mimpi,mimpi,4,"Oke. Selamat tidur, mimpi indah."
-sedang,sedang,4,"Mohon tunggu, saya sedang memeriksa pesanan Anda."
-periksa,memeriksa,4,"Mohon tunggu, saya sedang memeriksa pesanan Anda."
-hebat,Hebat,4,Hebat. Aku nggak tahan bangun pagi.
-soto,soto,4,"Banyak! Nasi uduk, ketoprak, soto Betawi."
-sekitar,Sekitar,4,Sekitar seribu lima ratus
-utang,Utang,4,Utang bulan lalu belum dibayar
-putar,putaran,4,"Tiga putaran aja, yuk"
-bubur,bubur,4,Habis ini makan bubur ayam di depan
-kotor,kotor,4,"Ini hasilnya, ganti buku yang kotor"
-ganggu,ganggu,4,"{name}, aku ganggu nggak? Lagi sibuk ya?"
-asli,asli,4,Bukan gitu! Aku cuma pengin lihat senyum yang asli.
-syukur,Syukurlah,4,Syukurlah kamu suka. Aku deg-degan dari tadi.
-gelas,gelas,4,"Pantas, kopimu udah habis dua gelas!"
-pisah,kepisah,4,"Keren banget! Tapi ramai, aku takut kita kepisah."
-kencang,kencang,4,"Aduh, anginnya kencang, pohon aja sampai goyang!"
-jodoh,jodoh,4,"Hujan gini, satu payung... kata orang ini jodoh, lho."
-bunga,bunga,4,Kalau gelang gimana? Atau tas? Atau bunga?
-asa,perasaanku,4,Syukurlah... Aku kira tanda-tandanya cuma perasaanku aja.
-pura,pura-pura,4,"Aduh, keceplosan! Awas, pura-pura kaget ya nanti."
-kejar,kejar-kejar,4,Nggak usah kejar-kejar aku. Aku bisa sendiri.
-galak,galak,4,"Bukain dong. Di luar ada anjing galak, nih."
-titip,titip,4,"Oh iya, aku mau titip sesuatu buat kamu."
-peluk,peluk,4,"Nomor satu, peluk kamu pelan-pelan di bandara."
-kakek,kakek,4,Ramai banget! Yang duduk di kursi itu kakek kamu?
-calon,calon,4,"Sahabat? Tadi Eyang tanya, itu calon cucu baru ya?"
-burung,burung,4,"Lihat, ada burung putih terbang di atas sawah!"
-segera,segera,4,Cuma ke Ibu. Tapi kabarnya segera sampai ke seluruh desa.
-suami,suaminya,4,"Aduh, salah lagi. Kalau suaminya, aku panggil Bung?"
-plus,plus,4,"""Kangen"" plus hati, lho"
-koper,Koper,4,Koper saya besar dua buah
-beliau,beliau,4,Tadi pagi saya kira beliau petugas parkir.
-parkir,parkir,4,Tadi pagi saya kira beliau petugas parkir.
-masakan,masakan,4,Sabtu? Siangnya aku antar bahan masakan ke rumah nenek. Kenapa?
-piring,piring,4,"Boleh, tapi siap-siap disuruh makan tiga piring."
-puasa,puasa,4,Nanti sore buka puasa bareng-bareng yuk.
-romantis,romantis,4,"Wah, romantis juga ya, Bapak ini."
-bungkus,bungkus,4,"Es krimnya berapa bungkus, Bu Guru?"
-proyek,proyek,4,"Kalau ada proyek kelompok, dia nggak kabur pas susah."
-modal,Modal,4,Modal awalnya berapa?
-jin,jin,4,"Kata orang, ada jin penunggu pohon beringin di tanah warisan keluarga kami."
-bab,Bab,4,"Bab dua mulai dengan hujan di jendela, kelihatan."
-sila,Silakan,3,Silakan minum teh
-toilet,toilet,3,"Di mana toilet, Pak?"
-belok,Belok,3,"Belok kiri, lalu kanan"
-hangat,hangat,3,Enak didengar sambil minum teh hangat.
-suruh,disuruh,3,"Sebenarnya disuruh dokter, sih."
-jarang,Jarang,3,Jarang. Bulan ini baru sekali.
-tumben,tumben,3,"Wah, tumben! Mau ke mana?"
-paket,paket,3,"Ke depan, ambil paket."
-uang,uang,3,"Jarang. Perlu cuti, perlu uang juga."
-kamus,kamusnya,3,Ternyata isi kamusnya benar ya.
-halte,halte,3,"Ya ampun, saya kelewatan halte!"
-keras,keras,3,"Enak apanya, suara petirnya keras."
-sempat,sempat,3,"Iya, makan siang aja nggak sempat."
-sabtu,Sabtu,3,"{name}, Sabtu aku mau ajak kamu nonton film."
-ajak,ajak,3,"{name}, Sabtu aku mau ajak kamu nonton film."
-lantai,lantai,3,"Di kafe dekat stasiun, lantai tiga."
-delapan,delapan,3,"Jam delapan, aku baru pulang kantor."
-beranta,berantakan,3,Jangan! Kamarku masih berantakan!
-angin,angin,3,Di kamar. Kipas angin pun mati.
-tipis,tipis,3,Mahal nggak? Uangku lagi tipis.
-barang,barang,3,Semua barang kudorong ke belakang kamera.
-gagal,gagal,3,"Kalo gagal lagi, aku malu."
-mal,mal,3,"Yuk ketemu, kita main ke mal."
-robek,robek,3,"Celanaku robek, belum ganti sampai sekarang."
-cara,caranya,3,"Betul. Bagaimana caranya, jika boleh tahu?"
-antar,diantar,3,"Maaf, paket Anda sedang diantar kurir sekarang."
-paham,paham,3,"Baik, Bu. Saya paham dan mohon maaf."
-sangat,sangat,3,Ibu tahu bahwa kalian semua sangat sibuk.
-antre,antre,3,"Iya, pembelinya laki-laki, perempuan, semua antre panjang."
-kalimat,kalimatku,3,"Raka, tolong cek kalimatku, nih."
-tiket,tiketnya,3,"Aku mau mudik, tapi tiketnya habis"
-undang,undangan,3,"Ini undangan kakak, datang ya"
-bebas,Bebas,3,"Bebas, asal jangan putih"
-lipat,lipat,3,Sebenarnya mau pinjam dua kali lipat
-nyala,nyala,3,Kenapa AC-nya nggak nyala?
-baterai,Baterai,3,"Baterai remot habis, harus diganti"
-pintu,Pintu,3,Pintu dikunci jam sepuluh malam
-berisik,berisik,3,"Nggak apa-apa, di sini juga berisik, ada pamanku."
-paman,pamanku,3,"Nggak apa-apa, di sini juga berisik, ada pamanku."
-seru,seru,3,"Justru itu, ceritamu seru banget, aku jadi lapar."
-ngobrol,ngobrol,3,"Habisnya kalau ngobrol sama kamu, waktu cepat banget."
-rambut,rambutku,3,"Lucu doang? Padahal rambutku udah kuatur lama, lho."
-barusan,barusan,3,Raka... kamu barusan bilang apa?
-kaku,kaku,3,Di chat doang. Sekarang mulutku kaku banget.
-arah,arah,3,"Di arah sana masih ada, yuk ke sana."
-layar,layar,3,Bukan. Aku lebih sering lihat sebelah daripada layar.
-wajah,wajah,3,Sama-sama. Tadi wajah kamu merah banget waktu nerima.
-kecewa,kecewa,3,Itu hak kamu sih... tapi aku agak kecewa.
-jago,jago,3,"Badanku kecil, tapi jago manjat pohon, lho."
-ngebut,ngebut,3,"Aduh, malu... Jangan ngebut, jangan lawan arah ya."
-napas,napas,3,"Iya sih. Bentar, aku ambil napas dulu."
-muter,muter-muter,3,Cuma itu? Dari tadi muter-muter cuma buat itu?
-pusing,pusing,3,"Jadi, udah seminggu ini aku pusing terus."
-rekam,rekam,3,Pelan-pelan aja. Mau aku rekam biar nggak lupa?
-turut,menurutku,3,"Hmm... menurutku, kita udah lebih dari teman."
-ngambek,ngambek,3,"Tuh kan, kamu ngambek. Maaf ya telat balas."
-langit,langit,3,"Aku nunggu sejam, sampai langit gelap."
-hubung,dihubungi,3,"Aku bukan marah. Aku khawatir, kamu nggak bisa dihubungi."
-utama,utama,3,Kali ini beda. Kamu itu yang utama buat aku.
-sepupu,sepupuku,3,"Itu sepupuku. Baru potong rambut, makanya kelihatan beda."
-potong,potong,3,"Itu sepupuku. Baru potong rambut, makanya kelihatan beda."
-krim,krim,3,"Kalau es krim cokelat, masih gagal juga?"
-penuh,penuh,3,"Titip apa? Koperku udah penuh, lho."
-sengaja,sengaja,3,Belum. Aku sengaja nungguin kamu bangun.
-sumpah,Sumpah,3,"Sumpah? Besok kamu kerja pagi, lho."
-musik,musik,3,Tadi aku dengar musik yang biasa kita putar.
-desa,Desa,3,Desa kamu jauh juga ya. Di sana ada hotel?
-tanah,Tanahnya,3,"Tanahnya subur. Ketika kecil, aku main di sawah itu."
-warga,warga,3,Itu warga desa. Mereka mau lihat kamu.
-curi,pencuri,3,"Lihat berita ini, ada pencuri motor yang ditangkap warga."
-hitam,hitam,3,Dompet hitam? Itu ada di tasku dari kemarin.
-lukis,lukisanku,3,Makasih udah hadir di pameran lukisanku ya.
-bude,budeku,3,Serius. Ini lagu kesukaan budeku dulu.
-belanja,belanja,3,"Iya. Dulu tiap diajak belanja ke pasar, bude selalu nyanyi lagu ini."
-protes,protes,3,"Oke, tapi jangan protes kalau suaraku pecah."
-sejarah,Sejarah,3,"Sejarah membuktikan, terakhir naik gunung kamu panik lihat kabut."
-susul,menyusul,3,"Dua-duanya. Tapi fotonya dulu, olahraganya menyusul."
-dapur,dapur,3,Resep emakku. Dari kecil aku sering bantuin di dapur.
-aplikasi,aplikasi,3,"Ayu, HP-ku isinya game doang. Ada aplikasi yang berguna nggak?"
-mantap,mantap,3,"Wah, mantap. Kalau buat ngatur uang jajan?"
-kue,kue,3,"Pagi, {name}. Mau ke pasar, Ibu kan sekarang dagang kue."
-lampu,lampu,3,"Ah, jenderal pensiun mungkin. Eh, semalam lampu depan rumah kamu nyala nggak?"
-patah,patah,3,"Kenapa? Lho, hak sepatumu patah?"
-sabar,Sabar,3,"Sabar, sabar. Emang kamu mau ke mana, rapi banget?"
-matahari,matahari,3,"Aku sekarang tinggal di daerah pantai, tiap hari kena matahari."
-juara,juara,3,"Saya terjebak. Gudeg di sini juara, orangnya juga ramah-ramah."
-nyokap,nyokap,3,"Cie, sudah diatur-atur pacar. Sudah dikenalin ke nyokap belum?"
-kardus,kardus,3,"Raka, kardus ini berat banget. Isinya apa, sih?"
-kapal,kapal,3,"Abi suka tanaman. Dulu beliau kerja di kapal, jadi kangen tanah."
-keliling,keliling,3,Terus yang keliling sampai subuh?
-sewa,sewa,3,"Modalnya nggak banyak, sewa juga gratis."
-tawar,tawaran,3,"Lho, kok malah lebih murah dari tawaran saya?"
-ujung,ujung,3,"Ya udah, bakso di ujung jalan gimana?"
-gin,segini,3,"Jam segini pasti ramai banget, antrenya panjang."
-gaji,gajian,3,"Belum gajian, dompetku lagi tipis."
-daftar,daftar,3,"Aku sampai bikin daftar, lho, semuanya kamu tolak."
-dinding,dinding,3,"Kalau habis, foto Kakak layak dipajang di dinding juara."
-keran,keran,3,"Hmm, keran utamanya tertutup rapat. Siapa yang tutup?"
-lembur,Lembur,3,"Lembur, Bu, terus ketinggalan bus terakhir."
-damai,damai,3,"Begini saja, kita damai, kamu nggak lihat apa-apa."
-ayah,ayah,3,"Jangan lupa, ayah dipanggil Pak."
-ciri,ciri-ciri,3,"Baru bab dua, soal ciri-ciri makhluk hidup."
-makhluk,makhluk,3,"Baru bab dua, soal ciri-ciri makhluk hidup."
-pagar,pagar,3,"Dari minimarket lurus aja, rumah pagar hijau nomor tujuh."
+nal,berkenalan,4,"Helo Ayu, gembira berkenalan dengan awak juga."
+lancar,lancar,4,"Cepat betul awak belajar, dah lancar macam ni."
+pelajar,pelajar,4,Saya masih pelajar universiti. Hafiz pula?
+kahwin,kahwin,4,"Saya jurugambar, selalunya ambil gambar kahwin."
+bakal,bakal,4,Boleh sangat. Dah ada bakal pasangan?
+sangka,sangka,4,Serius? Aku sangka kau marah.
+lebat,lebat,4,"{name}, kat sini hujan lebat sangat."
+kain,Kain,4,Kain jemuran aku masih kat luar!
+demam,demam,4,"Ya, demam aku naik dari malam tadi."
+senam,bersenam,4,"Kau kurang bersenam, kot."
+jahat,Jahat,4,"Jahat! Tapi berjaya, kan?"
+masalah,masalah,4,Tak ada masalah. Kau dah sampai mana?
+mangkuk,mangkuk,4,Baik. Bos tengah cuci mangkuk ni.
+tua,tua,4,Terima kasih! Tapi aku takut makin tua.
+barang,barang,4,Semua barang aku tolak ke belakang kamera.
+panik,panik,4,Isnin depan. Tapi aku panik ni.
+seluar,Seluar,4,"Seluar aku koyak, tak tukar lagi sampai sekarang."
+mimpi,mimpi,4,"Okey. Selamat tidur, mimpi indah."
+group,group,4,"Gila, tu masuk group pejabat!! Semua dengar hahaha 😂"
+mohon,mohon,4,"Itu hadiah, mohon hantar kepada ibu saya."
+buah,buah,4,"Pak Su aku jual buah, sekarang kaya gila."
+subuh,subuh,4,Pendek kata dia tahan berdiri dari subuh.
+bising,bising,4,"Ya, tempat ni bising. Aku ulang ya."
+bapa,bapa,4,"Tak, kebanyakan kawan ibu bapa"
+hutang,Hutang,4,Hutang bulan lepas belum bayar lagi
+enam,enam,4,"Pukul enam pagi, serius?"
+bubur,bubur,4,Lepas ni makan bubur ayam kat depan
+masakan,masakan,4,"Buku masakan bagus, dah mak cik baca semua"
+malah,Malah,4,Malah dah cuba satu resipi
+kotor,kotor,4,"Ni hasilnya, ganti buku yang kotor"
+ganggu,ganggu,4,"{name}, aku ganggu tak? Tengah sibuk ke?"
+barista,barista,4,"Sebab senyuman barista tu mirip awak, aku asyik teringat."
+demi,demi,4,Hah? Jadi awak kerap ke sana demi barista tu?
+elok,elok-elok,4,"Wah, rantai kunci! Aku simpan elok-elok ya."
+gelas,gelas,4,"Patutlah, kopi awak dah habis dua gelas!"
+jodoh,jodoh,4,"Hujan macam ni, satu payung... orang kata ni jodoh, tau."
+sejuk,sejuk,4,"Wah, angin sejuk gila kat belakang ni!"
+pura,pura-pura,4,"Aduh, terlepas cakap! Jangan lupa pura-pura terkejut ya nanti."
+kejar,kejar,4,Tak payah kejar aku. Aku boleh buat sendiri.
+garang,garang,4,Bukakan lah. Kat luar ada anjing garang ni.
+peluk,peluk,4,"Nombor satu, peluk awak perlahan-lahan kat lapangan terbang."
+burung,burung,4,"Tengok, ada burung putih terbang atas sawah!"
+curi,pencuri,4,"Tengok berita ni, ada pencuri motosikal yang ditangkap penduduk kampung."
+sesal,menyesal,4,"Janganlah marah. Aku menyesal, betul-betul."
+suami,suaminya,4,"Aduh, salah lagi. Kalau suaminya, aku panggil Tuan?"
+pinggan,pinggan,4,"Boleh, tapi bersedia disuruh makan tiga pinggan."
+gunung,Gunung,4,"Gunung penat, Amir. Kat pantai tinggal duduk, minum kelapa muda."
+puasa,puasa,4,Nanti petang jom buka puasa sama-sama.
+lampu,lampu,4,"Ah, jeneral bersara kut. Eh, malam tadi lampu depan rumah awak menyala tak?"
+romantik,romantik,4,"Wah, romantik juga ya, Pak Cik ni."
+projek,projek,4,"Kalau ada projek berkumpulan, dia tak lari bila susah."
+modal,Modal,4,Modal awal berapa?
+warung,warung,4,"Eh, kenapa saya tak pernah nampak warung tu?"
+jin,jin,4,"Kata orang, ada jin penunggu pokok beringin di tanah pusaka keluarga kami."
+topi,topi,3,Ada topi keledar?
+kongsi,kongsi,3,Kita kongsi je
+paruh,Separuh,3,Separuh mangga je
+tandas,tandas,3,"Di mana tandas, Encik?"
+belok,Belok,3,"Belok kiri, kemudian kanan"
+umur,Umur,3,"Umur berapa, Mak Cik?"
+cut,bercuti,3,Hafiz paling nak bercuti ke mana?
+sunyi,sunyi,3,"Ke pantai yang sunyi, buat hati tenang."
+kamus,kamus,3,Rupa-rupanya isi kamus tu betul.
+sembang,sembang,3,"Jom, turun dulu je, nanti sembang lagi."
+universiti,universiti,3,Saya masih pelajar universiti. Hafiz pula?
+beberapa,beberapa,3,"Maaf, beberapa hari ni aku tak ada masa."
+sempat,sempat,3,"Ya, makan tengah hari pun tak sempat."
+rendang,rendang,3,Aku tolong keluarga masak rendang.
+reti,reti,3,"Wah, kau reti masak? Susah tak?"
+jaya,berjaya,3,"Jahat! Tapi berjaya, kan?"
+sabtu,Sabtu,3,"{name}, Sabtu aku nak ajak kau tengok wayang."
+tipu,tipu,3,"Jangan tipu, kau pernah pergi sana?"
+lap,lapan,3,"Pukul lapan, aku baru balik pejabat."
+sepah,bersepah,3,Jangan! Bilik aku masih bersepah!
+kering,kering,3,Mahal tak? Duit aku tengah kering.
+niaga,perniagaan,3,Tu perniagaan keluarga aku sendiri.
+cemburu,cemburu,3,"Bilik kau kemas, aku cemburu."
+padam,padam,3,Aduh! Gambar tu aku padam sekarang!
+gementar,gementar,3,Terima kasih. Aku gementar gila ni.
+gagal,gagal,3,"Kalau gagal lagi, aku malu."
+gara,gara-gara,3,"Tiga kali, gara-gara tiang kecil."
+tahniah,tahniah,3,"Wah, tahniah! Hebat sangat!"
+koyak,koyak,3,"Seluar aku koyak, tak tukar lagi sampai sekarang."
+cikgu,cikgu,3,Patutlah makin lancar. Siapa cikgu kau?
+pendek,Pendek,3,Pendek kata dia tahan berdiri dari subuh.
+ayat,ayat,3,"Amir, tolong semak ayat aku ni."
+ulang,ulang,3,"Ya, tempat ni bising. Aku ulang ya."
+peperiksaan,peperiksaan,3,"Eh, peperiksaan kau tadi macam mana?"
+wanita,wanita,3,Abang Hafiz ada teman wanita?
+tiket,tiket,3,"Aku nak balik kampung, tapi tiket dah habis"
+kira,Kiraan,3,"Kiraan tepat, terima kasih haha"
+bateri,Bateri,3,"Bateri remote dah habis, kena diganti"
+bau,baunya,3,"Pelajar bilik tiga, baunya seminggu"
+free,free,3,"{name}, petang ni awak free tak?"
+campur,bercampur-campur,3,"Bahasa Melayu aku masih bercampur-campur, jangan gelak ya."
+gelak,gelak,3,"Bahasa Melayu aku masih bercampur-campur, jangan gelak ya."
+kerap,kerap,3,Hah? Jadi awak kerap ke sana demi barista tu?
+asli,asli,3,Bukan macam tu! Aku cuma nak tengok senyuman yang asli.
+okeylah,Okeylah,3,"Okeylah, jom tidur. Nanti kena marah dengan mak awak, tau."
+rambut,rambut,3,"Comel je? Padahal rambut aku dah lama aku kemas, tau."
+peras,perasan,3,"Eee, perasan betul! Baik awak tengok cermin dulu."
+kaku,kaku,3,Kat chat je. Sekarang mulut aku kaku sangat.
+syukur,Syukurlah,3,Syukurlah awak suka. Aku berdebar-debar dari tadi.
+pisah,terpisah,3,"Best sangat! Tapi ramai, aku takut kita terpisah."
+skrin,skrin,3,Bukan. Aku lebih kerap tengok sebelah daripada skrin.
+kecewa,kecewa,3,Itu hak awak lah... tapi aku agak kecewa.
+sekolah,sekolah,3,"Kalau dulu kita satu sekolah, agak-agak macam mana ya?"
+lawan,lawan,3,"Aduh, malu... Jangan bawa laju-laju, jangan lawan arus ya."
+nafas,nafas,3,"Betul juga. Kejap, aku tarik nafas dulu."
+taruh,pertaruhan,3,Akhirnya... Aku menang pertaruhan dengan diri aku sendiri.
+pening,pening,3,"Jadi, dah seminggu ni aku asyik pening."
+rakam,rakam,3,Perlahan-lahan je. Nak aku rakam supaya tak lupa?
+tanda,tanda-tanda,3,Syukurlah... Aku sangka tanda-tanda tu cuma perasaan aku je.
+rajuk,merajuk,3,"Tu kan, awak merajuk. Maaf ya lambat balas."
+langit,langit,3,"Aku tunggu sejam, sampai langit gelap."
+hubung,dihubungi,3,"Aku bukan marah. Aku risau, awak tak dapat dihubungi."
+sepupu,sepupu,3,"Tu sepupu aku. Baru potong rambut, sebab tu nampak lain."
+potong,potong,3,"Tu sepupu aku. Baru potong rambut, sebab tu nampak lain."
+aiskrim,aiskrim,3,"Kalau aiskrim coklat, masih gagal juga?"
+majlis,majlis,3,"Tak payah, awak kan ada majlis kat rumah nenek esok."
+penuh,penuh,3,"Bagi apa? Beg aku dah penuh, tau."
+sengaja,sengaja,3,Belum. Aku sengaja tunggu awak bangun.
+tugas,tugasan,3,Sesuai! Nyaris je aku ada tugasan ke luar bandar.
+atuk,atuk,3,Ramainya! Yang duduk kat kerusi tu atuk awak?
+budak,budak,3,Lepas tu budak kecil yang dari tadi tengok aku?
+tanah,Tanahnya,3,"Tanahnya subur. Masa kecil, aku main kat sawah tu."
+luah,luah,3,"Eh, ada gosip! Kawan aku nak luah perasaan kat parti nanti."
+hitam,hitam,3,Dompet hitam? Ada dalam beg aku sejak semalam.
+lukis,lukisan,3,Terima kasih sebab datang ke pameran lukisan aku.
+sokong,sokong,3,Aku mesti sokong awak. Lukisan yang ni bentuknya unik.
+tanding,pertandingan,3,"Merdeka! Jom, pertandingan tarik tali dah nak mula."
+kandung,mengandung,3,Walhal Permaisuri tengah mengandung. Aku amat benci raja ni.
+bocor,bocorkan,3,Jangan bocorkan! Bukan ke awak janji tak cerita dulu?
+lemah,lemah,3,"Maaf. Tapi jiwa Raja tak tenang, tubuhnya makin lemah, lepas tu…"
+soto,Soto,3,Soto di sini paling sedap di Kuala Lumpur
+cadang,Cadangan,3,Cadangan awak je
+bagasi,bagasi,3,"Beg bagasi saya besar, dua buah"
+ketua,ketua,3,Siapa yang jadi ketua pasukan di sini?
+beliau,beliau,3,Pagi tadi saya ingat beliau pekerja parkir.
+parkir,parkir,3,Pagi tadi saya ingat beliau pekerja parkir.
+sejarah,Sejarah,3,"Sejarah membuktikan, kali terakhir naik gunung kau panik tengok kabus."
+dapur,dapur,3,Resipi mak aku. Dari kecil aku selalu tolong kat dapur.
+aplikasi,aplikasi,3,"Ayu, telefon aku isinya game je. Ada aplikasi yang berguna tak?"
+siar,bersiar-siar,3,"Pagi, Pak Cik Hamid. Tengah bersiar-siar pagi, ya, Pak Cik?"
+patah,patah,3,"Kenapa? Eh, tumit kasut kau patah?"
+sabar,Sabar,3,"Sabar, sabar. Kau nak ke mana, kemas sangat?"
+duga,duga,3,"Bukan dating, {name}. Aku nak pergi temu duga kerja kat tingkat tiga."
+matahari,matahari,3,"Aku sekarang tinggal di kawasan pantai, hari-hari kena matahari."
+juara,juara,3,"Saya terperangkap. Asam pedas kat sini memang juara, orangnya pun mesra-mesra."
+arah,arah,3,"Maaf, Kak. Tumpang tanya, stesen ke arah mana, ya?"
+istimewa,istimewa,3,"Ya, hari ini hari istimewa. Dulu kami berkenalan di stesen itu."
+kotak,kotak,3,"Amir, kotak ni berat gila. Isinya apa?"
+acara,acara,3,"Prihatin betul. Eh, ni apa? Pukul lima petang, acara peribadi?"
+tawar,tawar,3,"Lima puluh ringgit lah, Mak Cik, saya tak tawar lagi."
+gaji,gaji,3,"Belum dapat gaji, dompet aku tengah nipis."
+senarai,senarai,3,"Aku sampai buat senarai, tau, semua kau tolak."
+menu,menu,3,"Lima puluh, Kak, itu menu utama warung ni."
+dinding,dinding,3,"Kalau habis, gambar Kakak layak digantung di dinding juara."
+injap,injap,3,"Hmm, injap utamanya tertutup rapat. Siapa yang tutup?"
+koyok,koyok,3,"Ada koyok dan ubat lenguh, tapi hadnya tiga hari je."
+damai,berdamai,3,"Macam ni je, kita berdamai, awak tak nampak apa-apa."
+ayah,ayah,3,"Jangan lupa, panggil ayah aku Pak Cik."
+ciri,ciri-ciri,3,"Baru bab dua, bahagian ciri-ciri benda hidup."
+pagar,pagar,3,"Dari kedai serbaneka terus je, rumah pagar hijau nombor tujuh."
+timbal,timbalan,3,"Pihak klien, timbalan pengarah, serta pasukan khidmat pelanggan."
 sambal,Sambal,2,Sambal? Pedas?
-mie,Mie,2,Mie instan cuma satu
-umur,Umur,2,"Umur berapa, Bu?"
 cucu,cucu-cucu,2,Itu lilin cucu-cucu
-ojek,ojek,2,Naik ojek saja
-check,check-in,2,Saya mau check-in
-siapin,Siapin,2,Siapin tisu dulu ya.
-cuti,cuti,2,"Jarang. Perlu cuti, perlu uang juga."
-laut,laut,2,Sama. Aku juga pengin lihat laut.
-ngerti,ngerti,2,"Makasih, cuma saya masih kurang ngerti banyak hal."
-hal,hal,2,"Makasih, cuma saya masih kurang ngerti banyak hal."
-mahasiswa,mahasiswa,2,Saya masih mahasiswa. Dimas sendiri?
-urus,urus,2,"Belum ada, itu saya urus nanti."
-nyenyak,nyenyak,2,"Pagi, Nadia! Tidurnya nyenyak semalam?"
-bayi,bayi,2,"Pagi! Nyenyak banget, kayak bayi."
-jendela,jendela,2,"Jangan buka jendela dulu, ya."
-habisin,habisin,2,Bantu habisin ayamnya.
-segar,segar,2,"Iya, mataku tetap segar."
-dunia,sedunia,2,Iya. Kopinya paling enak sedunia.
-lega,lega,2,"Hmm, aneh. Kok aku malah lega?"
-dandan,dandan,2,"Nggak usah dandan, santai aja."
-bahagia,bahagia,2,"{name}, fotonya bagus. Kelihatan bahagia banget."
-kuhapus,kuhapus,2,Aduh! Fotonya bakal kuhapus sekarang!
-kembali,kembali,2,Iya. Sepatuku sampai sekarang belum kembali.
-gugup,gugup,2,"Makasih. Aku gugup gila, nih."
-sial,sial,2,"Dimas, hari ini aku sial banget."
-adalah,adalah,2,"Itu adalah hadiah, mohon kirim kepada ibu saya."
-kepada,kepada,2,"Itu adalah hadiah, mohon kirim kepada ibu saya."
-buah,buah,2,"Omku jualan buah, sekarang dia kaya banget."
-perempuan,perempuan,2,"Iya, pembelinya laki-laki, perempuan, semua antre panjang."
-pokok,Pokoknya,2,Pokoknya dia tahan berdiri dari subuh.
-padahal,Padahal,2,"Padahal rumahnya mau kubeli, sih."
-kubeli,kubeli,2,"Padahal rumahnya mau kubeli, sih."
-uduk,uduk,2,"Banyak! Nasi uduk, ketoprak, soto Betawi."
-opor,opor,2,"Di Solo, mama udah masak opor"
-nyetir,nyetir,2,Sebenarnya aku nggak bisa nyetir
-kado,Kado,2,Kado apa yang bagus?
-favorit,favorit,2,"Satu lagu lagi, ini favorit"
-lirik,liriknya,2,"Ikutin liriknya aja, suaramu bagus"
-hitung,Hitungannya,2,"Hitungannya tepat, makasih wkwk"
-tepat,tepat,2,"Hitungannya tepat, makasih wkwk"
-diet,diet,2,"Mulai hari ini diet, ayo lari"
-bahkan,Bahkan,2,Bahkan sudah coba satu resep
-atur,Aturannya,2,"Aturannya ada beberapa, dengarkan"
-beberapa,beberapa,2,"Aturannya ada beberapa, dengarkan"
-durian,durian,2,Telepon saja. Tidak boleh masak durian
-bau,baunya,2,"Anak kamar tiga, baunya seminggu"
-jari,jariku,2,Sebenarnya dari tadi jariku udah di tombol telepon.
-baristanya,baristanya,2,"Soalnya senyum baristanya mirip kamu, aku jadi ingat terus."
-barista,barista,2,Hah? Jadi kamu sering ke sana demi barista itu?
-kumis,berkumis,2,"Siap! Oh iya, baristanya bapak-bapak berkumis, lho."
-tukang,tukang,2,Kok gara-gara aku? Aku cuman cerita soal tukang nasi goreng.
-bunda,bunda,2,"Ya udah, tidur yuk. Nanti dimarahi bunda kamu, lho."
-pamit,pamit,2,Iya... tapi kamu jangan pamit duluan ya.
-malas,malas,2,Awalnya iseng. Biasanya aku malas balas pesan orang.
-ngetik,ngetik,2,"Bukan! Aku udah ngetik tujuh kali, terus kuhapus lagi."
-sikap,sikapnya,2,"Hmm, yang penting sikapnya baik sama semua orang."
-rokok,rokok,2,"Lho, kok dicatat? Terus, yang nggak bau rokok."
-bawain,bawain,2,Yang mau bawain tasku kalau lagi berat.
-ih,Ih,2,"Ih, pede banget! Mending kamu ngaca dulu deh."
-kaca,kaca,2,Udah. Di kaca ada manusia yang lagi suka sama kamu.
-gantung,gantungan,2,"Wah, gantungan kunci! Aku simpan baik-baik ya."
-bentar,bentar,2,"Makanya jalan dekat aku. Eh, bentar, awas motor!"
-nyaman,nyaman,2,Belum capek kok. Jalan sama kamu nyaman.
-daripada,daripada,2,Bukan. Aku lebih sering lihat sebelah daripada layar.
-fokus,fokus,2,"Kamu nangisnya manis, aku jadi nggak fokus."
-benci,benci,2,"Ih, bodoh! Aku benci mukaku kalau nangis."
-bahu,bahu,2,"Raka, payungnya kecil banget, bahu kamu basah tuh."
-mah,mah,2,"Nggak apa-apa, aku mah udah biasa kehujanan."
-kering,kering,2,"Nggak adil dong, masa aku doang yang kering."
-biarin,Biarin,2,"Biarin. Kamu pakai baju tipis gitu, pantas sakit."
-efek,efek,2,"Itu efek bubur, bukan efek aku."
-hak,hak,2,Itu hak kamu sih... tapi aku agak kecewa.
-jelasin,jelasin,2,"Kecewa? Ayu, maksudnya apa, jelasin dong!"
-luka,lukanya,2,"Pernah. Suatu hari aku jatuh, lukanya masih ada."
-sembunyi,sembunyi,2,"Ketahuan. Aku sembunyi di restoran paman, eh ketiduran."
-restoran,restoran,2,"Ketahuan. Aku sembunyi di restoran paman, eh ketiduran."
-sekolah,sekolah,2,"Kalau dulu kita satu sekolah, kira-kira gimana ya?"
-tanggung,tanggung,2,Pasti aku yang tanggung jawab jagain kamu.
-lawan,lawan,2,"Aduh, malu... Jangan ngebut, jangan lawan arah ya."
-gelang,gelang,2,Kalau gelang gimana? Atau tas? Atau bunga?
-paksa,paksa,2,Semangat! Aku nggak akan paksa kamu kok.
-izin,izin,2,"Nadia, aku... minta izin ngomong sesuatu, boleh?"
-mikirin,mikirin,2,Bukan sakit. Pusingnya gara-gara mikirin satu orang.
-juta,sejuta,2,"Bukan! Aduh, sejuta kali latihan, tetap salah."
-tanda,tanda-tandanya,2,Syukurlah... Aku kira tanda-tandanya cuma perasaanku aja.
-sepakat,Sepakat,2,"Sepakat! Berarti urusan ini beres ya, pacarku?"
-manggil,manggil,2,"Habisnya aku bingung, sekarang manggil kamu apa."
-kuliah,kuliah,2,"Maaf, Raka. Tadi aku kuliah, terus ketiduran."
-gelap,gelap,2,"Aku nunggu sejam, sampai langit gelap."
-khawatir,khawatir,2,"Aku bukan marah. Aku khawatir, kamu nggak bisa dihubungi."
-ponselku,Ponselku,2,Ponselku mati. Isi pesanmu baru kubaca barusan.
-cemburu,cemburu,2,Jangan buru-buru cemburu dulu dong.
-mikir,mikir,2,Itu bercanda! Otakku emang suka telat mikir.
-tega,tega,2,Kemarin kamu tega banget ngomong gitu.
-hantu,hantu,2,"Maaf. Semalam aku kayak hantu, mondar-mandir nggak tidur."
-bandara,bandara,2,Dini hari. Sekitar jam empat aku harus ke bandara.
-sarap,Sarapan,2,"Sarapan bareng. Eh, buat aku sih makan tengah malam."
-kusangka,kusangka,2,Nggak kusangka aku bisa ngomong gini.
-tanggal,tanggal,2,"{name}, jadi kita ketemu tanggal berapa?"
-bacain,bacain,2,Sampai ditulis? Coba bacain satu aja.
-sisa,Sisanya,2,"Sisanya rahasia aja, biar aku kaget nanti."
-kumpul,kumpul,2,"Tiap hari raya, semua saudaraku kumpul di rumah Eyang."
-sahabat,sahabatnya,2,"Halo, Dik. Aku {name}, sahabatnya Kak Ayu."
-pulau,pulau,2,"Waduh. Tapi alamnya indah banget, kayak di pulau lain."
-sawah,sawah,2,"Tanahnya subur. Ketika kecil, aku main di sawah itu."
-pesta,pesta,2,"Eh, ada gosip! Temanku mau nembak orang di pesta nanti."
-cewek,cewek,2,Serius? Temanmu itu cewek atau cowok?
-cowok,cowok,2,Serius? Temanmu itu cewek atau cowok?
-berita,berita,2,"Lihat berita ini, ada pencuri motor yang ditangkap warga."
-palsu,palsu,2,"Aman. Pencurinya nggak bawa senjata, cuma kunci palsu."
-waspada,waspada,2,"Kemarin dompetku hilang, kayaknya dicuri. Maka dari itu aku waspada."
-hadir,hadir,2,Makasih udah hadir di pameran lukisanku ya.
-warna,warna,2,"Itu tarian dari kampungku, aku lukis pakai warna hitam aja."
-band,band,2,"Jangan gitu, aku malu. Habis ini band aku main."
-bangga,bangga,2,Kamu main band juga? Aku bangga banget sama kamu.
-pojok,pojok,2,"Susah. Eh, lukisan di pojok itu kok ditutup kain?"
-kain,kain,2,"Susah. Eh, lukisan di pojok itu kok ditutup kain?"
-ucap,mengucapkan,2,Itu wajah kamu. Aku belum berani mengucapkan perasaanku.
-tambang,tambang,2,"Merdeka! Ayo, lomba tarik tambang segera mulai."
-kapten,kaptennya,2,"Aku kaptennya. Kamu berdiri di belakangku, tarik yang kuat."
-lemah,lemah,2,"Maaf. Tapi jiwa Raja nggak tenang, tubuhnya makin lemah, lalu…"
-sesal,menyesal,2,"Jangan marah dong. Aku menyesal, sumpah."
-bisnis,Bisnis,2,Bisnis kopiku rugi. Rasanya nggak sesuai harapan.
-rugi,rugi,2,Bisnis kopiku rugi. Rasanya nggak sesuai harapan.
-keluh,mengeluh,2,"Bagus. Di agama mana pun, mengeluh terus cuma buang waktu."
-buang,buang,2,"Bagus. Di agama mana pun, mengeluh terus cuma buang waktu."
-pukul,pukul,2,Terus? Jangan bilang kamu pukul orangnya.
-macet,macet,2,Ingat aku pas macet? Romantis juga kamu.
-mengapa,mengapa,2,Kang Asep. Terus mengapa adikmu dipanggil Neng?
-pelajaran,pelajaran,2,Mengapa? Kamu kayak buku pelajaran. Neng itu buat anak perempuan.
-rekomendasi,Rekomendasi,2,Rekomendasi kamu aja
-seledri,seledri,2,Yang ini tanpa seledri ya
-alarm,alarm,2,"Tas kamu getar-getar mulu, alarm ujian kali?"
-simpul,Kesimpulan,2,Kesimpulan aja yang belum
-kuning,kuning,2,"Yang pakai baju kuning di sana, Kak."
-dangdut,dangdut,2,"Lho, ini kan dangdut lawas? Serius kamu?"
-emosi,emosi,2,"Itu bukan panik, itu waspada. Jangan emosi, dong."
-renang,berenang,2,Aku nggak bisa berenang.
-ribut,ribut,2,Ya ampun. Jadi dari tadi kita ribut gara-gara sama-sama takut?
-danau,danau,2,"Kayaknya iya. Ya sudah, kita cari danau aja."
-sisi,sisi,2,"Iya, dong. Fotonya harus bagus dari semua sisi."
-keringetan,keringetan,2,"Nadia, kamu belum keringetan sama sekali."
-sst,Sst,2,"Sst, senyum. Kamu ikut masuk foto, nih."
-ajarin,ajarin,2,"Nah, kan. Mau aku ajarin? Gampang, kok."
-jajan,jajan,2,"Wah, mantap. Kalau buat ngatur uang jajan?"
-sebelas,sebelas,2,"Astagfirullah, {name}. Waktu layar kamu sebelas jam sehari?"
-jadwal,jadwal,2,Sampai kamu hafal jadwal bus.
-kebun,kebun,2,"Ah, kamu bisa aja. Eh, kamu lihat mangga di kebun belakang?"
-sentuh,disentuh,2,"Nah, itu. Jangan disentuh dulu, ya. Ibu larang semua anak kos."
-larang,larang,2,"Nah, itu. Jangan disentuh dulu, ya. Ibu larang semua anak kos."
-jenderal,jenderal,2,"Pantas Bapak jalannya tegap, kayak jenderal."
-pucat,pucat,2,Olahraga. Lari satu putaran aja kamu sudah pucat.
-selancar,selancar,2,"Nah, sekarang aku jadi pelatih selancar."
-asyik,asyik,2,"Gila, keren banget. Kedengarannya asyik hidupmu sekarang."
-jebak,terjebak,2,"Saya terjebak. Gudeg di sini juara, orangnya juga ramah-ramah."
-ramah,ramah-ramah,2,"Saya terjebak. Gudeg di sini juara, orangnya juga ramah-ramah."
-timur,timur,2,"Hati-hati, ya. Besok saya baru lanjut jalan ke timur."
-lurus,lurus,2,"Oh, stasiun. Bapak lurus aja, nanti lewat kampus, terus belok kiri."
-spesial,spesial,2,"Iya, itu. Dia teman spesial, orangnya baik banget."
-suster,suster,2,"Hus, bukan. Teman dari kecil. Dia suster di klinik dekat sini."
-klinik,klinik,2,"Hus, bukan. Teman dari kecil. Dia suster di klinik dekat sini."
-suntik,disuntik,2,"Minggu lalu aku disuntik di sana, dan aku teriak kencang banget."
-pasien,pasien,2,"Tunggu, tunggu. Jadi pasien yang teriak itu kamu?"
-ngos,ngos-ngosan,2,"Halo, {name}. Bentar, aku lagi ngos-ngosan."
-ama,ama,2,Aku lagi tanding futsal ama anak-anak panti.
-panti,panti,2,Aku lagi tanding futsal ama anak-anak panti.
-muncul,muncul,2,Raka! Akhirnya muncul juga. Ke mana aja kamu tiga minggu ini?
-sori,sori,2,"Eh, {name}. Sori, sori. Situasinya agak rumit kemarin."
-rumit,rumit,2,"Eh, {name}. Sori, sori. Situasinya agak rumit kemarin."
-servis,diservis,2,Ya ampun. Terus kenapa nggak langsung diservis?
-biaya,Biaya,2,"Biaya servisnya mahal banget, aku harus nabung dulu."
-polisi,polisi,2,"Janji? Kalau hilang lagi, aku lapor polisi."
-sebutin,sebutin,2,"Penasaran aja. Ayo, sebutin satu-satu."
-copot,copot,2,"Nadia, jangan bercanda. Jantungku hampir copot, nih."
-nyesel,nyesel,2,"Sudah, minggu lalu. Dan sekarang aku nyesel."
-kandung,kandung,2,"Sabar, ya. Anak kandung emang kalah sama calon menantu."
-menantu,menantu,2,"Sabar, ya. Anak kandung emang kalah sama calon menantu."
-darurat,darurat,2,"Ayu, tolongin aku, dong. Ini darurat banget."
-balikin,balikin,2,"Seratus ribu aja, besok langsung aku balikin."
-semangkuk,semangkuk,2,"Ya sudah, dua puluh ribu cukup buat mi ayam semangkuk."
-musim,musim,2,"Siap, Komandan. Terus, payung ini buat apa? Kan lagi musim kemarau."
-perhati,Perhatian,2,"Perhatian banget. Eh, ini apa? Jam lima sore, acara pribadi?"
-abi,Abi,2,Abi dan Ummi. Kukira kamu bilang bokap sama nyokap.
-bokap,bokap,2,Abi dan Ummi. Kukira kamu bilang bokap sama nyokap.
-jus,jus,2,"Bukan, jaga bar jus di kapal pesiar. Makanya jusnya enak."
-rawat,rawat,2,Udah sehat. Sebulan ini aku yang rawat Ummi di rumah.
-dadah,dadah,2,"Itu Ustaz Hasan, guru ngaji adikku. Tuh, adikku berangkat sambil dadah ke kamu."
-laptop,laptop,2,"Tiap aku kerja, dia duduk di laptop."
-edit,edit,2,"Yang mahal lebih kencang, cocok buat edit video."
-awet,awet,2,"Kalau begitu yang murah aja, Kak, toh sama-sama awet."
-tipu,ketipu,2,"Saya dulu pernah ketipu, Kak, jadi nggak tega."
-tukar,tukar,2,"Permisi, Mbak, saya mau tukar ukuran baju ini."
-satpam,satpam,2,"Tadi satpam ngelihatin saya terus, kayak lihat maling."
-persis,persis,2,"Masa sih? Warnanya sama persis, kok."
-model,modelnya,2,"Aduh, pantas dari tadi saya nggak nemu modelnya."
-akal,akal,2,"Bagus, Pak. Harganya masuk akal nggak, nih?"
-inap,penginapan,2,"Kalau ketinggalan, penginapan anak saya ada di sebelah."
-padang,padang,2,"Nasi padang? Murah, cepat, kenyang."
-pantry,pantry,2,"Boleh, asal bukan mi instan di pantry."
-cabai,cabai,2,"Level satu di sini aja pakai sepuluh cabai rawit, Kak."
-batu,batu,2,"Sip, Kak. Minumnya es teh pakai es batu banyak?"
-wawancara,wawancara,2,"Aduh, saya ada wawancara kerja setengah jam lagi."
-meter,meter,2,Jadi kita muter-muter cuma buat maju lima meter?
-pipa,pipanya,2,"Apa pipanya bocor, ya, Pak?"
-bocor,bocor,2,"Apa pipanya bocor, ya, Pak?"
-lengkap,lengkap,2,"Sebentar, saya ambil kunci pipa, alat saya lengkap kok."
-huni,penghuni,2,"Dibanding penghuni dulu yang bakar panci, ini mah kecil."
-teladan,teladan,2,"Kalau begitu saya masih penghuni teladan, ya, Pak?"
-leher,leher,2,"Selamat sore, Bu, leher saya kaku dan kepala pusing."
-pegal,pegal,2,"Dua hari, Bu, meski sudah tidur tetap pegal."
-koyo,koyo,2,"Ada koyo sama obat pegal, batasnya tiga hari saja."
-gabung,digabung,2,"Boleh digabung sama vitamin, Bu?"
-dukun,dukun,2,"Dulu di kampung ada dukun tua, namanya Mbah Karto."
-rajin,rajin,2,"Sembuh. Tapi Emak saya bilang, itu karena Pakde rajin minum jamu."
-menu,Menu,2,"Menu saya yang tentukan ya, Pak."
-tes,tes,2,"Pokoknya habiskan semua, itu tes pertama."
-catur,catur,2,"Tiga. Makan, catur sama ayah, karaoke sama nenek."
-draf,draf,2,Saya sudah baca draf skripsi sampai selesai.
-skripsi,skripsi,2,Saya sudah baca draf skripsi sampai selesai.
-bagasi,bagasi,2,Saya hubungi bagian bagasi sekarang.
-surat,surat,2,Perlu laporan polisi dan surat darurat kedutaan.
-minimal,Minimal,2,"Minimal tujuh puluh, aman lah kita."
-halaman,halaman,2,Terus esai di halaman belakang kamu tulis apa?
-mabuk,mabuk,2,"Aduh, aku nggak kuat minum, segelas aja udah mabuk."
-cendol,cendol,2,"Mabuk apaan, kita minum es cendol di depan kantor."
-sepeda,sepeda,2,"Nggak seru sendirian, aku tunggu di parkiran sepeda."
-kembang,kembang,2,"Mana bisa, minimal aku bawa kembang buat ruang tamu."
-final,final,2,"{name}, final nanti malam kamu pegang tim mana?"
-pihak,pihak,2,"Sedang dalam proses, Kak. Informasi dari pihak klien belum lengkap."
-libat,terlibat,2,"Baik, saya segera tindak lanjuti. Siapa saja yang terlibat dalam rapat?"
-direktur,direktur,2,"Pihak klien, wakil direktur, serta tim layanan pelanggan."
-layan,layanan,2,"Pihak klien, wakil direktur, serta tim layanan pelanggan."
-kidal,kidal,1,"Saya kidal, Pak"
-ekspresi,ekspresi,1,"Lagi, ekspresi jelek"
-galau,galau,1,"Aku suka lagu galau, yang sedih-sedih."
-tisu,tisu,1,Siapin tisu dulu ya.
-detektif,detektif,1,"Drama detektif, tentang kasus pembunuhan."
-kasus,kasus,1,"Drama detektif, tentang kasus pembunuhan."
-adegan,adegan,1,Terus kamu ngapain pas adegan seram?
-susu,susu,1,"Boleh, tapi kamu siapin susu ya."
-rebah,Rebahan,1,"Rebahan aja, remote di tangan."
-remote,remote,1,"Rebahan aja, remote di tangan."
-saat,saat,1,"Betul, mau coba pesan sendiri saat liburan nanti."
-fotografer,fotografer,1,"Saya fotografer, seringnya foto pernikahan."
-fotoin,fotoin,1,"Nanti tolong fotoin pernikahan saya, ya!"
-profil,profil,1,Itu kucing Kakak yang ada di foto profil?
-kasur,kasur,1,"Ya ampun, aku masih di kasur!"
-udahlah,Udahlah,1,"Udahlah, aku lari dulu ya!"
-petir,petirnya,1,"Enak apanya, suara petirnya keras."
-jemur,Jemuranku,1,Jemuranku masih di luar!
-pekan,pekan,1,"Raka, akhir pekan kemarin ngapain aja?"
-rendang,rendang,1,Aku bantu keluarga masak rendang.
-asin,asin,1,Susah banget. Punyaku terlalu asin.
-online,online,1,"Iya dong. Eh, kok masih online?"
-mancur,mancur,1,Di mana? Aku di dekat air mancur.
-jaket,jaket,1,"Kamu pakai jaket biru, kan?"
-call,call,1,"{name}, nanti malam bisa video call?"
-resin,beresin,1,Siapa yang dandan? Aku beresin kamar.
-kupanggil,kupanggil,1,Wah! Mulai sekarang kupanggil Bos Bakso.
-tiup,tiup,1,Jahat banget! Udah tiup lilin?
-angka,angka,1,"Lilinnya angka lima puluh, lho."
-iri,iri,1,"Kamarnya rapi ya, aku iri."
-kudorong,kudorong,1,Semua barang kudorong ke belakang kamera.
-kamera,kamera,1,Semua barang kudorong ke belakang kamera.
-tumpu,tumpukan,1,"Pantas, tumpukan bajunya kelihatan di cermin."
-cermin,cermin,1,"Pantas, tumpukan bajunya kelihatan di cermin."
-kolam,kolam,1,Kan! Yang jatuh di kolam itu.
-kalo,Kalo,1,"Kalo gagal lagi, aku malu."
+tetamu,tetamu,2,Percuma untuk tetamu
+jiwang,jiwang,2,"Aku suka lagu jiwang, yang sedih-sedih."
+sukan,sukan,2,Amir suka sukan tak?
+baring,Baring,2,"Baring je, remote di tangan."
+remote,remote,2,"Baring je, remote di tangan."
+laut,laut,2,Sama. Aku pun nak tengok laut.
+urus,uruskan,2,"Belum ada, itu nanti saya uruskan."
+nyenyak,nyenyak,2,"Pagi, Nadia! Tidur nyenyak malam tadi?"
+bayi,bayi,2,"Pagi! Nyenyak sangat, macam bayi."
+program,program,2,Hari ni ada program apa?
+tingkap,tingkap,2,"Jangan buka tingkap dulu, tau."
+wayang,wayang,2,"{name}, Sabtu aku nak ajak kau tengok wayang."
+dunia,sedunia,2,Ya. Kopinya paling sedap sedunia.
+sesat,sesat,2,"Kau macam orang sesat, tau."
+lega,lega,2,"Hmm, pelik. Kenapa aku rasa lega pula?"
+solek,bersolek,2,"Tak payah bersolek, rilek je."
+cuci,cuci,2,Baik. Bos tengah cuci mangkuk ni.
+lesen,lesen,2,Ujian lesen motosikal. Kau tak tahu?
+mall,mall,2,"Jom jumpa, kita jalan-jalan kat mall."
+sambung,sambung,2,Sama. Esok pagi kita sambung ya.
+rapat,rapat,2,Baik. Aku tutup mulut rapat.
+kepada,kepada,2,"Itu hadiah, mohon hantar kepada ibu saya."
+alah,Alah,2,"Alah, maknanya kita kena jalan kaki lagi!"
+jumlah,Jumlahnya,2,"Jumlahnya lima puluh ringgit, Kak."
+senang,Senang,2,Senang kan? Potong bawang saja.
+lemak,lemak,2,"Banyak! Nasi lemak, roti canai, laksa."
+menit,menit,2,"Lima menit ya, aku beli dulu."
+segala,segalanya,2,"Ya, esok. Terima kasih untuk segalanya."
+pandu,memandu,2,Sebenarnya aku tak boleh memandu
+kad,kad,2,"Ni kad jemputan kakak aku, datang ya"
+lirik,lirik,2,"Ikut lirik je, suara kau sedap"
+tepat,tepat,2,"Kiraan tepat, terima kasih haha"
+diet,diet,2,"Mulai hari ini diet, jom lari"
+parsel,Parsel,2,"Parsel awak salah alamat, ni mak cik bawa"
+durian,durian,2,Telefon je. Tak boleh masak durian
+lanjur,terlanjur,2,"Jangan tarik diri lah, aku dah terlanjur seronok."
+jari,jari,2,Sebenarnya dari tadi jari aku dah kat butang telefon.
+kumis,berkumis,2,"Okey! Oh ya, barista tu pak cik berkumis, tau."
+malas,malas,2,Mula-mula saja-saja. Biasanya aku malas nak balas mesej orang.
+hodoh,hodoh,2,Kenapa tak tahu? Foto tu hodoh ke?
+menaip,menaip,2,"Bukan! Aku dah menaip tujuh kali, lepas tu aku padam balik."
+sikap,sikapnya,2,"Hmm, yang penting sikapnya baik dengan semua orang."
+sudi,sudi,2,Lepas tu yang sudi ambil aku masa hujan.
+rokok,rokok,2,"Eh, kenapa catat? Lepas tu, yang tak bau rokok."
+selesa,selesa,2,Belum penat pun. Jalan dengan awak selesa.
+fokus,fokus,2,"Cara awak menangis comel, aku jadi tak fokus."
+benci,benci,2,"Ish, bodoh! Aku benci muka aku bila menangis."
+bahu,bahu,2,"Amir, payung ni kecil sangat, bahu awak basah tu."
+angin,angin,2,"Aduh, angin kuat, pokok pun sampai bergoyang!"
+doa,doakan,2,Aku doakan malam ni awak mimpi indah.
+lagak,berlagak,2,"Jangan berlagak kuat. Demam dibiarkan tu bahaya, tau."
+tamu,tamu,2,"Demam sikit je. Masuklah dulu, ruang tamu bersepah."
+nipis,nipis,2,"Tak apa. Awak pakai baju nipis macam tu, patutlah sakit."
+ringan,ringan,2,Awak beratur sebab aku? Kepala aku yang berat terus ringan.
+kesan,kesan,2,"Tu kesan bubur, bukan kesan aku."
+panjat,panjat,2,"Badan aku kecil, tapi pandai panjat pokok, tau."
+sorok,menyorok,2,"Kantoi. Aku menyorok kat restoran bapa saudara aku, eh tertidur."
+restoran,restoran,2,"Kantoi. Aku menyorok kat restoran bapa saudara aku, eh tertidur."
+jugak,jugak,2,Comel jugak awak masa kecil ya.
+bertanggungjawab,bertanggungjawab,2,Mesti aku yang bertanggungjawab jaga awak.
+letak,letak,2,"Nah, ini dia. Aku letak kat sini."
+lengang,lengang,2,"Rilek, ni motosikal, bukan kapal terbang. Nasib baik jalan lengang."
+gelang,gelang,2,Kalau gelang macam mana? Atau beg? Atau bunga?
+paksa,paksa,2,Semangat! Aku tak akan paksa awak pun.
+izin,izin,2,"Nadia, aku... nak minta izin cakap sesuatu, boleh?"
+jawapannya,jawapannya,2,"Lepas tu, kalau jawapannya tak elok macam mana?"
+kisah,kisah,2,Tak kisah. Yang penting aku dah tanya.
+kuliah,kuliah,2,"Maaf, Amir. Tadi aku ada kuliah, lepas tu tertidur."
+pujuk,pujuk,2,Tak payah nak pujuk aku. Lagi-lagi dengan makanan.
+gelap,gelap,2,"Aku tunggu sejam, sampai langit gelap."
+hantu,hantu,2,"Maaf. Malam tadi aku macam hantu, mundar-mandir tak tidur."
+lapang,lapangan,2,Awal pagi. Lebih kurang pukul empat aku kena ke lapangan terbang.
+tangguh,ditangguhkan,2,Majlis boleh ditangguhkan. Bandar ni akan sunyi tanpa awak.
+silap,tersilap,2,"Tak apa. Kalau tak macam ni, kita asyik tersilap masa."
+sarap,Sarapan,2,"Sarapan sama-sama. Eh, bagi aku tu makan tengah malam."
+muzik,muzik,2,Tadi aku dengar muzik yang biasa kita pasang.
+kumpul,berkumpul,2,"Setiap Hari Raya, semua saudara aku berkumpul kat rumah Nenek."
+pulau,pulau,2,"Alamak. Tapi alam semula jadi cantik sangat, macam kat pulau lain."
+sawah,sawah,2,"Tanahnya subur. Masa kecil, aku main kat sawah tu."
+kacak,kacak,2,Rahsia. Yang pasti bukan lelaki kacak kat pejabat dia.
+bincang,bincang,2,Habis kenapa korang bincang pasal ni sampai malam?
+palsu,palsu,2,"Selamat. Pencuri tu tak bawa senjata, cuma kunci palsu."
+warna,warna,2,"Tu tarian dari kampung aku, aku lukis guna warna hitam je."
+band,band,2,"Janganlah macam tu, aku malu. Lepas ni band aku main."
+bangga,bangga,2,Awak main band juga? Aku bangga sangat dengan awak.
+tunjuk,tunjuk,2,Jangan tunjuk! Tu belum boleh dilihat sesiapa pun.
+tali,tali,2,"Merdeka! Jom, pertandingan tarik tali dah nak mula."
+kapten,kapten,2,"Aku kapten. Awak berdiri belakang aku, tarik kuat-kuat."
+bumi,mengebumikan,2,"Sikit je. Nanti ada perintah mengebumikan mayat palsu, tau."
+rugi,rugi,2,Bisnes kopi aku rugi. Rasanya tak seperti yang diharapkan.
+serah,berserah,2,"Sebab tu tadi aku berdoa, ya Tuhan, kepada-Mu aku berserah."
+buang,buang,2,"Bagus. Dalam agama mana pun, asyik mengeluh cuma buang masa."
+jem,jem,2,Teringat aku masa jem? Romantik juga awak.
+mengapa,mengapa,2,Abang Asri. Lepas tu mengapa adik awak dipanggil Cik Adik?
+teks,teks,2,Mengapa? Awak macam buku teks. Cik Adik tu untuk budak perempuan.
+daun,daun,2,Yang ni tanpa daun sup ya
+sup,sup,2,Yang ni tanpa daun sup ya
+asing,asingkan,2,"Nampak kat kantin, awak selalu asingkan"
+alarm,alarm,2,"Beg awak bergetar je dari tadi, alarm ujian kot?"
+simpul,Kesimpulan,2,Kesimpulan je yang belum
+tempah,tempah,2,Mana keretanya? Dah tempah
+angkut,angkut,2,"Jangan risau, peti sejuk pun pernah saya angkut"
+lancong,pelancong,2,"Tak, sebab senyuman pelancong setiap pagi berbeza."
+kuning,kuning,2,Yang pakai baju kuning kat sana.
+segan,segan,2,"Kalau ada apa-apa, tanya saya dulu. Jangan segan."
+dangdut,dangdut,2,"Eh, ni kan dangdut lama? Serius ke kau?"
+gemar,kegemaran,2,Serius. Ni lagu kegemaran Mak Long aku dulu.
+rancang,rancangan,2,"Ayu, Sabtu ni awak ada rancangan tak?"
+renang,berenang,2,Aku tak reti berenang.
+tasik,tasik,2,"Rasanya ya. Okeylah, kita cari tasik je."
+sudut,sudut,2,Ya lah. Gambarnya mesti cantik dari semua sudut.
+peluh,berpeluh,2,"Nadia, kau belum berpeluh langsung."
+sst,Sst,2,"Sst, senyum. Kau ikut masuk gambar ni."
+pinang,pinangan,2,"Tu pinangan ke? Aku fikir dulu, ya."
+sebelas,sebelas,2,"Astagfirullah, {name}. Masa skrin kau sebelas jam sehari?"
+jadual,jadual,2,Sampai kau hafal jadual bas.
+gantung,penggantung,2,Minggu lepas? Patutlah penggantung kat cermin tu asyik berpusing dari tadi.
+gesa,tergesa-gesa,2,Sebenarnya aku tergesa-gesa sebab kedai tu tutup pukul lima.
+kuih,kuih,2,"Pagi, {name}. Nak ke pasar, Mak Cik kan sekarang jual kuih."
+kebun,kebun,2,"Ah, awak ni pandai je. Eh, awak ada nampak mangga kat kebun belakang?"
+sentuh,sentuh,2,"Ha, tu dia. Jangan sentuh dulu, ya. Mak Cik dah larang semua penyewa."
+larang,larang,2,"Ha, tu dia. Jangan sentuh dulu, ya. Mak Cik dah larang semua penyewa."
+jeneral,jeneral,2,"Patutlah Pak Cik jalan tegap, macam jeneral."
+kek,kek,2,"Terima kasih, Pak Cik. Oh ya, Pak Cik beli kek? Jarang-jarang ni."
+dating,dating,2,"Hah, temu janji? Kau nak keluar dating? Kenapa tak cerita-cerita?"
+nasib,nasib,2,"Terima kasih, ya. Hari ni kacau gila, nasib baik jumpa kau."
+pucat,pucat,2,Sukan. Lari satu pusingan je muka kau dah pucat.
+selancar,selancar,2,"Nah, sekarang aku jadi jurulatih selancar."
+tumpang,Tumpang,2,"Tumpang tanya, Kak. Kerusi ini kosong?"
+perangkap,terperangkap,2,"Saya terperangkap. Asam pedas kat sini memang juara, orangnya pun mesra-mesra."
+mesra,mesra-mesra,2,"Saya terperangkap. Asam pedas kat sini memang juara, orangnya pun mesra-mesra."
+timur,timur,2,"Hati-hati, ya. Esok baru saya sambung perjalanan ke timur."
+konon,konon,2,"Romantik konon. Dulu saya tersalah duduk kerusi dia, lepas tu kena marah."
+shh,Shh,2,"Shh, bukan. Kawan sejak kecil. Dia jururawat di klinik dekat sini."
+jururawat,jururawat,2,"Shh, bukan. Kawan sejak kecil. Dia jururawat di klinik dekat sini."
+klinik,klinik,2,"Shh, bukan. Kawan sejak kecil. Dia jururawat di klinik dekat sini."
+semput,semput,2,"Helo, {name}. Kejap, aku tengah semput."
+yatim,yatim,2,Aku tengah bertanding futsal dengan anak-anak rumah anak yatim.
+gol,gol,2,"Nak sangat. Mari sini, kami perlukan seorang penjaga gol lagi."
+muncul,muncul,2,Amir! Akhirnya muncul juga. Pergi mana je kau tiga minggu ni?
+sori,sori,2,"Eh, {name}. Sori, sori. Keadaan agak rumit sejak kebelakangan ni."
+rumit,rumit,2,"Eh, {name}. Sori, sori. Keadaan agak rumit sejak kebelakangan ni."
+kos,Kos,2,"Kos baiki mahal gila, aku kena simpan duit dulu."
+walaupun,Walaupun,2,"Walaupun hafal, aku malu. Takut kau marah."
+polis,polis,2,"Janji? Kalau hilang lagi, aku lapor polis."
+idam,idaman,2,"Nadia, jujur lah. Orang idaman kau macam mana?"
+luruh,luruh,2,"Nadia, jangan main-main. Jantung aku hampir luruh, ni."
+basuh,basuh,2,Aku? Aku kena suruh basuh pinggan.
+menantu,menantu,2,"Sabar, ya. Anak kandung memang kalah dengan bakal menantu."
+cemas,kecemasan,2,"Ayu, tolong aku lah. Ini kecemasan sangat."
+semangkuk,semangkuk,2,"Tak apalah, sepuluh ringgit cukup untuk semangkuk mi ayam."
+bantah,bantah,2,"Jangan bantah. Pukul enam sarapan, pukul tujuh dah di pantai."
+musim,musim,2,"Baik, Komander. Habis, payung ni untuk apa? Kan tengah musim kemarau."
+abi,Abi,2,Abi dan Ummi. Ingatkan kau cakap bapak dengan mak.
+jus,jus,2,"Bukan, jaga bar jus di kapal persiaran. Sebab tu jusnya sedap."
+laptop,laptop,2,"Setiap kali aku kerja, dia duduk atas laptop."
+rayau,merayau,2,Habis yang merayau sampai subuh?
+edit,edit,2,"Yang mahal lebih laju, sesuai untuk edit video."
+model,model,2,"Aduh, patutlah dari tadi saya tak jumpa model dia."
+akal,akal,2,"Cantik, Pak Cik. Harganya masuk akal tak?"
+waktu,Waktu,2,"Waktu macam ni mesti ramai gila, beratur panjang."
+pantri,pantri,2,"Boleh, asalkan bukan mi segera kat pantri."
+biji,biji,2,"Tahap satu kat sini pun guna sepuluh biji cili padi, Kak."
+cili,cili,2,"Tahap satu kat sini pun guna sepuluh biji cili padi, Kak."
+meter,meter,2,Jadi kita pusing-pusing cuma untuk maju lima meter?
+paip,Paip,2,"Paip bocor ke, Pak Cik?"
+lengkap,lengkap,2,"Sekejap, saya ambil sepana paip, peralatan saya lengkap."
+teladan,teladan,2,"Kalau macam tu saya masih penyewa teladan, ya, Pak Cik?"
+leher,leher,2,"Selamat petang, Puan, leher saya kaku dan kepala pening."
+lenguh,lenguh,2,"Dua hari, Puan, walaupun dah tidur tetap lenguh."
+had,hadnya,2,"Ada koyok dan ubat lenguh, tapi hadnya tiga hari je."
+curang,curang,2,"Mak Cik… baru lepas tengok drama, yang suami dia curang tu."
+bomoh,bomoh,2,"Dulu di kampung ada bomoh tua, namanya Tok Jamil."
+rajin,rajin,2,"Sembuh. Tapi Mak saya kata, itu sebab Pak Long rajin minum jamu."
+catur,catur,2,"Tiga. Makan, main catur dengan ayah, karaoke dengan nenek."
+draf,draf,2,Saya dah baca draf tesis sampai habis.
+tesis,tesis,2,Saya dah baca draf tesis sampai habis.
+soal,Soalan,2,Soalan seterusnya jawab dalam bahasa Korea.
+markah,markah,2,"Itu markah tambah atau tolak, Encik?"
+mabuk,mabuk,2,"Aduh, aku tak tahan minum, segelas je dah mabuk."
+cendol,cendol,2,"Mabuk apa pulak, kita minum ais cendol depan pejabat."
+basikal,basikal,2,"Tak best sorang-sorang, aku tunggu kat tempat parking basikal."
+pihak,pihak,2,"Sedang dalam proses, Kak. Maklumat daripada pihak klien belum lengkap."
+libat,terlibat,2,"Baik, saya akan segera ambil tindakan. Siapa sahaja yang terlibat dalam mesyuarat?"
+khidmat,khidmat,2,"Pihak klien, timbalan pengarah, serta pasukan khidmat pelanggan."
+kidal,kidal,1,"Saya kidal, Pak Cik"
+check,check-in,1,Saya nak check-in
+tisu,tisu,1,Sediakan tisu dulu ya.
+detektif,detektif,1,"Drama detektif, pasal kes pembunuhan."
+kes,kes,1,"Drama detektif, pasal kes pembunuhan."
+adegan,adegan,1,Habis tu kau buat apa masa adegan seram?
+susu,susu,1,"Boleh, tapi kau sediakan susu ya."
+parcel,parcel,1,"Ke depan pintu, ambil parcel."
+jurugambar,jurugambar,1,"Saya jurugambar, selalunya ambil gambar kahwin."
+profil,profil,1,Itu kucing awak dalam gambar profil?
+katil,katil,1,"Alamak, aku masih atas katil!"
+bunyi,bunyi,1,"Best apa, bunyi guruh kuat gila."
+guruh,guruh,1,"Best apa, bunyi guruh kuat gila."
+jemur,jemuran,1,Kain jemuran aku masih kat luar!
+masin,masin,1,Susah gila. Masakan aku terlalu masin.
+order,order,1,Tak. Akhirnya kami order ayam goreng.
+online,online,1,"Mestilah. Eh, kenapa kau masih online?"
+kelam,kelam-kabut,1,Tadi pagi kelam-kabut. Kau makan apa?
+segar,segar,1,"Ya, mata aku masih segar."
+haa,Haa,1,"Haa, macam tu lah!"
+pancut,pancut,1,Kat mana? Aku dekat air pancut.
+jaket,jaket,1,"Kau pakai jaket biru, kan?"
+call,call,1,"{name}, malam nanti boleh video call?"
+rosak,rosak,1,Kat bilik. Kipas pun rosak.
+tiup,tiup,1,Jahat betul! Dah tiup lilin?
+kamera,kamera,1,Semua barang aku tolak ke belakang kamera.
+longgok,longgokan,1,"Patutlah, longgokan baju nampak kat cermin."
+kolam,kolam,1,Kan! Yang jatuh dalam kolam tu.
 tiang,tiang,1,"Tiga kali, gara-gara tiang kecil."
-senin,Senin,1,"Senin depan. Tapi aku panik, nih."
-piyama,piyama,1,Bajuku yang rapi cuma piyama.
-kurir,kurir,1,"Maaf, paket Anda sedang diantar kurir sekarang."
-teras,teras,1,"Anak-anak, mohon sepatu disimpan supaya teras rapi."
-namun,Namun,1,Namun sepatu itu selalu ada di depan kamarmu.
-dahulu,dahulu,1,"Mohon diperiksa dahulu agar tidak salah, Bu."
-sungguh,sungguh,1,"Wah, sungguh? Abang kamu pasti mau pinjam."
-tuhan,Tuhan,1,"Tuhan memberi rezeki, Nak, bukan mobil gratis."
-rezeki,rezeki,1,"Tuhan memberi rezeki, Nak, bukan mobil gratis."
-kaya,kaya,1,"Omku jualan buah, sekarang dia kaya banget."
-tuan,tuan,1,Serius? Hidupnya pasti bagai tuan besar ya.
-bel,pembelinya,1,"Iya, pembelinya laki-laki, perempuan, semua antre panjang."
-laki,laki-laki,1,"Iya, pembelinya laki-laki, perempuan, semua antre panjang."
-mari,Mari,1,"Mari, Kak, mari! Gitu teriaknya tiap hari."
-rindu,rindu,1,Artinya rindu. Dapat kata itu dari mana?
-chatnya,chatnya,1,"Aman, chatnya udah kusimpan, kok."
-kusimpan,kusimpan,1,"Aman, chatnya udah kusimpan, kok."
-ketoprak,ketoprak,1,"Banyak! Nasi uduk, ketoprak, soto Betawi."
-ken,pengen,1,"Aduh, aku malu banget, pengen kabur!"
-mudik,mudik,1,"Aku mau mudik, tapi tiketnya habis"
-please,please,1,"Ikut aku dong, please"
-camil,camilan,1,"Nggak apa-apa, aku bawa camilan banyak"
-supir,supir,1,Jadi kamu cari supir ya? wkwk
-ikutin,Ikutin,1,"Ikutin liriknya aja, suaramu bagus"
-mic,mic-nya,1,"Ambil mic-nya, aku makan aja"
-konser,konser,1,"Waktu konser, dua ratus ribu"
-remot,remot,1,"Baterai remot habis, harus diganti"
-filter,Filternya,1,"Filternya juga kotor sekali, harus dicuci"
-gula,gula,1,Mau gula?
-campur,campur-campur,1,"Bahasa Indonesiaku masih campur-campur, jangan ketawa ya."
-mundur,mundur,1,"Jangan mundur dong, aku udah telanjur senang."
-telanjur,telanjur,1,"Jangan mundur dong, aku udah telanjur senang."
-tombol,tombol,1,Sebenarnya dari tadi jariku udah di tombol telepon.
-cuman,cuman,1,Kok gara-gara aku? Aku cuman cerita soal tukang nasi goreng.
-mantan,mantan,1,Boleh dong. Asal jangan soal mantan ya.
-niat,niat,1,Bukan gitu! Aku cuma penasaran niat kamu apa.
-iseng,iseng,1,Awalnya iseng. Biasanya aku malas balas pesan orang.
-entah,Entah,1,Entah ya... Awalnya cuma mau bilang lucu.
-kuatur,kuatur,1,"Lucu doang? Padahal rambutku udah kuatur lama, lho."
-celaka,Celaka,1,"Celaka... Oke. Kamu cantik banget, kayak bintang."
-bintang,bintang,1,"Celaka... Oke. Kamu cantik banget, kayak bintang."
-macam,macam,1,"{name}, kamu suka orang yang macam apa sih?"
-pede,pede,1,"Ih, pede banget! Mending kamu ngaca dulu deh."
-ngaca,ngaca,1,"Ih, pede banget! Mending kamu ngaca dulu deh."
-manusia,manusia,1,Udah. Di kaca ada manusia yang lagi suka sama kamu.
-awas,awas,1,"Makanya jalan dekat aku. Eh, bentar, awas motor!"
-tingkah,tingkah,1,"Nyaman? Wah, aku jadi salah tingkah nih."
-abis,abis,1,"Eh, satenya abis ya? Padahal aku pengin coba."
-lepas,dilepas,1,Ya udah... jangan dilepas ya.
-nangisnya,nangisnya,1,"Kamu nangisnya manis, aku jadi nggak fokus."
-popcorn,popcorn,1,"Nggak kok. Eh, popcorn tadi kamu yang bayar ya?"
-ntar,ntar,1,"Oke, ntar aku traktir makan. Mau di mana?"
-mesti,mesti,1,Nggak usah. Bayarnya mesti nonton lagi minggu depan.
-goyang,goyang,1,"Aduh, anginnya kencang, pohon aja sampai goyang!"
-neduh,neduh,1,Pegang payungnya! Kita neduh dulu di pintu toko itu.
-ngarang,ngarang,1,Kata siapa? Kamu ngarang ya?
-boneka,bonekanya,1,"Eh, makasih ya bonekanya. Lucu banget."
-nerima,nerima,1,Sama-sama. Tadi wajah kamu merah banget waktu nerima.
-doain,doain,1,Aku doain malam ini kamu mimpi indah.
-kemari,kemari,1,"Lho, {name}? Kok kamu bisa sampai kemari?"
-sok,sok,1,"Jangan sok kuat. Demam dibiarin itu bahaya, lho."
-dibiarin,dibiarin,1,"Jangan sok kuat. Demam dibiarin itu bahaya, lho."
-bahaya,bahaya,1,"Jangan sok kuat. Demam dibiarin itu bahaya, lho."
-enteng,enteng,1,Kamu antre demi aku? Kepalaku yang berat langsung enteng.
-usil,usil,1,"Biarin. Kalau mereka usil, aku lindungi kamu."
-lindung,lindungi,1,"Biarin. Kalau mereka usil, aku lindungi kamu."
-badan,Badanku,1,"Badanku kecil, tapi jago manjat pohon, lho."
-manjat,manjat,1,"Badanku kecil, tapi jago manjat pohon, lho."
-les,les,1,"Aduh, kasihan. Aku dulu malah jago kabur dari les."
-dasar,Dasar,1,Dasar nakal! Terus ketahuan nggak?
-nakal,nakal,1,Dasar nakal! Terus ketahuan nggak?
-jagain,jagain,1,Pasti aku yang tanggung jawab jagain kamu.
-lupain,lupain,1,"Sekarang juga boleh kok... eh, lupain aja!"
-mbah,mbah,1,"Resep mbah aku. Tapi awalnya hancur, lho."
-darah,berdarah,1,Itu percobaan ketiga. Jariku aja sampai berdarah.
-setan,setan,1,"Hmm... Aduh, pedas! Ini sambal setan ya?"
-ambilin,ambilin,1,"Maaf! Kepedasan ya? Bentar, aku ambilin minum!"
-pinggang,pinggang,1,"Di pinggang aku aja, biar aman."
-erat,erat,1,"Makanya pegangan yang erat, biar hangat."
-kadang,Kadang,1,Kadang hadiah kecil pun aku udah senang.
-ide,idenya,1,"Wah, idenya banyak banget. Buat siapa sih?"
-omongin,omongin,1,"Raka, itu bukan hal yang mau kamu omongin kan?"
-semangat,Semangat,1,Semangat! Aku nggak akan paksa kamu kok.
-cabut,cabut,1,"Raka! Kalau gitu aku cabut ya, ngantuk nih."
-segala,segala,1,Kok pakai izin segala? Ngomong aja.
-hadap,hadapan,1,"Di hadapan kamu, aku nggak berani. Makanya lewat chat."
-peduli,peduli,1,Nggak peduli. Yang penting aku udah tanya.
-beres,beres,1,"Sepakat! Berarti urusan ini beres ya, pacarku?"
-kawin,kawin,1,Cepat banget! Jangan-jangan besok kamu ngajak kawin.
-guling,guling-guling,1,Sama. Aku guling-guling kayak bayi sampai subuh.
-ngingetin,ngingetin,1,"Soalnya sejak kemarin, semua yang indah ngingetin kamu."
-nada,nadanya,1,Beneran? Kok nadanya agak beda ya?
-ponsel,ponsel,1,"Jujur ya, aku cek ponsel beberapa menit sekali."
-nyogok,nyogok,1,Nggak usah nyogok. Apalagi pakai makanan.
-kubaca,kubaca,1,Ponselku mati. Isi pesanmu baru kubaca barusan.
-omong,omonganku,1,Nggak ada alasan lagi. Kamu boleh pegang omonganku.
-sukses,sukses,1,"Kemarin juga gitu, dan sukses bikin aku nunggu."
-maafin,maafin,1,Hmm... Sementara ini aku belum maafin ya.
-dimaafin,dimaafin,1,Terus aku harus gimana biar dimaafin?
-ceplos,keceplosan,1,"Aduh, keceplosan! Awas, pura-pura kaget ya nanti."
-buruk,buruk,1,"Bercandanya buruk. Aku lagi lelah, tahu."
-lelah,lelah,1,"Bercandanya buruk. Aku lagi lelah, tahu."
-gombal,Gombal,1,"Gombal. Usahamu gagal, aku masih kesal."
-kesal,kesal,1,"Gombal. Usahamu gagal, aku masih kesal."
-cokelat,cokelat,1,"Kalau es krim cokelat, masih gagal juga?"
-sempurna,sempurna,1,Aku tahu aku salah. Aku emang nggak sempurna.
-mondar,mondar-mandir,1,"Maaf. Semalam aku kayak hantu, mondar-mandir nggak tidur."
-bukain,Bukain,1,"Bukain dong. Di luar ada anjing galak, nih."
-anjing,anjing,1,"Bukain dong. Di luar ada anjing galak, nih."
-dini,Dini,1,Dini hari. Sekitar jam empat aku harus ke bandara.
-oma,oma,1,"Nggak usah, kamu kan ada acara di rumah oma besok."
-tunda,ditunda,1,Acara bisa ditunda. Kota ini bakal sepi tanpa kamu.
-stop,Stop,1,Stop! Nanti aku nangis di depan kamu.
-moga,Moga-moga,1,Moga-moga isinya nyuruh aku cepat balik.
-nyuruh,nyuruh,1,Moga-moga isinya nyuruh aku cepat balik.
-selisih,selisih,1,"Nggak apa-apa. Kalau nggak gini, kita selisih terus."
-bayangin,bayangin,1,"Coba bayangin, misalnya sekarang aku di sebelah kamu."
-misal,misalnya,1,"Coba bayangin, misalnya sekarang aku di sebelah kamu."
-perhatiin,perhatiin,1,Bukan. Aku lagi perhatiin muka kamu.
-sadar,sadar,1,"Baru sadar, aku... kangen banget sama kamu."
-kota,kota,1,Cocok! Hampir aja aku ada tugas ke luar kota.
-undur,diundur,1,"Kalau repot, diundur juga nggak apa-apa."
-raya,raya,1,"Tiap hari raya, semua saudaraku kumpul di rumah Eyang."
-saudara,saudaraku,1,"Tiap hari raya, semua saudaraku kumpul di rumah Eyang."
-mami,Mami,1,Mami sama Papi. Kalau Mak Ijah itu yang masak opor.
-bungsu,bungsu,1,"Itu putri bungsu Bibi. Sini, Dik, kenalan dulu!"
-hutan,hutan,1,"Dari sini kita belok kanan, kemudian lewat hutan kecil."
-subur,subur,1,"Tanahnya subur. Ketika kecil, aku main di sawah itu."
-terbang,terbang,1,"Lihat, ada burung putih terbang di atas sawah!"
-kuntul,kuntul,1,Itu burung kuntul. Kawan-kawanku dulu suka kejar mereka.
-gapura,gapura,1,"Eh, kenapa banyak orang berdiri di depan gapura?"
-seluruh,seluruh,1,Cuma ke Ibu. Tapi kabarnya segera sampai ke seluruh desa.
-gosip,gosip,1,"Eh, ada gosip! Temanku mau nembak orang di pesta nanti."
-nembak,nembak,1,"Eh, ada gosip! Temanku mau nembak orang di pesta nanti."
-gadis,gadis,1,"Cewek. Dulu gadis pemalu, sekarang nekat banget."
-nekat,nekat,1,"Cewek. Dulu gadis pemalu, sekarang nekat banget."
-wanita,wanita,1,Biasanya kan wanita yang ditembak pria. Dia suka siapa?
-tembak,ditembak,1,Biasanya kan wanita yang ditembak pria. Dia suka siapa?
-pria,pria,1,Biasanya kan wanita yang ditembak pria. Dia suka siapa?
-ganteng,ganteng,1,Rahasia. Yang jelas bukan cowok ganteng di kantornya.
-bahas,bahas,1,Terus kenapa kalian bahas ini sampai malam?
-elu,elu,1,"Soalnya dia takut. Kata temannya, tenang, Bro, elu pasti diterima!"
-saling,saling,1,Udah. Mereka juga saling kirim pesan tiap malam.
-tangkap,ditangkap,1,"Lihat berita ini, ada pencuri motor yang ditangkap warga."
-korban,Korbannya,1,Korbannya gimana? Kondisinya baik-baik aja?
-senjata,senjata,1,"Aman. Pencurinya nggak bawa senjata, cuma kunci palsu."
-hukum,dihukum,1,"Syukurlah. Dia pasti dihukum, masuk penjara."
-penjara,penjara,1,"Syukurlah. Dia pasti dihukum, masuk penjara."
-saksi,saksinya,1,"Ada saksinya juga, tukang bakso yang lagi lewat."
-perang,perang,1,"Habis ini jangan berita perang lagi ya, aku capek."
-sembarang,sembarangan,1,"Jangan sembarangan ganti saluran, aku lagi serius nonton!"
-salur,saluran,1,"Jangan sembarangan ganti saluran, aku lagi serius nonton!"
-cur,pencurinya,1,"Hah? Jadi pencurinya kamu? Aku terkejut, sumpah!"
-kejut,terkejut,1,"Hah? Jadi pencurinya kamu? Aku terkejut, sumpah!"
-pamer,pameran,1,Makasih udah hadir di pameran lukisanku ya.
-dukung,dukung,1,Aku pasti dukung kamu. Gambar yang ini bentuknya unik.
-unik,unik,1,Aku pasti dukung kamu. Gambar yang ini bentuknya unik.
-tari,tarian,1,"Itu tarian dari kampungku, aku lukis pakai warna hitam aja."
-mampu,mampu,1,Hebat. Rupanya kamu mampu bikin hitam jadi hidup.
-tunjuk,ditunjuk,1,Jangan ditunjuk! Itu belum boleh dilihat siapa pun.
-merdeka,Merdeka,1,"Merdeka! Ayo, lomba tarik tambang segera mulai."
-lomba,lomba,1,"Merdeka! Ayo, lomba tarik tambang segera mulai."
-rakyat,rakyat,1,"Wah, rakyat satu kampung turun semua ya?"
-bola,bola,1,Iya. Para bapak main bola pakai sarung di sana.
-sarung,sarung,1,Iya. Para bapak main bola pakai sarung di sana.
-pimpin,pimpin,1,Lucu! Terus siapa yang pimpin tim tarik tambang kita?
-hormat,hormat,1,"Siap, Kapten! Tapi aku hormat dulu ke bendera."
-bendera,bendera,1,"Siap, Kapten! Tapi aku hormat dulu ke bendera."
-bela,membela,1,Bagus. Zaman dulu kakekku ikut membela negara ini.
-bangsa,bangsa,1,Pantas kamu bangga banget sama bangsa kamu.
-kini,Kini,1,"Kini giliran kita. Kalau menang, hadiahnya kerupuk satu kaleng."
-kerupuk,kerupuk,1,"Kini giliran kita. Kalau menang, hadiahnya kerupuk satu kaleng."
-kaleng,kaleng,1,"Kini giliran kita. Kalau menang, hadiahnya kerupuk satu kaleng."
-lumpur,lumpur,1,Kalau kalah? Aku nggak mau jatuh di lumpur.
-pula,pula,1,"Kalau kalah, kita jatuh bareng. Udah jatuh, kotor pula."
-cerai,bercerai,1,Jahat banget! Raja mau bercerai dari Ratu demi kekuasaan.
-kuasa,kekuasaan,1,Jahat banget! Raja mau bercerai dari Ratu demi kekuasaan.
-hamil,hamil,1,Padahal Ratu lagi hamil. Aku amat benci raja ini.
-amat,amat,1,Padahal Ratu lagi hamil. Aku amat benci raja ini.
-raja,raja,1,Padahal Ratu lagi hamil. Aku amat benci raja ini.
-dendam,dendam,1,"Tunggu aja, nanti Ratu balas dendam pelan-pelan."
-bocorin,bocorin,1,Jangan bocorin! Bukankah kamu janji nggak cerita dulu?
-perintah,perintah,1,"Dikit doang. Nanti ada perintah mengubur mayat palsu, lho."
-kubur,mengubur,1,"Dikit doang. Nanti ada perintah mengubur mayat palsu, lho."
-mayat,mayat,1,"Dikit doang. Nanti ada perintah mengubur mayat palsu, lho."
-jiwa,jiwa,1,"Maaf. Tapi jiwa Raja nggak tenang, tubuhnya makin lemah, lalu…"
-tubuh,tubuhnya,1,"Maaf. Tapi jiwa Raja nggak tenang, tubuhnya makin lemah, lalu…"
-salat,salat,1,"Halo, aku baru pulang salat Jumat. Kamu lagi apa?"
-kelas,kelas,1,Baru selesai kelas. Tadi khotbahnya tentang apa?
-khotbah,khotbahnya,1,Baru selesai kelas. Tadi khotbahnya tentang apa?
-ikhlas,ikhlas,1,Tentang ikhlas. Katanya ilmu tanpa hati itu percuma.
-ilmu,ilmu,1,Tentang ikhlas. Katanya ilmu tanpa hati itu percuma.
-percuma,percuma,1,Tentang ikhlas. Katanya ilmu tanpa hati itu percuma.
-alami,mengalami,1,Dalam banget. Kamu lagi mengalami sesuatu ya?
-sesuai,sesuai,1,Bisnis kopiku rugi. Rasanya nggak sesuai harapan.
-doa,berdoa,1,"Makanya tadi aku berdoa, ya Tuhan Yang Maha Tahu, kepada-Mu aku berserah."
-agama,agama,1,"Bagus. Di agama mana pun, mengeluh terus cuma buang waktu."
-minggir,minggir,1,Tadi juga aku hampir marah. Ada motor nggak mau minggir.
-dosa,dosa,1,"Nggak lah, dosa. Aku malah senyum karena ingat kamu."
-teteh,Teteh,1,"Teteh Maria, kakak sepupuku. Mbok itu panggilan Jawa, bukan Sunda."
-zaman,zaman,1,"Jangan Bung, itu zaman dulu! Panggil aja Kang Asep."
-kang,Kang,1,Kang Asep. Terus mengapa adikmu dipanggil Neng?
-cing,cing,1,"Susah banget, cing! Eh, cing itu boleh kan?"
-gaul,gaul,1,"Boleh, tapi itu gaul banget. Belajar di dunia maya ya?"
-maya,maya,1,"Boleh, tapi itu gaul banget. Belajar di dunia maya ya?"
-deket,deket,1,Mau jalan deket sama kamu.
-hapus,hapus,1,"Salah kirim, hapus dong"
-lanjur,terlanjur,1,Sudah terlanjur dibaca. Untuk siapa?
-kantin,kantin,1,"Lihat di kantin, selalu dipisah"
-getar,getar-getar,1,"Tas kamu getar-getar mulu, alarm ujian kali?"
-mulu,mulu,1,"Tas kamu getar-getar mulu, alarm ujian kali?"
-lempar,lempar,1,Jangan-jangan mau lempar semua ke aku
-selesaiin,selesaiin,1,"Nggak, bagian mereka sudah aku selesaiin"
-kerjain,kerjain,1,Kamu yang kerjain semuanya?
-booking,booking,1,Mobilnya di mana? Sudah booking
-kulkas,kulkas,1,"Tenang, kulkas pun pernah saya angkut"
-angkut,angkut,1,"Tenang, kulkas pun pernah saya angkut"
-licin,licin,1,"Sebentar lagi sampai, Kak. Hati-hati, di sini licin."
-komputer,komputernya,1,"Ini meja Kak, komputernya sudah siap dipakai."
-sungkan,sungkan,1,"Kalau ada apa-apa, tanya saya dulu. Jangan sungkan, Kak."
-mikrofon,mikrofonnya,1,"Kak, mikrofonnya masih nyala dari tadi."
-earphone,earphone,1,"Dimas, dari tadi pakai earphone. Lagi dengerin apa?"
-nyangka,nyangka,1,"Ada, deh. Kamu pasti nggak bakal nyangka."
-rock,rock,1,"Pasti musik rock yang teriak-teriak itu, kan?"
-lawas,lawas,1,"Lho, ini kan dangdut lawas? Serius kamu?"
-ceritain,ceritain,1,Bude yang sering kamu ceritain itu?
-harta,harta,1,"Banget. Kasetnya masih aku simpan, itu harta karunku."
-karun,karunku,1,"Banget. Kasetnya masih aku simpan, itu harta karunku."
-kelilip,kelilipan,1,"Nggak, ini kelilipan. Sudah, giliran kamu, dengerin apa?"
-pecah,pecah,1,"Oke, tapi jangan protes kalau suaraku pecah."
-bahan,bahan,1,Sabtu? Siangnya aku antar bahan masakan ke rumah nenek. Kenapa?
-chef,chef,1,"Ada film baru, ceritanya tentang chef muda. Katanya bagus."
-keduluan,keduluan,1,"Sama kamu, lah. Aku baru mau ngajak, eh, keduluan."
-lemas,lemas,1,"Ya ampun, Ayu. Aku sudah lemas duluan tadi."
-tegang,tegang,1,"Maaf, maaf. Habis mukamu lucu banget pas tegang."
-taksi,taksi,1,"Jahat. Jadi Sabtu jam berapa? Kita naik taksi aja, ya."
-sejuk,sejuk,1,"Pantai lagi? Gunung, dong. Udaranya sejuk, pemandangannya keren."
-pasir,pasirnya,1,"Di pantai panas, pasirnya masuk ke mana-mana."
-kabut,kabut,1,"Sejarah membuktikan, terakhir naik gunung kamu panik lihat kabut."
-fakta,fakta,1,Siapa yang emosi? Aku cuma bicara fakta.
-segitunya,segitunya,1,"Oke, jujur aja. Kenapa kamu segitunya nggak mau ke gunung?"
-anti,anti,1,"Malu. Sekarang giliran kamu, kenapa anti banget sama pantai?"
-anggota,anggota,1,"Lho, Nadia? Sejak kapan kamu jadi anggota di sini?"
-artis,artis,1,"Oh, pantas. Mau kelihatan kayak artis, ya?"
-batal,batal,1,"Aduh, pesananku batal lagi. Sudah tiga kali malam ini."
-masakin,masakin,1,"Makanya jangan beli terus. Sini, aku masakin aja."
-entar,entar,1,"Nggak usah, entar kamu repot."
-wangi,wanginya,1,"Wah, wanginya enak banget. Ini resep dari mana?"
-emakku,emakku,1,Resep emakku. Dari kecil aku sering bantuin di dapur.
-bantuin,bantuin,1,Resep emakku. Dari kecil aku sering bantuin di dapur.
-puas,puas,1,"Hmm, enak banget! Aku puas, lebih enak dari yang biasa kubeli."
-contoh,contoh,1,"Mau. Tapi kasih contoh dulu, aku lihat dari jauh."
-perih,perih,1,"Aduh, mataku perih. Aku nangis beneran, nih."
-game,game,1,"Ayu, HP-ku isinya game doang. Ada aplikasi yang berguna nggak?"
-ahli,ahli,1,"Banyak. Tanya aja, aku kan ahli soal beginian."
-nyasar,nyasar,1,Aku sering nyasar kalau naik transportasi umum.
-transportasi,transportasi,1,Aku sering nyasar kalau naik transportasi umum.
-ikon,ikonnya,1,Pakai yang ikonnya biru ini. Jadwal bus sama kereta ada semua.
-ngatur,ngatur,1,"Wah, mantap. Kalau buat ngatur uang jajan?"
-boros,borosnya,1,"Ada juga. Tiap belanja kamu catat, nanti kelihatan borosnya di mana."
-pasangin,pasangin,1,"Harus berani, dong. Sini, aku pasangin sekalian."
-astagfirullah,Astagfirullah,1,"Astagfirullah, {name}. Waktu layar kamu sebelas jam sehari?"
-anu,anu,1,"Itu, anu, kemarin kan hari libur."
-rata,rata-rata,1,"Ini rata-rata seminggu. Semua aplikasi kamu buka, kecuali aplikasi belajar."
-kecuali,kecuali,1,"Ini rata-rata seminggu. Semua aplikasi kamu buka, kecuali aplikasi belajar."
-ngunci,ngunci,1,"Oke, satu aplikasi lagi. Ini buat ngunci HP kamu."
-sirkuit,sirkuit,1,"Raka, pelan-pelan dong, ini bukan sirkuit balap!"
-balap,balap,1,"Raka, pelan-pelan dong, ini bukan sirkuit balap!"
-jamin,jamin,1,"Tenang aja, aku jamin kita sampai dengan selamat."
-api,api,1,"Kamu nyetir kayak lagi dikejar api, tahu nggak?"
-gesit,gesit,1,"Ini namanya gesit, bukan ngebut."
-curiga,curiga,1,"Aku jadi curiga, kamu beneran punya SIM nggak sih?"
-spion,spion,1,Minggu lalu? Pantas gantungan di spion itu muter terus dari tadi.
-hias,perhiasan,1,"Toko perhiasan, aku mau ambil cincin buat Sinta."
-cincin,cincin,1,"Toko perhiasan, aku mau ambil cincin buat Sinta."
-pengantin,pengantin,1,"Selamat, ya! Tapi calon pengantin harus sampai hidup-hidup."
+isnin,Isnin,1,Isnin depan. Tapi aku panik ni.
+pijama,pijama,1,Baju aku yang kemas cuma pijama.
+malang,malang,1,"Hafiz, hari ni aku malang gila."
+seleb,seleb,1,Kita dah jadi seleb!
+cucuk,cucuk,1,"Betul ke? Satay sepuluh cucuk, teh ais dua!"
+sila,Sila,1,"Sila tunggu, saya sedang menyemak pesanan anda."
+kurier,kurier,1,"Maaf, bungkusan anda sedang dihantar oleh kurier sekarang."
+beranda,beranda,1,"Anak-anak, mohon kasut disimpan supaya beranda kemas."
+bahawa,bahawa,1,Mak Cik tahu bahawa kamu semua sangat sibuk.
+riuh,riuh,1,Group keluarga aku riuh gila pagi ni.
+tuhan,Tuhan,1,"Tuhan memberi rezeki, Nak, bukan kereta percuma."
+rezeki,rezeki,1,"Tuhan memberi rezeki, Nak, bukan kereta percuma."
+kaya,kaya,1,"Pak Su aku jual buah, sekarang kaya gila."
+rahsianya,rahsianya,1,Apa rahsianya? Buahnya manis sangat ke?
+resitnya,Resitnya,1,"Resitnya nak diambil, Kak?"
+mineral,mineral,1,"Kenapa mahal? Air mineral je, Kak!"
+tauhu,tauhu,1,Nah! Ayam ikan tauhu tempe sayur telur semua!
+bina,bina,1,Hebat! Setiap pagi bina rumah baru?
+padahal,Padahal,1,"Padahal aku nak beli rumah tu, tau."
+miss,miss,1,Maksudnya miss. Dari mana kau dapat perkataan tu?
+roti,roti,1,"Banyak! Nasi lemak, roti canai, laksa."
+canai,canai,1,"Banyak! Nasi lemak, roti canai, laksa."
+laksa,laksa,1,"Banyak! Nasi lemak, roti canai, laksa."
+pustaka,perpustakaan,1,"Ssst, diam. Ni perpustakaan."
+bentang,pembentangan,1,"Rilek lah, pembentangan kita cuma lima minit."
+nanya,nanya,1,Dia nanya lagi dan lagi!
+mini,mini,1,"Pak Cik, bas mini ni pergi ke mana?"
+tertawa,tertawa,1,Kenapa bos tertawa sampai pegang perut?
+please,please,1,"Aku ikut kau lah, please"
+snek,snek,1,"Tak apa, aku bawa banyak snek"
+bebas,Bebas,1,"Bebas, asalkan jangan putih"
+favorit,favorit,1,"Satu lagu lagi, ni favorit"
+mik,mik,1,"Ambil mik tu, aku makan je"
+konsert,konsert,1,"Masa konsert, lima puluh ringgit"
+larat,larat,1,"Penat, kaki dah tak larat"
+aircond,aircond,1,Kenapa aircond ni tak hidup?
+filter,Filternya,1,"Filternya pun kotor sangat, kena dicuci"
+gula,gula,1,Nak gula?
+butang,butang,1,Sebenarnya dari tadi jari aku dah kat butang telefon.
+mirip,mirip,1,"Sebab senyuman barista tu mirip awak, aku asyik teringat."
+ex,ex,1,Boleh lah. Asalkan jangan pasal ex ya.
+niat,niat,1,Bukan macam tu! Aku cuma ingin tahu apa niat awak.
+mesejnya,mesejnya,1,Tujuh kali? Memang mesejnya panjang sangat ke?
+bintang,bintang,1,"Alamak... Okey. Awak cantik sangat, macam bintang."
+eee,Eee,1,"Eee, perasan betul! Baik awak tengok cermin dulu."
+manusia,manusia,1,Dah. Dalam cermin ada manusia yang tengah suka awak.
+rantai,rantai,1,"Wah, rantai kunci! Aku simpan elok-elok ya."
+tingkah,tingkah,1,"Selesa? Wah, aku jadi salah tingkah ni."
+ish,Ish,1,"Ish, bodoh! Aku benci muka aku bila menangis."
+adalah,adalah,1,"Tak adalah. Eh, popcorn tadi awak yang bayar kan?"
+popcorn,popcorn,1,"Tak adalah. Eh, popcorn tadi awak yang bayar kan?"
+goyang,bergoyang,1,"Aduh, angin kuat, pokok pun sampai bergoyang!"
+teduh,berteduh,1,Pegang payung tu! Kita berteduh dulu kat depan pintu kedai tu.
+reka,reka-reka,1,Siapa kata? Awak reka-reka ke?
+patung,patung,1,"Eh, terima kasih ya anak patung tu. Comel sangat."
+bahaya,bahaya,1,"Jangan berlagak kuat. Demam dibiarkan tu bahaya, tau."
+usik,mengusik,1,"Biarkan je. Kalau diorang mengusik, aku lindungi awak."
+lindung,lindungi,1,"Biarkan je. Kalau diorang mengusik, aku lindungi awak."
+hak,hak,1,Itu hak awak lah... tapi aku agak kecewa.
+bual,berbual,1,"Dah dua jam kita berbual, awak tak mengantuk?"
+badan,Badan,1,"Badan aku kecil, tapi pandai panjat pokok, tau."
+parut,parutnya,1,"Pernah. Suatu hari aku jatuh, parutnya masih ada."
+kasihan,kasihan,1,"Aduh, kasihan. Aku dulu pandai ponteng tuisyen pula."
+ponteng,ponteng,1,"Aduh, kasihan. Aku dulu pandai ponteng tuisyen pula."
+tuisyen,tuisyen,1,"Aduh, kasihan. Aku dulu pandai ponteng tuisyen pula."
+nakal,Nakal,1,Nakal betul! Lepas tu kantoi tak?
+percubaan,percubaan,1,Itu percubaan ketiga. Jari aku sampai berdarah.
+darah,berdarah,1,Itu percubaan ketiga. Jari aku sampai berdarah.
+setan,setan,1,"Hmm... Aduh, pedas! Ini sambal setan ke?"
+pinggang,pinggang,1,"Kat pinggang aku je, supaya selamat."
+arus,arus,1,"Aduh, malu... Jangan bawa laju-laju, jangan lawan arus ya."
+hangat,hangat,1,"Sebab tu pegang kuat-kuat, supaya hangat."
+kadang,Kadang-kadang,1,Kadang-kadang hadiah kecil pun aku dah gembira.
+idea,idea,1,"Wah, banyak betul idea. Untuk siapa ni?"
+semangat,Semangat,1,Semangat! Aku tak akan paksa awak pun.
+blah,blah,1,"Amir! Kalau macam tu aku blah dulu ya, mengantuk ni."
+juta,sejuta,1,"Bukan! Aduh, sejuta kali berlatih, tetap salah."
+hal,hal,1,"Setuju! Maknanya hal ni selesai ya, pasangan aku?"
+golek,golek-golek,1,Sama. Aku golek-golek macam bayi sampai Subuh.
+nada,nada,1,Betul ke? Kenapa nada awak lain sikit?
+pos,pos,1,"Hafiz, gambar yang awak pos tadi tu siapa?"
+buru,terburu-buru,1,Jangan terburu-buru cemburu dulu lah.
+berfikir,berfikir,1,Tu gurauan je! Otak aku memang suka lambat berfikir.
+karat,karat,1,"Jiwang karat. Usaha awak gagal, aku masih geram."
+geram,geram,1,"Jiwang karat. Usaha awak gagal, aku masih geram."
+coklat,coklat,1,"Kalau aiskrim coklat, masih gagal juga?"
+sempurna,sempurna,1,Aku tahu aku salah. Aku memang tak sempurna.
+mundar,mundar-mandir,1,"Maaf. Malam tadi aku macam hantu, mundar-mandir tak tidur."
+alih,alih,1,"Alamak, maknanya aku kena alih dari depan pintu awak?"
+anjing,anjing,1,Bukakan lah. Kat luar ada anjing garang ni.
+stop,Stop,1,Stop! Nanti aku menangis depan awak.
+moga,Moga-moga,1,Moga-moga isinya suruh aku balik cepat.
+bayang,bayangkan,1,"Cuba bayangkan, katakan sekarang aku kat sebelah awak."
+perhati,perhatikan,1,Bukan. Aku tengah perhatikan muka awak.
+tarikh,tarikh,1,"{name}, jadi kita jumpa tarikh berapa?"
+bandar,bandar,1,Sesuai! Nyaris je aku ada tugasan ke luar bandar.
+keras,keras,1,Jangan! Aku sengaja kerja keras supaya dapat cuti seminggu.
+nota,nota,1,Banyak. Aku dah tulis dalam buku nota.
+mama,Mama,1,Mama dengan Papa. Kalau Mak Ijah tu yang masak rendang.
+bongsu,bongsu,1,"Tu anak bongsu Mak Cik. Mari sini, Dik, berkenalan dulu!"
+calon,calon,1,"Kawan baik? Tadi Nenek tanya, tu calon cucu baru ke?"
+hutan,hutan,1,"Dari sini kita belok kanan, kemudian lalu hutan kecil."
+subur,subur,1,"Tanahnya subur. Masa kecil, aku main kat sawah tu."
+bangau,bangau,1,Tu burung bangau. Kawan-kawan aku dulu suka kejar dia orang.
+seluruh,seluruh,1,Cuma kat Mak. Tapi berita tu cepat sampai ke seluruh kampung.
+gosip,gosip,1,"Eh, ada gosip! Kawan aku nak luah perasaan kat parti nanti."
+parti,parti,1,"Eh, ada gosip! Kawan aku nak luah perasaan kat parti nanti."
+gadis,gadis,1,"Perempuan. Dulu gadis pemalu, sekarang nekad sangat."
+nekad,nekad,1,"Perempuan. Dulu gadis pemalu, sekarang nekad sangat."
+majlisnya,majlisnya,1,Dia dah jemput orang tu ke majlisnya?
+tangkap,ditangkap,1,"Tengok berita ni, ada pencuri motosikal yang ditangkap penduduk kampung."
+mangsa,Mangsa,1,Mangsa macam mana? Dia okey tak?
+senjata,senjata,1,"Selamat. Pencuri tu tak bawa senjata, cuma kunci palsu."
+hukum,dihukum,1,"Syukurlah. Dia mesti dihukum, masuk penjara."
+penjara,penjara,1,"Syukurlah. Dia mesti dihukum, masuk penjara."
+saksi,saksi,1,"Ada saksi juga, penjual mi bebola yang tengah lalu."
+perang,perang,1,"Lepas ni jangan berita perang lagi tau, aku penat."
+sembarang,sembarangan,1,"Jangan sembarangan tukar saluran, aku tengah serius tengok!"
+salur,saluran,1,"Jangan sembarangan tukar saluran, aku tengah serius tengok!"
+cur,pencurinya,1,"Hah? Jadi pencurinya awak? Aku terkejut, betul-betul!"
+pamer,pameran,1,Terima kasih sebab datang ke pameran lukisan aku.
+unik,unik,1,Aku mesti sokong awak. Lukisan yang ni bentuknya unik.
+tari,tarian,1,"Tu tarian dari kampung aku, aku lukis guna warna hitam je."
+mampu,mampu,1,Hebat. Rupa-rupanya awak mampu buat hitam jadi hidup.
+muziknya,muziknya,1,"Nikmati je muziknya, jangan tengok aku je."
+penjuru,penjuru,1,"Susah. Eh, kenapa lukisan kat penjuru tu ditutup kain?"
+ucap,diucapkan,1,Tak perlu diucapkan. Lukisan tu dah bercakap.
+merdeka,Merdeka,1,"Merdeka! Jom, pertandingan tarik tali dah nak mula."
+bola,bola,1,Ha'ah. Pak cik-pak cik main bola pakai kain pelikat kat sana.
+likat,pelikat,1,Ha'ah. Pak cik-pak cik main bola pakai kain pelikat kat sana.
+pimpin,pimpin,1,Kelakar! Lepas tu siapa pimpin pasukan tarik tali kita?
+tabik,tabik,1,"Baik, Kapten! Tapi aku nak tabik bendera dulu."
+bendera,bendera,1,"Baik, Kapten! Tapi aku nak tabik bendera dulu."
+datuk,datuk,1,Bagus. Zaman dulu datuk aku ikut mempertahankan negara ni.
+bangsa,bangsa,1,Patutlah awak bangga sangat dengan bangsa awak.
+kaleng,sekaleng,1,"Sekarang giliran kita. Kalau menang, hadiahnya sekaleng keropok."
+keropok,keropok,1,"Sekarang giliran kita. Kalau menang, hadiahnya sekaleng keropok."
+lumpur,lumpur,1,Kalau kalah? Aku tak nak jatuh dalam lumpur.
+cerai,ceraikan,1,Jahat betul! Raja nak ceraikan Permaisuri demi kuasa.
+kuasa,kuasa,1,Jahat betul! Raja nak ceraikan Permaisuri demi kuasa.
+walhal,Walhal,1,Walhal Permaisuri tengah mengandung. Aku amat benci raja ni.
+amat,amat,1,Walhal Permaisuri tengah mengandung. Aku amat benci raja ni.
+raja,raja,1,Walhal Permaisuri tengah mengandung. Aku amat benci raja ni.
+dendam,dendam,1,"Tunggu je, nanti Permaisuri balas dendam perlahan-perlahan."
+perintah,perintah,1,"Sikit je. Nanti ada perintah mengebumikan mayat palsu, tau."
+mayat,mayat,1,"Sikit je. Nanti ada perintah mengebumikan mayat palsu, tau."
+jiwa,jiwa,1,"Maaf. Tapi jiwa Raja tak tenang, tubuhnya makin lemah, lepas tu…"
+tubuh,tubuhnya,1,"Maaf. Tapi jiwa Raja tak tenang, tubuhnya makin lemah, lepas tu…"
+solat,solat,1,"Helo, aku baru balik solat Jumaat. Awak tengah buat apa?"
+kelas,kelas,1,Baru habis kelas. Tadi khutbah tentang apa?
+khutbah,khutbah,1,Baru habis kelas. Tadi khutbah tentang apa?
+ikhlas,ikhlas,1,Tentang ikhlas. Katanya ilmu tanpa hati tu sia-sia.
+ilmu,ilmu,1,Tentang ikhlas. Katanya ilmu tanpa hati tu sia-sia.
+sia,sia-sia,1,Tentang ikhlas. Katanya ilmu tanpa hati tu sia-sia.
+bisnes,Bisnes,1,Bisnes kopi aku rugi. Rasanya tak seperti yang diharapkan.
+agama,agama,1,"Bagus. Dalam agama mana pun, asyik mengeluh cuma buang masa."
+keluh,mengeluh,1,"Bagus. Dalam agama mana pun, asyik mengeluh cuma buang masa."
+dosa,berdosa,1,"Tak lah, berdosa. Aku senyum pula sebab teringat awak."
+zaman,zaman,1,"Jangan Tuan, tu zaman dulu! Panggil je Abang Asri."
+slang,slang,1,"Boleh, tapi tu slang sangat. Belajar di dunia maya ke?"
+maya,maya,1,"Boleh, tapi tu slang sangat. Belajar di dunia maya ke?"
+plus,plus,1,"""Rindu"" plus hati, tau"
+sering,Sering,1,Sering ke sini ya?
+kantin,kantin,1,"Nampak kat kantin, awak selalu asingkan"
+getar,bergetar,1,"Beg awak bergetar je dari tadi, alarm ujian kot?"
+lempar,lempar,1,Entah-entah nak lempar semua kat aku
+peti,peti,1,"Jangan risau, peti sejuk pun pernah saya angkut"
+licin,licin,1,"Sebentar lagi sampai. Hati-hati, di sini licin."
+berbeza,berbeza,1,"Tak, sebab senyuman pelancong setiap pagi berbeza."
+komputer,komputernya,1,"Ini meja anda, komputernya dah sedia digunakan."
+mikrofon,Mikrofonnya,1,Mikrofonnya masih terbuka dari tadi.
+fon,fon,1,"Hafiz, dari tadi pakai fon telinga. Tengah dengar apa?"
+rock,rock,1,"Mesti muzik rock yang menjerit-jerit tu, kan?"
+harta,harta,1,"Betul. Kaset tu masih aku simpan, tu harta karun aku."
+karun,karun,1,"Betul. Kaset tu masih aku simpan, tu harta karun aku."
+habuk,habuk,1,"Tak, ni masuk habuk. Dah, giliran kau, dengar apa?"
+komplen,komplen,1,"Okey, tapi jangan komplen kalau suara aku pecah."
+pecah,pecah,1,"Okey, tapi jangan komplen kalau suara aku pecah."
+rileks,Rilekslah,1,"Rilekslah, suara aku lagi teruk."
+bahan,bahan,1,Sabtu? Tengah hari aku hantar bahan masakan ke rumah nenek. Kenapa?
+chef,chef,1,"Ada filem baru, ceritanya pasal chef muda. Katanya best."
+lutut,lutut,1,"Alamak, Ayu. Aku dah lemah lutut tadi."
+tegang,tegang,1,"Maaf, maaf. Muka awak comel sangat masa tegang."
+gus,gus,1,"Okey. Sekali gus aku berkenalan dengan nenek awak, ya."
+pasir,pasir,1,"Kat pantai panas, pasir masuk merata-rata."
+rata,merata-rata,1,"Kat pantai panas, pasir masuk merata-rata."
+kabus,kabus,1,"Sejarah membuktikan, kali terakhir naik gunung kau panik tengok kabus."
+waspada,berwaspada,1,"Tu bukan panik, tu berwaspada. Jangan marah lah."
+fakta,fakta,1,Siapa yang marah? Aku cuma cakap fakta.
+anti,anti,1,"Malu. Sekarang giliran kau, kenapa anti sangat dengan pantai?"
+gaduh,bergaduh,1,Alamak. Jadi dari tadi kita bergaduh gara-gara sama-sama takut?
+ahli,ahli,1,"Eh, Nadia? Sejak bila kau jadi ahli kat sini?"
+artis,artis,1,"Oh, patutlah. Nak nampak macam artis, ya?"
+batal,dibatalkan,1,"Aduh, pesanan aku dibatalkan lagi. Dah tiga kali malam ni."
+puas,puas,1,"Hmm, sedap gila! Aku puas hati, lebih sedap daripada yang biasa aku beli."
+pedih,pedih,1,"Aduh, mata aku pedih. Aku menangis betul-betul ni."
+game,game,1,"Ayu, telefon aku isinya game je. Ada aplikasi yang berguna tak?"
+pakar,pakar,1,"Banyak. Tanya je, aku kan pakar bab macam ni."
+awam,awam,1,Aku selalu sesat kalau naik pengangkutan awam.
+ikon,ikon,1,Guna yang ikon biru ni. Jadual bas dengan tren semua ada.
+boros,boros,1,"Ada juga. Setiap kali beli kau catat, nanti nampak boros kat mana."
+astagfirullah,Astagfirullah,1,"Astagfirullah, {name}. Masa skrin kau sebelas jam sehari?"
+err,err,1,"Tu, err, semalam kan hari cuti."
+purata,purata,1,"Ni purata seminggu. Semua aplikasi kau buka, kecuali aplikasi belajar."
+kecuali,kecuali,1,"Ni purata seminggu. Semua aplikasi kau buka, kecuali aplikasi belajar."
+litar,litar,1,"Amir, perlahan sikit lah, ini bukan litar lumba!"
+lumba,lumba,1,"Amir, perlahan sikit lah, ini bukan litar lumba!"
+jamin,jamin,1,"Rilek je, aku jamin kita sampai dengan selamat."
+api,api,1,"Kau bawa kereta macam dikejar api, tahu tak?"
+pantas,pantas,1,"Ini namanya pantas, bukan bawa laju."
+curiga,curiga,1,"Aku mula curiga, kau betul-betul ada lesen ke tak?"
+cincin,cincin,1,"Kedai barang kemas, aku nak ambil cincin untuk Sofea."
+pengantin,pengantin,1,Tahniah! Tapi bakal pengantin kena sampai hidup-hidup.
 haus,haus,1,"Yang paling berat bukan lapar, tapi haus."
-goda,godaan,1,"Nggak apa-apa, menahan godaan juga bagian puasa."
-dagang,dagang,1,"Pagi, {name}. Mau ke pasar, Ibu kan sekarang dagang kue."
-presiden,presiden,1,Oh ya? Saya kira Ibu mau ketemu presiden.
-panjat,panjat,1,"Nggak apa-apa. Tapi nanti kamu yang panjat pohonnya, ya."
-langkah,langkah,1,"Pagi, {name}. Iya, biasa, sepuluh ribu langkah sehari."
-tegap,tegap,1,"Pantas Bapak jalannya tegap, kayak jenderal."
-pensiun,pensiun,1,"Ah, jenderal pensiun mungkin. Eh, semalam lampu depan rumah kamu nyala nggak?"
-senter,senter,1,"Nggak, Pak. Gelap banget, saya sampai pakai senter HP."
-nyawa,nyawa,1,"Tiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang."
-layang,melayang,1,"Tiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang."
-kacau,kacau,1,"Makasih, ya. Hari ini kacau banget, untung ketemu kamu."
-kulit,kulitmu,1,"Lama banget. Eh, kulitmu kok jadi gelap begini?"
-daerah,daerah,1,"Aku sekarang tinggal di daerah pantai, tiap hari kena matahari."
-tebak,tebak,1,Coba tebak. Dulu aku paling lemah di pelajaran apa?
-capai,tercapai,1,"Asyik, sih. Tapi ada satu yang belum tercapai."
-ngajarin,Ngajarin,1,"Ngajarin kamu berenang. Kamu dulu juga takut air, kan?"
-rencana,Rencananya,1,"Rencananya dua hari, eh, sekarang sudah dua minggu."
-khusus,khusus,1,"Iya, hari ini hari khusus. Dulu kami kenalan di stasiun itu."
-kisah,kisahnya,1,"Wah, kisahnya romantis banget, Pak."
-anter,anter,1,"Ayo, Pak, saya anter aja. Saya tahu jalan pintas."
-kenalin,kenalin,1,"{name}, sini dulu. Aku mau kenalin kamu ke temanku."
-hus,Hus,1,"Hus, bukan. Teman dari kecil. Dia suster di klinik dekat sini."
-apotek,apotek,1,Suster? Klinik yang di sebelah apotek itu?
-tanding,tanding,1,Aku lagi tanding futsal ama anak-anak panti.
-futsal,futsal,1,Aku lagi tanding futsal ama anak-anak panti.
-asuh,asuhan,1,Panti? Sejak kapan kamu main ke panti asuhan?
-ngajar,ngajar,1,Tiap Sabtu aku ngajar di sini. Murid-muridku lucu banget.
-tabrak,ditabrak,1,"Mereka larinya cepat banget, aku ditabrak terus dari tadi."
-kiper,kiper,1,"Mau banget. Sini, kami butuh kiper satu lagi."
-media,media,1,"Rumit apanya? Chat nggak dibalas, media sosial juga sepi."
-sosial,sosial,1,"Rumit apanya? Chat nggak dibalas, media sosial juga sepi."
-hp,HP-ku,1,"HP-ku jatuh ke got, mati total."
-got,got,1,"HP-ku jatuh ke got, mati total."
-nabung,nabung,1,"Biaya servisnya mahal banget, aku harus nabung dulu."
-walaupun,Walaupun,1,"Walaupun hafal, aku malu. Takut kamu marah."
-dewasa,dewasa,1,"Iya, maaf. Lain kali aku lebih dewasa, deh."
-idam,idaman,1,"Nadia, jujur deh. Tipe idaman kamu kayak gimana, sih?"
-ngadepin,ngadepin,1,Sabar. Sabarnya kayak dokter ngadepin pasien yang rewel.
-rewel,rewel,1,Sabar. Sabarnya kayak dokter ngadepin pasien yang rewel.
-kelompok,kelompok,1,"Kalau ada proyek kelompok, dia nggak kabur pas susah."
-alah,Alah,1,"Alah, alasan. Itu celana baru juga, kan? Rapi banget."
-dipilihin,dipilihin,1,Ini dipilihin dia. Katanya celanaku yang lama kayak karung.
-karung,karung,1,Ini dipilihin dia. Katanya celanaku yang lama kayak karung.
-cie,Cie,1,"Cie, sudah diatur-atur pacar. Sudah dikenalin ke nyokap belum?"
-dikenalin,dikenalin,1,"Cie, sudah diatur-atur pacar. Sudah dikenalin ke nyokap belum?"
-emas,emas,1,"Dia dikasih gelang emas, katanya buat kenang-kenangan."
-kenang,kenang-kenangan,1,"Dia dikasih gelang emas, katanya buat kenang-kenangan."
-geser,digeser,1,"Kasihan banget. Posisimu sudah digeser, tuh."
-nambah,nambah-nambahin,1,"Sudah, jangan nambah-nambahin luka, deh."
-tolongin,tolongin,1,"Ayu, tolongin aku, dong. Ini darurat banget."
-kartu,Kartu,1,"Kartu ATM-ku ketelan mesin, dompetku kosong."
-ketel,ketelan,1,"Kartu ATM-ku ketelan mesin, dompetku kosong."
-mesin,mesin,1,"Kartu ATM-ku ketelan mesin, dompetku kosong."
-sah,sah,1,"Bercanda. Tapi biar sah, kita foto dulu buat bukti."
-surga,surga,1,"Iya, iya, terserah kamu. Kamu penyelamatku, pasti masuk surga."
-amin,Amin,1,"Amin. Bentar, aku ambil dompet dulu."
-bokek,bokek,1,Hah? Jangan bilang kamu juga lagi bokek.
-tumpang,tumpangan,1,"Mau kabur gimana, pulangnya aja aku butuh tumpangan kamu."
-komik,komikku,1,"Lho, ini kan komikku yang hilang tiga tahun lalu?"
-khianat,pengkhianat,1,"Tiga tahun, Raka. Dasar pengkhianat."
-manfaatin,manfaatin,1,"Iya, dong. Kita harus manfaatin waktu sebaik mungkin."
-tentara,tentara,1,"Nadia, ini liburan, bukan latihan tentara."
-kemarau,kemarau,1,"Siap, Komandan. Terus, payung ini buat apa? Kan lagi musim kemarau."
-sedia,Sedia,1,Sedia payung sebelum hujan. Kamu kan gampang sakit.
-benam,terbenam,1,Lihat matahari terbenam. Nggak boleh ada yang main HP.
-adem,adem,1,Rumahnya adem ya. Halamannya lapang banget.
-lapang,lapang,1,Rumahnya adem ya. Halamannya lapang banget.
-tanam,tanaman,1,"Abi suka tanaman. Dulu beliau kerja di kapal, jadi kangen tanah."
-bar,bar,1,"Bukan, jaga bar jus di kapal pesiar. Makanya jusnya enak."
-pesiar,pesiar,1,"Bukan, jaga bar jus di kapal pesiar. Makanya jusnya enak."
-operasi,operasi,1,"Keren. Terus Ummi gimana, katanya habis operasi?"
-putra,putranya,1,"Pantas di telepon Ummi bilang, putranya baik dan tampan."
-tampan,tampan,1,"Pantas di telepon Ummi bilang, putranya baik dan tampan."
-peci,peci,1,"Makasih. Eh, bapak yang pakai peci itu siapa?"
-ngaji,ngaji,1,"Itu Ustaz Hasan, guru ngaji adikku. Tuh, adikku berangkat sambil dadah ke kamu."
-ipar,ipar,1,"Dadah, Dik! Lho, kok dia panggil aku kakak ipar?"
-ngeh,ngeh,1,Yang mana sih? Aku nggak ngeh.
-keluyur,keluyuran,1,"Iya, dia keluyuran di luar sampai pagi."
-proposal,proposal,1,"Kali ini beda, aku bawa proposal bisnis."
-optimis,optimis,1,Untungnya kapan sih? Terlalu optimis.
-garasi,garasi,1,Di garasi rumah kamu.
-ringan,ringan,1,"Buat kerja sama nonton aja, Mas, yang ringan."
-masing,masing-masing,1,"Ada dua pilihan, masing-masing punya kelebihan sendiri."
-toh,toh,1,"Kalau begitu yang murah aja, Kak, toh sama-sama awet."
-nyaranin,nyaranin,1,Tumben ada penjual nyaranin yang murah.
-usir,diusir,1,"Lho, kenapa? Saya malah diusir, nih?"
-dimarahin,dimarahin,1,Serius? Mas nggak dimarahin bos?
-bonus,bonusnya,1,"Asal Senin Kakak carinya saya, bonusnya tetap masuk."
-stres,stres,1,"Tapi harganya bikin stres, empat ratus ribu."
-umi,Umiku,1,"Umiku galak banget soal celana robek, bisa dijahit paksa."
-jahit,dijahit,1,"Umiku galak banget soal celana robek, bisa dijahit paksa."
-kasir,kasirnya,1,"Eh, tunggu, mbak kasirnya itu kakak kandungku, lho."
-diskon,Diskon,1,"Diskon karyawan lima puluh persen, tapi cuma buat yang yakin."
-karyawan,karyawan,1,"Diskon karyawan lima puluh persen, tapi cuma buat yang yakin."
-ukur,ukuran,1,"Permisi, Mbak, saya mau tukar ukuran baju ini."
-struk,struk,1,"Ada struknya, Kak? Syaratnya harus ada struk."
-senja,senja,1,"Ada, ini. Saya keliling mal dari siang sampai senja cari tokonya."
-ngelihatin,ngelihatin,1,"Tadi satpam ngelihatin saya terus, kayak lihat maling."
-maling,maling,1,"Tadi satpam ngelihatin saya terus, kayak lihat maling."
-nemu,nemu,1,"Aduh, pantas dari tadi saya nggak nemu modelnya."
-goyah,goyah,1,"Jangan bikin saya goyah, Mbak, yang ini saja sudah mahal."
-taplak,taplak,1,"Bu, taplak meja batik ini berapa harganya?"
-gede,gede,1,"Yang gede seratus lima puluh ribu, Kak."
-cetak,cetakan,1,"Ini batik tulis, Kak, bukan cetakan pabrik."
-pabrik,pabrik,1,"Ini batik tulis, Kak, bukan cetakan pabrik."
-pelajar,pelajar,1,"Sembilan puluh ribu, ya, Bu? Saya masih pelajar."
-nawar,nawar,1,"Seratus ribu deh, Bu, saya nggak nawar lagi."
-laris,penglaris,1,"Justru itu, buat penglaris Ibu kasih delapan puluh ribu."
-nawarnya,nawarnya,1,"Kakak nawarnya sopan, Ibu jadi senang."
-sopan,sopan,1,"Kakak nawarnya sopan, Ibu jadi senang."
-inti,intinya,1,"Nah, intinya memang itu, Kak."
-jurus,jurus,1,"Wah, ternyata saya yang kena jurus Ibu."
-selendang,selendang,1,"Kalau begitu selendang ini, tenunan tangan asli sini."
-tenun,tenunan,1,"Kalau begitu selendang ini, tenunan tangan asli sini."
-cicil,dicicil,1,"Belum, Kak, itu masih dicicil."
-kuah,berkuah,1,"Yang berkuah, Bu, saya bosan makan mi instan terus."
-nasib,nasib,1,"Kasihan, nasib anak kos memang begitu, ya."
-cita,cita,1,"Ada soto ayam, cita rasanya nggak ada lawan."
-papan,papan,1,"Memang nggak ada papan namanya, tapi usianya sudah tiga puluh tahun."
-usia,usianya,1,"Memang nggak ada papan namanya, tapi usianya sudah tiga puluh tahun."
-matang,matang,1,"Dapur Ibu sendiri, sotonya baru matang."
-sushi,sushi,1,Kalau restoran sushi yang baru buka?
-culik,culik,1,"Oke, sekarang aku culik kamu ke tempat pilihanku."
-istirahat,istirahatnya,1,"Eh, lihat jam deh, istirahatnya tinggal sepuluh menit."
-rawit,rawit,1,"Level satu di sini aja pakai sepuluh cabai rawit, Kak."
-andal,andalan,1,"Lima puluh, Kak, itu masakan andalan warung ini."
-gaya,gaya-gayaan,1,"Level satu, Mbak, saya nggak mau gaya-gayaan lagi."
-sip,Sip,1,"Sip, Kak. Minumnya es teh pakai es batu banyak?"
-layak,layak,1,"Kalau habis, foto Kakak layak dipajang di dinding juara."
-pajang,dipajang,1,"Kalau habis, foto Kakak layak dipajang di dinding juara."
-tikus,tikus,1,"Tenang, Kak, saya tahu jalan tikus di ujung sana."
-sempit,sempit,1,"Aman nggak, Pak? Gangnya kelihatan sempit banget."
-gerobak,gerobak,1,"Pak, pelan-pelan! Itu ada gerobak bakso!"
-kuping,kuping,1,"Jangan teriak di kuping saya, Kak, kaget saya."
-baris,barisan,1,"Betul, tapi sekarang kita di barisan paling depan."
-maju,maju,1,Jadi kita muter-muter cuma buat maju lima meter?
-gas,gas,1,"Ya sudah, begitu hijau langsung gas, Pak!"
-takdir,takdir,1,"Sejak pagi, Pak, mungkin sudah takdir saya nggak mandi hari ini."
-tampak,tampaknya,1,"Kamar lain lancar, tampaknya cuma kamar kamu."
-alat,alat,1,"Sebentar, saya ambil kunci pipa, alat saya lengkap kok."
-pompa,pompa,1,"Yang berisik itu pompa, bukan keran, {name}."
-banding,Dibanding,1,"Dibanding penghuni dulu yang bakar panci, ini mah kecil."
-panci,panci,1,"Dibanding penghuni dulu yang bakar panci, ini mah kecil."
-vitamin,vitamin,1,"Boleh digabung sama vitamin, Bu?"
-koyonya,koyonya,1,"Kalau begitu koyonya dua bungkus, Bu, satu buat Ibu."
-episode,episode,1,"Jangan kasih bocoran episode terakhir, ya."
-tangga,tangga,1,"Eh, Bu Sri! Maaf, Bu, saya pelan-pelan naik tangga."
-sebal,sebal,1,"Baterai saya habis, Bu, saya juga sebal sendiri."
-sinetron,sinetron,1,"Ibu… habis nonton sinetron, yang suaminya selingkuh itu."
-selingkuh,selingkuh,1,"Ibu… habis nonton sinetron, yang suaminya selingkuh itu."
-derita,menderita,1,Katanya begitu. Pakde saya pernah diobati beliau waktu menderita demam lama.
-sebar,disebar,1,Terus sembuh? Atau cuma kabar yang disebar orang kampung?
-jamu,jamu,1,"Sembuh. Tapi Emak saya bilang, itu karena Pakde rajin minum jamu."
-emak,Emak,1,Emak Bapak pintar. Terus cerita seramnya di mana?
-beringin,beringin,1,"Kata orang, ada jin penunggu pohon beringin di tanah warisan keluarga kami."
-waris,warisan,1,"Kata orang, ada jin penunggu pohon beringin di tanah warisan keluarga kami."
-arwah,arwah,1,Aduh. Wujudnya seperti apa? Bapak pernah lihat arwah atau jin itu?
-magrib,magrib,1,"Pernah dengar suaranya. Hai, engkau anak kecil, pulanglah sebelum magrib!"
-ikat,mengikat,1,"Nenek ketawa. Ternyata Kakek mengikat kain putih di pohon, lalu sembunyi."
-kontrak,Kontraknya,1,"Kontraknya habis akhir bulan ini, Nak."
-listrik,listrik,1,Biaya listrik dan air juga naik semua.
-negosiasi,dinegosiasikan,1,"Bisa dinegosiasikan, Pak?"
-pinggir,pinggir,1,Sejak makan jajanan pinggir jalan sore tadi.
-siomay,siomay,1,"Sate, bakso, martabak, es kelapa, dan siomay."
-tur,tur,1,"Iya Kak, lagi tur makan, waktunya mepet."
-mepet,mepet,1,"Iya Kak, lagi tur makan, waktunya mepet."
-alergi,alergi,1,Ada alergi obat atau makanan?
-nyamperin,nyamperin,1,Di mana? Kenapa nggak nyamperin?
-seberang,seberang,1,Aku lihat kamu dari seberang peron.
-peron,peron,1,Aku lihat kamu dari seberang peron.
-putusin,putusin,1,Itu harusnya aku yang putusin.
-puji,puji,1,"Senyum aja, terus puji masakan ibu."
-karaoke,karaoke,1,"Tiga. Makan, catur sama ayah, karaoke sama nenek."
-paragraf,paragraf,1,Hampir setiap paragraf ada catatan merah.
-akademik,akademik,1,Kalimatnya terlalu indah untuk tulisan akademik.
-novelis,novelis,1,Dulu saya bermimpi jadi novelis.
-universitas,universitas,1,Alasannya memilih universitas di Korea?
+goda,godaan,1,"Tak apa, menahan godaan pun sebahagian daripada puasa."
+sebahagian,sebahagian,1,"Tak apa, menahan godaan pun sebahagian daripada puasa."
+udang,udang,1,"Alamak, rupa-rupanya ada udang sebalik batu juga, Mak Cik."
+batu,batu,1,"Alamak, rupa-rupanya ada udang sebalik batu juga, Mak Cik."
+langkah,langkah,1,"Pagi, {name}. Ha'ah, biasa, sepuluh ribu langkah sehari."
+tegap,tegap,1,"Patutlah Pak Cik jalan tegap, macam jeneral."
+sara,bersara,1,"Ah, jeneral bersara kut. Eh, malam tadi lampu depan rumah awak menyala tak?"
+kut,kut,1,"Ah, jeneral bersara kut. Eh, malam tadi lampu depan rumah awak menyala tak?"
+nyala,menyala,1,"Ah, jeneral bersara kut. Eh, malam tadi lampu depan rumah awak menyala tak?"
+suluh,suluh,1,"Tak, Pak Cik. Gelap sangat, saya sampai guna lampu suluh telefon."
+perkahwinan,perkahwinan,1,Hari ni ulang tahun perkahwinan kami. Dah empat puluh tahun.
+nyawa,nyawa,1,"Setiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang."
+layang,melayang,1,"Setiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang."
+tumit,tumit,1,"Kenapa? Eh, tumit kasut kau patah?"
+kacau,kacau,1,"Terima kasih, ya. Hari ni kacau gila, nasib baik jumpa kau."
+kulit,kulit,1,"Lama gila. Eh, kenapa kulit kau gelap sangat ni?"
+kawasan,kawasan,1,"Aku sekarang tinggal di kawasan pantai, hari-hari kena matahari."
+teka,teka,1,Cuba teka. Dulu aku paling lemah dalam subjek apa?
+subjek,subjek,1,Cuba teka. Dulu aku paling lemah dalam subjek apa?
+jurulatih,jurulatih,1,"Nah, sekarang aku jadi jurulatih selancar."
+capai,tercapai,1,Seronok jugak. Tapi ada satu benda yang belum tercapai.
+farmasi,farmasi,1,Jururawat? Klinik sebelah farmasi tu?
+suntik,suntik,1,"Minggu lepas aku kena suntik kat sana, dan aku menjerit kuat gila."
+sunti,suntikan,1,"Okey, tapi jangan sebut-sebut pasal suntikan, ya."
+futsal,futsal,1,Aku tengah bertanding futsal dengan anak-anak rumah anak yatim.
+rendah,rendah,1,Lima kosong? Kau kalah dengan budak sekolah rendah?
+langgar,langgar,1,"Diorang lari laju gila, dari tadi aku asyik kena langgar."
+belikan,belikan,1,"Sekali belikan aiskrim, ya. Aku kalah pertaruhan."
+media,media,1,"Rumit konon? Mesej tak dibalas, media sosial pun senyap."
+sosial,sosial,1,"Rumit konon? Mesej tak dibalas, media sosial pun senyap."
+parit,parit,1,"Telefon aku jatuh dalam parit, mati terus."
+matang,matang,1,"Ya, maaf. Lain kali aku lebih matang, lah."
+hadap,menghadapi,1,Sabar. Sabar macam doktor menghadapi pesakit yang banyak kerenah.
+renah,kerenah,1,Sabar. Sabar macam doktor menghadapi pesakit yang banyak kerenah.
+guni,guni,1,Ni dia pilihkan. Katanya seluar lama aku macam guni.
+amboi,Amboi,1,"Amboi, dah kena atur dengan teman wanita. Dah kenalkan kat mak belum?"
+emas,emas,1,"Dia diberi gelang emas, katanya untuk kenang-kenangan."
+kenang,kenang-kenangan,1,"Dia diberi gelang emas, katanya untuk kenang-kenangan."
+luka,luka,1,"Dah, jangan tambah luka lagi lah."
+tel,tertelan,1,"Kad ATM aku tertelan dalam mesin, dompet aku kosong."
+mesin,mesin,1,"Kad ATM aku tertelan dalam mesin, dompet aku kosong."
+sah,sah,1,"Gurau je. Tapi supaya sah, kita ambil gambar dulu sebagai bukti."
+syurga,syurga,1,"Yalah, yalah, terpulang pada kau. Kau penyelamat aku, mesti masuk syurga."
+amin,Amin,1,"Amin. Kejap, aku ambil dompet dulu."
+pokai,pokai,1,Hah? Jangan cakap kau pun tengah pokai.
+komik,komik,1,"Eh, ini kan komik aku yang hilang tiga tahun lepas?"
+tentera,tentera,1,"Nadia, ini percutian, bukan latihan tentera."
+kemarau,kemarau,1,"Baik, Komander. Habis, payung ni untuk apa? Kan tengah musim kemarau."
+prihatin,Prihatin,1,"Prihatin betul. Eh, ni apa? Pukul lima petang, acara peribadi?"
+benam,terbenam,1,Tengok matahari terbenam. Tak boleh ada yang main telefon.
+nyaman,nyaman,1,"Rumah kau nyaman, ya. Halaman luas gila."
+luas,luas,1,"Rumah kau nyaman, ya. Halaman luas gila."
+tanam,tanaman,1,"Abi suka tanaman. Dulu dia kerja di kapal, jadi rindu tanah."
+bar,bar,1,"Bukan, jaga bar jus di kapal persiaran. Sebab tu jusnya sedap."
+bedah,pembedahan,1,"Hebat. Lepas tu Ummi macam mana, katanya baru lepas pembedahan?"
+songkok,songkok,1,"Terima kasih. Eh, pak cik yang pakai songkok tu siapa?"
+aji,mengaji,1,"Tu Ustaz Hasan, guru mengaji adik aku. Tu, adik aku nak keluar sambil lambai kat kau."
+lambai,lambai,1,"Tu Ustaz Hasan, guru mengaji adik aku. Tu, adik aku nak keluar sambil lambai kat kau."
+baba,Babai,1,"Babai, dik! Eh, kenapa dia panggil aku kakak ipar?"
+ipar,ipar,1,"Babai, dik! Eh, kenapa dia panggil aku kakak ipar?"
+proposal,proposal,1,"Kali ini lain, aku bawa proposal perniagaan."
+bahagi,bahagi,1,"Kita bahagi dua, tiga bulan dah balik modal."
+optimis,optimis,1,Untungnya bila? Terlalu optimis.
+garaj,garaj,1,Di garaj rumah kau.
+masing,masing-masing,1,"Ada dua pilihan, masing-masing ada kelebihan sendiri."
+bezanya,Bezanya,1,"Bezanya apa, Bang? Harganya jauh sangat."
+timbun,bertimbun,1,"Saya tak edit video pun, cuma tugasan yang bertimbun."
+halau,halau,1,"Eh, kenapa? Saya kena halau ke ni?"
+bonus,bonusnya,1,"Asalkan Isnin Kakak cari saya, bonusnya tetap masuk."
+stres,stres,1,"Tapi harganya buat stres, seratus ringgit."
+umi,Umi,1,"Umi aku garang sangat pasal seluar koyak, boleh dijahit paksa."
+jahit,dijahit,1,"Umi aku garang sangat pasal seluar koyak, boleh dijahit paksa."
+akak,akak,1,"Eh, tunggu, akak juruwang tu kakak kandung aku, tau."
+juruwang,juruwang,1,"Eh, tunggu, akak juruwang tu kakak kandung aku, tau."
+diskaun,Diskaun,1,"Diskaun pekerja lima puluh peratus, tapi untuk yang yakin je."
+saiz,saiz,1,"Maaf, Kak, saya nak tukar saiz baju ni."
+mal,mal,1,"Ada, ni. Saya pusing mal dari tengah hari sampai senja cari kedainya."
+senja,senja,1,"Ada, ni. Saya pusing mal dari tengah hari sampai senja cari kedainya."
+persis,persis,1,Biar betul? Warnanya sama persis.
+goyah,goyahkan,1,"Jangan goyahkan saya, Kak, yang ni pun dah mahal."
+cetak,cetakan,1,"Ni batik tulis, Kak, bukan cetakan kilang."
+kilang,kilang,1,"Ni batik tulis, Kak, bukan cetakan kilang."
+laris,penglaris,1,"Sebab itulah, buat penglaris Mak Cik bagi empat puluh ringgit."
+sopan,sopan,1,"Kakak tawar dengan sopan, Mak Cik jadi gembira."
+intipati,intipatinya,1,"Nah, intipatinya memang itu, Kak."
+jurus,jurus,1,"Wah, rupa-rupanya saya yang kena jurus Mak Cik."
+stesennya,stesennya,1,"Tenang, Kak, stesennya dekat. Untuk siapa buah tangannya?"
+selendang,selendang,1,"Kalau macam tu, selendang ni, tenunan tangan asli sini."
+tenun,tenunan,1,"Kalau macam tu, selendang ni, tenunan tangan asli sini."
+homestay,homestay,1,"Kalau ketinggalan, homestay anak saya ada di sebelah."
+ansuran,ansuran,1,"Belum, Kak, tu masih bayar ansuran."
+sekitar,sekitar,1,"Mak Cik Rosnah, di sekitar sini ada tempat makan sedap tak?"
+kuah,berkuah,1,"Yang berkuah, Mak Cik, saya dah bosan asyik makan mi segera."
+papan,papan,1,"Memang tak ada papan tanda, tapi umurnya dah tiga puluh tahun."
+sushi,sushi,1,Kalau restoran sushi yang baru dibuka?
+culik,culik,1,"Okey, sekarang aku culik kau ke tempat pilihan aku."
+rehat,rehat,1,"Eh, tengok jam lah, rehat tinggal sepuluh minit."
+padi,padi,1,"Tahap satu kat sini pun guna sepuluh biji cili padi, Kak."
+mulas,memulas,1,"Semalam ada yang pesan tahap tiga, perutnya memulas sampai pagi."
+layak,layak,1,"Kalau habis, gambar Kakak layak digantung di dinding juara."
+tikus,tikus,1,"Tenang, Kak, saya tahu jalan tikus kat hujung sana."
+sempit,sempit,1,"Selamat tak, Bang? Lorongnya nampak sempit sangat."
+gerai,gerai,1,"Bang, perlahan-lahan! Tu ada gerai mi bebola!"
+baris,barisan,1,"Betul, tapi sekarang kita kat barisan paling depan."
+maju,maju,1,Jadi kita pusing-pusing cuma untuk maju lima meter?
+pecut,pecut,1,"Baiklah, bila hijau terus pecut, Bang!"
+takdir,takdir,1,"Sejak pagi, Pak Cik, mungkin dah takdir saya tak mandi hari ni."
+nampaknya,nampaknya,1,"Bilik lain lancar, nampaknya cuma bilik awak."
+pana,sepana,1,"Sekejap, saya ambil sepana paip, peralatan saya lengkap."
+alat,peralatan,1,"Sekejap, saya ambil sepana paip, peralatan saya lengkap."
+rosaknya,rosaknya,1,"Macam mana, Pak Cik, rosaknya teruk?"
+pulas,pulas,1,"Oh… malam tadi saya pulas, saya ingatkan itu yang buat bising."
+pam,pam,1,"Yang bising tu pam, bukan injap, {name}."
+banding,Berbanding,1,"Berbanding penyewa dulu yang bakar periuk, ini kecil je."
+periuk,periuk,1,"Berbanding penyewa dulu yang bakar periuk, ini kecil je."
+punca,puncanya,1,"Nah, itulah puncanya, bukan penyakit."
+gabung,digabung,1,"Boleh digabung dengan vitamin, Puan?"
+vitamin,vitamin,1,"Boleh digabung dengan vitamin, Puan?"
+syok,syok,1,"Aduh, susah, Puan, dramanya tengah syok."
+episod,episod,1,"Jangan bocorkan episod terakhir, ya."
+gin,segini,1,"Eh, {name}, baru balik pukul segini?"
+tangga,tangga,1,"Eh, Mak Cik Rosnah! Maaf, Mak Cik, saya naik tangga perlahan-lahan."
+bengang,bengang,1,"Bateri saya habis, Mak Cik, saya pun bengang dengan diri sendiri."
+rawat,dirawat,1,Katanya macam tu. Pak Long saya pernah dirawat dia masa demam lama.
+sebar,disebarkan,1,Lepas tu sembuh? Atau cuma khabar yang disebarkan orang kampung?
+jamu,jamu,1,"Sembuh. Tapi Mak saya kata, itu sebab Pak Long rajin minum jamu."
+bijak,bijak,1,Mak Pak Cik bijak. Lepas tu cerita seramnya kat mana?
+beringin,beringin,1,"Kata orang, ada jin penunggu pokok beringin di tanah pusaka keluarga kami."
+pusaka,pusaka,1,"Kata orang, ada jin penunggu pokok beringin di tanah pusaka keluarga kami."
+roh,roh,1,Aduh. Rupanya macam mana? Pak Cik pernah nampak roh atau jin tu?
+maghrib,maghrib,1,"Pernah dengar suaranya. Hai, anak kecil, baliklah sebelum maghrib!"
+ikat,ikat,1,"Nenek ketawa. Rupa-rupanya Atuk ikat kain putih kat pokok, lepas tu menyorok."
+kontrak,Kontraknya,1,"Kontraknya tamat hujung bulan ini, Nak."
+tamat,tamat,1,"Kontraknya tamat hujung bulan ini, Nak."
+elektrik,elektrik,1,Kos elektrik dan air pun semua naik.
+runding,dirunding,1,"Boleh dirunding, Pak Cik?"
+simptomnya,simptomnya,1,Apa simptomnya? Mana yang sakit?
+tepi,tepi,1,Sejak makan makanan tepi jalan petang tadi.
+siomai,siomai,1,"Satay, mi bebola, murtabak, ais kelapa, dan siomai."
+jelajah,jelajah,1,"Ya Kak, tengah buat jelajah makan, masa terhad."
+alergi,alergi,1,Ada alergi ubat atau makanan?
+wad,wad,1,"Tak ada, Kak. Perlu dimasukkan ke wad?"
+bahagia,bahagia,1,Dah lama tak jumpa. Awak nampak bahagia.
+seberang,seberang,1,Aku nampak awak dari seberang platform.
+platform,platform,1,Aku nampak awak dari seberang platform.
+puji,puji,1,"Senyum je, lepas tu puji masakan mak."
+karaoke,karaoke,1,"Tiga. Makan, main catur dengan ayah, karaoke dengan nenek."
+turut,Menurut,1,"Menurut Puan, perlu diperbaiki banyak?"
+perenggan,perenggan,1,Hampir setiap perenggan ada catatan merah.
+akademik,akademik,1,Ayatnya terlalu indah untuk tulisan akademik.
+novelis,novelis,1,Dulu saya bermimpi nak jadi novelis.
 budaya,budaya,1,Saya ingin belajar budaya dan bahasa secara langsung.
-kreatif,kreatif,1,"Jawaban kreatif, saya catat."
-minus,minus,1,"Itu nilai plus atau minus, Pak?"
-konter,konter,1,"Di atas koper, di konter check-in."
-duta,kedutaan,1,Perlu laporan polisi dan surat darurat kedutaan.
-gudeg,gudeg,1,"Kalau mau gudeg yang asli, jangan ke toko besar."
-turis,turis,1,"Itu rasa untuk turis, kurang enak."
-masjid,masjid,1,"Sedikit lagi, kita lewat masjid ini lagi."
-tarif,Tarifnya,1,Tarifnya sudah lumayan tinggi.
-rela,rela,1,"Tenang, aku rela begadang sampai pagi kok."
-begadang,begadang,1,"Tenang, aku rela begadang sampai pagi kok."
-merem,merem,1,Lima menit lalu kamu pura-pura baca sambil merem.
-tuduh,menuduh,1,"Jangan asal menuduh, itu namanya menghafal dalam hati."
-gedung,gedung,1,Kenapa? Ruangannya pindah ke gedung baru?
-biologi,biologi,1,"Bukan, besok ternyata ujian sejarah, bukan biologi."
-bumi,Bumi,1,"Bumi mengelilingi matahari, jawabannya B, kan?"
-tekan,tekanan,1,"Sama! Kalau nomor lima, yang soal tekanan udara?"
-udara,udara,1,"Sama! Kalau nomor lima, yang soal tekanan udara?"
-kompak,kompak,1,"C juga! Wah, kita kompak banget hari ini."
-misi,misi,1,"Berarti misi lulus bareng kita berhasil, dong."
-juang,seperjuanganku,1,"Sini, aku peluk dulu, teman seperjuanganku!"
-esai,esai,1,Terus esai di halaman belakang kamu tulis apa?
-hibur,menghibur,1,"Pelukannya aku kembalikan, ya, buat menghibur."
-bekas,bekas,1,"Itu meja bekas saya dulu, masih enak dipakai."
-terang,terang,1,"Terus terang, saya deg-degan banget hari ini."
-sang,sang,1,"Tapi katanya sang bos galak banget, ya, Mbak?"
-bawah,bawah,1,"Satpam di bawah, katanya telat semenit langsung ditegur."
-tegur,ditegur,1,"Satpam di bawah, katanya telat semenit langsung ditegur."
-pendek,pendek,1,"Rambut pendek, pakai kacamata, suka baju biru."
-kacamata,kacamata,1,"Rambut pendek, pakai kacamata, suka baju biru."
-kubonceng,kubonceng,1,"Oke, nanti kubonceng, sepedaku kuat kok."
-genap,genap,1,Hari ini kan genap sebulan kamu kerja di sini.
-cipta,ciptaanku,1,"Makanannya resep ciptaanku sendiri, jangan kaget, ya."
-musuh,musuhan,1,"Aduh, kamu kan musuhan sama dapur."
-bubar,bubar,1,Acaranya bubar jam berapa? Aku nggak bisa pulang malam.
-minimarket,minimarket,1,"Dari minimarket lurus aja, rumah pagar hijau nomor tujuh."
-kuoper,kuoper,1,"Iya, kembangnya tinggal kuoper lewat pagar."
-apalagi,apalagi,1,"Ah, tim biru lebih kuat, apalagi di sisi kiri."
-striker,striker,1,Tapi striker merah selalu muncul di menit akhir.
-pecat,dipecat,1,"Kalau biru kalah, pelatihnya pasti dipecat besok pagi."
-siar,siaran,1,"Soalnya finalnya udah main semalam, itu siaran ulang."
-gol,golnya,1,"Merah, dua kosong, golnya di menit akhir."
-curang,Curang,1,Curang kamu! Ini namanya penipuan!
-lowong,lowongan,1,"Permisi, Pak, apa di sini masih ada lowongan kerja?"
-paruh,paruh,1,"Ada, buat paruh waktu. Kamu pernah kerja di kafe?"
-bersih,dibersihkan,1,"Kerjanya nggak cuma bikin kopi, toilet juga harus dibersihkan."
+jawapan,Jawapan,1,"Jawapan kreatif, saya catat."
+kreatif,kreatif,1,"Jawapan kreatif, saya catat."
+kaunter,kaunter,1,"Atas beg, kat kaunter daftar masuk."
+daftar,daftar,1,"Atas beg, kat kaunter daftar masuk."
+begnya,Begnya,1,Begnya dah diserahkan?
+duta,kedutaan,1,Perlu laporan polis dan surat kecemasan kedutaan.
+asam,asam,1,"Kalau nak asam pedas yang asli, jangan pergi kedai besar."
+masjid,masjid,1,"Sikit lagi, kita lalu masjid ini lagi."
+tambang,Tambangnya,1,Tambangnya dah agak tinggi.
+tauke,Tauke,1,Tauke kedai kenal Pak Cik?
+rela,rela,1,"Rilek, aku rela berjaga malam sampai pagi."
+pejam,pejam,1,Lima minit lepas kau pura-pura baca sambil pejam mata.
+tuduh,tuduh,1,"Jangan main tuduh, itu namanya menghafal dalam hati."
+biologi,biologi,1,"Bukan, esok rupa-rupanya peperiksaan sejarah, bukan biologi."
+keliling,mengelilingi,1,"Bumi mengelilingi matahari, jawapannya B, kan?"
+tekan,tekanan,1,"Sama! Kalau nombor lima, yang soalan tekanan udara?"
+udara,udara,1,"Sama! Kalau nombor lima, yang soalan tekanan udara?"
+serasi,serasi,1,"C juga! Wah, kita serasi gila hari ini."
+misi,misi,1,"Maknanya misi lulus sama-sama kita berjaya, lah."
+juang,seperjuanganku,1,"Mari sini, aku peluk dulu, kawan seperjuanganku!"
+minimum,Minimum,1,"Minimum tujuh puluh, selamat lah kita."
+esei,esei,1,Lepas tu esei kat muka surat belakang kau tulis apa?
+terang,terang,1,"Terus terang, saya berdebar-debar gila hari ini."
+guard,guard,1,"Pak guard kat bawah, katanya lewat seminit terus kena tegur."
+bawah,bawah,1,"Pak guard kat bawah, katanya lewat seminit terus kena tegur."
+seminit,seminit,1,"Pak guard kat bawah, katanya lewat seminit terus kena tegur."
+tegur,tegur,1,"Pak guard kat bawah, katanya lewat seminit terus kena tegur."
+pulak,pulak,1,"Mabuk apa pulak, kita minum ais cendol depan pejabat."
+parking,parking,1,"Tak best sorang-sorang, aku tunggu kat tempat parking basikal."
+susul,menyusul,1,"Lima belas minit lagi aku menyusul, janji."
+bonceng,bonceng,1,"Okey, nanti aku bonceng, basikal aku kuat tau."
+genap,genap,1,Hari ni kan genap sebulan kau kerja kat sini.
+kenduri,kenduri,1,"Aku baru pindah, nak buat kenduri kecil-kecilan."
+cipta,ciptaan,1,"Makanannya resipi ciptaan aku sendiri, jangan terkejut, tau."
+musuh,bermusuh,1,"Aduh, kau kan bermusuh dengan dapur."
+bubar,bubar,1,Majlis bubar pukul berapa? Aku tak boleh balik lewat malam.
+serbaneka,serbaneka,1,"Dari kedai serbaneka terus je, rumah pagar hijau nombor tujuh."
+hulur,hulur,1,"Ya, bunganya aku hulur je lalu pagar."
+sayap,sayap,1,"Ah, pasukan biru lebih kuat, terutama di sayap kiri."
+jurulatihnya,jurulatihnya,1,"Kalau biru kalah, jurulatihnya mesti dipecat esok pagi."
+pecat,dipecat,1,"Kalau biru kalah, jurulatihnya mesti dipecat esok pagi."
+takat,setakat,1,"Kerjanya bukan setakat buat kopi, tandas pun kena dibersihkan."
+bersih,dibersihkan,1,"Kerjanya bukan setakat buat kopi, tandas pun kena dibersihkan."
 ragu,ragu,1,"Hmm, sebenarnya saya masih agak ragu."
-beo,beo,1,"Sebentar, kamu lihat burung beo di pojok itu?"
-asing,asing,1,Biasanya dia teriak ke semua orang asing.
-kacang,kacang,1,"Besok pagi, jangan lupa bawa kacang buat bos."
-proses,proses,1,"Sedang dalam proses, Kak. Informasi dari pihak klien belum lengkap."
-tindak,tindak,1,"Baik, saya segera tindak lanjuti. Siapa saja yang terlibat dalam rapat?"
-informasi,informasinya,1,Wakil direktur juga hadir? Apakah ia sudah menerima informasinya?
-lokasi,lokasi,1,Sudah. Ia justru meminta lokasi rapat dipindahkan.
-balai,balai,1,"Di balai warga, karena proyek ini melibatkan masyarakat sekitar."
-masyarakat,masyarakat,1,"Di balai warga, karena proyek ini melibatkan masyarakat sekitar."
-erti,mengerti,1,"Saya mengerti. Mohon tunggu, datanya sedang saya periksa sekali lagi."
-kualitas,kualitas,1,Tolong cepat ya. Klien ini sangat memperhatikan kualitas layanan kita.
-ketua,ketua,1,"Di sini tertulis, wakil ketua proyek adalah saya sendiri."
-kinerja,kinerja,1,Penilaian kinerja tahun ini sangat baik.
-spesifik,spesifiknya,1,Alasan spesifiknya apa?
-ekspor,ekspor,1,Proyek ekspor yang saya pegang jadi dua kali lipat.
-rekrut,rekrut,1,"Saya naikkan lima belas persen, plus rekrut satu orang."
-email,email,1,Sudah lihat email dari klien?
-beritahu,beritahu,1,Tetap harus kita beritahu yang benar.
-resmi,resmi,1,"Besok kita resmi jadi suami istri, masih nggak percaya."
-amplop,Amplop,1,Amplop tua itu apa?
-nulis,nulis,1,Lima menit cukup buat nulis tiga lembar.
-lembar,lembar,1,Lima menit cukup buat nulis tiga lembar.
-lorong,lorong,1,Besok aku nunggu lagi di ujung lorong.
+bayan,bayan,1,"Sekejap, awak nampak burung bayan kat sudut tu?"
+kacang,kacang,1,"Esok pagi, jangan lupa bawa kacang untuk bos."
+proses,proses,1,"Sedang dalam proses, Kak. Maklumat daripada pihak klien belum lengkap."
+tindak,tindakan,1,"Baik, saya akan segera ambil tindakan. Siapa sahaja yang terlibat dalam mesyuarat?"
+hadir,hadir,1,Timbalan pengarah pun hadir? Adakah beliau dah menerima maklumatnya?
+maklumat,maklumatnya,1,Timbalan pengarah pun hadir? Adakah beliau dah menerima maklumatnya?
+lokasi,lokasi,1,Dah. Beliau malah minta lokasi mesyuarat dipindahkan.
+balai,balai,1,"Di balai raya, sebab projek ini melibatkan penduduk setempat."
+raya,raya,1,"Di balai raya, sebab projek ini melibatkan penduduk setempat."
+kualiti,kualiti,1,Tolong cepat ye. Klien ini sangat mementingkan kualiti perkhidmatan kita.
+ialah,ialah,1,"Kat sini tertulis, timbalan ketua projek ialah saya sendiri."
+prestasi,prestasi,1,Penilaian prestasi tahun ini sangat baik.
+khusus,khususnya,1,Apa sebab khususnya?
+eksport,eksport,1,Projek eksport yang saya kendalikan jadi dua kali ganda.
+kendali,kendalikan,1,Projek eksport yang saya kendalikan jadi dua kali ganda.
+rasmi,rasmi,1,"Esok kita rasmi jadi suami isteri, masih tak percaya."
+sampul,Sampul,1,Sampul surat lama tu apa?
+helai,helai,1,Lima minit cukup untuk tulis tiga helai.
+kusangka,kusangka,1,Tak pernah kusangka aku benar-benar naik lagi.

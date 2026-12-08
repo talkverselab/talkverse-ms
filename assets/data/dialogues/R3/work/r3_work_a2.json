@@ -38,18 +38,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Sudah",
-     "sudah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "email",
-     "email",
+     "daripada",
+     "daripada",
      ""
     ],
     [
@@ -102,8 +102,8 @@
      ""
     ],
     [
-     "penawaran",
-     "tawar",
+     "sebut",
+     "sebut",
      ""
     ],
     [
@@ -122,8 +122,8 @@
      ""
     ],
     [
-     "lipat",
-     "lipat",
+     "ganda",
+     "ganda",
      ""
     ]
    ]
@@ -139,12 +139,12 @@
    "tags": [],
    "lemmas": [
     [
-     "kesalahan",
-     "salah",
+     "kesilapan",
+     "silap",
      ""
     ],
     [
-     "perbaiki",
+     "baiki",
      "baik",
      ""
     ]
@@ -166,18 +166,18 @@
      ""
     ],
     [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
      "balasannya",
      "balas",
      ""
     ],
     [
-     "selesai",
-     "selesai",
-     ""
-    ],
-    [
-     "dulu",
-     "dulu",
+     "habis",
+     "habis",
      ""
     ]
    ]
@@ -217,18 +217,18 @@
    "tags": [],
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "terima",
      "terima",
      ""
     ],
     [
-     "penawaran",
-     "tawar",
+     "sebut",
+     "sebut",
+     ""
+    ],
+    [
+     "harga",
+     "harga",
      ""
     ],
     [
@@ -239,6 +239,11 @@
     [
      "kali",
      "kali",
+     ""
+    ],
+    [
+     "ganda",
+     "ganda",
      ""
     ]
    ]
@@ -259,8 +264,8 @@
      ""
     ],
     [
-     "harus",
-     "harus",
+     "kena",
+     "kena",
      ""
     ],
     [
@@ -269,8 +274,8 @@
      ""
     ],
     [
-     "benar",
-     "benar",
+     "betul",
+     "betul",
      ""
     ]
    ]
@@ -293,18 +298,13 @@
      ""
     ],
     [
-     "bertanggung",
-     "tanggung",
+     "bertanggungjawab",
+     "bertanggungjawab",
      ""
     ],
     [
-     "jawab",
-     "jawab",
-     ""
-    ],
-    [
-     "telepon",
-     "telepon",
+     "telefon",
+     "telefon",
      ""
     ]
    ]
@@ -374,8 +374,8 @@
      ""
     ],
     [
-     "pesan",
-     "pesan",
+     "tempah",
+     "tempah",
      ""
     ],
     [
@@ -426,8 +426,8 @@
      ""
     ],
     [
-     "bayar",
-     "bayar",
+     "belanja",
+     "belanja",
      ""
     ]
    ]

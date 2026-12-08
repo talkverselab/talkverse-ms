@@ -70,8 +70,8 @@
      ""
     ],
     [
-     "cepat-cepat",
-     "cepat",
+     "laju-laju",
+     "laju",
      ""
     ]
    ]
@@ -91,8 +91,8 @@
      ""
     ],
     [
-     "bilang",
-     "bilang",
+     "cakap",
+     "cakap",
      ""
     ],
     [
@@ -117,13 +117,13 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "bercanda",
-     "canda",
+     "gurauan",
+     "gurau",
      ""
     ],
     [
-     "emang",
-     "emang",
+     "memang",
+     "memang",
      ""
     ],
     [
@@ -132,13 +132,13 @@
      ""
     ],
     [
-     "telat",
-     "telat",
+     "lambat",
+     "lambat",
      ""
     ],
     [
-     "mikir",
-     "mikir",
+     "berfikir",
+     "berfikir",
      ""
     ]
    ]
@@ -153,28 +153,28 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Bercandanya",
-     "canda",
+     "Gurauan",
+     "gurau",
      ""
     ],
     [
-     "buruk",
-     "buruk",
+     "teruk",
+     "teruk",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "lelah",
-     "lelah",
+     "penat",
+     "penat",
      ""
     ],
     [
-     "tahu",
-     "tahu",
+     "tau",
+     "tau",
      ""
     ]
    ]
@@ -194,18 +194,23 @@
      ""
     ],
     [
-     "habis",
-     "habis",
+     "baru",
+     "baru",
      ""
     ],
     [
-     "rapat",
-     "rapat",
+     "lepas",
+     "lepas",
      ""
     ],
     [
-     "delapan",
-     "delapan",
+     "mesyuarat",
+     "mesyuarat",
+     ""
+    ],
+    [
+     "lapan",
+     "lap",
      ""
     ],
     [
@@ -230,23 +235,23 @@
    "emotion": "sad",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "pasangan",
+     "pasang",
      ""
     ],
     [
-     "pacarku",
-     "pacar",
-     ""
-    ],
-    [
-     "bilang",
-     "bilang",
+     "kata",
+     "kata",
      ""
     ],
     [
      "lambat",
      "lambat",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
      ""
     ]
    ]
@@ -266,8 +271,8 @@
      ""
     ],
     [
-     "tasnya",
-     "tas",
+     "beg",
+     "beg",
      ""
     ],
     [
@@ -287,23 +292,18 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "payah",
+     "payah",
      ""
     ],
     [
-     "usah",
-     "usah",
-     ""
-    ],
-    [
-     "kejar-kejar",
+     "kejar",
      "kejar",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -323,8 +323,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "bakal",
-     "bakal",
+     "akan",
+     "akan",
      ""
     ],
     [
@@ -349,8 +349,18 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Gombal",
-     "gombal",
+     "Jiwang",
+     "jiwang",
+     ""
+    ],
+    [
+     "karat",
+     "karat",
+     ""
+    ],
+    [
+     "Usaha",
+     "usaha",
      ""
     ],
     [
@@ -364,8 +374,8 @@
      ""
     ],
     [
-     "kesal",
-     "kesal",
+     "geram",
+     "geram",
      ""
     ]
    ]
@@ -380,18 +390,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "es",
-     "es",
+     "aiskrim",
+     "aiskrim",
      ""
     ],
     [
-     "krim",
-     "krim",
-     ""
-    ],
-    [
-     "cokelat",
-     "cokelat",
+     "coklat",
+     "coklat",
      ""
     ],
     [
@@ -431,13 +436,13 @@
      ""
     ],
     [
-     "pikir-pikir",
-     "pikir",
+     "fikir-fikir",
+     "fikir",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "semula",
+     "mula",
      ""
     ]
    ]

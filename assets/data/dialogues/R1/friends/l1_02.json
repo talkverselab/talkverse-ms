@@ -50,11 +50,6 @@
      ""
     ],
     [
-     "alasan",
-     "alas",
-     ""
-    ],
-    [
      "belajar",
      "ajar",
      ""
@@ -76,18 +71,13 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Soalnya",
-     "soal",
+     "sangat",
+     "sangat",
      ""
     ],
     [
      "suka",
      "suka",
-     ""
-    ],
-    [
-     "sekali",
-     "sekali",
      ""
     ],
     [
@@ -138,13 +128,8 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "coba",
-     "coba",
+     "cuba",
+     "cuba",
      ""
     ],
     [
@@ -158,13 +143,13 @@
      ""
     ],
     [
-     "saat",
-     "saat",
+     "masa",
+     "masa",
      ""
     ],
     [
-     "liburan",
-     "libur",
+     "bercuti",
+     "cut",
      ""
     ],
     [
@@ -184,23 +169,23 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Belajarnya",
+     "Cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "betul",
+     "betul",
+     ""
+    ],
+    [
+     "belajar",
      "ajar",
      ""
     ],
     [
-     "cepat",
-     "cepat",
-     ""
-    ],
-    [
-     "sekali",
-     "sekali",
-     ""
-    ],
-    [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -220,23 +205,13 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Enggak",
-     "enggak",
-     ""
-    ],
-    [
-     "malah",
-     "malah",
-     ""
-    ],
-    [
      "masih",
      "masih",
      ""
     ],
     [
-     "sering",
-     "sering",
+     "selalu",
+     "selalu",
      ""
     ],
     [
@@ -256,13 +231,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "soalnya",
-     "soal",
+     "Betul",
+     "betul",
      ""
     ],
     [
@@ -271,7 +241,7 @@
      ""
     ],
     [
-     "dipanggil",
+     "panggil",
      "panggil",
      ""
     ]

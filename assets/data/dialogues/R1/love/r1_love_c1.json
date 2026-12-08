@@ -43,13 +43,13 @@
    "art": "assets/images/scenes/r1_love_c1_1.jpg",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
-     "bobok",
-     "bobok",
+     "tidur",
+     "tidur",
      ""
     ],
     [
@@ -74,6 +74,11 @@
     [
      "Belum",
      "belum",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
      ""
     ]
    ],
@@ -128,13 +133,18 @@
    "art": "assets/images/scenes/r1_love_c1_3.jpg",
    "lemmas": [
     [
-     "sepi",
-     "sepi",
+     "kenapa",
+     "kenapa",
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "senyap",
+     "senyap",
+     ""
+    ],
+    [
+     "hantar",
+     "hantar",
      ""
     ],
     [
@@ -157,8 +167,8 @@
    "art": "assets/images/scenes/r1_love_c1_3.jpg",
    "lemmas": [
     [
-     "grup",
-     "grup",
+     "group",
+     "group",
      ""
     ],
     [
@@ -167,8 +177,8 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -190,6 +200,11 @@
    "ui": "bubble",
    "art": "assets/images/scenes/r1_love_c1_4.jpg",
    "lemmas": [
+    [
+     "Habis",
+     "habis",
+     ""
+    ],
     [
      "mana",
      "mana",

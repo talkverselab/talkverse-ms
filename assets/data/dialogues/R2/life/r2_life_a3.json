@@ -38,7 +38,7 @@
    "tags": [],
    "lemmas": [
     [
-     "Aturannya",
+     "Peraturannya",
      "atur",
      ""
     ],
@@ -53,7 +53,7 @@
      ""
     ],
     [
-     "dengarkan",
+     "dengar",
      "dengar",
      ""
     ]
@@ -97,8 +97,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -126,18 +126,18 @@
    ],
    "lemmas": [
     [
-     "pulang",
-     "pulang",
+     "balik",
+     "balik",
      ""
     ],
     [
-     "terlambat",
-     "lambat",
+     "lewat",
+     "lewat",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -155,13 +155,8 @@
    ],
    "lemmas": [
     [
-     "Telepon",
-     "telepon",
-     ""
-    ],
-    [
-     "Tidak",
-     "tidak",
+     "Telefon",
+     "telefon",
      ""
     ],
     [
@@ -219,13 +214,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Anak",
-     "anak",
+     "Pelajar",
+     "pelajar",
      ""
     ],
     [
-     "kamar",
-     "kamar",
+     "bilik",
+     "bilik",
      ""
     ],
     [
@@ -261,11 +256,6 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
      "akan",
      "akan",
      ""
@@ -285,11 +275,6 @@
     [
      "Jangan",
      "jangan",
-     ""
-    ],
-    [
-     "dekat-dekat",
-     "dekat",
      ""
     ]
    ]

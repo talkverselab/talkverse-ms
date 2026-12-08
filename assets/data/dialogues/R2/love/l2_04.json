@@ -68,11 +68,6 @@
      "sesuatu",
      "sesuatu",
      ""
-    ],
-    [
-     "nggak",
-     "nggak",
-     ""
     ]
    ]
   },
@@ -96,13 +91,13 @@
      ""
     ],
     [
-     "soal",
-     "soal",
+     "pasal",
+     "pasal",
      ""
     ],
     [
-     "mantan",
-     "mantan",
+     "ex",
+     "ex",
      ""
     ]
    ]
@@ -127,7 +122,7 @@
      ""
     ],
     [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ],
@@ -137,13 +132,13 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ]
    ]
@@ -158,18 +153,23 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "keganggu",
+     "rasa",
+     "rasa",
+     ""
+    ],
+    [
+     "terganggu",
      "ganggu",
      ""
     ],
     [
-     "gitu",
-     "gitu",
+     "minta",
+     "minta",
      ""
     ],
     [
-     "pamit",
-     "pamit",
+     "diri",
+     "diri",
      ""
     ]
    ]
@@ -189,23 +189,23 @@
      ""
     ],
     [
-     "gitu",
-     "gitu",
+     "ingin",
+     "ingin",
      ""
     ],
     [
-     "penasaran",
-     "penasaran",
-     ""
-    ],
-    [
-     "niat",
-     "niat",
+     "tahu",
+     "tahu",
      ""
     ],
     [
      "apa",
      "apa",
+     ""
+    ],
+    [
+     "niat",
+     "niat",
      ""
     ]
    ]
@@ -220,13 +220,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Awalnya",
-     "awal",
-     ""
-    ],
-    [
-     "iseng",
-     "iseng",
+     "Mula-mula",
+     "mula",
      ""
     ],
     [
@@ -240,8 +235,8 @@
      ""
     ],
     [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ],
     [
@@ -261,13 +256,18 @@
    "emotion": "teasing",
    "lemmas": [
     [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
      "kenapa",
      "kenapa",
      ""
     ],
     [
-     "pesanku",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ],
     [
@@ -281,8 +281,8 @@
      ""
     ],
     [
-     "menit",
-     "menit",
+     "minit",
+     "minit",
      ""
     ]
    ]
@@ -297,28 +297,23 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Sial",
-     "sial",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
-     "ketahuan",
-     "tahu",
+     "kantoi",
+     "kanto",
      ""
     ],
     [
-     "emang",
-     "emang",
+     "tunggu",
+     "tunggu",
      ""
     ],
     [
-     "nungguin",
-     "nungguin",
-     ""
-    ],
-    [
-     "pesan",
-     "pesan",
+     "mesej",
+     "mesej",
      ""
     ]
    ]
@@ -338,7 +333,7 @@
      ""
     ],
     [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ],
@@ -348,8 +343,8 @@
      ""
     ],
     [
-     "nunggu",
-     "nunggu",
+     "tunggu",
+     "tunggu",
      ""
     ],
     [
@@ -369,11 +364,6 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
      "Pagi",
      "pagi",
      ""
@@ -384,33 +374,28 @@
      ""
     ],
     [
-     "kabar",
-     "kabar",
+     "khabar",
+     "khabar",
      ""
     ],
     [
-     "rasanya",
+     "rasa",
      "rasa",
      ""
     ],
     [
-     "kayak",
-     "kayak",
-     ""
-    ],
-    [
      "belum",
      "belum",
      ""
     ],
     [
-     "minum",
-     "minum",
+     "makan",
+     "makan",
      ""
     ],
     [
-     "obat",
-     "obat",
+     "ubat",
+     "ubat",
      ""
     ]
    ]
@@ -430,13 +415,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -461,23 +441,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "payah",
+     "payah",
      ""
     ],
     [
-     "usah",
-     "usah",
-     ""
-    ],
-    [
-     "dibalas",
+     "balas",
      "balas",
      ""
     ],
     [
-     "Besok",
-     "besok",
+     "Esok",
+     "esok",
      ""
     ],
     [
@@ -486,8 +461,8 @@
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "hantar",
+     "hantar",
      ""
     ],
     [

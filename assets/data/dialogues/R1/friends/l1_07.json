@@ -50,13 +50,23 @@
      ""
     ],
     [
+     "Tidur",
+     "tidur",
+     ""
+    ],
+    [
      "nyenyak",
      "nyenyak",
      ""
     ],
     [
-     "semalam",
      "malam",
+     "malam",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
      ""
     ]
    ]
@@ -76,13 +86,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
-     ""
-    ],
-    [
-     "kayak",
-     "kayak",
+     "sangat",
+     "sangat",
      ""
     ],
     [
@@ -112,8 +117,8 @@
      ""
     ],
     [
-     "acara",
-     "acara",
+     "program",
+     "program",
      ""
     ],
     [
@@ -138,8 +143,8 @@
      ""
     ],
     [
-     "rapat",
-     "rapat",
+     "mesyuarat",
+     "mesyuarat",
      ""
     ],
     [
@@ -148,8 +153,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -169,13 +174,13 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -195,8 +200,8 @@
    "emotion": "shout",
    "lemmas": [
     [
-     "ampun",
-     "ampun",
+     "Alamak",
+     "alamak",
      ""
     ],
     [
@@ -205,8 +210,13 @@
      ""
     ],
     [
-     "kasur",
-     "kasur",
+     "atas",
+     "atas",
+     ""
+    ],
+    [
+     "katil",
+     "katil",
      ""
     ]
    ]
@@ -220,6 +230,16 @@
    "tags": [],
    "emotion": "tsukkomi",
    "lemmas": [
+    [
+     "Tengok",
+     "tengok",
+     ""
+    ],
+    [
+     "memang",
+     "memang",
+     ""
+    ],
     [
      "selalu",
      "selalu",
@@ -237,8 +257,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Udahlah",
-     "udahlah",
+     "Dahlah",
+     "dah",
      ""
     ],
     [

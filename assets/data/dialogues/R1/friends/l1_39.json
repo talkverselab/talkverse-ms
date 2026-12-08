@@ -50,13 +50,13 @@
      ""
     ],
     [
-     "kabar",
-     "kabar",
+     "khabar",
+     "khabar",
      ""
     ],
     [
-     "Udah",
-     "udah",
+     "Dah",
+     "dah",
      ""
     ],
     [
@@ -65,8 +65,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "gila",
+     "gila",
      ""
     ]
    ]
@@ -86,8 +86,8 @@
      ""
     ],
     [
-     "Kemarin",
-     "kemarin",
+     "Semalam",
+     "malam",
      ""
     ],
     [
@@ -96,18 +96,13 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "tanya",
      "tanya",
      ""
     ],
     [
-     "kabarmu",
-     "kabar",
+     "khabar",
+     "khabar",
      ""
     ]
    ]
@@ -127,8 +122,8 @@
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
@@ -148,8 +143,13 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Lumayan",
-     "lumayan",
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "tahan",
+     "tahan",
      ""
     ],
     [
@@ -184,7 +184,7 @@
      ""
     ],
     [
-     "tiap",
+     "setiap",
      "tiap",
      ""
     ],
@@ -194,8 +194,8 @@
      ""
     ],
     [
-     "malah",
-     "malah",
+     "lagi",
+     "lagi",
      ""
     ]
    ]
@@ -210,8 +210,8 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Pantas",
-     "pantas",
+     "Patutlah",
+     "patut",
      ""
     ],
     [
@@ -225,8 +225,13 @@
      ""
     ],
     [
+     "Siapa",
      "siapa",
-     "siapa",
+     ""
+    ],
+    [
+     "cikgu",
+     "cikgu",
      ""
     ]
    ]
@@ -241,8 +246,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Banyak",
-     "banyak",
+     "Ramai",
+     "ramai",
      ""
     ],
     [
@@ -267,13 +272,8 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "traktir",
-     "traktir",
+     "belanja",
+     "belanja",
      ""
     ],
     [

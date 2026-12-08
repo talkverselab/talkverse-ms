@@ -40,17 +40,17 @@
    ],
    "lemmas": [
     [
-     "Keluhannya",
-     "keluh",
-     ""
-    ],
-    [
-     "apa",
+     "Apa",
      "apa",
      ""
     ],
     [
-     "mana",
+     "simptomnya",
+     "simptomnya",
+     ""
+    ],
+    [
+     "Mana",
      "mana",
      ""
     ],
@@ -72,13 +72,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Perut",
-     "perut",
+     "Sakit",
+     "sakit",
      ""
     ],
     [
-     "sakit",
-     "sakit",
+     "perut",
+     "perut",
      ""
     ],
     [
@@ -106,18 +106,18 @@
      ""
     ],
     [
-     "kapan",
-     "kapan",
+     "bila",
+     "bila",
      ""
     ],
     [
-     "mulai",
-     "mulai",
+     "mula",
+     "mula",
      ""
     ],
     [
-     "terasa",
-     "asa",
+     "rasa",
+     "rasa",
      ""
     ]
    ]
@@ -143,13 +143,8 @@
      ""
     ],
     [
-     "jajanan",
-     "jajan",
-     ""
-    ],
-    [
-     "pinggir",
-     "pinggir",
+     "tepi",
+     "tepi",
      ""
     ],
     [
@@ -158,8 +153,8 @@
      ""
     ],
     [
-     "sore",
-     "sore",
+     "petang",
+     "petang",
      ""
     ],
     [
@@ -182,12 +177,12 @@
    ],
    "lemmas": [
     [
-     "Coba",
-     "coba",
+     "Cuba",
+     "cuba",
      ""
     ],
     [
-     "sebutkan",
+     "sebut",
      "sebut",
      ""
     ],
@@ -197,7 +192,7 @@
      ""
     ],
     [
-     "dimakan",
+     "makan",
      "makan",
      ""
     ]
@@ -214,23 +209,28 @@
    "tags": [],
    "lemmas": [
     [
-     "Sate",
-     "sate",
+     "Satay",
+     "satay",
      ""
     ],
     [
-     "bakso",
-     "bakso",
+     "mi",
+     "mi",
      ""
     ],
     [
-     "martabak",
-     "martabak",
+     "bebola",
+     "bebola",
      ""
     ],
     [
-     "es",
-     "es",
+     "murtabak",
+     "murtabak",
+     ""
+    ],
+    [
+     "ais",
+     "ais",
      ""
     ],
     [
@@ -239,8 +239,8 @@
      ""
     ],
     [
-     "siomay",
-     "siomay",
+     "siomai",
+     "siomai",
      ""
     ]
    ]
@@ -266,8 +266,8 @@
      ""
     ],
     [
-     "setengah",
-     "tengah",
+     "separuh",
+     "paruh",
      ""
     ],
     [
@@ -288,18 +288,13 @@
    "tags": [],
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "lagi",
-     "lagi",
-     ""
-    ],
-    [
-     "tur",
-     "tur",
+     "jelajah",
+     "jelajah",
      ""
     ],
     [
@@ -308,13 +303,13 @@
      ""
     ],
     [
-     "waktunya",
-     "waktu",
+     "masa",
+     "masa",
      ""
     ],
     [
-     "mepet",
-     "mepet",
+     "terhad",
+     "had",
      ""
     ]
    ]
@@ -342,8 +337,8 @@
      ""
     ],
     [
-     "obat",
-     "obat",
+     "ubat",
+     "ubat",
      ""
     ],
     [
@@ -364,11 +359,6 @@
    "tags": [],
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
      "ada",
      "ada",
      ""
@@ -379,13 +369,13 @@
      ""
     ],
     [
-     "rawat",
-     "rawat",
+     "dimasukkan",
+     "masuk",
      ""
     ],
     [
-     "inap",
-     "inap",
+     "wad",
+     "wad",
      ""
     ]
    ]
@@ -411,18 +401,28 @@
      ""
     ],
     [
-     "dokter",
-     "dokter",
+     "doktor",
+     "doktor",
      ""
     ],
     [
-     "segera",
-     "segera",
+     "akan",
+     "akan",
      ""
     ],
     [
      "datang",
      "datang",
+     ""
+    ],
+    [
+     "sekejap",
+     "kejap",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
      ""
     ]
    ]
@@ -453,8 +453,8 @@
      ""
     ],
     [
-     "putih",
-     "putih",
+     "kosong",
+     "kosong",
      ""
     ]
    ]
@@ -475,8 +475,8 @@
      ""
     ],
     [
-     "es",
-     "es",
+     "ais",
+     "ais",
      ""
     ],
     [
@@ -485,8 +485,8 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [

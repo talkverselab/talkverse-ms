@@ -55,13 +55,8 @@
      ""
     ],
     [
-     "Enak",
-     "enak",
-     ""
-    ],
-    [
-     "kayaknya",
-     "kayak",
+     "sedap",
+     "sedap",
      ""
     ]
    ]
@@ -76,22 +71,22 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "warung",
-     "warung",
+     "kedai",
+     "kedai",
      ""
     ],
     [
-     "bakso",
-     "bakso",
+     "mi",
+     "mi",
      ""
     ],
     [
-     "dekat",
-     "dekat",
+     "bebola",
+     "bebola",
      ""
     ],
     [
-     "rumahku",
+     "rumah",
      "rumah",
      ""
     ]
@@ -112,18 +107,18 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "Duit",
+     "duit",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [
-     "tipis",
-     "tipis",
+     "kering",
+     "kering",
      ""
     ]
    ]
@@ -138,13 +133,13 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Tenang",
-     "tenang",
+     "Rilek",
+     "rilek",
      ""
     ],
     [
-     "gratis",
-     "gratis",
+     "percuma",
+     "percuma",
      ""
     ]
    ]
@@ -159,13 +154,18 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Gratis",
-     "gratis",
+     "Percuma",
+     "percuma",
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
      ""
     ]
    ]
@@ -180,12 +180,12 @@
    "emotion": "shy",
    "lemmas": [
     [
-     "usaha",
-     "usaha",
+     "perniagaan",
+     "niaga",
      ""
     ],
     [
-     "keluargaku",
+     "keluarga",
      "keluarga",
      ""
     ],
@@ -206,18 +206,13 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Mulai",
-     "mulai",
-     ""
-    ],
-    [
      "sekarang",
      "sekarang",
      ""
     ],
     [
-     "kupanggil",
-     "kupanggil",
+     "panggil",
+     "panggil",
      ""
     ],
     [
@@ -237,8 +232,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Siap",
-     "siap",
+     "Baik",
+     "baik",
      ""
     ],
     [
@@ -247,8 +242,8 @@
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "tengah",
+     "tengah",
      ""
     ],
     [

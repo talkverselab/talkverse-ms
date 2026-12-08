@@ -65,13 +65,8 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Permisi",
-     "permisi",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
+     "Maaf",
+     "maaf",
      ""
     ],
     [
@@ -80,8 +75,8 @@
      ""
     ],
     [
-     "ukuran",
-     "ukur",
+     "saiz",
+     "saiz",
      ""
     ],
     [
@@ -106,12 +101,17 @@
      ""
     ],
     [
-     "kekecilan",
+     "terlalu",
+     "terlalu",
+     ""
+    ],
+    [
+     "kecil",
      "kecil",
      ""
     ],
     [
-     "kebesaran",
+     "besar",
      "besar",
      ""
     ]
@@ -127,13 +127,18 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Kekecilan",
+     "Terlalu",
+     "terlalu",
+     ""
+    ],
+    [
+     "kecil",
      "kecil",
      ""
     ],
     [
-     "napas",
-     "napas",
+     "bernafas",
+     "nafas",
      ""
     ],
     [
@@ -158,18 +163,13 @@
      ""
     ],
     [
-     "struknya",
-     "struknya",
+     "resit",
+     "resit",
      ""
     ],
     [
-     "harus",
-     "harus",
-     ""
-    ],
-    [
-     "struk",
-     "struk",
+     "mesti",
+     "mesti",
      ""
     ]
    ]
@@ -189,8 +189,8 @@
      ""
     ],
     [
-     "keliling",
-     "keliling",
+     "pusing",
+     "pusing",
      ""
     ],
     [
@@ -199,8 +199,13 @@
      ""
     ],
     [
-     "siang",
-     "siang",
+     "tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
      ""
     ],
     [
@@ -214,8 +219,8 @@
      ""
     ],
     [
-     "tokonya",
-     "toko",
+     "kedainya",
+     "kedai",
      ""
     ]
    ]
@@ -230,13 +235,13 @@
    "emotion": "polite",
    "lemmas": [
     [
-     "Sebentar",
-     "sebentar",
+     "Sekejap",
+     "kejap",
      ""
     ],
     [
-     "cek",
-     "cek",
+     "semak",
+     "semak",
      ""
     ],
     [
@@ -261,28 +266,33 @@
      ""
     ],
     [
-     "satpam",
-     "satpam",
+     "pengawal",
+     "awal",
      ""
     ],
     [
-     "ngelihatin",
-     "ngelihatin",
+     "keselamatan",
+     "selamat",
      ""
     ],
     [
-     "kayak",
-     "kayak",
+     "asyik",
+     "asyik",
      ""
     ],
     [
-     "lihat",
-     "lihat",
+     "pandang",
+     "pandang",
      ""
     ],
     [
-     "maling",
-     "maling",
+     "tengok",
+     "tengok",
+     ""
+    ],
+    [
+     "pencuri",
+     "curi",
      ""
     ]
    ]
@@ -312,8 +322,8 @@
      ""
     ],
     [
-     "toko",
-     "toko",
+     "kedai",
+     "kedai",
      ""
     ]
    ]
@@ -328,8 +338,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Masa",
-     "masa",
+     "betul",
+     "betul",
      ""
     ],
     [
@@ -349,8 +359,8 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "struknya",
-     "struknya",
+     "resit",
+     "resit",
      ""
     ],
     [
@@ -364,8 +374,8 @@
      ""
     ],
     [
-     "toko",
-     "toko",
+     "kedai",
+     "kedai",
      ""
     ],
     [
@@ -385,8 +395,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "pantas",
-     "pantas",
+     "patutlah",
+     "patut",
      ""
     ],
     [
@@ -395,17 +405,12 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
+     "jumpa",
+     "jumpa",
      ""
     ],
     [
-     "nemu",
-     "nemu",
-     ""
-    ],
-    [
-     "modelnya",
+     "model",
      "model",
      ""
     ]
@@ -421,22 +426,22 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "apa-apa",
+     "apa",
      "apa",
      ""
     ],
     [
-     "sering",
-     "sering",
+     "selalu",
+     "selalu",
      ""
     ],
     [
-     "salah",
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "tersalah",
      "salah",
      ""
     ],
@@ -457,13 +462,18 @@
    "emotion": "shy",
    "lemmas": [
     [
+     "Kakak",
+     "kakak",
+     ""
+    ],
+    [
      "jangan",
      "jangan",
      ""
     ],
     [
-     "tertawa",
-     "tertawa",
+     "ketawa",
+     "ketawa",
      ""
     ],
     [
@@ -472,8 +482,8 @@
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ]
    ]
@@ -498,8 +508,8 @@
      ""
     ],
     [
-     "mirip",
-     "mirip",
+     "serupa",
+     "rupa",
      ""
     ],
     [
@@ -529,18 +539,13 @@
      ""
     ],
     [
-     "bikin",
-     "bikin",
-     ""
-    ],
-    [
-     "goyah",
+     "goyahkan",
      "goyah",
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "dah",
+     "dah",
      ""
     ],
     [
@@ -570,8 +575,8 @@
      ""
     ],
     [
-     "belanja",
-     "belanja",
+     "beli-belah",
+     "beli",
      ""
     ]
    ]

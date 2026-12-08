@@ -75,11 +75,6 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "pesan",
      "pesan",
      ""
@@ -137,18 +132,18 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Yakin",
-     "yakin",
+     "Betul",
+     "betul",
+     ""
+    ],
+    [
+     "pedasnya",
+     "pedas",
      ""
     ],
     [
      "ada",
      "ada",
-     ""
-    ],
-    [
-     "level",
-     "level",
      ""
     ],
     [
@@ -173,8 +168,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Level",
-     "level",
+     "Tahap",
+     "tahap",
      ""
     ],
     [
@@ -183,8 +178,8 @@
      ""
     ],
     [
-     "jago",
-     "jago",
+     "kuat",
+     "kuat",
      ""
     ],
     [
@@ -209,8 +204,8 @@
    "emotion": "stiff",
    "lemmas": [
     [
-     "Level",
-     "level",
+     "Tahap",
+     "tahap",
      ""
     ],
     [
@@ -219,8 +214,8 @@
      ""
     ],
     [
-     "pakai",
-     "pakai",
+     "guna",
+     "guna",
      ""
     ],
     [
@@ -229,13 +224,18 @@
      ""
     ],
     [
-     "cabai",
-     "cabai",
+     "biji",
+     "biji",
      ""
     ],
     [
-     "rawit",
-     "rawit",
+     "cili",
+     "cili",
+     ""
+    ],
+    [
+     "padi",
+     "padi",
      ""
     ]
    ]
@@ -255,8 +255,13 @@
      ""
     ],
     [
-     "level",
-     "level",
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
+     "tahap",
+     "tahap",
      ""
     ],
     [
@@ -270,8 +275,13 @@
      ""
     ],
     [
-     "cabainya",
-     "cabai",
+     "biji",
+     "biji",
+     ""
+    ],
+    [
+     "cilinya",
+     "cili",
      ""
     ]
    ]
@@ -296,13 +306,13 @@
      ""
     ],
     [
-     "masakan",
-     "masakan",
+     "menu",
+     "menu",
      ""
     ],
     [
-     "andalan",
-     "andal",
+     "utama",
+     "utama",
      ""
     ],
     [
@@ -322,8 +332,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "level",
-     "level",
+     "tahap",
+     "tahap",
      ""
     ],
     [
@@ -343,8 +353,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Kemarin",
-     "kemarin",
+     "Semalam",
+     "malam",
      ""
     ],
     [
@@ -358,8 +368,8 @@
      ""
     ],
     [
-     "level",
-     "level",
+     "tahap",
+     "tahap",
      ""
     ],
     [
@@ -373,8 +383,8 @@
      ""
     ],
     [
-     "ribut",
-     "ribut",
+     "memulas",
+     "mulas",
      ""
     ],
     [
@@ -394,8 +404,8 @@
    "emotion": "flustered",
    "lemmas": [
     [
-     "Level",
-     "level",
+     "Tahap",
+     "tahap",
      ""
     ],
     [
@@ -404,18 +414,8 @@
      ""
     ],
     [
-     "nggak",
-     "nggak",
-     ""
-    ],
-    [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
-     "gaya-gayaan",
-     "gaya",
+     "berlagak",
+     "lagak",
      ""
     ],
     [
@@ -435,13 +435,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Sip",
-     "sip",
-     ""
-    ],
-    [
-     "es",
-     "es",
+     "Baik",
+     "baik",
      ""
     ],
     [
@@ -450,13 +445,8 @@
      ""
     ],
     [
-     "pakai",
-     "pakai",
-     ""
-    ],
-    [
-     "batu",
-     "batu",
+     "ais",
+     "ais",
      ""
     ],
     [
@@ -476,18 +466,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "Iya",
-     "iya",
-     ""
-    ],
-    [
-     "es",
-     "es",
-     ""
-    ],
-    [
-     "batunya",
-     "batu",
+     "ais",
+     "ais",
      ""
     ],
     [
@@ -496,7 +476,7 @@
      ""
     ],
     [
-     "jaga-jaga",
+     "berjaga-jaga",
      "jaga",
      ""
     ]
@@ -517,8 +497,8 @@
      ""
     ],
     [
-     "foto",
-     "foto",
+     "gambar",
+     "gambar",
      ""
     ],
     [
@@ -527,8 +507,8 @@
      ""
     ],
     [
-     "dipajang",
-     "pajang",
+     "digantung",
+     "gantung",
      ""
     ],
     [
@@ -553,8 +533,8 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Level",
-     "level",
+     "Tahap",
+     "tahap",
      ""
     ],
     [
@@ -563,8 +543,8 @@
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "boleh",
+     "boleh",
      ""
     ],
     [
@@ -594,8 +574,8 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "Bisa",
-     "bisa",
+     "Boleh",
+     "boleh",
      ""
     ],
     [

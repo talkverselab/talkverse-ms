@@ -50,23 +50,18 @@
      ""
     ],
     [
-     "mau",
-     "mau",
-     ""
-    ],
-    [
      "ajak",
      "ajak",
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "tengok",
+     "tengok",
      ""
     ],
     [
-     "film",
-     "film",
+     "wayang",
+     "wayang",
      ""
     ]
    ]
@@ -86,13 +81,13 @@
      ""
     ],
     [
-     "enak",
-     "enak",
+     "sesuai",
+     "sesuai",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -112,8 +107,8 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Jam",
-     "jam",
+     "Pukul",
+     "pukul",
      ""
     ],
     [
@@ -122,8 +117,8 @@
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "mana",
+     "mana",
      ""
     ]
    ]
@@ -138,13 +133,13 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Oke",
-     "oke",
+     "Okey",
+     "okey",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -174,8 +169,8 @@
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
@@ -200,23 +195,23 @@
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Malam",
-     "malam",
+     "Lewat",
+     "lewat",
      ""
     ],
     [
-     "banget",
-     "banget",
+     "sangat",
+     "sangat",
      ""
     ],
     [
-     "udah",
-     "udah",
+     "dah",
+     "dah",
      ""
     ],
     [
-     "ngantuk",
-     "ngantuk",
+     "mengantuk",
+     "antuk",
      ""
     ]
    ]
@@ -231,23 +226,18 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "apalah",
+     "apa",
      ""
     ],
     [
-     "jam",
-     "jam",
+     "pukul",
+     "pukul",
      ""
     ],
     [
      "tujuh",
      "tujuh",
-     ""
-    ],
-    [
-     "Gitu",
-     "gitu",
      ""
     ]
    ]
@@ -262,8 +252,8 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "gitu",
-     "gitu",
+     "Haa",
+     "haa",
      ""
     ]
    ]
