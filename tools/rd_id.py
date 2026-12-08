@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""인도네시아어 → 한글 독음(rd) — docs/DIALOGUE.md §4 표 그대로(2026-11-03 초안, 원어민 검수 전).
+"""말레이어(인도네시아어 규칙 그대로 + 말레이어 강한 e 낱말) → 한글 독음(rd) — docs/DIALOGUE.md §4 표 그대로(2026-11-03 초안, 원어민 검수 전).
 
 규칙 요지: p/t/k 첫소리 = ㅃ/ㄸ/ㄲ, 약한 e(ə) = 으(강한 é 는 예외표), c = ㅉ, ny = 니+모음, ng = ㅇ,
 끝소리 -k = ㄱ, -t = ㅅ, -p = ㅂ, -h = 흐, -r = 르, -l = ㄹ, -s = 스, 모음 사이 l = ㄹㄹ, ai/au = 아이/아우.
@@ -23,6 +23,8 @@ E_STRONG = {
     'sendok', 'bebas', 'lebay', 'gemes', 'genit', 'hehe', 'wkwk', 'mbak', 'besok', 'pesta', 'enam',
 }
 E_STRONG -= {'ke', 'se', 'pe', 'je', 'karena'}  # 접두사·관용은 약한 e 로
+# 말레이어앱(2026-12-08): 말레이어 입말에서 강한 e 로 읽는 낱말
+E_STRONG |= {'je', 'okey', 'ye', 'leceh', 'kek', 'satay', 'teksi', 'helo', 'mee', 'esok', 'cek'}
 
 # 첫소리 자음(한 글자 또는 이중) → 초성
 ONSET = {

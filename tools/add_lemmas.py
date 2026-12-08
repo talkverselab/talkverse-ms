@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """편 JSON 의 턴마다 `lemmas`(내용어 [표면형, 어근, ""]) 를 채운다 — 문장 레마 ↔ 단어장 연결(사용자 지시 2026-11-04, 일본어앱과 같은 구조).
-인도네시아어는 라틴 문자라 낱말 단위 + 어근(절벽 도구 tools/corpus/cliff_id.py 의 analyze — 접사를 벗긴 kata dasar).
+말레이어는 라틴 문자라 낱말 단위 + 어근(절벽 도구 tools/corpus/cliff_ms.py 의 analyze — 접사를 벗긴 kata dasar).
 기능어(전치사·접속사·대명사·담화 소사)와 사람 이름은 뺀다. 세 번째 칸(읽기)은 비워 둔다.
 앱 어근 사전(assets/data/roots/kata_dasar_core.json)에 없는 어근은 data/review/write/missing_lemmas.csv 로(빈도순 — uk 세션에 넘겨 단어·그림 제작).
   ~/.venvs/id-corpus/bin/python tools/add_lemmas.py"""
@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 # cliff_id.py 는 맨 위가 스크립트라 analyze 까지의 함수 부분만 빌린다
-src = (ROOT / 'tools/corpus/cliff_id.py').read_text(encoding='utf-8')
+src = (ROOT / 'tools/corpus/cliff_ms.py').read_text(encoding='utf-8')
 head = src[:src.index('def docs(')]
 head = re.sub(r"^(src, out|only|label) = .*$", "", head, flags=re.M)
 ns = {}
@@ -21,8 +21,10 @@ FUNC = set('''yang dan atau tapi tetapi karena kalau jika sama dengan di ke dari
 seperti bagai sebagai tentang bahwa agar supaya biar walau meski meskipun lalu terus kemudian juga pun saja aja hanya cuma
 itu ini sini situ sana begini begitu aku saya kamu kau engkau dia ia kita kami kalian mereka anda gue gua lo lu elo
 dong sih kok ya yah deh kan nih tuh loh lho wah wow hah eh oh ah aduh waduh hai halo nah ayo yuk lah kah pun tah ha haha hahaha hehe ssst wkwk
-pak bu bapak ibu mas mbak kak dik om tante bang neng nya ku mu'''.split())
-NAMES = set('raka nadia dimas ayu sri budi sari mark mina rina andi joko putri dewi'.split())
+pak bu bapak ibu mas mbak kak dik om tante bang neng nya ku mu
+kerana sebab je sahaja nak tak awak korang kitorang diorang kat dekat macam tu ni kot ke jom ye ya lah kan pula pun
+encik puan cik mak pakcik makcik abang adik tuan'''.split())
+NAMES = set('raka nadia dimas ayu sri budi sari mark mina rina andi joko putri dewi hafiz amir rosnah hamid sofea aisyah'.split())
 VAR = re.compile(r'\{[a-z_]+\}')
 WORD = re.compile(r"[A-Za-z]+(?:-[A-Za-z]+)*")
 
