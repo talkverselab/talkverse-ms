@@ -93,7 +93,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     const SizedBox(height: 10),
                     Text(tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'), key: const ValueKey('paywall-nostore'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
                     const SizedBox(height: 6),
-                    OutlinedButton(onPressed: () => Navigator.maybePop(context), child: Text(tr('닫기'))),
+                    Row(children: [
+                      Expanded(child: OutlinedButton(key: const ValueKey('paywall-retry'), onPressed: () => Purchase.reloadProducts(), child: Text(tr('다시 시도')))),
+                      const SizedBox(width: 8),
+                      Expanded(child: OutlinedButton(onPressed: () => Navigator.maybePop(context), child: Text(tr('닫기')))),
+                    ]),
                   ],
                   const SizedBox(height: 10),
                   Text(tr('말레이어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),

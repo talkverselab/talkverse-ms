@@ -89,6 +89,19 @@ class Purchase {
     queried.value = true;
   }
 
+  /// 스토어에서 상품 정보를 다시 받는다(이용권 창의 「다시 시도」). 끝없이 기다리지 않게 시간 제한.
+  static Future<void> reloadProducts() async {
+    if (kIsWeb || !(Platform.isIOS || Platform.isAndroid)) return;
+    queried.value = false;
+    try {
+      if (await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 10))) {
+        final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 15));
+        products.value = {for (final d in r.productDetails) d.id: d};
+      }
+    } catch (_) {}
+    queried.value = true;
+  }
+
   static const _entKey = 'entitlement_v1', _allKey = 'all_entitlement_v1';
   static Map<String, int> _readMap(String? raw) {
     if (raw == null) return const {};
