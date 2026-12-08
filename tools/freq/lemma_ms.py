@@ -81,6 +81,9 @@ def regroup(w, c, rootfreq):
 VARIANT = {'x': 'tak', 'nk': 'nak', 'aje': 'je', 'ajer': 'je', 'jer': 'je', 'ko': 'kau', 'hey': 'hei', 'hai': 'hei', 'okey': 'okay', 'ok': 'okay',
            'tau': 'tahu', 'takde': 'tiada', 'mcm': 'macam', 'sbb': 'sebab', 'dgn': 'dengan', 'utk': 'untuk',
            'assalamualaikum': 'assalamualaikum', 'asalamualaikum': 'assalamualaikum', 'alaikumsalam': 'waalaikumsalam'}
+_VX = os.path.join(R, 'data/freq/ms_variant_extra.json')
+if os.path.exists(_VX):
+    VARIANT.update({k: v for k, v in json.load(open(_VX, encoding='utf-8')).items() if ' ' not in v})
 EXCLUDE = {}
 for why, ws in (('감탄사', 'oh eh ah hah ha nah yah woi wah wow hmm heh ih hehe ssst hahaha ups aduh alamak astaga aiyo aiya ish'),
                 ('지명·나라 이름', 'malaysia kuala lumpur kl selangor johor penang pulau pinang sabah sarawak melaka kelantan perak kedah pahang terengganu singapura indonesia jakarta amerika eropah england inggeris jepun korea cina china thailand perancis jerman arab'),
