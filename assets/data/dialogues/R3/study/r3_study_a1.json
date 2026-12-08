@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r3_study_a1",
  "island": "study",
  "kind": "short",
  "title": "논문 지도",
  "emoji": "🎓",
- "scene": "지도교수 면담. Bu Sri 교수가 초고를 빨간 펜으로 가득 채워 돌려준다",
+ "scene": "지도교수 면담. Puan Rosnah 교수가 초고를 빨간 펜으로 가득 채워 돌려준다",
  "speakers": {
   "A": "{name}",
-  "B": "Bu Sri"
+  "B": "Puan Rosnah"
  },
  "register": "polite",
  "twist": 6,
@@ -20,7 +21,7 @@
   "study"
  ],
  "expressions": [
-  "Menurut Ibu",
+  "Menurut Puan",
   "Perlu diperbaiki",
   "Kalau boleh saya jelaskan"
  ],
@@ -29,10 +30,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Saya sudah baca draf skripsi sampai selesai.",
+   "id": "Saya dah baca draf tesis sampai habis.",
    "rd": "사야 수다흐 바짜 드라프 스끄립시 삼빠이 슬르사이.",
    "ko": "졸업 논문 초고를 끝까지 다 읽었어요.",
-   "note": "draf skripsi = 논문 초고",
+   "note": "draf tesis = 논문 초고",
    "emotion": "serious",
    "tags": [],
    "lemmas": [
@@ -66,13 +67,13 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Menurut Ibu, perlu diperbaiki banyak?",
+   "id": "Menurut Puan, perlu diperbaiki banyak?",
    "rd": "므누룻 이부, 쁘르루 디쁘르바이끼 바냑?",
    "ko": "교수님 보시기에 많이 고쳐야 하나요?",
-   "note": "Menurut Ibu = 교수님 생각에",
+   "note": "Menurut Puan = 교수님 생각에",
    "emotion": "nervous",
    "tags": [
-    "expr:Menurut Ibu"
+    "expr:Menurut Puan"
    ],
    "lemmas": [
     [
@@ -100,10 +101,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Hampir setiap paragraf ada catatan merah.",
+   "id": "Hampir setiap perenggan ada catatan merah.",
    "rd": "함삐르 스띠압 빠락라프 아다 짜따딴 메라흐.",
    "ko": "거의 모든 문단에 빨간 메모를 달았어요.",
-   "note": "paragraf = 문단",
+   "note": "perenggan = 문단",
    "emotion": "serious",
    "tags": [],
    "lemmas": [
@@ -213,7 +214,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Lalu apa yang perlu diperbaiki?",
+   "id": "Jadi apa yang perlu diperbaiki?",
    "rd": "랄루 아빠 양 쁘르루 디쁘르바이끼?",
    "ko": "그럼 뭘 고쳐야 하나요?",
    "note": "perlu diperbaiki = 고쳐야 하다",
@@ -242,7 +243,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Kalimatnya terlalu indah untuk tulisan akademik.",
+   "id": "Ayatnya terlalu indah untuk tulisan akademik.",
    "rd": "깔리맛냐 뜨르랄루 인다흐 운뚝 뚤리산 아까드믹.",
    "ko": "학술 글치고 문장이 너무 아름다워요.",
    "note": "terlalu indah = 너무 아름답다",
@@ -279,7 +280,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Dulu saya bermimpi jadi novelis.",
+   "id": "Dulu saya bermimpi nak jadi novelis.",
    "rd": "둘루 사야 브르밈삐 자디 노플리스.",
    "ko": "예전에 소설가가 꿈이었어요.",
    "note": "novelis = 소설가",
@@ -311,7 +312,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Bab dua mulai dengan hujan di jendela, kelihatan.",
+   "id": "Bab dua bermula dengan hujan di tingkap, kelihatan jelas.",
    "rd": "밥 두아 물라이 등안 후잔 디 즌들라, 끌리하딴.",
    "ko": "2장이 창가의 비로 시작해서 티가 나요.",
    "note": "bab dua = 2장",
@@ -353,7 +354,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Saya akan buat kalimatnya lebih kering.",
+   "id": "Saya akan jadikan ayatnya lebih kering.",
    "rd": "사야 아깐 부앗 깔리맛냐 르비흐 끄링.",
    "ko": "문장을 더 건조하게 고치겠습니다.",
    "note": "kering = 건조한",
@@ -385,7 +386,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Skripsi perbaiki, tapi draf ini jangan dibuang.",
+   "id": "Baiki tesis itu, tapi draf ini jangan dibuang.",
    "rd": "스끄립시 쁘르바이끼, 따삐 드라프 이니 장안 디부앙.",
    "ko": "논문은 고치되 이 초고는 버리지 마세요.",
    "note": "jangan dibuang = 버리지 마세요",
@@ -422,7 +423,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Kenapa, Bu?",
+   "id": "Kenapa, Puan?",
    "rd": "끄나빠, 부?",
    "ko": "왜요, 교수님?",
    "note": "kenapa = 왜",
@@ -439,10 +440,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Saya penasaran sama akhir ceritanya.",
+   "id": "Saya ingin tahu pengakhiran ceritanya.",
    "rd": "사야 쁘나사란 사마 악히르 쯔리따냐.",
    "ko": "이야기 끝이 진심으로 궁금해요.",
-   "note": "penasaran = 궁금하다",
+   "note": "ingin tahu = 궁금하다",
    "emotion": "warm",
    "tags": [],
    "lemmas": [

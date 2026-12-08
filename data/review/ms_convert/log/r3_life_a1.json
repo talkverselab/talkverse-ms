@@ -1,0 +1,171 @@
+{
+ "ep": "r3_life_a1",
+ "file": "assets/data/dialogues/R3/life/r3_life_a1.json",
+ "turns": 13,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "월세 재계약. 집주인 Pak Darto가 갑자기 월세를 올리겠다고 한다",
+   "after": "월세 재계약. 집주인 Pak Cik Hamid가 갑자기 월세를 올리겠다고 한다",
+   "why": "인물 이름"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pak Darto"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pak Cik Hamid"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Kontraknya habis",
+    "Naik berapa?",
+    "Bisa dinegosiasikan?"
+   ],
+   "after": [
+    "Kontraknya tamat",
+    "Naik berapa?",
+    "Boleh dirunding?"
+   ],
+   "why": "habis → tamat, Bisa dinegosiasikan → Boleh dirunding"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kontraknya habis akhir bulan ini, Nak.",
+   "after": "Kontraknya tamat hujung bulan ini, Nak.",
+   "why": "habis → tamat, akhir → hujung"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Kontraknya habis = 계약이 끝나다",
+   "after": "Kontraknya tamat = 계약이 끝나다",
+   "why": "habis → tamat, akhir → hujung"
+  },
+  {
+   "where": "turn 2",
+   "before": "Saya mau perpanjang satu tahun, Pak.",
+   "after": "Saya nak lanjutkan setahun lagi, Pak Cik.",
+   "why": "mau → nak, perpanjang → lanjutkan, Pak → Pak Cik"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "perpanjang = 연장하다",
+   "after": "lanjutkan = 연장하다",
+   "why": "mau → nak, perpanjang → lanjutkan, Pak → Pak Cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Sewanya naik dua puluh persen ya.",
+   "after": "Sewanya naik dua puluh peratus ye.",
+   "why": "persen → peratus, ya → ye"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "naik dua puluh persen = 20% 오르다",
+   "after": "naik dua puluh peratus = 20% 오르다",
+   "why": "persen → peratus, ya → ye"
+  },
+  {
+   "where": "turn 4",
+   "before": "Naik berapa? Itu terlalu tinggi, Pak.",
+   "after": "Naik berapa? Itu terlalu tinggi, Pak Cik.",
+   "why": "Pak → Pak Cik"
+  },
+  {
+   "where": "turn 5",
+   "before": "Biaya listrik dan air juga naik semua.",
+   "after": "Kos elektrik dan air pun semua naik.",
+   "why": "biaya → kos, listrik → elektrik"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "biaya = 비용",
+   "after": "kos = 비용",
+   "why": "biaya → kos, listrik → elektrik"
+  },
+  {
+   "where": "turn 6",
+   "before": "Bisa dinegosiasikan, Pak?",
+   "after": "Boleh dirunding, Pak Cik?",
+   "why": "Bisa dinegosiasikan → Boleh dirunding"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "Bisa dinegosiasikan = 협상할 수 있다",
+   "after": "Boleh dirunding = 협상할 수 있다",
+   "why": "Bisa dinegosiasikan → Boleh dirunding"
+  },
+  {
+   "where": "turn 6 tags",
+   "before": [
+    "expr:Bisa dinegosiasikan?"
+   ],
+   "after": [
+    "expr:Boleh dirunding?"
+   ],
+   "why": "Bisa dinegosiasikan → Boleh dirunding"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nak, bisa masak nggak?",
+   "after": "Nak, pandai masak tak?",
+   "why": "bisa → pandai(할 줄 알다), nggak → tak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Masak? Kenapa tiba-tiba, Pak?",
+   "after": "Masak? Kenapa tiba-tiba, Pak Cik?",
+   "why": "Pak → Pak Cik"
+  },
+  {
+   "where": "turn 9",
+   "before": "Istri saya pulang kampung tiga bulan.",
+   "after": "Isteri saya balik kampung tiga bulan.",
+   "why": "Istri → Isteri, pulang → balik"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "pulang kampung = 고향에 가다",
+   "after": "balik kampung = 고향에 가다",
+   "why": "Istri → Isteri, pulang → balik"
+  },
+  {
+   "where": "turn 10",
+   "before": "Pak butuh makan malam ya?",
+   "after": "Pak Cik perlukan makan malam ye?",
+   "why": "butuh(말레이 비속어) → perlukan, Pak → Pak Cik"
+  },
+  {
+   "where": "turn 11",
+   "before": "Tiga kali seminggu, sewa nggak naik.",
+   "after": "Tiga kali seminggu, sewa tak naik.",
+   "why": "nggak → tak"
+  },
+  {
+   "where": "turn 12",
+   "before": "Menu saya yang tentukan ya, Pak.",
+   "after": "Menu saya yang tentukan ye, Pak Cik.",
+   "why": "ya → ye, Pak → Pak Cik"
+  },
+  {
+   "where": "turn 13",
+   "before": "Asal bukan mi instan setiap hari.",
+   "after": "Asalkan bukan mi segera setiap hari.",
+   "why": "Asal → Asalkan, mi instan → mi segera"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "mi instan = 라면",
+   "after": "mi segera = 라면",
+   "why": "Asal → Asalkan, mi instan → mi segera"
+  }
+ ],
+ "doubt": []
+}

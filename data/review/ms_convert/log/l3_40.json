@@ -1,0 +1,221 @@
+{
+ "ep": "l3_40",
+ "file": "assets/data/dialogues/R3/life/l3_40.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "밤늦게 들어오다 Bu Sri 와 마주친 대화",
+   "after": "밤늦게 들어오다 Mak Cik Rosnah 와 마주친 대화",
+   "why": "인물 이름 Bu Sri → Mak Cik Rosnah"
+  },
+  {
+   "where": "kick",
+   "before": "늦게 들어와 혼나던 중 아주머니 손의 금지된 야식을 발견하고, 마르타박 세 조각에 평화 협정을 맺는다",
+   "after": "늦게 들어와 혼나던 중 아주머니 손의 금지된 야식을 발견하고, 무르타박 세 조각에 평화 협정을 맺는다",
+   "why": "martabak → 무르타박(murtabak)"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Bu Sri"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Mak Cik Rosnah"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "baru pulang jam segini",
+    "dari mana saja",
+    "kasih kabar",
+    "yang penting",
+    "sama-sama ketahuan",
+    "Begini saja",
+    "kita damai"
+   ],
+   "after": [
+    "baru balik pukul segini",
+    "dari mana je",
+    "beri khabar",
+    "yang penting",
+    "sama-sama kantoi",
+    "Macam ni je",
+    "kita berdamai"
+   ],
+   "why": "인니 표현 → 말레이 표현(ketahuan→kantoi, kasih kabar→beri khabar 등)"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "baru pulang jam segini",
+     "ko": "이 시간에 이제 들어와? — 늦게 온 사람에게 하는 말"
+    },
+    {
+     "id": "dari mana saja",
+     "ko": "어디 갔다 온 거야 — 한참 안 보인 사람에게 물을 때"
+    },
+    {
+     "id": "kasih kabar",
+     "ko": "연락하다, 소식을 전하다 — 늦을 때 알려 달라고 할 때"
+    },
+    {
+     "id": "yang penting",
+     "ko": "중요한 건 ~이다 — 다른 건 됐다고 넘길 때"
+    },
+    {
+     "id": "sama-sama ketahuan",
+     "ko": "둘 다 들켰다 — ketahuan 으로 '들키다'"
+    },
+    {
+     "id": "Begini saja",
+     "ko": "이렇게 하자 — 타협안을 꺼낼 때"
+    },
+    {
+     "id": "kita damai",
+     "ko": "우리 화해하자, 없던 일로 하자 — 서로 눈감아 주기로 할 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "baru balik pukul segini",
+     "ko": "이 시간에 이제 들어와? — 늦게 온 사람에게 하는 말"
+    },
+    {
+     "id": "dari mana je",
+     "ko": "어디 갔다 온 거야 — 한참 안 보인 사람에게 물을 때"
+    },
+    {
+     "id": "beri khabar",
+     "ko": "연락하다, 소식을 전하다 — 늦을 때 알려 달라고 할 때"
+    },
+    {
+     "id": "yang penting",
+     "ko": "중요한 건 ~이다 — 다른 건 됐다고 넘길 때"
+    },
+    {
+     "id": "sama-sama kantoi",
+     "ko": "둘 다 들켰다 — kantoi 로 '들키다'"
+    },
+    {
+     "id": "Macam ni je",
+     "ko": "이렇게 하자 — 타협안을 꺼낼 때"
+    },
+    {
+     "id": "kita berdamai",
+     "ko": "우리 화해하자, 없던 일로 하자 — 서로 눈감아 주기로 할 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 id·ko 수정(kantoi)"
+  },
+  {
+   "where": "turn 1",
+   "before": "Lho, {name}, baru pulang jam segini?",
+   "after": "Eh, {name}, baru balik pukul segini?",
+   "why": "Lho → Eh, pulang → balik, jam → pukul"
+  },
+  {
+   "where": "turn 2",
+   "before": "Eh, Bu Sri! Maaf, Bu, saya pelan-pelan naik tangga.",
+   "after": "Eh, Mak Cik Rosnah! Maaf, Mak Cik, saya naik tangga perlahan-lahan.",
+   "why": "Bu Sri → Mak Cik Rosnah, pelan-pelan → perlahan-lahan"
+  },
+  {
+   "where": "turn 3",
+   "before": "Sudah jam satu pagi, dari mana saja kamu?",
+   "after": "Dah pukul satu pagi, awak dari mana je?",
+   "why": "Sudah → dah, kamu → awak, saja → je, jam → pukul"
+  },
+  {
+   "where": "turn 4",
+   "before": "Lembur, Bu, terus ketinggalan bus terakhir.",
+   "after": "Kerja lebih masa, Mak Cik, lepas tu terlepas bas terakhir.",
+   "why": "Lembur → kerja lebih masa, ketinggalan → terlepas, terus → lepas tu"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kenapa nggak kasih kabar? Ibu kan khawatir.",
+   "after": "Kenapa tak beri khabar? Mak Cik kan risau.",
+   "why": "nggak → tak, kasih kabar → beri khabar, Ibu → Mak Cik, khawatir → risau"
+  },
+  {
+   "where": "turn 6",
+   "before": "Baterai saya habis, Bu, saya juga sebal sendiri.",
+   "after": "Bateri saya habis, Mak Cik, saya pun bengang dengan diri sendiri.",
+   "why": "Baterai → bateri, sebal → bengang"
+  },
+  {
+   "where": "turn 7",
+   "before": "Ya sudah, yang penting kamu selamat sampai rumah.",
+   "after": "Tak apalah, yang penting awak selamat sampai rumah.",
+   "why": "Ya sudah → Tak apalah, kamu → awak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Tapi Ibu sendiri kok belum tidur?",
+   "after": "Tapi Mak Cik sendiri pun belum tidur?",
+   "why": "Ibu → Mak Cik, kok → pun"
+  },
+  {
+   "where": "turn 9",
+   "before": "Ibu… habis nonton sinetron, yang suaminya selingkuh itu.",
+   "after": "Mak Cik… baru lepas tengok drama, yang suami dia curang tu.",
+   "why": "sinetron → drama, selingkuh → curang, nonton → tengok, itu → tu"
+  },
+  {
+   "where": "turn 10",
+   "before": "Terus yang di tangan Ibu itu martabak manis, ya?",
+   "after": "Lepas tu yang dalam tangan Mak Cik tu murtabak manis, kan?",
+   "why": "martabak → murtabak, ya → kan"
+  },
+  {
+   "where": "turn 10 ko",
+   "before": "그럼 손에 든 건 달콤한 마르타박이죠?",
+   "after": "그럼 손에 든 건 달콤한 무르타박이죠?",
+   "why": "martabak → murtabak, ya → kan"
+  },
+  {
+   "where": "turn 11",
+   "before": "Ssst, jangan keras-keras, dokter melarang Ibu makan manis.",
+   "after": "Shh, jangan kuat-kuat, doktor larang Mak Cik makan manis.",
+   "why": "Ssst → Shh, keras-keras → kuat-kuat, dokter → doktor, melarang → larang"
+  },
+  {
+   "where": "turn 12",
+   "before": "Wah, jadi kita sama-sama ketahuan, nih.",
+   "after": "Wah, jadi kita sama-sama kantoi, ni.",
+   "why": "ketahuan → kantoi, nih → ni"
+  },
+  {
+   "where": "turn 13",
+   "before": "Begini saja, kita damai, kamu nggak lihat apa-apa.",
+   "after": "Macam ni je, kita berdamai, awak tak nampak apa-apa.",
+   "why": "Begini saja → Macam ni je, kamu nggak lihat → awak tak nampak"
+  },
+  {
+   "where": "turn 14",
+   "before": "Damai ada syaratnya, Bu, saya lapar banget.",
+   "after": "Damai ada syaratnya, Mak Cik, saya lapar gila.",
+   "why": "Bu → Mak Cik, banget → gila"
+  },
+  {
+   "where": "turn 15",
+   "before": "Pintar kamu. Ambil dua potong, lalu tidur.",
+   "after": "Pandai awak. Ambil dua potong, lepas tu tidur.",
+   "why": "Pintar → Pandai, kamu → awak, lalu → lepas tu"
+  },
+  {
+   "where": "turn 16",
+   "before": "Tiga, Bu, biar damainya awet.",
+   "after": "Tiga, Mak Cik, supaya damai ni tahan lama.",
+   "why": "Bu → Mak Cik, biar → supaya, awet → tahan lama"
+  }
+ ],
+ "doubt": []
+}

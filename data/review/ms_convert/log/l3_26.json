@@ -1,0 +1,193 @@
+{
+ "ep": "l3_26",
+ "file": "assets/data/dialogues/R3/work/l3_26.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "emangnya ada apa",
+    "Nggak usah repot-repot",
+    "bawa diri aja cukup",
+    "Mana bisa",
+    "jangan kaget, ya",
+    "lurus aja",
+    "persis sebelah rumahku"
+   ],
+   "after": [
+    "ada apa",
+    "Tak payah susah-susah",
+    "bawa diri je dah cukup",
+    "Mana boleh",
+    "jangan terkejut, tau",
+    "terus je",
+    "betul-betul sebelah rumah aku"
+   ],
+   "why": "emangnya→ada apa, Nggak usah repot-repot→Tak payah susah-susah, Mana bisa→Mana boleh, lurus aja→terus je, persis→betul-betul"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "emangnya ada apa",
+     "ko": "왜, 무슨 일인데? — 이유를 가볍게 물을 때"
+    },
+    {
+     "id": "Nggak usah repot-repot",
+     "ko": "번거롭게 그럴 것 없어 — 상대의 수고를 사양할 때"
+    },
+    {
+     "id": "bawa diri aja cukup",
+     "ko": "몸만 오면 돼 — 빈손으로 오라고 할 때"
+    },
+    {
+     "id": "Mana bisa",
+     "ko": "그럴 순 없지 — 그건 안 된다고 받아칠 때"
+    },
+    {
+     "id": "jangan kaget, ya",
+     "ko": "놀라지 마 — 미리 마음의 준비를 시킬 때"
+    },
+    {
+     "id": "lurus aja",
+     "ko": "쭉 직진하면 돼 — 길을 알려 줄 때"
+    },
+    {
+     "id": "persis sebelah rumahku",
+     "ko": "딱 우리 옆집 — persis 로 '바로, 딱'을 강조할 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "ada apa",
+     "ko": "왜, 무슨 일인데? — 이유를 가볍게 물을 때"
+    },
+    {
+     "id": "Tak payah susah-susah",
+     "ko": "번거롭게 그럴 것 없어 — 상대의 수고를 사양할 때"
+    },
+    {
+     "id": "bawa diri je dah cukup",
+     "ko": "몸만 오면 돼 — 빈손으로 오라고 할 때"
+    },
+    {
+     "id": "Mana boleh",
+     "ko": "그럴 순 없지 — 그건 안 된다고 받아칠 때"
+    },
+    {
+     "id": "jangan terkejut, tau",
+     "ko": "놀라지 마 — 미리 마음의 준비를 시킬 때"
+    },
+    {
+     "id": "terus je",
+     "ko": "쭉 직진하면 돼 — 길을 알려 줄 때"
+    },
+    {
+     "id": "betul-betul sebelah rumah aku",
+     "ko": "딱 우리 옆집 — betul-betul 로 '바로, 딱'을 강조할 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ayu, Sabtu malam kamu ada acara nggak?",
+   "after": "Ayu, malam Sabtu kau ada program tak?",
+   "why": "Sabtu malam → malam Sabtu, kamu → kau, acara → program, nggak → tak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kosong sih, emangnya ada apa?",
+   "after": "Kosong je, kenapa, ada apa?",
+   "why": "sih → je, emangnya → kenapa"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aku baru pindah, mau bikin syukuran kecil-kecilan.",
+   "after": "Aku baru pindah, nak buat kenduri kecil-kecilan.",
+   "why": "mau → nak, bikin syukuran → buat kenduri"
+  },
+  {
+   "where": "turn 4",
+   "before": "Wah, selamat, ya! Aku bawa apa, nih?",
+   "after": "Wah, tahniah! Aku bawa apa, ni?",
+   "why": "selamat → tahniah, nih → ni"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak usah repot-repot, bawa diri aja cukup.",
+   "after": "Tak payah susah-susah, bawa diri je dah cukup.",
+   "why": "Nggak usah repot-repot → Tak payah susah-susah, aja → je"
+  },
+  {
+   "where": "turn 6",
+   "before": "Mana bisa, minimal aku bawa kembang buat ruang tamu.",
+   "after": "Mana boleh, sekurang-kurangnya aku bawa bunga untuk ruang tamu.",
+   "why": "Mana bisa → Mana boleh, minimal → sekurang-kurangnya, kembang → bunga, buat → untuk"
+  },
+  {
+   "where": "turn 7",
+   "before": "Makanannya resep ciptaanku sendiri, jangan kaget, ya.",
+   "after": "Makanannya resipi ciptaan aku sendiri, jangan terkejut, tau.",
+   "why": "resep → resipi, kaget, ya → terkejut, tau"
+  },
+  {
+   "where": "turn 8",
+   "before": "Aduh, kamu kan musuhan sama dapur.",
+   "after": "Aduh, kau kan bermusuh dengan dapur.",
+   "why": "kamu → kau, musuhan sama → bermusuh dengan"
+  },
+  {
+   "where": "turn 9",
+   "before": "Sekarang udah baikan kok, tenang aja.",
+   "after": "Sekarang dah berbaik, jangan risau.",
+   "why": "udah baikan kok → dah berbaik, tenang aja → jangan risau"
+  },
+  {
+   "where": "turn 10",
+   "before": "Acaranya bubar jam berapa? Aku nggak bisa pulang malam.",
+   "after": "Majlis bubar pukul berapa? Aku tak boleh balik lewat malam.",
+   "why": "Acaranya → Majlis, jam → pukul, nggak bisa → tak boleh, pulang malam → balik lewat malam"
+  },
+  {
+   "where": "turn 11",
+   "before": "Jam sembilan juga udah selesai kok.",
+   "after": "Pukul sembilan pun dah habis.",
+   "why": "Jam → Pukul, juga udah selesai kok → pun dah habis"
+  },
+  {
+   "where": "turn 12",
+   "before": "Oke, terus alamatnya di mana?",
+   "after": "Okey, lepas tu alamatnya kat mana?",
+   "why": "Oke → Okey, terus → lepas tu, di mana → kat mana"
+  },
+  {
+   "where": "turn 13",
+   "before": "Dari minimarket lurus aja, rumah pagar hijau nomor tujuh.",
+   "after": "Dari kedai serbaneka terus je, rumah pagar hijau nombor tujuh.",
+   "why": "minimarket → kedai serbaneka, lurus aja → terus je, nomor → nombor"
+  },
+  {
+   "where": "turn 14",
+   "before": "Pagar hijau nomor tujuh? Itu persis sebelah rumahku!",
+   "after": "Pagar hijau nombor tujuh? Tu betul-betul sebelah rumah aku!",
+   "why": "nomor → nombor, Itu persis → Tu betul-betul"
+  },
+  {
+   "where": "turn 15",
+   "before": "Serius? Jadi kita tetanggaan sekarang?",
+   "after": "Serius? Jadi kita jiran sekarang?",
+   "why": "tetanggaan → jiran"
+  },
+  {
+   "where": "turn 16",
+   "before": "Iya, kembangnya tinggal kuoper lewat pagar.",
+   "after": "Ya, bunganya aku hulur je lalu pagar.",
+   "why": "Iya → Ya, tinggal kuoper lewat → aku hulur je lalu"
+  }
+ ],
+ "doubt": [
+  "턴 3: syukuran(집들이) → kenduri(말레이 입말에서 집들이 잔치 뜻으로 통함)"
+ ]
+}

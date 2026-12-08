@@ -1,37 +1,38 @@
 {
+ "lang": "ms",
  "id": "l3_40",
  "free": false,
  "island": "life",
  "kind": "short",
  "title": "한밤의 평화 협정",
  "emoji": "🏠",
- "scene": "밤늦게 들어오다 Bu Sri 와 마주친 대화",
+ "scene": "밤늦게 들어오다 Mak Cik Rosnah 와 마주친 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Bu Sri"
+  "B": "Mak Cik Rosnah"
  },
  "register": "casual",
- "kick": "늦게 들어와 혼나던 중 아주머니 손의 금지된 야식을 발견하고, 마르타박 세 조각에 평화 협정을 맺는다",
+ "kick": "늦게 들어와 혼나던 중 아주머니 손의 금지된 야식을 발견하고, 무르타박 세 조각에 평화 협정을 맺는다",
  "expressions": [
-  "baru pulang jam segini",
-  "dari mana saja",
-  "kasih kabar",
+  "baru balik pukul segini",
+  "dari mana je",
+  "beri khabar",
   "yang penting",
-  "sama-sama ketahuan",
-  "Begini saja",
-  "kita damai"
+  "sama-sama kantoi",
+  "Macam ni je",
+  "kita berdamai"
  ],
  "expression_notes": [
   {
-   "id": "baru pulang jam segini",
+   "id": "baru balik pukul segini",
    "ko": "이 시간에 이제 들어와? — 늦게 온 사람에게 하는 말"
   },
   {
-   "id": "dari mana saja",
+   "id": "dari mana je",
    "ko": "어디 갔다 온 거야 — 한참 안 보인 사람에게 물을 때"
   },
   {
-   "id": "kasih kabar",
+   "id": "beri khabar",
    "ko": "연락하다, 소식을 전하다 — 늦을 때 알려 달라고 할 때"
   },
   {
@@ -39,15 +40,15 @@
    "ko": "중요한 건 ~이다 — 다른 건 됐다고 넘길 때"
   },
   {
-   "id": "sama-sama ketahuan",
-   "ko": "둘 다 들켰다 — ketahuan 으로 '들키다'"
+   "id": "sama-sama kantoi",
+   "ko": "둘 다 들켰다 — kantoi 로 '들키다'"
   },
   {
-   "id": "Begini saja",
+   "id": "Macam ni je",
    "ko": "이렇게 하자 — 타협안을 꺼낼 때"
   },
   {
-   "id": "kita damai",
+   "id": "kita berdamai",
    "ko": "우리 화해하자, 없던 일로 하자 — 서로 눈감아 주기로 할 때"
   }
  ],
@@ -57,7 +58,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Lho, {name}, baru pulang jam segini?",
+   "id": "Eh, {name}, baru balik pukul segini?",
    "rd": "로, {name}, 바루 뿔랑 잠 스기니?",
    "ko": "어, {name}, 이 시간에 이제 들어와?",
    "tags": [],
@@ -88,7 +89,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Eh, Bu Sri! Maaf, Bu, saya pelan-pelan naik tangga.",
+   "id": "Eh, Mak Cik Rosnah! Maaf, Mak Cik, saya naik tangga perlahan-lahan.",
    "rd": "에, 부 스리! 마아프, 부, 사야 쁠란-쁠란 나익 땅가.",
    "ko": "어, 아주머니! 죄송해요, 계단 살살 올라가던 중이었어요.",
    "tags": [],
@@ -119,7 +120,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Sudah jam satu pagi, dari mana saja kamu?",
+   "id": "Dah pukul satu pagi, awak dari mana je?",
    "rd": "수다흐 잠 사뚜 빠기, 다리 마나 사자 까무?",
    "ko": "벌써 새벽 한 시야, 어디 갔다 온 거야?",
    "tags": [],
@@ -155,7 +156,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Lembur, Bu, terus ketinggalan bus terakhir.",
+   "id": "Kerja lebih masa, Mak Cik, lepas tu terlepas bas terakhir.",
    "rd": "름부르, 부, 뜨루스 끄띵갈란 부스 뜨르악히르.",
    "ko": "야근했어요, 그러다 막차를 놓쳤고요.",
    "tags": [],
@@ -186,7 +187,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kenapa nggak kasih kabar? Ibu kan khawatir.",
+   "id": "Kenapa tak beri khabar? Mak Cik kan risau.",
    "rd": "끄나빠 응각 까시흐 까바르? 이부 깐 하와띠르.",
    "ko": "왜 연락을 안 했어? 걱정했잖아.",
    "tags": [],
@@ -222,7 +223,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Baterai saya habis, Bu, saya juga sebal sendiri.",
+   "id": "Bateri saya habis, Mak Cik, saya pun bengang dengan diri sendiri.",
    "rd": "바뜨라이 사야 하비스, 부, 사야 주가 스발 슨디리.",
    "ko": "배터리가 나갔어요, 저도 저한테 짜증 나요.",
    "tags": [],
@@ -253,7 +254,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Ya sudah, yang penting kamu selamat sampai rumah.",
+   "id": "Tak apalah, yang penting awak selamat sampai rumah.",
    "rd": "야 수다흐, 양 쁜띵 까무 슬라맛 삼빠이 루마흐.",
    "ko": "됐어, 무사히 들어왔으면 된 거지.",
    "tags": [],
@@ -284,7 +285,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Tapi Ibu sendiri kok belum tidur?",
+   "id": "Tapi Mak Cik sendiri pun belum tidur?",
    "rd": "따삐 이부 슨디리 꼭 블룸 띠두르?",
    "ko": "근데 아주머니는 왜 아직 안 주무세요?",
    "tags": [],
@@ -310,7 +311,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Ibu… habis nonton sinetron, yang suaminya selingkuh itu.",
+   "id": "Mak Cik… baru lepas tengok drama, yang suami dia curang tu.",
    "rd": "이부… 하비스 논똔 시늣론, 양 수아미냐 슬링꾸흐 이뚜.",
    "ko": "나는… 드라마 보고 나왔어, 남편이 바람피우는 그거.",
    "tags": [],
@@ -346,9 +347,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Terus yang di tangan Ibu itu martabak manis, ya?",
+   "id": "Lepas tu yang dalam tangan Mak Cik tu murtabak manis, kan?",
    "rd": "뜨루스 양 디 땅안 이부 이뚜 마르따박 마니스, 야?",
-   "ko": "그럼 손에 든 건 달콤한 마르타박이죠?",
+   "ko": "그럼 손에 든 건 달콤한 무르타박이죠?",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
@@ -372,7 +373,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Ssst, jangan keras-keras, dokter melarang Ibu makan manis.",
+   "id": "Shh, jangan kuat-kuat, doktor larang Mak Cik makan manis.",
    "rd": "쉿, 장안 끄라스-끄라스, 독뜨르 믈라랑 이부 마깐 마니스.",
    "ko": "쉿, 크게 말하지 마, 의사가 단 거 먹지 말랬어.",
    "tags": [],
@@ -413,7 +414,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Wah, jadi kita sama-sama ketahuan, nih.",
+   "id": "Wah, jadi kita sama-sama kantoi, ni.",
    "rd": "와, 자디 끼따 사마-사마 끄따후안, 니흐.",
    "ko": "와, 그럼 우리 둘 다 들킨 거네요.",
    "tags": [],
@@ -434,7 +435,7 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Begini saja, kita damai, kamu nggak lihat apa-apa.",
+   "id": "Macam ni je, kita berdamai, awak tak nampak apa-apa.",
    "rd": "브기니 사자, 끼따 다마이, 까무 응각 리핫 아빠-아빠.",
    "ko": "이렇게 하자, 우리 화해하는 거야, 넌 아무것도 못 본 거다.",
    "tags": [],
@@ -465,7 +466,7 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Damai ada syaratnya, Bu, saya lapar banget.",
+   "id": "Damai ada syaratnya, Mak Cik, saya lapar gila.",
    "rd": "다마이 아다 샤랏냐, 부, 사야 라빠르 방읏.",
    "ko": "화해엔 조건이 있어요, 저 엄청 배고파요.",
    "tags": [],
@@ -501,7 +502,7 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Pintar kamu. Ambil dua potong, lalu tidur.",
+   "id": "Pandai awak. Ambil dua potong, lepas tu tidur.",
    "rd": "삔따르 까무. 암빌 두아 뽀똥, 랄루 띠두르.",
    "ko": "영리하네. 두 조각 가져가고 얼른 자.",
    "tags": [],
@@ -537,7 +538,7 @@
   {
    "num": 16,
    "speaker": "A",
-   "id": "Tiga, Bu, biar damainya awet.",
+   "id": "Tiga, Mak Cik, supaya damai ni tahan lama.",
    "rd": "띠가, 부, 비아르 다마이냐 아웟.",
    "ko": "세 조각이요, 평화가 오래가게요.",
    "tags": [],

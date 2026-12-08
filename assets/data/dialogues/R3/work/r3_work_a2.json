@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r3_work_a2",
  "island": "work",
  "kind": "short",
@@ -7,7 +8,7 @@
  "scene": "월요일 아침. 거래처에 보낸 견적서 금액에 0이 하나 더 붙었다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 6,
@@ -20,16 +21,16 @@
   "work"
  ],
  "expressions": [
-  "Ada kesalahan",
-  "Segera diperbaiki",
-  "Bertanggung jawab"
+  "Ada kesilapan",
+  "Segera dibaiki",
+  "Bertanggungjawab"
  ],
  "region": "R3",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Sudah lihat email dari klien?",
+   "id": "Dah tengok e-mel daripada klien?",
    "rd": "수다흐 리핫 으마일 다리 끌리엔?",
    "ko": "고객사 메일 보셨어요?",
    "note": "klien = 고객사",
@@ -61,7 +62,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Belum, Pak. Ada apa?",
+   "id": "Belum, Encik. Ada apa?",
    "rd": "블룸, 빡. 아다 아빠?",
    "ko": "아직이요. 무슨 일이에요?",
    "note": "ada apa = 무슨 일",
@@ -88,10 +89,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Harga di penawaran tertulis sepuluh kali lipat.",
+   "id": "Harga dalam sebut harga tertulis sepuluh kali ganda.",
    "rd": "하르가 디 쁘나와란 뜨르뚤리스 스뿔루흐 깔리 리빳.",
    "ko": "견적서 가격이 원래의 열 배로 적혀 있어요.",
-   "note": "sepuluh kali lipat = 열 배",
+   "note": "sepuluh kali ganda = 열 배",
    "emotion": "serious",
    "tags": [],
    "lemmas": [
@@ -130,10 +131,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Itu kesalahan saya. Segera saya perbaiki.",
+   "id": "Itu kesilapan saya. Segera saya baiki.",
    "rd": "이뚜 끄살라한 사야. 스그라 사야 쁘르바이끼.",
    "ko": "제 오타예요. 바로 고치겠습니다.",
-   "note": "Ada kesalahan = 실수가 있다",
+   "note": "Ada kesilapan = 실수가 있다",
    "emotion": "panicked",
    "tags": [],
    "lemmas": [
@@ -152,7 +153,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Baca balasannya sampai selesai dulu.",
+   "id": "Baca dulu balasannya sampai habis.",
    "rd": "바짜 발라산냐 삼빠이 슬르사이 둘루.",
    "ko": "답장을 끝까지 읽어 보세요.",
    "note": "balasan = 답장",
@@ -184,7 +185,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Mereka setuju dengan harga itu?",
+   "id": "Mereka setuju dengan harga tu?",
    "rd": "므르까 스뚜주 등안 하르가 이뚜?",
    "ko": "그 가격에 동의했대요?",
    "note": "setuju = 동의하다",
@@ -208,7 +209,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Iya, mereka terima penawaran sepuluh kali.",
+   "id": "Ya, mereka terima sebut harga sepuluh kali ganda.",
    "rd": "이야, 므르까 뜨리마 쁘나와란 스뿔루흐 깔리.",
    "ko": "네, 열 배 가격을 받아들였어요.",
    "note": "terima = 받아들이다",
@@ -245,7 +246,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Tetap harus kita beritahu yang benar.",
+   "id": "Tetap kita kena beritahu yang betul.",
    "rd": "뜨땁 하루스 끼따 브리따후 양 브나르.",
    "ko": "그래도 솔직하게 알려야 해요.",
    "note": "beritahu = 알려주다",
@@ -277,13 +278,13 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Setuju. Kak yang bertanggung jawab telepon.",
+   "id": "Setuju. Awak yang bertanggungjawab telefon.",
    "rd": "스뚜주. 깍 양 브르땅궁 자왑 뗄레뽄.",
-   "ko": "동의해요. 전화는 카카가 하세요.",
-   "note": "Bertanggung jawab = 책임지다",
+   "ko": "동의해요. 전화는 {name} 씨가 하세요.",
+   "note": "Bertanggungjawab = 책임지다",
    "emotion": "neutral",
    "tags": [
-    "expr:Bertanggung jawab"
+    "expr:Bertanggungjawab"
    ],
    "lemmas": [
     [
@@ -355,7 +356,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Tidak, malah pesan dua kali lebih banyak.",
+   "id": "Tidak, malah tempah dua kali lebih banyak.",
    "rd": "띠닥, 말라흐 쁘산 두아 깔리 르비흐 바냑.",
    "ko": "아니요, 오히려 두 배를 더 주문했어요.",
    "note": "dua kali lebih banyak = 두 배 더",
@@ -402,7 +403,7 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Karena jujur. Kopi hari ini saya yang bayar.",
+   "id": "Sebab jujur. Kopi hari ni saya belanja.",
    "rd": "까르나 주주르. 꼬삐 하리 이니 사야 양 바야르.",
    "ko": "솔직해서 그래요. 오늘 커피는 제가 살게요.",
    "note": "jujur = 솔직한",

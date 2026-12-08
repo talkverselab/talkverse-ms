@@ -1,0 +1,179 @@
+{
+ "ep": "l3_22",
+ "file": "assets/data/dialogues/R3/work/l3_22.json",
+ "turns": 15,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "rela begadang",
+    "pura-pura baca",
+    "Jangan asal menuduh",
+    "Ya udah",
+    "Itu sih",
+    "dari tadi",
+    "Anggap aja"
+   ],
+   "after": [
+    "rela berjaga malam",
+    "pura-pura baca",
+    "Jangan main tuduh",
+    "Okeylah",
+    "Tu sebenarnya",
+    "dari tadi",
+    "Anggap je"
+   ],
+   "why": "begadang→berjaga malam, asal menuduh→main tuduh, Ya udah→Okeylah, Itu sih→Tu sebenarnya, aja→je"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "rela begadang",
+     "ko": "기꺼이 밤을 새우다 — 힘들어도 하겠다는 각오를 말할 때"
+    },
+    {
+     "id": "pura-pura baca",
+     "ko": "읽는 척하다 — pura-pura + 동사로 '~하는 척'"
+    },
+    {
+     "id": "Jangan asal menuduh",
+     "ko": "함부로 몰아가지 마 — 억울하게 의심받을 때"
+    },
+    {
+     "id": "Ya udah",
+     "ko": "그래 그럼, 알았어 — 한발 물러서거나 다음으로 넘어갈 때"
+    },
+    {
+     "id": "Itu sih",
+     "ko": "그건 말이지 — 상대 말을 받아서 꼬집을 때"
+    },
+    {
+     "id": "dari tadi",
+     "ko": "아까부터, 여태 — 한참 이어진 일을 말할 때"
+    },
+    {
+     "id": "Anggap aja",
+     "ko": "~한 셈 치자 — 실수를 좋게 넘기자고 할 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "rela berjaga malam",
+     "ko": "기꺼이 밤을 새우다 — 힘들어도 하겠다는 각오를 말할 때"
+    },
+    {
+     "id": "pura-pura baca",
+     "ko": "읽는 척하다 — pura-pura + 동사로 '~하는 척'"
+    },
+    {
+     "id": "Jangan main tuduh",
+     "ko": "함부로 몰아가지 마 — 억울하게 의심받을 때"
+    },
+    {
+     "id": "Okeylah",
+     "ko": "그래 그럼, 알았어 — 한발 물러서거나 다음으로 넘어갈 때"
+    },
+    {
+     "id": "Tu sebenarnya",
+     "ko": "그건 말이지 — 상대 말을 받아서 꼬집을 때"
+    },
+    {
+     "id": "dari tadi",
+     "ko": "아까부터, 여태 — 한참 이어진 일을 말할 때"
+    },
+    {
+     "id": "Anggap je",
+     "ko": "~한 셈 치자 — 실수를 좋게 넘기자고 할 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 id 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia, kamu udah sampai bab berapa?",
+   "after": "Nadia, kau dah sampai bab berapa?",
+   "why": "kamu → kau(친한 친구), udah → dah"
+  },
+  {
+   "where": "turn 2",
+   "before": "Baru bab dua, soal ciri-ciri makhluk hidup.",
+   "after": "Baru bab dua, bahagian ciri-ciri benda hidup.",
+   "why": "soal → bahagian, makhluk hidup → benda hidup"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aduh, masih ada enam bab lagi, lho.",
+   "after": "Aduh, masih ada enam bab lagi, tau.",
+   "why": "lho → tau"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tenang, aku rela begadang sampai pagi kok.",
+   "after": "Rilek, aku rela berjaga malam sampai pagi.",
+   "why": "Tenang → Rilek, begadang → berjaga malam, kok 삭제"
+  },
+  {
+   "where": "turn 5",
+   "before": "Lima menit lalu kamu pura-pura baca sambil merem.",
+   "after": "Lima minit lepas kau pura-pura baca sambil pejam mata.",
+   "why": "menit → minit, lalu → lepas, kamu → kau, merem → pejam mata"
+  },
+  {
+   "where": "turn 6",
+   "before": "Jangan asal menuduh, itu namanya menghafal dalam hati.",
+   "after": "Jangan main tuduh, itu namanya menghafal dalam hati.",
+   "why": "asal menuduh → main tuduh"
+  },
+  {
+   "where": "turn 7",
+   "before": "Ya udah, coba sebutin ciri makhluk hidup.",
+   "after": "Okeylah, cuba sebut ciri benda hidup.",
+   "why": "Ya udah → Okeylah, coba → cuba, sebutin → sebut"
+  },
+  {
+   "where": "turn 8",
+   "before": "Bernapas, makan, terus… butuh kopi.",
+   "after": "Bernafas, makan, lepas tu… perlukan kopi.",
+   "why": "napas → nafas, terus → lepas tu, butuh → perlukan"
+  },
+  {
+   "where": "turn 9",
+   "before": "Itu sih ciri-ciri kamu, bukan makhluk hidup.",
+   "after": "Tu sebenarnya ciri-ciri kau, bukan benda hidup.",
+   "why": "Itu sih → Tu sebenarnya, kamu → kau"
+  },
+  {
+   "where": "turn 10",
+   "before": "Eh, tunggu, aku cek jadwal ujian dulu.",
+   "after": "Eh, tunggu, aku semak jadual peperiksaan dulu.",
+   "why": "cek → semak, ujian → peperiksaan"
+  },
+  {
+   "where": "turn 11",
+   "before": "Kenapa? Ruangannya pindah ke gedung baru?",
+   "after": "Kenapa? Dewannya pindah ke bangunan baru?",
+   "why": "Ruangannya → Dewannya, gedung → bangunan"
+  },
+  {
+   "where": "turn 12",
+   "before": "Bukan, besok ternyata ujian sejarah, bukan biologi.",
+   "after": "Bukan, esok rupa-rupanya peperiksaan sejarah, bukan biologi.",
+   "why": "besok → esok, ternyata → rupa-rupanya, ujian → peperiksaan"
+  },
+  {
+   "where": "turn 14",
+   "before": "Anggap aja pemanasan, sekarang buka buku sejarah.",
+   "after": "Anggap je pemanasan, sekarang buka buku sejarah.",
+   "why": "aja → je"
+  },
+  {
+   "where": "turn 15",
+   "before": "Kopinya dua gelas, ya, sekarang juga.",
+   "after": "Kopi dua gelas, ye, sekarang juga.",
+   "why": "Kopinya → Kopi, ya → ye"
+  }
+ ],
+ "doubt": []
+}

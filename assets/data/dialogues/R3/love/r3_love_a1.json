@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r3_love_a1",
  "free": true,
  "island": "love",
  "kind": "short",
  "title": "헤어진 날의 비밀",
  "emoji": "💔",
- "scene": "1년 만에 우연히 만난 옛 연인 Raka. 카페에서 그날 이야기를 꺼낸다",
+ "scene": "1년 만에 우연히 만난 옛 연인 Amir. 카페에서 그날 이야기를 꺼낸다",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "twist": 7,
@@ -21,19 +22,19 @@
   "love"
  ],
  "expressions": [
-  "Sudah lama",
-  "Sebenarnya waktu itu",
-  "Seandainya"
+  "Dah lama",
+  "Sebenarnya masa tu",
+  "Kalaulah"
  ],
  "region": "R3",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Sudah lama nggak ketemu. Kamu kelihatan bahagia.",
+   "id": "Dah lama tak jumpa. Awak nampak bahagia.",
    "rd": "수다흐 라마 응각 끄뜨무. 까무 끌리하딴 바하기아.",
    "ko": "오랜만이다. 너 행복해 보인다.",
-   "note": "Sudah lama = 오랜만",
+   "note": "Dah lama = 오랜만",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
@@ -72,7 +73,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Kamu juga. Apa kabar?",
+   "id": "Awak pun. Apa khabar?",
    "rd": "까무 주가. 아빠 까바르?",
    "ko": "너도. 어떻게 지내?",
    "note": "apa kabar = 어떻게 지내",
@@ -94,9 +95,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Bulan depan aku pindah kerja ke Surabaya.",
+   "id": "Bulan depan aku pindah kerja ke Johor Bahru.",
    "rd": "불란 드빤 아꾸 삔다흐 끄르자 끄 수라바야.",
-   "ko": "다음 달 수라바야로 직장 옮겨.",
+   "ko": "다음 달 조호르바루로 직장 옮겨.",
    "note": "pindah kerja = 직장 옮기다",
    "emotion": "neutral",
    "tags": [],
@@ -148,10 +149,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Sebelum pergi, aku mau jelasin soal hari itu.",
+   "id": "Sebelum pergi, aku nak jelaskan pasal hari tu.",
    "rd": "스블룸 쁘르기, 아꾸 마우 즐라신 소알 하리 이뚜.",
    "ko": "떠나기 전에 그날 일 설명하고 싶어.",
-   "note": "jelasin = 설명하다",
+   "note": "jelaskan = 설명하다",
    "emotion": "serious",
    "tags": [],
    "lemmas": [
@@ -190,10 +191,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Hari di stasiun yang kamu nggak datang?",
+   "id": "Hari kat stesen yang awak tak datang tu?",
    "rd": "하리 디 스따시운 양 까무 응각 다땅?",
    "ko": "역에 안 나온 그날?",
-   "note": "stasiun = 역",
+   "note": "stesen = 역",
    "emotion": "sad",
    "tags": [],
    "lemmas": [
@@ -222,10 +223,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Sebenarnya waktu itu aku ada di sana.",
+   "id": "Sebenarnya masa tu aku ada kat sana.",
    "rd": "스브나르냐 왁뚜 이뚜 아꾸 아다 디 사나.",
    "ko": "사실 그때 나도 거기 있었어.",
-   "note": "Sebenarnya waktu itu = 사실 그때",
+   "note": "Sebenarnya masa tu = 사실 그때",
    "emotion": "sad",
    "tags": [
     "twist"
@@ -251,10 +252,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Di mana? Kenapa nggak nyamperin?",
+   "id": "Kat mana? Kenapa tak datang dekat?",
    "rd": "디 마나? 끄나빠 응각 냠쁘린?",
    "ko": "어디? 왜 안 왔어?",
-   "note": "nyamperin = 찾아오다",
+   "note": "datang dekat = 찾아오다",
    "emotion": "angry",
    "tags": [],
    "lemmas": [
@@ -283,10 +284,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Aku lihat kamu dari seberang peron.",
+   "id": "Aku nampak awak dari seberang platform.",
    "rd": "아꾸 리핫 까무 다리 스브랑 쁘론.",
    "ko": "승강장 건너편에서 너를 봤어.",
-   "note": "seberang peron = 승강장 건너편",
+   "note": "seberang platform = 승강장 건너편",
    "emotion": "sad",
    "tags": [],
    "lemmas": [
@@ -310,10 +311,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Terus kenapa diam aja?",
+   "id": "Lepas tu kenapa diam je?",
    "rd": "뜨루스 끄나빠 디암 아자?",
    "ko": "그래서 왜 가만히 있었어?",
-   "note": "diam aja = 가만히 있다",
+   "note": "diam je = 가만히 있다",
    "emotion": "moved",
    "tags": [],
    "lemmas": [
@@ -332,13 +333,13 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Seandainya aku datang, kamu nggak jadi pergi.",
+   "id": "Kalaulah aku datang, awak tak jadi pergi.",
    "rd": "스안다이냐 아꾸 다땅, 까무 응각 자디 쁘르기.",
    "ko": "내가 갔으면 네가 안 떠났을 거야.",
-   "note": "Seandainya = 만약 ~라면",
+   "note": "Kalaulah = 만약 ~라면",
    "emotion": "sad",
    "tags": [
-    "expr:Seandainya"
+    "expr:Kalaulah"
    ],
    "lemmas": [
     [
@@ -366,10 +367,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Itu harusnya aku yang putusin.",
+   "id": "Itu sepatutnya aku yang putuskan.",
    "rd": "이뚜 하루스냐 아꾸 양 뿌뚜신.",
    "ko": "그건 내가 정할 일이었어.",
-   "note": "putusin = 결정하다",
+   "note": "putuskan = 결정하다",
    "emotion": "serious",
    "tags": [],
    "lemmas": [
@@ -388,10 +389,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Kamu benar. Maaf, terlambat setahun.",
+   "id": "Awak betul. Maaf, lewat setahun.",
    "rd": "까무 브나르. 마아프, 뜨르람밧 스따훈.",
    "ko": "네 말이 맞아. 미안, 1년이나 늦었어.",
-   "note": "terlambat = 늦다",
+   "note": "lewat = 늦다",
    "emotion": "sad",
    "tags": [],
    "lemmas": [

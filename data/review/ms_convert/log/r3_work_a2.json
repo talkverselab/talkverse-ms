@@ -1,0 +1,137 @@
+{
+ "ep": "r3_work_a2",
+ "file": "assets/data/dialogues/R3/work/r3_work_a2.json",
+ "turns": 13,
+ "same": 2,
+ "changes": [
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Ada kesalahan",
+    "Segera diperbaiki",
+    "Bertanggung jawab"
+   ],
+   "after": [
+    "Ada kesilapan",
+    "Segera dibaiki",
+    "Bertanggungjawab"
+   ],
+   "why": "kesalahan → kesilapan, diperbaiki → dibaiki, Bertanggung jawab → Bertanggungjawab"
+  },
+  {
+   "where": "turn 1",
+   "before": "Sudah lihat email dari klien?",
+   "after": "Dah tengok e-mel daripada klien?",
+   "why": "Sudah lihat email dari → Dah tengok e-mel daripada"
+  },
+  {
+   "where": "turn 2",
+   "before": "Belum, Pak. Ada apa?",
+   "after": "Belum, Encik. Ada apa?",
+   "why": "Pak → Encik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Harga di penawaran tertulis sepuluh kali lipat.",
+   "after": "Harga dalam sebut harga tertulis sepuluh kali ganda.",
+   "why": "penawaran → sebut harga, lipat → ganda"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "sepuluh kali lipat = 열 배",
+   "after": "sepuluh kali ganda = 열 배",
+   "why": "penawaran → sebut harga, lipat → ganda"
+  },
+  {
+   "where": "turn 4",
+   "before": "Itu kesalahan saya. Segera saya perbaiki.",
+   "after": "Itu kesilapan saya. Segera saya baiki.",
+   "why": "kesalahan → kesilapan, perbaiki → baiki"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "Ada kesalahan = 실수가 있다",
+   "after": "Ada kesilapan = 실수가 있다",
+   "why": "kesalahan → kesilapan, perbaiki → baiki"
+  },
+  {
+   "where": "turn 5",
+   "before": "Baca balasannya sampai selesai dulu.",
+   "after": "Baca dulu balasannya sampai habis.",
+   "why": "selesai → habis"
+  },
+  {
+   "where": "turn 6",
+   "before": "Mereka setuju dengan harga itu?",
+   "after": "Mereka setuju dengan harga tu?",
+   "why": "itu → tu"
+  },
+  {
+   "where": "turn 7",
+   "before": "Iya, mereka terima penawaran sepuluh kali.",
+   "after": "Ya, mereka terima sebut harga sepuluh kali ganda.",
+   "why": "Iya → Ya, penawaran → sebut harga, kali → kali ganda"
+  },
+  {
+   "where": "turn 8",
+   "before": "Tetap harus kita beritahu yang benar.",
+   "after": "Tetap kita kena beritahu yang betul.",
+   "why": "harus → kena, benar → betul"
+  },
+  {
+   "where": "turn 9",
+   "before": "Setuju. Kak yang bertanggung jawab telepon.",
+   "after": "Setuju. Awak yang bertanggungjawab telefon.",
+   "why": "Kak yang → Awak yang, bertanggung jawab → bertanggungjawab, telepon → telefon"
+  },
+  {
+   "where": "turn 9 ko",
+   "before": "동의해요. 전화는 카카가 하세요.",
+   "after": "동의해요. 전화는 {name} 씨가 하세요.",
+   "why": "Kak yang → Awak yang, bertanggung jawab → bertanggungjawab, telepon → telefon"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "Bertanggung jawab = 책임지다",
+   "after": "Bertanggungjawab = 책임지다",
+   "why": "Kak yang → Awak yang, bertanggung jawab → bertanggungjawab, telepon → telefon"
+  },
+  {
+   "where": "turn 9 tags",
+   "before": [
+    "expr:Bertanggung jawab"
+   ],
+   "after": [
+    "expr:Bertanggungjawab"
+   ],
+   "why": "Kak yang → Awak yang, bertanggung jawab → bertanggungjawab, telepon → telefon"
+  },
+  {
+   "where": "turn 12",
+   "before": "Tidak, malah pesan dua kali lebih banyak.",
+   "after": "Tidak, malah tempah dua kali lebih banyak.",
+   "why": "pesan → tempah"
+  },
+  {
+   "where": "turn 13",
+   "before": "Karena jujur. Kopi hari ini saya yang bayar.",
+   "after": "Sebab jujur. Kopi hari ni saya belanja.",
+   "why": "Karena → Sebab, ini → ni, bayar → belanja"
+  }
+ ],
+ "doubt": [
+  "턴 9: 원문 'Kak yang bertanggung jawab telepon'(ko '카카가') 이 어색해 'Awak' 으로 바꾸고 ko 를 '{name} 씨가' 로 맞춤"
+ ]
+}

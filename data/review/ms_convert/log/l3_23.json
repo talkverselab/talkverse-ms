@@ -1,0 +1,205 @@
+{
+ "ep": "l3_23",
+ "file": "assets/data/dialogues/R3/work/l3_23.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "시험이 끝나고 Dimas 와 답을 맞춰 보는 대화",
+   "after": "시험이 끝나고 Hafiz 와 답을 맞춰 보는 대화",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "kick",
+   "before": "답이 척척 맞아 얼싸안았는데 디마스는 배점 삼십 퍼센트짜리 뒷장을 통째로 못 봤다",
+   "after": "답이 척척 맞아 얼싸안았는데 하피즈는 배점 삼십 퍼센트짜리 뒷장을 통째로 못 봤다",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "kompak banget",
+    "jangan senang dulu",
+    "aman lah kita",
+    "Memangnya ada",
+    "Ya ampun",
+    "pantas aku selesai paling cepat"
+   ],
+   "after": [
+    "serasi gila",
+    "jangan gembira dulu",
+    "selamat lah kita",
+    "Ada ke",
+    "Alamak",
+    "patut aku siap paling cepat"
+   ],
+   "why": "kompak→serasi, senang→gembira, Memangnya ada→Ada ke, Ya ampun→Alamak, pantas→patut"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "kompak banget",
+     "ko": "완전 잘 맞는다, 손발이 척척 — 생각이나 행동이 딱 맞을 때"
+    },
+    {
+     "id": "jangan senang dulu",
+     "ko": "좋아하긴 아직 일러 — 섣불리 기뻐하는 상대를 말릴 때"
+    },
+    {
+     "id": "aman lah kita",
+     "ko": "우린 안전하지 — 걱정할 것 없다고 장담할 때"
+    },
+    {
+     "id": "Memangnya ada",
+     "ko": "~가 있기는 했어? — 몰랐던 사실에 놀라 되물을 때"
+    },
+    {
+     "id": "Ya ampun",
+     "ko": "세상에, 맙소사 — 놀라거나 기가 막힐 때"
+    },
+    {
+     "id": "pantas aku selesai paling cepat",
+     "ko": "어쩐지 내가 제일 먼저 끝났더라 — pantas 로 '어쩐지' 하고 뒤늦게 깨달을 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "serasi gila",
+     "ko": "완전 잘 맞는다, 손발이 척척 — 생각이나 행동이 딱 맞을 때"
+    },
+    {
+     "id": "jangan gembira dulu",
+     "ko": "좋아하긴 아직 일러 — 섣불리 기뻐하는 상대를 말릴 때"
+    },
+    {
+     "id": "selamat lah kita",
+     "ko": "우린 안전하지 — 걱정할 것 없다고 장담할 때"
+    },
+    {
+     "id": "Ada ke",
+     "ko": "~가 있기는 했어? — 몰랐던 사실에 놀라 되물을 때"
+    },
+    {
+     "id": "Alamak",
+     "ko": "세상에, 맙소사 — 놀라거나 기가 막힐 때"
+    },
+    {
+     "id": "patut aku siap paling cepat",
+     "ko": "어쩐지 내가 제일 먼저 끝났더라 — patut 로 '어쩐지' 하고 뒤늦게 깨달을 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, nomor satu kamu jawab apa?",
+   "after": "{name}, nombor satu kau jawab apa?",
+   "why": "nomor → nombor, kamu → kau"
+  },
+  {
+   "where": "turn 2",
+   "before": "Bumi mengelilingi matahari, jawabannya B, kan?",
+   "after": "Bumi mengelilingi matahari, jawapannya B, kan?",
+   "why": "jawabannya → jawapannya"
+  },
+  {
+   "where": "turn 3",
+   "before": "Sama! Kalau nomor lima, yang soal tekanan udara?",
+   "after": "Sama! Kalau nombor lima, yang soalan tekanan udara?",
+   "why": "nomor → nombor, soal → soalan"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aku pilih C, kamu juga?",
+   "after": "Aku pilih C, kau pun?",
+   "why": "kamu juga → kau pun"
+  },
+  {
+   "where": "turn 5",
+   "before": "C juga! Wah, kita kompak banget hari ini.",
+   "after": "C juga! Wah, kita serasi gila hari ini.",
+   "why": "kompak banget → serasi gila"
+  },
+  {
+   "where": "turn 6",
+   "before": "Berarti misi lulus bareng kita berhasil, dong.",
+   "after": "Maknanya misi lulus sama-sama kita berjaya, lah.",
+   "why": "Berarti → Maknanya, bareng → sama-sama, berhasil → berjaya, dong → lah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sini, aku peluk dulu, teman seperjuanganku!",
+   "after": "Mari sini, aku peluk dulu, kawan seperjuanganku!",
+   "why": "Sini → Mari sini, teman → kawan"
+  },
+  {
+   "where": "turn 8",
+   "before": "Eh, jangan senang dulu, syarat lulusnya berapa sih?",
+   "after": "Eh, jangan gembira dulu, syarat lulus berapa?",
+   "why": "senang(=쉽다) → gembira, sih 삭제"
+  },
+  {
+   "where": "turn 9",
+   "before": "Minimal tujuh puluh, aman lah kita.",
+   "after": "Minimum tujuh puluh, selamat lah kita.",
+   "why": "Minimal → Minimum, aman → selamat"
+  },
+  {
+   "where": "turn 10",
+   "before": "Terus esai di halaman belakang kamu tulis apa?",
+   "after": "Lepas tu esei kat muka surat belakang kau tulis apa?",
+   "why": "Terus → Lepas tu, halaman → muka surat, di → kat, kamu → kau"
+  },
+  {
+   "where": "turn 11",
+   "before": "Halaman belakang? Memangnya ada halaman belakang?",
+   "after": "Muka surat belakang? Ada ke muka surat belakang?",
+   "why": "halaman belakang → muka surat belakang, Memangnya ada → Ada ke"
+  },
+  {
+   "where": "turn 12",
+   "before": "Ada, nilainya tiga puluh persen, Dimas.",
+   "after": "Ada, markahnya tiga puluh peratus, Hafiz.",
+   "why": "nilainya → markahnya, persen → peratus, Dimas → Hafiz"
+  },
+  {
+   "where": "turn 12 ko",
+   "before": "있었지, 배점이 삼십 퍼센트야, Dimas.",
+   "after": "있었지, 배점이 삼십 퍼센트야, Hafiz.",
+   "why": "nilainya → markahnya, persen → peratus, Dimas → Hafiz"
+  },
+  {
+   "where": "turn 13",
+   "before": "Ya ampun, pantas aku selesai paling cepat.",
+   "after": "Alamak, patut aku siap paling cepat.",
+   "why": "Ya ampun → Alamak, pantas → patut, selesai → siap"
+  },
+  {
+   "where": "turn 14",
+   "before": "Pelukannya aku kembalikan, ya, buat menghibur.",
+   "after": "Aku pulangkan pelukan tadi, ye, untuk memujuk.",
+   "why": "kembalikan → pulangkan, ya → ye, buat menghibur → untuk memujuk"
+  },
+  {
+   "where": "turn 15",
+   "before": "Peluk yang lama, aku butuh.",
+   "after": "Peluk lama sikit, aku memang perlu.",
+   "why": "butuh(말레이 비속어) → perlu"
+  }
+ ],
+ "doubt": []
+}

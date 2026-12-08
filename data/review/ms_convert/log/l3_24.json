@@ -1,0 +1,193 @@
+{
+ "ep": "l3_24",
+ "file": "assets/data/dialogues/R3/work/l3_24.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Rekan kerja"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Rakan sekerja"
+   },
+   "why": "Rekan kerja → Rakan sekerja"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Terus terang",
+    "deg-degan banget",
+    "Santai aja",
+    "Siapa yang bilang begitu",
+    "jangan-jangan",
+    "selamat bergabung"
+   ],
+   "after": [
+    "Terus terang",
+    "berdebar-debar gila",
+    "Rilek je",
+    "Siapa yang cakap macam tu",
+    "entah-entah",
+    "selamat menyertai"
+   ],
+   "why": "deg-degan banget→berdebar-debar gila, Santai aja→Rilek je, bilang begitu→cakap macam tu, jangan-jangan→entah-entah, bergabung→menyertai"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "Terus terang",
+     "ko": "솔직히 말해서 — 속마음을 털어놓기 전에"
+    },
+    {
+     "id": "deg-degan banget",
+     "ko": "엄청 떨린다, 두근두근하다 — 긴장될 때"
+    },
+    {
+     "id": "Santai aja",
+     "ko": "편하게 해요 — 긴장한 상대를 풀어 줄 때"
+    },
+    {
+     "id": "Siapa yang bilang begitu",
+     "ko": "누가 그래요? — 들은 소문의 출처를 물을 때"
+    },
+    {
+     "id": "jangan-jangan",
+     "ko": "설마, 혹시 — 불길한 짐작이 들 때"
+    },
+    {
+     "id": "selamat bergabung",
+     "ko": "합류를 환영해요 — 새로 온 사람을 맞을 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "Terus terang",
+     "ko": "솔직히 말해서 — 속마음을 털어놓기 전에"
+    },
+    {
+     "id": "berdebar-debar gila",
+     "ko": "엄청 떨린다, 두근두근하다 — 긴장될 때"
+    },
+    {
+     "id": "Rilek je",
+     "ko": "편하게 해요 — 긴장한 상대를 풀어 줄 때"
+    },
+    {
+     "id": "Siapa yang cakap macam tu",
+     "ko": "누가 그래요? — 들은 소문의 출처를 물을 때"
+    },
+    {
+     "id": "entah-entah",
+     "ko": "설마, 혹시 — 불길한 짐작이 들 때"
+    },
+    {
+     "id": "selamat menyertai",
+     "ko": "합류를 환영해요 — 새로 온 사람을 맞을 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "Permisi, Mbak, saya anak baru, duduknya di sini.",
+   "after": "Maaf, Kak, saya pekerja baru, tempat duduk saya kat sini.",
+   "why": "Permisi(부를 때) → Maaf, Mbak → Kak, anak baru → pekerja baru, duduknya di sini → tempat duduk saya kat sini"
+  },
+  {
+   "where": "turn 2",
+   "before": "Oh, {name}, ya? Selamat datang, silakan duduk.",
+   "after": "Oh, {name}, kan? Selamat datang, jemput duduk.",
+   "why": "ya → kan, silakan → jemput(권유)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Terima kasih, Mbak, mejanya rapi banget.",
+   "after": "Terima kasih, Kak, mejanya kemas sangat.",
+   "why": "Mbak → Kak, rapi → kemas, banget → sangat"
+  },
+  {
+   "where": "turn 4",
+   "before": "Itu meja bekas saya dulu, masih enak dipakai.",
+   "after": "Itu meja lama saya dulu, masih elok dipakai.",
+   "why": "bekas → lama, enak → elok"
+  },
+  {
+   "where": "turn 5",
+   "before": "Terus terang, saya deg-degan banget hari ini.",
+   "after": "Terus terang, saya berdebar-debar gila hari ini.",
+   "why": "deg-degan banget → berdebar-debar gila"
+  },
+  {
+   "where": "turn 6",
+   "before": "Santai aja, orang-orang di sini baik-baik kok.",
+   "after": "Rilek je, orang kat sini baik-baik je.",
+   "why": "Santai aja → Rilek je, di → kat, kok → je"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tapi katanya sang bos galak banget, ya, Mbak?",
+   "after": "Tapi katanya bos besar tu garang sangat, ya, Kak?",
+   "why": "sang bos → bos besar tu, galak(말레이에서 다른 뜻) → garang, banget → sangat, Mbak → Kak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Oh ya? Siapa yang bilang begitu?",
+   "after": "Oh ya? Siapa yang cakap macam tu?",
+   "why": "bilang begitu → cakap macam tu"
+  },
+  {
+   "where": "turn 9",
+   "before": "Satpam di bawah, katanya telat semenit langsung ditegur.",
+   "after": "Pak guard kat bawah, katanya lewat seminit terus kena tegur.",
+   "why": "Satpam → Pak guard, di → kat, telat → lewat, langsung ditegur → terus kena tegur"
+  },
+  {
+   "where": "turn 10",
+   "before": "Hmm, terus penampilannya kayak gimana katanya?",
+   "after": "Hmm, lepas tu macam mana rupa dia katanya?",
+   "why": "terus → lepas tu, penampilannya kayak gimana → macam mana rupa dia"
+  },
+  {
+   "where": "turn 11",
+   "before": "Rambut pendek, pakai kacamata, suka baju biru.",
+   "after": "Rambut pendek, pakai cermin mata, suka baju biru.",
+   "why": "kacamata → cermin mata"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kayak saya dong, kalau begitu?",
+   "after": "Macam saya lah, kalau macam tu?",
+   "why": "Kayak → Macam, dong → lah, begitu → macam tu"
+  },
+  {
+   "where": "turn 13",
+   "before": "Eh… jangan-jangan Mbak ini bosnya?",
+   "after": "Eh… entah-entah Kak ni bosnya?",
+   "why": "jangan-jangan → entah-entah, Mbak → Kak"
+  },
+  {
+   "where": "turn 14",
+   "before": "Betul, selamat bergabung di tim saya.",
+   "after": "Betul, selamat menyertai pasukan saya.",
+   "why": "bergabung → menyertai, tim → pasukan"
+  },
+  {
+   "where": "turn 15",
+   "before": "Aduh, maaf, Bu, saya nggak tahu!",
+   "after": "Aduh, maaf, Puan, saya tak tahu!",
+   "why": "Bu → Puan, nggak → tak"
+  },
+  {
+   "where": "turn 16",
+   "before": "Tenang, saya cuma galak sama yang telat.",
+   "after": "Rilek, saya cuma garang dengan yang lewat.",
+   "why": "Tenang → Rilek, galak → garang, sama → dengan, telat → lewat"
+  }
+ ],
+ "doubt": []
+}

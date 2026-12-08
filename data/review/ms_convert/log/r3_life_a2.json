@@ -1,0 +1,196 @@
+{
+ "ep": "r3_life_a2",
+ "file": "assets/data/dialogues/R3/life/r3_life_a2.json",
+ "turns": 13,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Keluhannya apa?",
+    "Sejak kapan?",
+    "Alergi"
+   ],
+   "after": [
+    "Apa simptomnya?",
+    "Sejak bila?",
+    "Alergi"
+   ],
+   "why": "Keluhannya apa → Apa simptomnya, Sejak kapan → Sejak bila"
+  },
+  {
+   "where": "turn 1",
+   "before": "Keluhannya apa, Kak? Di mana yang sakit?",
+   "after": "Apa simptomnya? Mana yang sakit?",
+   "why": "Keluhannya apa → Apa simptomnya, 성별 모를 상대에 Kak 제거"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Keluhannya apa = 증상이 뭐예요",
+   "after": "Apa simptomnya = 증상이 뭐예요",
+   "why": "Keluhannya apa → Apa simptomnya, 성별 모를 상대에 Kak 제거"
+  },
+  {
+   "where": "turn 1 tags",
+   "before": [
+    "expr:Keluhannya apa?"
+   ],
+   "after": [
+    "expr:Apa simptomnya?"
+   ],
+   "why": "Keluhannya apa → Apa simptomnya, 성별 모를 상대에 Kak 제거"
+  },
+  {
+   "where": "turn 2",
+   "before": "Perut sakit dan demam, Kak.",
+   "after": "Sakit perut dan demam, Kak.",
+   "why": "Perut sakit → Sakit perut"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "perut sakit = 배가 아프다",
+   "after": "sakit perut = 배가 아프다",
+   "why": "Perut sakit → Sakit perut"
+  },
+  {
+   "where": "turn 3",
+   "before": "Sejak kapan mulai terasa?",
+   "after": "Sejak bila mula rasa?",
+   "why": "Sejak kapan → Sejak bila, terasa → rasa"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "Sejak kapan = 언제부터",
+   "after": "Sejak bila = 언제부터",
+   "why": "Sejak kapan → Sejak bila, terasa → rasa"
+  },
+  {
+   "where": "turn 3 tags",
+   "before": [
+    "expr:Sejak kapan?"
+   ],
+   "after": [
+    "expr:Sejak bila?"
+   ],
+   "why": "Sejak kapan → Sejak bila, terasa → rasa"
+  },
+  {
+   "where": "turn 4",
+   "before": "Sejak makan jajanan pinggir jalan sore tadi.",
+   "after": "Sejak makan makanan tepi jalan petang tadi.",
+   "why": "jajanan pinggir jalan → makanan tepi jalan, sore → petang"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "jajanan pinggir jalan = 길거리 음식",
+   "after": "makanan tepi jalan = 길거리 음식",
+   "why": "jajanan pinggir jalan → makanan tepi jalan, sore → petang"
+  },
+  {
+   "where": "turn 5",
+   "before": "Coba sebutkan semua yang dimakan.",
+   "after": "Cuba sebut semua yang awak makan.",
+   "why": "Coba → Cuba, sebutkan → sebut, dimakan → awak makan"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "sebutkan = 말하다/열거하다",
+   "after": "sebut = 말하다/열거하다",
+   "why": "Coba → Cuba, sebutkan → sebut, dimakan → awak makan"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sate, bakso, martabak, es kelapa, dan siomay.",
+   "after": "Satay, mi bebola, murtabak, ais kelapa, dan siomai.",
+   "why": "sate → satay, bakso → mi bebola, martabak → murtabak, es → ais, siomay → siomai"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "사테, 박소, 마르타박, 코코넛 아이스, 시오마이요.",
+   "after": "사타이, 미 버볼라, 무르타박, 코코넛 아이스, 시오마이요.",
+   "why": "sate → satay, bakso → mi bebola, martabak → murtabak, es → ais, siomay → siomai"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "sate = 사테",
+   "after": "satay = 사타이",
+   "why": "sate → satay, bakso → mi bebola, martabak → murtabak, es → ais, siomay → siomai"
+  },
+  {
+   "where": "turn 7",
+   "before": "Semua itu dimakan dalam setengah hari?",
+   "after": "Semua tu dimakan dalam separuh hari?",
+   "why": "itu → tu, setengah → separuh"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "setengah hari = 반나절",
+   "after": "separuh hari = 반나절",
+   "why": "itu → tu, setengah → separuh"
+  },
+  {
+   "where": "turn 8",
+   "before": "Iya Kak, lagi tur makan, waktunya mepet.",
+   "after": "Ya Kak, tengah buat jelajah makan, masa terhad.",
+   "why": "Iya → Ya, lagi tur → tengah buat jelajah, waktunya mepet → masa terhad"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "mepet = 빠듯하다",
+   "after": "terhad = 빠듯하다",
+   "why": "Iya → Ya, lagi tur → tengah buat jelajah, waktunya mepet → masa terhad"
+  },
+  {
+   "where": "turn 9",
+   "before": "Ada alergi obat atau makanan?",
+   "after": "Ada alergi ubat atau makanan?",
+   "why": "obat → ubat"
+  },
+  {
+   "where": "turn 10",
+   "before": "Nggak ada, Kak. Perlu rawat inap?",
+   "after": "Tak ada, Kak. Perlu dimasukkan ke wad?",
+   "why": "Nggak → Tak, rawat inap → dimasukkan ke wad"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "rawat inap = 입원",
+   "after": "masuk wad = 입원",
+   "why": "Nggak → Tak, rawat inap → dimasukkan ke wad"
+  },
+  {
+   "where": "turn 11",
+   "before": "Mungkin tidak, dokter segera datang.",
+   "after": "Mungkin tidak, doktor akan datang sekejap lagi.",
+   "why": "dokter → doktor, segera → sekejap lagi"
+  },
+  {
+   "where": "turn 11 note",
+   "before": "segera = 곧",
+   "after": "sekejap lagi = 곧",
+   "why": "dokter → doktor, segera → sekejap lagi"
+  },
+  {
+   "where": "turn 12",
+   "before": "Boleh minta air putih, Kak?",
+   "after": "Boleh minta air kosong, Kak?",
+   "why": "air putih → air kosong(말레이 표현)"
+  },
+  {
+   "where": "turn 12 note",
+   "before": "air putih = 생수",
+   "after": "air kosong = 생수",
+   "why": "air putih → air kosong(말레이 표현)"
+  },
+  {
+   "where": "turn 13",
+   "before": "Boleh, tapi es kelapa sudah cukup ya.",
+   "after": "Boleh, tapi ais kelapa dah cukup ye.",
+   "why": "es → ais, sudah → dah, ya → ye"
+  }
+ ],
+ "doubt": [
+  "턴 6·13: es kelapa → ais kelapa 로 유지(코코넛 빙수·셰이크) — ko '코코넛 아이스' 그대로",
+  "턴 1: 환자 성별이 불명이라 간호사 대사의 Kak 호칭을 뺌"
+ ]
+}

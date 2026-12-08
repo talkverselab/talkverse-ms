@@ -1,0 +1,221 @@
+{
+ "ep": "l3_27",
+ "file": "assets/data/dialogues/R3/work/l3_27.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "축구 결승을 두고 Raka 와 내기하는 대화",
+   "after": "축구 결승을 두고 Amir 와 내기하는 대화",
+   "why": "Raka → Amir"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Raka"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Amir"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "pegang tim mana",
+    "jarang kalah",
+    "berani taruhan nggak",
+    "Jangan nyesel, lho",
+    "Nggak bakal",
+    "senyum-senyum sendiri",
+    "Curang kamu"
+   ],
+   "after": [
+    "sokong pasukan mana",
+    "jarang kalah",
+    "berani bertaruh tak",
+    "Jangan menyesal, tau",
+    "Tak akan",
+    "senyum-senyum sendiri",
+    "Kau curang"
+   ],
+   "why": "pegang tim→sokong pasukan, nggak→tak, nyesel→menyesal, Nggak bakal→Tak akan, Curang kamu→Kau curang"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "pegang tim mana",
+     "ko": "어느 팀 편이야? — 응원하는 팀을 물을 때"
+    },
+    {
+     "id": "jarang kalah",
+     "ko": "좀처럼 안 진다 — jarang 으로 '드물게'를 말할 때"
+    },
+    {
+     "id": "berani taruhan nggak",
+     "ko": "내기할 자신 있어? — 내기를 걸 때"
+    },
+    {
+     "id": "Jangan nyesel, lho",
+     "ko": "후회하지 마 — 미리 경고할 때"
+    },
+    {
+     "id": "Nggak bakal",
+     "ko": "절대 안 그래 — 그럴 일 없다고 잘라 말할 때"
+    },
+    {
+     "id": "senyum-senyum sendiri",
+     "ko": "혼자 실실 웃다 — 수상하게 웃는 사람을 가리킬 때"
+    },
+    {
+     "id": "Curang kamu",
+     "ko": "너 반칙이야 — 상대가 치사하게 굴 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "sokong pasukan mana",
+     "ko": "어느 팀 편이야? — 응원하는 팀을 물을 때"
+    },
+    {
+     "id": "jarang kalah",
+     "ko": "좀처럼 안 진다 — jarang 으로 '드물게'를 말할 때"
+    },
+    {
+     "id": "berani bertaruh tak",
+     "ko": "내기할 자신 있어? — 내기를 걸 때"
+    },
+    {
+     "id": "Jangan menyesal, tau",
+     "ko": "후회하지 마 — 미리 경고할 때"
+    },
+    {
+     "id": "Tak akan",
+     "ko": "절대 안 그래 — 그럴 일 없다고 잘라 말할 때"
+    },
+    {
+     "id": "senyum-senyum sendiri",
+     "ko": "혼자 실실 웃다 — 수상하게 웃는 사람을 가리킬 때"
+    },
+    {
+     "id": "Kau curang",
+     "ko": "너 반칙이야 — 상대가 치사하게 굴 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, final nanti malam kamu pegang tim mana?",
+   "after": "{name}, perlawanan akhir malam ni kau sokong pasukan mana?",
+   "why": "final → perlawanan akhir, kamu → kau, pegang tim → sokong pasukan"
+  },
+  {
+   "where": "turn 2",
+   "before": "Tim merah dong, mereka jarang kalah musim ini.",
+   "after": "Pasukan merah lah, diorang jarang kalah musim ni.",
+   "why": "Tim → Pasukan, dong → lah, mereka → diorang, ini → ni"
+  },
+  {
+   "where": "turn 3",
+   "before": "Ah, tim biru lebih kuat, apalagi di sisi kiri.",
+   "after": "Ah, pasukan biru lebih kuat, terutama di sayap kiri.",
+   "why": "tim → pasukan, apalagi di sisi → terutama di sayap"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tapi striker merah selalu muncul di menit akhir.",
+   "after": "Tapi penyerang merah selalu muncul di minit akhir.",
+   "why": "striker → penyerang, menit → minit"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kalau biru kalah, pelatihnya pasti dipecat besok pagi.",
+   "after": "Kalau biru kalah, jurulatihnya mesti dipecat esok pagi.",
+   "why": "pelatih → jurulatih, pasti → mesti, besok → esok"
+  },
+  {
+   "where": "turn 6",
+   "before": "Yakin banget kamu, berani taruhan nggak?",
+   "after": "Yakin gila kau, berani bertaruh tak?",
+   "why": "banget → gila, kamu → kau, taruhan nggak → bertaruh tak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Berani! Yang kalah traktir bakso seminggu.",
+   "after": "Berani! Yang kalah belanja mi bebola seminggu.",
+   "why": "traktir → belanja, bakso → mi bebola"
+  },
+  {
+   "where": "turn 7 ko",
+   "before": "있지! 지는 사람이 일주일 동안 박소 사기.",
+   "after": "있지! 지는 사람이 일주일 동안 미 버볼라 사기.",
+   "why": "traktir → belanja, bakso → mi bebola"
+  },
+  {
+   "where": "turn 8",
+   "before": "Seminggu penuh, ya? Jangan nyesel, lho.",
+   "after": "Seminggu penuh, ye? Jangan menyesal, tau.",
+   "why": "ya → ye, nyesel, lho → menyesal, tau"
+  },
+  {
+   "where": "turn 9",
+   "before": "Nggak bakal, aku pegang biru, kamu merah.",
+   "after": "Tak akan, aku sokong biru, kau merah.",
+   "why": "Nggak bakal → Tak akan, pegang → sokong, kamu → kau"
+  },
+  {
+   "where": "turn 10",
+   "before": "Oke, sepakat, kita salaman dulu.",
+   "after": "Okey, setuju, kita bersalam dulu.",
+   "why": "Oke → Okey, sepakat → setuju, salaman → bersalam"
+  },
+  {
+   "where": "turn 11",
+   "before": "Kok kamu senyum-senyum sendiri sih dari tadi?",
+   "after": "Kenapa kau senyum-senyum sendiri dari tadi?",
+   "why": "Kok kamu ... sih → Kenapa kau"
+  },
+  {
+   "where": "turn 12",
+   "before": "Soalnya finalnya udah main semalam, itu siaran ulang.",
+   "after": "Sebab perlawanan akhir tu dah main malam tadi, ni siaran ulangan.",
+   "why": "Soalnya → Sebab, udah → dah, semalam(=어제) → malam tadi, siaran ulang → siaran ulangan"
+  },
+  {
+   "where": "turn 13",
+   "before": "Hah? Terus siapa yang menang?",
+   "after": "Hah? Lepas tu siapa yang menang?",
+   "why": "Terus → Lepas tu"
+  },
+  {
+   "where": "turn 14",
+   "before": "Merah, dua kosong, golnya di menit akhir.",
+   "after": "Merah, dua kosong, gol di minit akhir.",
+   "why": "menit → minit"
+  },
+  {
+   "where": "turn 15",
+   "before": "Curang kamu! Ini namanya penipuan!",
+   "after": "Kau curang! Ni namanya penipuan!",
+   "why": "Curang kamu → Kau curang, Ini → Ni"
+  },
+  {
+   "where": "turn 16",
+   "before": "Baksonya mulai besok siang, ya.",
+   "after": "Mi bebola mulai esok tengah hari, ye.",
+   "why": "Baksonya → Mi bebola, besok siang → esok tengah hari, ya → ye"
+  },
+  {
+   "where": "turn 16 ko",
+   "before": "박소는 내일 점심부터다.",
+   "after": "미 버볼라는 내일 점심부터다.",
+   "why": "Baksonya → Mi bebola, besok siang → esok tengah hari, ya → ye"
+  }
+ ],
+ "doubt": []
+}

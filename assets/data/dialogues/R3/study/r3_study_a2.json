@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r3_study_a2",
  "island": "study",
  "kind": "short",
  "title": "교환학생 면접",
  "emoji": "🌏",
- "scene": "교환학생 선발 면접. 면접관 Dimas가 한국어로 질문을 던진다",
+ "scene": "교환학생 선발 면접. 면접관 Hafiz가 한국어로 질문을 던진다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 6,
@@ -20,8 +21,8 @@
   "study"
  ],
  "expressions": [
-  "Ceritakan tentang diri Anda",
-  "Alasannya",
+  "Ceritakan tentang diri anda",
+  "Sebabnya",
   "Pengalaman"
  ],
  "region": "R3",
@@ -29,10 +30,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Ceritakan tentang diri Anda.",
+   "id": "Ceritakan tentang diri anda.",
    "rd": "쯔리따깐 뜬땅 디리 안다.",
    "ko": "자기소개 해 보세요.",
-   "note": "Ceritakan tentang diri Anda = 자기소개하세요",
+   "note": "Ceritakan tentang diri anda = 자기소개하세요",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -51,10 +52,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Nama saya {name}, mahasiswa tahun ketiga.",
+   "id": "Nama saya {name}, pelajar universiti tahun ketiga.",
    "rd": "나마 사야 {name}, 마하시솨 따훈 끄띠가.",
    "ko": "저는 {name}이고, 3학년 학생입니다.",
-   "note": "mahasiswa = 대학생",
+   "note": "pelajar universiti = 대학생",
    "emotion": "nervous",
    "tags": [],
    "lemmas": [
@@ -83,10 +84,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Alasannya memilih universitas di Korea?",
+   "id": "Apa sebabnya anda memilih universiti di Korea?",
    "rd": "알라산냐 므밀리흐 우니프르시따스 디 꼬레아?",
    "ko": "한국 대학을 고른 이유는요?",
-   "note": "Alasannya = 이유",
+   "note": "Sebabnya = 이유",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -152,10 +153,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Pertanyaan berikutnya jawab dalam bahasa Korea.",
+   "id": "Soalan seterusnya jawab dalam bahasa Korea.",
    "rd": "쁘르따냐안 브리꿋냐 자왑 달람 바하사 꼬레아.",
    "ko": "다음 질문은 한국어로 답해 보세요.",
-   "note": "berikutnya = 다음",
+   "note": "seterusnya = 다음",
    "emotion": "teasing",
    "tags": [],
    "lemmas": [
@@ -184,10 +185,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Saya belum siap sama sekali, Pak.",
+   "id": "Saya belum bersedia sama sekali, Encik.",
    "rd": "사야 블룸 시압 사마 스깔리, 빡.",
    "ko": "전혀 준비가 안 됐어요.",
-   "note": "belum siap = 아직 준비 안 됨",
+   "note": "belum bersedia = 아직 준비 안 됨",
    "emotion": "panicked",
    "tags": [
     "twist"
@@ -213,10 +214,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Mudah saja, makanan favorit Anda apa?",
+   "id": "Mudah sahaja, apa makanan kegemaran anda?",
    "rd": "무다흐 사자, 마까난 파포릿 안다 아빠?",
    "ko": "쉬운 질문이에요, 좋아하는 음식이 뭐예요?",
-   "note": "makanan favorit = 좋아하는 음식",
+   "note": "makanan kegemaran = 좋아하는 음식",
    "emotion": "warm",
    "tags": [],
    "lemmas": [
@@ -245,7 +246,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Saya suka kantor... maksudnya kantor?",
+   "id": "Saya suka pejabat... maksudnya pejabat?",
    "rd": "사야 수까 깐또르... 막숫냐 깐또르?",
    "ko": "저는 사무실을 좋아해요... 사무실이요?",
    "note": "maksudnya = 그러니까",
@@ -272,10 +273,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Tadi Anda bilang suka kantor.",
+   "id": "Tadi anda kata suka pejabat.",
    "rd": "따디 안다 빌랑 수까 깐또르.",
    "ko": "방금 사무실을 좋아한다고 하셨어요.",
-   "note": "bilang = 말하다",
+   "note": "kata = 말하다",
    "emotion": "laughing",
    "tags": [],
    "lemmas": [
@@ -304,10 +305,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Mungkin itu tanda cocok kerja di kantor.",
+   "id": "Mungkin itu tanda sesuai kerja di pejabat.",
    "rd": "뭉낀 이뚜 딴다 쪼쪽 끄르자 디 깐또르.",
    "ko": "오히려 사무직에 딱 맞는다는 신호인 것 같아요.",
-   "note": "cocok = 딱 맞다",
+   "note": "sesuai = 딱 맞다",
    "emotion": "teasing",
    "tags": [],
    "lemmas": [
@@ -341,7 +342,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Jawaban kreatif, saya catat.",
+   "id": "Jawapan kreatif, saya catat.",
    "rd": "자와반 끄르아띠프, 사야 짜땃.",
    "ko": "창의적인 답이네요, 적어 둘게요.",
    "note": "kreatif = 창의적인",
@@ -368,10 +369,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Itu nilai plus atau minus, Pak?",
+   "id": "Itu markah tambah atau tolak, Encik?",
    "rd": "이뚜 닐라이 쁘루스 아따우 미누스, 빡?",
    "ko": "가산점인가요, 감점인가요?",
-   "note": "nilai plus = 가산점",
+   "note": "markah tambah = 가산점",
    "emotion": "worried",
    "tags": [],
    "lemmas": [
@@ -395,10 +396,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Hasilnya minggu depan. Terus belajar ya.",
+   "id": "Keputusannya minggu depan. Teruskan belajar ye.",
    "rd": "하실냐 밍구 드빤. 뜨루스 블라자르 야.",
    "ko": "결과는 다음 주예요. 계속 공부하세요.",
-   "note": "hasilnya = 결과",
+   "note": "keputusan = 결과",
    "emotion": "warm",
    "tags": [],
    "lemmas": [

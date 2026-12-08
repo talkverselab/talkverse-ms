@@ -1,0 +1,189 @@
+{
+ "ep": "r3_travel_a1",
+ "file": "assets/data/dialogues/R3/travel/r3_travel_a1.json",
+ "turns": 13,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kehilangan paspor",
+    "Terakhir kali",
+    "Laporan"
+   ],
+   "after": [
+    "Kehilangan pasport",
+    "Kali terakhir",
+    "Laporan"
+   ],
+   "why": "paspor → pasport, Terakhir kali → Kali terakhir"
+  },
+  {
+   "where": "turn 1",
+   "before": "Saya kehilangan paspor, pesawat tinggal dua jam.",
+   "after": "Saya kehilangan pasport, kapal terbang tinggal dua jam.",
+   "why": "paspor → pasport, pesawat → kapal terbang"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Kehilangan paspor = 여권을 잃다",
+   "after": "Kehilangan pasport = 여권을 잃다",
+   "why": "paspor → pasport, pesawat → kapal terbang"
+  },
+  {
+   "where": "turn 1 tags",
+   "before": [
+    "expr:Kehilangan paspor"
+   ],
+   "after": [
+    "expr:Kehilangan pasport"
+   ],
+   "why": "paspor → pasport, pesawat → kapal terbang"
+  },
+  {
+   "where": "turn 2",
+   "before": "Tenang, Kak. Terakhir kali lihat di mana?",
+   "after": "Bertenang. Kali terakhir nampak kat mana?",
+   "why": "Tenang, Kak → Bertenang(성별 불명 호칭 제거), Terakhir kali → Kali terakhir"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "Terakhir kali = 마지막으로",
+   "after": "Kali terakhir = 마지막으로",
+   "why": "Tenang, Kak → Bertenang(성별 불명 호칭 제거), Terakhir kali → Kali terakhir"
+  },
+  {
+   "where": "turn 2 tags",
+   "before": [
+    "expr:Terakhir kali"
+   ],
+   "after": [
+    "expr:Kali terakhir"
+   ],
+   "why": "Tenang, Kak → Bertenang(성별 불명 호칭 제거), Terakhir kali → Kali terakhir"
+  },
+  {
+   "where": "turn 3",
+   "before": "Di atas koper, di konter check-in.",
+   "after": "Atas beg, kat kaunter daftar masuk.",
+   "why": "koper → beg, konter check-in → kaunter daftar masuk"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "konter check-in = 체크인 카운터",
+   "after": "kaunter daftar masuk = 체크인 카운터",
+   "why": "koper → beg, konter check-in → kaunter daftar masuk"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kopernya sudah dititipkan?",
+   "after": "Begnya dah diserahkan?",
+   "why": "Kopernya sudah dititipkan → Begnya dah diserahkan"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "dititipkan = 맡기다",
+   "after": "diserahkan = 맡기다",
+   "why": "Kopernya sudah dititipkan → Begnya dah diserahkan"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sudah, Kak. Mungkin paspor ikut masuk.",
+   "after": "Dah, Cik. Mungkin pasport masuk sekali.",
+   "why": "Sudah → Dah, Kak → Cik, ikut masuk → masuk sekali"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "ikut masuk = 같이 들어가다",
+   "after": "masuk sekali = 같이 들어가다",
+   "why": "Sudah → Dah, Kak → Cik, ikut masuk → masuk sekali"
+  },
+  {
+   "where": "turn 6",
+   "before": "Saya hubungi bagian bagasi sekarang.",
+   "after": "Saya hubungi bahagian bagasi sekarang.",
+   "why": "bagian → bahagian"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "bagian bagasi = 수하물 부서",
+   "after": "bahagian bagasi = 수하물 부서",
+   "why": "bagian → bahagian"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kalau nggak ketemu gimana, Kak?",
+   "after": "Kalau tak jumpa macam mana, Cik?",
+   "why": "nggak ketemu gimana → tak jumpa macam mana, Kak → Cik"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "nggak ketemu = 못 찾다",
+   "after": "tak jumpa = 못 찾다",
+   "why": "nggak ketemu gimana → tak jumpa macam mana, Kak → Cik"
+  },
+  {
+   "where": "turn 8",
+   "before": "Perlu laporan polisi dan surat darurat kedutaan.",
+   "after": "Perlu laporan polis dan surat kecemasan kedutaan.",
+   "why": "polisi → polis, darurat → kecemasan"
+  },
+  {
+   "where": "turn 9",
+   "before": "Itu bisa makan waktu berapa hari?",
+   "after": "Itu boleh ambil masa berapa hari?",
+   "why": "bisa(독) → boleh, makan waktu → ambil masa"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "makan waktu = 시간이 걸리다",
+   "after": "ambil masa = 시간이 걸리다",
+   "why": "bisa(독) → boleh, makan waktu → ambil masa"
+  },
+  {
+   "where": "turn 10",
+   "before": "Ada telepon dari bagasi.",
+   "after": "Ada telefon dari bahagian bagasi.",
+   "why": "telepon → telefon, bagasi → bahagian bagasi"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "telepon = 전화",
+   "after": "telefon = 전화",
+   "why": "telepon → telefon, bagasi → bahagian bagasi"
+  },
+  {
+   "where": "turn 11",
+   "before": "Ketemu paspornya, Kak?",
+   "after": "Pasport dah jumpa, Cik?",
+   "why": "Ketemu paspornya → Pasport dah jumpa, Kak → Cik"
+  },
+  {
+   "where": "turn 11 note",
+   "before": "ketemu = 찾다",
+   "after": "jumpa = 찾다",
+   "why": "Ketemu paspornya → Pasport dah jumpa, Kak → Cik"
+  },
+  {
+   "where": "turn 12",
+   "before": "Ketemu, tapi koper naik pesawat ke pulau lain.",
+   "after": "Jumpa, tapi beg naik kapal terbang ke pulau lain.",
+   "why": "Ketemu → Jumpa, koper → beg, pesawat → kapal terbang"
+  },
+  {
+   "where": "turn 13",
+   "before": "Saya mau ke Seoul!",
+   "after": "Saya nak ke Seoul!",
+   "why": "mau → nak"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "mau ke = ~로 가다",
+   "after": "nak ke = ~로 가다",
+   "why": "mau → nak"
+  }
+ ],
+ "doubt": [
+  "턴 2: 성별 불명인 손님에게 Kak 을 쓰지 않고 호칭 생략"
+ ]
+}

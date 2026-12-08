@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r3_love_a2",
  "island": "love",
  "kind": "short",
@@ -22,16 +23,16 @@
  "expressions": [
   "Jangan lupa",
   "Kalau ditanya",
-  "Pokoknya"
+  "Pendek kata"
  ],
  "region": "R3",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Jangan lupa, ayah dipanggil Pak.",
+   "id": "Jangan lupa, panggil ayah aku Pak Cik.",
    "rd": "장안 루빠, 아야흐 디빵길 빡.",
-   "ko": "잊지 마, 아빠는 팍이라고 불러.",
+   "ko": "잊지 마, 우리 아빠는 '팍 칙(Pak Cik)'이라고 불러.",
    "note": "Jangan lupa = 잊지 마",
    "emotion": "nervous",
    "tags": [],
@@ -61,10 +62,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Ada lagi yang harus hati-hati?",
+   "id": "Ada lagi yang kena berhati-hati?",
    "rd": "아다 라기 양 하루스 하띠-하띠?",
    "ko": "또 조심할 거 있어?",
-   "note": "hati-hati = 조심하다",
+   "note": "berhati-hati = 조심하다",
    "emotion": "nervous",
    "tags": [],
    "lemmas": [
@@ -93,7 +94,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Kalau ditanya kerjaan, jawab tenang dan jelas.",
+   "id": "Kalau ditanya pasal kerja, jawab dengan tenang dan jelas.",
    "rd": "깔라우 디따냐 끄르자안, 자왑 뜨낭 단 즐라스.",
    "ko": "직업 물으시면 차분하고 분명하게 대답해.",
    "note": "Kalau ditanya = 만약 물으면",
@@ -132,7 +133,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Kalau ditanya gaji?",
+   "id": "Kalau ditanya pasal gaji?",
    "rd": "깔라우 디따냐 가지?",
    "ko": "월급 물으시면?",
    "note": "gaji = 월급",
@@ -156,7 +157,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Senyum aja, terus puji masakan ibu.",
+   "id": "Senyum je, lepas tu puji masakan mak.",
    "rd": "스늄 아자, 뜨루스 뿌지 마사깐 이부.",
    "ko": "웃으면서 엄마 요리 칭찬해.",
    "note": "puji = 칭찬하다",
@@ -183,10 +184,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Kalau masakannya pedas banget gimana?",
+   "id": "Kalau masakannya pedas gila macam mana?",
    "rd": "깔라우 마사깐냐 뻬다스 방읏 기마나?",
    "ko": "요리가 엄청 매우면 어떡해?",
-   "note": "pedas banget = 엄청 맵다",
+   "note": "pedas gila = 엄청 맵다",
    "emotion": "worried",
    "tags": [
     "twist"
@@ -217,13 +218,13 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Pokoknya habiskan semua, itu tes pertama.",
+   "id": "Pendek kata habiskan semua, itu ujian pertama.",
    "rd": "뽀꼭냐 하비스깐 스무아, 이뚜 뜨스 쁘르따마.",
    "ko": "무조건 다 먹어, 그게 첫 번째 시험이야.",
-   "note": "Pokoknya = 어쨌든/무조건",
+   "note": "Pendek kata = 어쨌든/무조건",
    "emotion": "serious",
    "tags": [
-    "expr:Pokoknya"
+    "expr:Pendek kata"
    ],
    "lemmas": [
     [
@@ -256,10 +257,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Tesnya ada berapa?",
+   "id": "Ada berapa ujian?",
    "rd": "뜨스냐 아다 브라빠?",
    "ko": "시험이 몇 개야?",
-   "note": "tes = 시험",
+   "note": "ujian = 시험",
    "emotion": "panicked",
    "tags": [],
    "lemmas": [
@@ -283,7 +284,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Tiga. Makan, catur sama ayah, karaoke sama nenek.",
+   "id": "Tiga. Makan, main catur dengan ayah, karaoke dengan nenek.",
    "rd": "띠가. 마깐, 짜뚜르 사마 아야흐, 까라오끄 사마 네넥.",
    "ko": "세 개. 밥, 아빠랑 체스, 할머니랑 노래방.",
    "note": "catur = 체스",
@@ -325,10 +326,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Aku nggak bisa main catur.",
+   "id": "Aku tak reti main catur.",
    "rd": "아꾸 응각 비사 마인 짜뚜르.",
    "ko": "나 체스 못 둬.",
-   "note": "nggak bisa = 못 하다",
+   "note": "tak reti = 못 하다",
    "emotion": "panicked",
    "tags": [],
    "lemmas": [
@@ -357,7 +358,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Ayah juga selalu kalah.",
+   "id": "Ayah pun selalu kalah.",
    "rd": "아야흐 주가 슬랄루 깔라흐.",
    "ko": "아빠도 맨날 져.",
    "note": "selalu kalah = 항상 지다",
@@ -384,7 +385,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Terus siapa yang menang?",
+   "id": "Habis tu siapa yang menang?",
    "rd": "뜨루스 시아빠 양 므낭?",
    "ko": "그럼 누가 이겨?",
    "note": "menang = 이기다",
@@ -406,7 +407,7 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Nenek. Lagunya juga bagus banget.",
+   "id": "Nenek. Nyanyian dia pun hebat gila.",
    "rd": "네넥. 라구냐 주가 바구스 방읏.",
    "ko": "할머니. 노래도 진짜 잘하셔.",
    "note": "nenek = 할머니",

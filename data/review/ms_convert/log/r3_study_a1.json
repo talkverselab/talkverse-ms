@@ -1,0 +1,144 @@
+{
+ "ep": "r3_study_a1",
+ "file": "assets/data/dialogues/R3/study/r3_study_a1.json",
+ "turns": 13,
+ "same": 2,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "지도교수 면담. Bu Sri 교수가 초고를 빨간 펜으로 가득 채워 돌려준다",
+   "after": "지도교수 면담. Puan Rosnah 교수가 초고를 빨간 펜으로 가득 채워 돌려준다",
+   "why": "Bu Sri → Puan Rosnah(교수라 Mak Cik 대신 Puan)"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Bu Sri"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Puan Rosnah"
+   },
+   "why": "인물 이름 표(교수라 Puan)"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Menurut Ibu",
+    "Perlu diperbaiki",
+    "Kalau boleh saya jelaskan"
+   ],
+   "after": [
+    "Menurut Puan",
+    "Perlu diperbaiki",
+    "Kalau boleh saya jelaskan"
+   ],
+   "why": "Menurut Ibu → Menurut Puan"
+  },
+  {
+   "where": "turn 1",
+   "before": "Saya sudah baca draf skripsi sampai selesai.",
+   "after": "Saya dah baca draf tesis sampai habis.",
+   "why": "sudah → dah, skripsi → tesis, selesai → habis"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "draf skripsi = 논문 초고",
+   "after": "draf tesis = 논문 초고",
+   "why": "sudah → dah, skripsi → tesis, selesai → habis"
+  },
+  {
+   "where": "turn 2",
+   "before": "Menurut Ibu, perlu diperbaiki banyak?",
+   "after": "Menurut Puan, perlu diperbaiki banyak?",
+   "why": "Ibu → Puan"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "Menurut Ibu = 교수님 생각에",
+   "after": "Menurut Puan = 교수님 생각에",
+   "why": "Ibu → Puan"
+  },
+  {
+   "where": "turn 2 tags",
+   "before": [
+    "expr:Menurut Ibu"
+   ],
+   "after": [
+    "expr:Menurut Puan"
+   ],
+   "why": "Ibu → Puan"
+  },
+  {
+   "where": "turn 3",
+   "before": "Hampir setiap paragraf ada catatan merah.",
+   "after": "Hampir setiap perenggan ada catatan merah.",
+   "why": "paragraf → perenggan"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "paragraf = 문단",
+   "after": "perenggan = 문단",
+   "why": "paragraf → perenggan"
+  },
+  {
+   "where": "turn 6",
+   "before": "Lalu apa yang perlu diperbaiki?",
+   "after": "Jadi apa yang perlu diperbaiki?",
+   "why": "Lalu → Jadi"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kalimatnya terlalu indah untuk tulisan akademik.",
+   "after": "Ayatnya terlalu indah untuk tulisan akademik.",
+   "why": "Kalimatnya → Ayatnya"
+  },
+  {
+   "where": "turn 8",
+   "before": "Dulu saya bermimpi jadi novelis.",
+   "after": "Dulu saya bermimpi nak jadi novelis.",
+   "why": "입말 nak 추가"
+  },
+  {
+   "where": "turn 9",
+   "before": "Bab dua mulai dengan hujan di jendela, kelihatan.",
+   "after": "Bab dua bermula dengan hujan di tingkap, kelihatan jelas.",
+   "why": "mulai → bermula, jendela → tingkap"
+  },
+  {
+   "where": "turn 10",
+   "before": "Saya akan buat kalimatnya lebih kering.",
+   "after": "Saya akan jadikan ayatnya lebih kering.",
+   "why": "buat kalimatnya → jadikan ayatnya"
+  },
+  {
+   "where": "turn 11",
+   "before": "Skripsi perbaiki, tapi draf ini jangan dibuang.",
+   "after": "Baiki tesis itu, tapi draf ini jangan dibuang.",
+   "why": "Skripsi perbaiki → Baiki tesis itu"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kenapa, Bu?",
+   "after": "Kenapa, Puan?",
+   "why": "Bu → Puan"
+  },
+  {
+   "where": "turn 13",
+   "before": "Saya penasaran sama akhir ceritanya.",
+   "after": "Saya ingin tahu pengakhiran ceritanya.",
+   "why": "penasaran sama → ingin tahu, akhir → pengakhiran"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "penasaran = 궁금하다",
+   "after": "ingin tahu = 궁금하다",
+   "why": "penasaran sama → ingin tahu, akhir → pengakhiran"
+  }
+ ],
+ "doubt": [
+  "Bu Sri → Puan Rosnah: 지도교수라 표의 Mak Cik 대신 Puan 호칭 사용(이름 Rosnah 은 표 그대로)",
+  "턴 13: penasaran 대응어를 ingin tahu 로 둠"
+ ]
+}

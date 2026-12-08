@@ -1,0 +1,217 @@
+{
+ "ep": "l3_25",
+ "file": "assets/data/dialogues/R3/work/l3_25.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "퇴근 뒤 한잔하자는 Dimas 와의 대화",
+   "after": "퇴근 뒤 한잔하자는 Hafiz 와의 대화",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "kick",
+   "before": "한잔은 술이 아니라 첸돌이었고, 디마스는 내 입사 한 달째 날을 혼자 기억하고 있었다",
+   "after": "한잔은 술이 아니라 첸돌이었고, 하피즈는 내 입사 한 달째 날을 혼자 기억하고 있었다",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "nggak kuat minum",
+    "Bilang dong dari tadi",
+    "kamu duluan aja",
+    "aku susul",
+    "pas banget buat",
+    "aku yang traktir",
+    "Kalau gitu"
+   ],
+   "after": [
+    "tak tahan minum",
+    "Cakaplah dari tadi",
+    "kau pergi dulu je",
+    "aku menyusul",
+    "sesuai sangat untuk",
+    "aku belanja",
+    "Kalau macam tu"
+   ],
+   "why": "nggak kuat→tak tahan, Bilang dong→Cakaplah, aja→je, traktir→belanja, Kalau gitu→Kalau macam tu"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "nggak kuat minum",
+     "ko": "술을 못 마신다, 술이 약하다 — 술자리를 사양할 때"
+    },
+    {
+     "id": "Bilang dong dari tadi",
+     "ko": "진작 말하지 — 뒤늦게 알고 가볍게 타박할 때"
+    },
+    {
+     "id": "kamu duluan aja",
+     "ko": "너 먼저 가 — 먼저 가라고 할 때"
+    },
+    {
+     "id": "aku susul",
+     "ko": "내가 뒤따라갈게 — 나중에 합류하겠다고 할 때"
+    },
+    {
+     "id": "pas banget buat",
+     "ko": "~에 딱이다 — 안성맞춤이라고 할 때"
+    },
+    {
+     "id": "aku yang traktir",
+     "ko": "내가 쏠게 — 한턱내겠다고 할 때"
+    },
+    {
+     "id": "Kalau gitu",
+     "ko": "그렇다면 — 상대 말을 받아 결론을 낼 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "tak tahan minum",
+     "ko": "술을 못 마신다, 술이 약하다 — 술자리를 사양할 때"
+    },
+    {
+     "id": "Cakaplah dari tadi",
+     "ko": "진작 말하지 — 뒤늦게 알고 가볍게 타박할 때"
+    },
+    {
+     "id": "kau pergi dulu je",
+     "ko": "너 먼저 가 — 먼저 가라고 할 때"
+    },
+    {
+     "id": "aku menyusul",
+     "ko": "내가 뒤따라갈게 — 나중에 합류하겠다고 할 때"
+    },
+    {
+     "id": "sesuai sangat untuk",
+     "ko": "~에 딱이다 — 안성맞춤이라고 할 때"
+    },
+    {
+     "id": "aku belanja",
+     "ko": "내가 쏠게 — 한턱내겠다고 할 때"
+    },
+    {
+     "id": "Kalau macam tu",
+     "ko": "그렇다면 — 상대 말을 받아 결론을 낼 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, pulang kerja minum dulu, yuk!",
+   "after": "{name}, balik kerja jom minum dulu!",
+   "why": "pulang → balik, yuk → jom"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aduh, aku nggak kuat minum, segelas aja udah mabuk.",
+   "after": "Aduh, aku tak tahan minum, segelas je dah mabuk.",
+   "why": "nggak kuat → tak tahan, aja udah → je dah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Mabuk apaan, kita minum es cendol di depan kantor.",
+   "after": "Mabuk apa pulak, kita minum ais cendol depan pejabat.",
+   "why": "apaan → apa pulak, es → ais, kantor → pejabat"
+  },
+  {
+   "where": "turn 4",
+   "before": "Oh, es cendol! Bilang dong dari tadi.",
+   "after": "Oh, ais cendol! Cakaplah dari tadi.",
+   "why": "es → ais, Bilang dong → Cakaplah"
+  },
+  {
+   "where": "turn 5",
+   "before": "Makanya jangan mikir yang aneh-aneh dulu.",
+   "after": "Sebab tu jangan fikir yang pelik-pelik dulu.",
+   "why": "Makanya → Sebab tu, mikir → fikir, aneh-aneh → pelik-pelik"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tapi laporanku belum selesai, kamu duluan aja.",
+   "after": "Tapi laporan aku belum siap, kau pergi dulu je.",
+   "why": "selesai → siap, kamu duluan aja → kau pergi dulu je"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak seru sendirian, aku tunggu di parkiran sepeda.",
+   "after": "Tak best sorang-sorang, aku tunggu kat tempat parking basikal.",
+   "why": "Nggak seru sendirian → Tak best sorang-sorang, parkiran sepeda → tempat parking basikal"
+  },
+  {
+   "where": "turn 8",
+   "before": "Lima belas menit lagi aku susul, janji.",
+   "after": "Lima belas minit lagi aku menyusul, janji.",
+   "why": "menit → minit, susul → menyusul"
+  },
+  {
+   "where": "turn 9",
+   "before": "Oke, nanti kubonceng, sepedaku kuat kok.",
+   "after": "Okey, nanti aku bonceng, basikal aku kuat tau.",
+   "why": "Oke → Okey, sepedaku → basikal aku, kok → tau"
+  },
+  {
+   "where": "turn 10",
+   "before": "Di sana ada makanan nggak? Perutku kosong dari siang.",
+   "after": "Kat sana ada makanan tak? Perut aku kosong dari tengah hari.",
+   "why": "Di sana → Kat sana, nggak → tak, siang → tengah hari"
+  },
+  {
+   "where": "turn 11",
+   "before": "Ada gorengan hangat, pas banget buat perut lapar.",
+   "after": "Ada kuih goreng panas, sesuai sangat untuk perut lapar.",
+   "why": "gorengan → kuih goreng, pas banget buat → sesuai sangat untuk"
+  },
+  {
+   "where": "turn 12",
+   "before": "Tumben kamu ngajak, biasanya langsung pulang.",
+   "after": "Tiba-tiba je kau ajak, biasanya terus balik.",
+   "why": "Tumben → Tiba-tiba je, kamu ngajak → kau ajak, pulang → balik"
+  },
+  {
+   "where": "turn 13",
+   "before": "Hari ini kan genap sebulan kamu kerja di sini.",
+   "after": "Hari ni kan genap sebulan kau kerja kat sini.",
+   "why": "itu → ni, kamu → kau, di → kat"
+  },
+  {
+   "where": "turn 14",
+   "before": "Kamu ingat? Aku sendiri aja lupa.",
+   "after": "Kau ingat? Aku sendiri pun lupa.",
+   "why": "Kamu → Kau, aja → pun"
+  },
+  {
+   "where": "turn 15",
+   "before": "Ingat dong, makanya hari ini aku yang traktir.",
+   "after": "Ingatlah, sebab tu hari ni aku belanja.",
+   "why": "Ingat dong → Ingatlah, makanya → sebab tu, traktir → belanja"
+  },
+  {
+   "where": "turn 16",
+   "before": "Kalau gitu aku pesan dua gelas!",
+   "after": "Kalau macam tu aku pesan dua gelas!",
+   "why": "Kalau gitu → Kalau macam tu"
+  }
+ ],
+ "doubt": [
+  "턴 11: gorengan → kuih goreng(ko '튀김' 그대로; 바나나튀김이 아니어도 무방)"
+ ]
+}

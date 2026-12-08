@@ -1,0 +1,177 @@
+{
+ "ep": "r3_work_a1",
+ "file": "assets/data/dialogues/R3/work/r3_work_a1.json",
+ "turns": 13,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "1년 차 평가 면담. 팀장 Dimas와 연봉 이야기를 해야 한다",
+   "after": "1년 차 평가 면담. 팀장 Hafiz와 연봉 이야기를 해야 한다",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Penilaian kinerja",
+    "Kenaikan gaji",
+    "Saya berharap"
+   ],
+   "after": [
+    "Penilaian prestasi",
+    "Kenaikan gaji",
+    "Saya berharap"
+   ],
+   "why": "kinerja → prestasi"
+  },
+  {
+   "where": "turn 1",
+   "before": "Penilaian kinerja tahun ini sangat baik.",
+   "after": "Penilaian prestasi tahun ini sangat baik.",
+   "why": "kinerja → prestasi"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Penilaian kinerja = 성과 평가",
+   "after": "Penilaian prestasi = 성과 평가",
+   "why": "kinerja → prestasi"
+  },
+  {
+   "where": "turn 1 tags",
+   "before": [
+    "expr:Penilaian kinerja"
+   ],
+   "after": [
+    "expr:Penilaian prestasi"
+   ],
+   "why": "kinerja → prestasi"
+  },
+  {
+   "where": "turn 2",
+   "before": "Terima kasih, Pak Dimas.",
+   "after": "Terima kasih, Encik Hafiz.",
+   "why": "Pak Dimas → Encik Hafiz"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "감사합니다, 디마스 팀장님.",
+   "after": "감사합니다, 하피즈 팀장님.",
+   "why": "Pak Dimas → Encik Hafiz"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kita bicara soal kenaikan gaji.",
+   "after": "Kita bincang pasal kenaikan gaji.",
+   "why": "bicara soal → bincang pasal"
+  },
+  {
+   "where": "turn 5",
+   "before": "Alasan spesifiknya apa?",
+   "after": "Apa sebab khususnya?",
+   "why": "Alasan spesifiknya → Apa sebab khususnya"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "alasan = 이유",
+   "after": "sebab = 이유",
+   "why": "Alasan spesifiknya → Apa sebab khususnya"
+  },
+  {
+   "where": "turn 6",
+   "before": "Proyek ekspor yang saya pegang jadi dua kali lipat.",
+   "after": "Projek eksport yang saya kendalikan jadi dua kali ganda.",
+   "why": "Proyek ekspor → Projek eksport, pegang → kendalikan, lipat → ganda"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "dua kali lipat = 두 배",
+   "after": "dua kali ganda = 두 배",
+   "why": "Proyek ekspor → Projek eksport, pegang → kendalikan, lipat → ganda"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lembur juga sering ya?",
+   "after": "Kerja lebih masa pun kerap ye?",
+   "why": "Lembur → Kerja lebih masa, juga sering ya → pun kerap ye"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "lembur = 야근",
+   "after": "kerja lebih masa = 야근",
+   "why": "Lembur → Kerja lebih masa, juga sering ya → pun kerap ye"
+  },
+  {
+   "where": "turn 8",
+   "before": "Iya Pak, hampir setiap minggu.",
+   "after": "Ya Encik, hampir setiap minggu.",
+   "why": "Iya Pak → Ya Encik"
+  },
+  {
+   "where": "turn 9",
+   "before": "Justru lembur itu masalahnya.",
+   "after": "Kerja lebih masa itulah masalahnya.",
+   "why": "Justru lembur itu → Kerja lebih masa itulah"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "justru = 바로 그",
+   "after": "itulah = 바로 그",
+   "why": "Justru lembur itu → Kerja lebih masa itulah"
+  },
+  {
+   "where": "turn 11",
+   "before": "Saya naikkan lima belas persen, plus rekrut satu orang.",
+   "after": "Saya naikkan lima belas peratus, tambah ambil seorang pekerja.",
+   "why": "persen → peratus, rekrut satu orang → ambil seorang pekerja"
+  },
+  {
+   "where": "turn 11 note",
+   "before": "rekrut = 채용하다",
+   "after": "ambil pekerja = 채용하다",
+   "why": "persen → peratus, rekrut satu orang → ambil seorang pekerja"
+  },
+  {
+   "where": "turn 12",
+   "before": "Saya dengar benar, Pak?",
+   "after": "Saya tak salah dengar, Encik?",
+   "why": "Saya dengar benar → Saya tak salah dengar, Pak → Encik"
+  },
+  {
+   "where": "turn 12 note",
+   "before": "dengar benar = 제대로 듣다",
+   "after": "salah dengar = 잘못 듣다",
+   "why": "Saya dengar benar → Saya tak salah dengar, Pak → Encik"
+  },
+  {
+   "where": "turn 13",
+   "before": "Benar, tapi besok pulang jam enam.",
+   "after": "Betul, tapi esok balik pukul enam.",
+   "why": "Benar → Betul, pulang jam → balik pukul, besok → esok"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "pulang jam enam = 6시에 퇴근",
+   "after": "balik pukul enam = 6시에 퇴근",
+   "why": "Benar → Betul, pulang jam → balik pukul, besok → esok"
+  },
+  {
+   "where": "turn 4",
+   "before": "Saya berharap naik sepuluh persen.",
+   "after": "Saya berharap naik sepuluh peratus.",
+   "why": "persen → peratus"
+  }
+ ],
+ "doubt": []
+}

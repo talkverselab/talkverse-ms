@@ -1,0 +1,149 @@
+{
+ "ep": "r3_love_a2",
+ "file": "assets/data/dialogues/R3/love/r3_love_a2.json",
+ "turns": 13,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Jangan lupa",
+    "Kalau ditanya",
+    "Pokoknya"
+   ],
+   "after": [
+    "Jangan lupa",
+    "Kalau ditanya",
+    "Pendek kata"
+   ],
+   "why": "Pokoknya → Pendek kata"
+  },
+  {
+   "where": "turn 1",
+   "before": "Jangan lupa, ayah dipanggil Pak.",
+   "after": "Jangan lupa, panggil ayah aku Pak Cik.",
+   "why": "인니 'ayah dipanggil Pak' → 말레이 호칭 Pak Cik"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "잊지 마, 아빠는 팍이라고 불러.",
+   "after": "잊지 마, 우리 아빠는 '팍 칙(Pak Cik)'이라고 불러.",
+   "why": "인니 'ayah dipanggil Pak' → 말레이 호칭 Pak Cik"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ada lagi yang harus hati-hati?",
+   "after": "Ada lagi yang kena berhati-hati?",
+   "why": "harus → kena, hati-hati → berhati-hati"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "hati-hati = 조심하다",
+   "after": "berhati-hati = 조심하다",
+   "why": "harus → kena, hati-hati → berhati-hati"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kalau ditanya kerjaan, jawab tenang dan jelas.",
+   "after": "Kalau ditanya pasal kerja, jawab dengan tenang dan jelas.",
+   "why": "kerjaan → kerja, soal → pasal"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kalau ditanya gaji?",
+   "after": "Kalau ditanya pasal gaji?",
+   "why": "pasal 추가(자연스러운 말레이)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Senyum aja, terus puji masakan ibu.",
+   "after": "Senyum je, lepas tu puji masakan mak.",
+   "why": "aja → je, terus → lepas tu, ibu → mak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kalau masakannya pedas banget gimana?",
+   "after": "Kalau masakannya pedas gila macam mana?",
+   "why": "banget → gila, gimana → macam mana"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "pedas banget = 엄청 맵다",
+   "after": "pedas gila = 엄청 맵다",
+   "why": "banget → gila, gimana → macam mana"
+  },
+  {
+   "where": "turn 7",
+   "before": "Pokoknya habiskan semua, itu tes pertama.",
+   "after": "Pendek kata habiskan semua, itu ujian pertama.",
+   "why": "Pokoknya → Pendek kata, tes → ujian"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "Pokoknya = 어쨌든/무조건",
+   "after": "Pendek kata = 어쨌든/무조건",
+   "why": "Pokoknya → Pendek kata, tes → ujian"
+  },
+  {
+   "where": "turn 7 tags",
+   "before": [
+    "expr:Pokoknya"
+   ],
+   "after": [
+    "expr:Pendek kata"
+   ],
+   "why": "Pokoknya → Pendek kata, tes → ujian"
+  },
+  {
+   "where": "turn 8",
+   "before": "Tesnya ada berapa?",
+   "after": "Ada berapa ujian?",
+   "why": "Tesnya → ujian"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "tes = 시험",
+   "after": "ujian = 시험",
+   "why": "Tesnya → ujian"
+  },
+  {
+   "where": "turn 9",
+   "before": "Tiga. Makan, catur sama ayah, karaoke sama nenek.",
+   "after": "Tiga. Makan, main catur dengan ayah, karaoke dengan nenek.",
+   "why": "sama → dengan"
+  },
+  {
+   "where": "turn 10",
+   "before": "Aku nggak bisa main catur.",
+   "after": "Aku tak reti main catur.",
+   "why": "nggak bisa(bisa=독) → tak reti"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "nggak bisa = 못 하다",
+   "after": "tak reti = 못 하다",
+   "why": "nggak bisa(bisa=독) → tak reti"
+  },
+  {
+   "where": "turn 11",
+   "before": "Ayah juga selalu kalah.",
+   "after": "Ayah pun selalu kalah.",
+   "why": "juga → pun"
+  },
+  {
+   "where": "turn 12",
+   "before": "Terus siapa yang menang?",
+   "after": "Habis tu siapa yang menang?",
+   "why": "Terus → Habis tu"
+  },
+  {
+   "where": "turn 13",
+   "before": "Nenek. Lagunya juga bagus banget.",
+   "after": "Nenek. Nyanyian dia pun hebat gila.",
+   "why": "Lagunya juga bagus banget → Nyanyian dia pun hebat gila"
+  }
+ ],
+ "doubt": [
+  "턴 1: 인니 'ayah dipanggil Pak' 은 말레이에서 어색해 Pak Cik 으로 바꾸고 ko 를 '팍 칙(Pak Cik)'으로 맞춤"
+ ]
+}

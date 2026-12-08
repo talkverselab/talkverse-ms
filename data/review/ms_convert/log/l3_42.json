@@ -1,0 +1,181 @@
+{
+ "ep": "l3_42",
+ "file": "assets/data/dialogues/R3/work/l3_42.json",
+ "turns": 16,
+ "same": 2,
+ "changes": [
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Rekan kerja"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Rakan sekerja"
+   },
+   "why": "Rekan kerja → Rakan sekerja"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Sedang dalam proses",
+    "saya segera tindak lanjuti",
+    "Siapa saja yang terlibat",
+    "Saya mengerti",
+    "Mohon tunggu",
+    "Coba saya lihat"
+   ],
+   "after": [
+    "Sedang dalam proses",
+    "saya akan segera ambil tindakan",
+    "Siapa sahaja yang terlibat",
+    "Saya faham",
+    "Sila tunggu sebentar",
+    "Biar saya tengok"
+   ],
+   "why": "tindak lanjuti→ambil tindakan, saja→sahaja, mengerti→faham, Mohon tunggu→Sila tunggu sebentar, Coba saya lihat→Biar saya tengok"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "Sedang dalam proses",
+     "ko": "진행 중입니다 — 일이 아직 끝나지 않았다고 보고할 때"
+    },
+    {
+     "id": "saya segera tindak lanjuti",
+     "ko": "바로 처리하겠습니다 — 지시를 받고 후속 조치를 약속할 때"
+    },
+    {
+     "id": "Siapa saja yang terlibat",
+     "ko": "어느 분들이 관련돼 있나요 — 참석자·관계자를 물을 때"
+    },
+    {
+     "id": "Saya mengerti",
+     "ko": "알겠습니다 — 설명을 이해했다고 격식 있게 답할 때"
+    },
+    {
+     "id": "Mohon tunggu",
+     "ko": "잠시만 기다려 주세요 — 정중하게 시간을 달라고 할 때"
+    },
+    {
+     "id": "Coba saya lihat",
+     "ko": "제가 좀 볼게요 — 직접 확인하겠다고 할 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "Sedang dalam proses",
+     "ko": "진행 중입니다 — 일이 아직 끝나지 않았다고 보고할 때"
+    },
+    {
+     "id": "saya akan segera ambil tindakan",
+     "ko": "바로 처리하겠습니다 — 지시를 받고 후속 조치를 약속할 때"
+    },
+    {
+     "id": "Siapa sahaja yang terlibat",
+     "ko": "어느 분들이 관련돼 있나요 — 참석자·관계자를 물을 때"
+    },
+    {
+     "id": "Saya faham",
+     "ko": "알겠습니다 — 설명을 이해했다고 격식 있게 답할 때"
+    },
+    {
+     "id": "Sila tunggu sebentar",
+     "ko": "잠시만 기다려 주세요 — 정중하게 시간을 달라고 할 때"
+    },
+    {
+     "id": "Biar saya tengok",
+     "ko": "제가 좀 볼게요 — 직접 확인하겠다고 할 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, data klien untuk rapat siang ini sudah siap?",
+   "after": "{name}, data klien untuk mesyuarat petang ini dah siap?",
+   "why": "rapat → mesyuarat, siang → petang(오후), sudah → dah"
+  },
+  {
+   "where": "turn 2",
+   "before": "Sedang dalam proses, Kak. Informasi dari pihak klien belum lengkap.",
+   "after": "Sedang dalam proses, Kak. Maklumat daripada pihak klien belum lengkap.",
+   "why": "Informasi dari → Maklumat daripada"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aduh. Ketua tim ingin semua data serta laporannya sebelum pukul dua.",
+   "after": "Aduh. Ketua pasukan mahu semua data serta laporannya sebelum pukul dua.",
+   "why": "Ketua tim → Ketua pasukan, ingin → mahu"
+  },
+  {
+   "where": "turn 4",
+   "before": "Baik, saya segera tindak lanjuti. Siapa saja yang terlibat dalam rapat?",
+   "after": "Baik, saya akan segera ambil tindakan. Siapa sahaja yang terlibat dalam mesyuarat?",
+   "why": "tindak lanjuti → ambil tindakan, saja → sahaja, rapat → mesyuarat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Pihak klien, wakil direktur, serta tim layanan pelanggan.",
+   "after": "Pihak klien, timbalan pengarah, serta pasukan khidmat pelanggan.",
+   "why": "wakil direktur → timbalan pengarah, tim layanan → pasukan khidmat"
+  },
+  {
+   "where": "turn 6",
+   "before": "Wakil direktur juga hadir? Apakah ia sudah menerima informasinya?",
+   "after": "Timbalan pengarah pun hadir? Adakah beliau dah menerima maklumatnya?",
+   "why": "Wakil direktur juga → Timbalan pengarah pun, Apakah ia → Adakah beliau, informasinya → maklumatnya"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sudah. Ia justru meminta lokasi rapat dipindahkan.",
+   "after": "Dah. Beliau malah minta lokasi mesyuarat dipindahkan.",
+   "why": "Sudah → Dah, justru → malah, meminta → minta, rapat → mesyuarat"
+  },
+  {
+   "where": "turn 9",
+   "before": "Di balai warga, karena proyek ini melibatkan masyarakat sekitar.",
+   "after": "Di balai raya, sebab projek ini melibatkan penduduk setempat.",
+   "why": "balai warga → balai raya, karena → sebab, proyek → projek, masyarakat sekitar → penduduk setempat"
+  },
+  {
+   "where": "turn 10",
+   "before": "Saya mengerti. Mohon tunggu, datanya sedang saya periksa sekali lagi.",
+   "after": "Saya faham. Sila tunggu sebentar, datanya sedang saya semak sekali lagi.",
+   "why": "mengerti → faham, Mohon tunggu → Sila tunggu sebentar, periksa → semak"
+  },
+  {
+   "where": "turn 11",
+   "before": "Tolong cepat ya. Klien ini sangat memperhatikan kualitas layanan kita.",
+   "after": "Tolong cepat ye. Klien ini sangat mementingkan kualiti perkhidmatan kita.",
+   "why": "ya → ye, memperhatikan → mementingkan, kualitas → kualiti, layanan → perkhidmatan"
+  },
+  {
+   "where": "turn 12",
+   "before": "Selesai, Kak. Tetapi ada satu nama yang belum saya kenal di daftar ini.",
+   "after": "Siap, Kak. Tapi ada satu nama yang saya belum kenal dalam senarai ini.",
+   "why": "Selesai → Siap, Tetapi → Tapi, daftar → senarai"
+  },
+  {
+   "where": "turn 13",
+   "before": "Nama siapa? Coba saya lihat daftarnya.",
+   "after": "Nama siapa? Biar saya tengok senarainya.",
+   "why": "Coba saya lihat daftarnya → Biar saya tengok senarainya"
+  },
+  {
+   "where": "turn 14",
+   "before": "Di sini tertulis, wakil ketua proyek adalah saya sendiri.",
+   "after": "Kat sini tertulis, timbalan ketua projek ialah saya sendiri.",
+   "why": "Di → Kat, wakil ketua proyek → timbalan ketua projek, adalah → ialah"
+  },
+  {
+   "where": "turn 15",
+   "before": "Betul. Ketua tim memilih kamu tadi pagi. Selamat!",
+   "after": "Betul. Ketua pasukan pilih awak pagi tadi. Tahniah!",
+   "why": "tim → pasukan, memilih kamu tadi pagi → pilih awak pagi tadi, Selamat → Tahniah"
+  }
+ ],
+ "doubt": []
+}

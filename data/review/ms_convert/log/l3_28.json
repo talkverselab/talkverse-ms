@@ -1,0 +1,197 @@
+{
+ "ep": "l3_28",
+ "file": "assets/data/dialogues/R3/work/l3_28.json",
+ "turns": 16,
+ "same": 1,
+ "changes": [
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pemilik toko"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Tauke kedai"
+   },
+   "why": "Pemilik toko → Tauke kedai"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "masih ada lowongan kerja",
+    "cepat belajar",
+    "Nggak apa-apa",
+    "nggak pilih-pilih kerjaan",
+    "masih agak ragu",
+    "Kasih saya coba",
+    "jangan lupa bawa"
+   ],
+   "after": [
+    "masih ada kekosongan kerja",
+    "cepat belajar",
+    "Tak apa",
+    "tak memilih kerja",
+    "masih agak ragu",
+    "Bagi saya cuba",
+    "jangan lupa bawa"
+   ],
+   "why": "lowongan kerja→kekosongan kerja, Nggak→Tak, pilih-pilih kerjaan→memilih kerja, Kasih saya coba→Bagi saya cuba"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "masih ada lowongan kerja",
+     "ko": "아직 일자리가 있다 — 구인 여부를 물을 때"
+    },
+    {
+     "id": "cepat belajar",
+     "ko": "빨리 배운다 — 면접에서 자기를 소개할 때"
+    },
+    {
+     "id": "Nggak apa-apa",
+     "ko": "괜찮아요 — 상관없다고 답할 때"
+    },
+    {
+     "id": "nggak pilih-pilih kerjaan",
+     "ko": "일을 가리지 않는다 — 뭐든 하겠다고 할 때"
+    },
+    {
+     "id": "masih agak ragu",
+     "ko": "아직 좀 망설여진다 — 결정을 못 내렸을 때"
+    },
+    {
+     "id": "Kasih saya coba",
+     "ko": "한번 해 보게 해 주세요 — 기회를 달라고 할 때"
+    },
+    {
+     "id": "jangan lupa bawa",
+     "ko": "~ 가져오는 거 잊지 마 — 챙겨 오라고 당부할 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "masih ada kekosongan kerja",
+     "ko": "아직 일자리가 있다 — 구인 여부를 물을 때"
+    },
+    {
+     "id": "cepat belajar",
+     "ko": "빨리 배운다 — 면접에서 자기를 소개할 때"
+    },
+    {
+     "id": "Tak apa",
+     "ko": "괜찮아요 — 상관없다고 답할 때"
+    },
+    {
+     "id": "tak memilih kerja",
+     "ko": "일을 가리지 않는다 — 뭐든 하겠다고 할 때"
+    },
+    {
+     "id": "masih agak ragu",
+     "ko": "아직 좀 망설여진다 — 결정을 못 내렸을 때"
+    },
+    {
+     "id": "Bagi saya cuba",
+     "ko": "한번 해 보게 해 주세요 — 기회를 달라고 할 때"
+    },
+    {
+     "id": "jangan lupa bawa",
+     "ko": "~ 가져오는 거 잊지 마 — 챙겨 오라고 당부할 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "Permisi, Pak, apa di sini masih ada lowongan kerja?",
+   "after": "Maaf, Encik, kat sini masih ada kekosongan kerja ke?",
+   "why": "Permisi(부를 때) → Maaf, Pak → Encik, lowongan kerja → kekosongan kerja, apa ... → ke"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ada, buat paruh waktu. Kamu pernah kerja di kafe?",
+   "after": "Ada, untuk separuh masa. Awak pernah kerja kat kafe?",
+   "why": "buat paruh waktu → untuk separuh masa, Kamu → Awak, di → kat"
+  },
+  {
+   "where": "turn 3",
+   "before": "Belum, Pak, tapi saya rajin dan cepat belajar.",
+   "after": "Belum, Encik, tapi saya rajin dan cepat belajar.",
+   "why": "Pak → Encik"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kerjanya nggak cuma bikin kopi, toilet juga harus dibersihkan.",
+   "after": "Kerjanya bukan setakat buat kopi, tandas pun kena dibersihkan.",
+   "why": "nggak cuma bikin → bukan setakat buat, toilet → tandas, harus → kena"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak apa-apa, Pak, saya nggak pilih-pilih kerjaan.",
+   "after": "Tak apa, Encik, saya tak memilih kerja.",
+   "why": "Nggak apa-apa → Tak apa, Pak → Encik, nggak pilih-pilih kerjaan → tak memilih kerja"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kalau lagi sepi, anak baru biasanya cepat bosan, lho.",
+   "after": "Kalau tengah lengang, pekerja baru biasanya cepat bosan, tau.",
+   "why": "lagi sepi → tengah lengang, anak baru → pekerja baru, lho → tau"
+  },
+  {
+   "where": "turn 7",
+   "before": "Saya bisa sambil menghafal menu, Pak.",
+   "after": "Saya boleh hafal menu sambil tu, Encik.",
+   "why": "bisa(독) → boleh, Pak → Encik"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kasih saya coba seminggu dulu, Pak.",
+   "after": "Bagi saya cuba seminggu dulu, Encik.",
+   "why": "Kasih → Bagi, Pak → Encik"
+  },
+  {
+   "where": "turn 10",
+   "before": "Sebentar, kamu lihat burung beo di pojok itu?",
+   "after": "Sekejap, awak nampak burung bayan kat sudut tu?",
+   "why": "Sebentar → Sekejap, kamu lihat → awak nampak, burung beo → burung bayan, pojok itu → sudut tu"
+  },
+  {
+   "where": "turn 11",
+   "before": "Iya, Pak, dari tadi dia diam aja lihat saya.",
+   "after": "Ya, Encik, dari tadi dia diam je tengok saya.",
+   "why": "Iya → Ya, Pak → Encik, aja → je, lihat → tengok"
+  },
+  {
+   "where": "turn 12",
+   "before": "Biasanya dia teriak ke semua orang asing.",
+   "after": "Biasanya dia menjerit pada semua orang asing.",
+   "why": "teriak ke → menjerit pada"
+  },
+  {
+   "where": "turn 13",
+   "before": "Wah, berarti saya lulus wawancara sama burungnya?",
+   "after": "Wah, maknanya saya lulus temu duga dengan burung tu?",
+   "why": "berarti → maknanya, wawancara sama → temu duga dengan, burungnya → burung tu"
+  },
+  {
+   "where": "turn 14",
+   "before": "Betul, dia bos yang sebenarnya di sini.",
+   "after": "Betul, dialah bos yang sebenar kat sini.",
+   "why": "dia bos yang sebenarnya di sini → dialah bos yang sebenar kat sini"
+  },
+  {
+   "where": "turn 15",
+   "before": "Jadi saya mulai kapan, Pak?",
+   "after": "Jadi saya mula bila, Encik?",
+   "why": "mulai kapan → mula bila, Pak → Encik"
+  },
+  {
+   "where": "turn 16",
+   "before": "Besok pagi, jangan lupa bawa kacang buat bos.",
+   "after": "Esok pagi, jangan lupa bawa kacang untuk bos.",
+   "why": "Besok → Esok, buat → untuk"
+  }
+ ],
+ "doubt": []
+}

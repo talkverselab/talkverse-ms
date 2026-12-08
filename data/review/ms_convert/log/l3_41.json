@@ -1,0 +1,205 @@
+{
+ "ep": "l3_41",
+ "file": "assets/data/dialogues/R3/life/l3_41.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Pak Darto 가 고향의 무당과 정령 이야기를 들려주는 저녁의 대화",
+   "after": "Pak Cik Hamid 가 고향의 무당과 정령 이야기를 들려주는 저녁의 대화",
+   "why": "인물 이름"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pak Darto"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pak Cik Hamid"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Malam begini enaknya",
+    "saya penakut",
+    "Katanya begitu",
+    "Kata orang",
+    "sebelum magrib",
+    "Ternyata"
+   ],
+   "after": [
+    "Malam macam ni memang sesuai",
+    "saya penakut",
+    "Katanya macam tu",
+    "Kata orang",
+    "sebelum maghrib",
+    "Rupa-rupanya"
+   ],
+   "why": "말레이 표현으로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": [
+    {
+     "id": "Malam begini enaknya",
+     "ko": "이런 밤엔 ~이 제격이지 — 지금 분위기에 딱 맞는 걸 권할 때"
+    },
+    {
+     "id": "saya penakut",
+     "ko": "제가 겁이 많아요 — 무서운 걸 못 본다고 미리 말할 때"
+    },
+    {
+     "id": "Katanya begitu",
+     "ko": "그렇다고들 해요 — 들은 얘기라 확실치 않을 때"
+    },
+    {
+     "id": "Kata orang",
+     "ko": "사람들 말로는 — 떠도는 얘기를 전할 때"
+    },
+    {
+     "id": "sebelum magrib",
+     "ko": "해 지기 전에 — 저녁 기도 시간 전, 아이들을 집에 부르는 때"
+    },
+    {
+     "id": "Ternyata",
+     "ko": "알고 보니 — 뜻밖의 사실이 드러날 때"
+    }
+   ],
+   "after": [
+    {
+     "id": "Malam macam ni memang sesuai",
+     "ko": "이런 밤엔 ~이 제격이지 — 지금 분위기에 딱 맞는 걸 권할 때"
+    },
+    {
+     "id": "saya penakut",
+     "ko": "제가 겁이 많아요 — 무서운 걸 못 본다고 미리 말할 때"
+    },
+    {
+     "id": "Katanya macam tu",
+     "ko": "그렇다고들 해요 — 들은 얘기라 확실치 않을 때"
+    },
+    {
+     "id": "Kata orang",
+     "ko": "사람들 말로는 — 떠도는 얘기를 전할 때"
+    },
+    {
+     "id": "sebelum maghrib",
+     "ko": "해 지기 전에 — 저녁 기도 시간 전, 아이들을 집에 부르는 때"
+    },
+    {
+     "id": "Rupa-rupanya",
+     "ko": "알고 보니 — 뜻밖의 사실이 드러날 때"
+    }
+   ],
+   "why": "표현 교체에 맞춰 수정"
+  },
+  {
+   "where": "turn 1",
+   "before": "Malam begini enaknya cerita seram. Mau dengar cerita dari kampung saya?",
+   "after": "Malam macam ni memang sesuai cerita seram. Nak dengar cerita dari kampung saya?",
+   "why": "Malam begini enaknya → Malam macam ni memang sesuai, Mau → Nak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Mau, Pak! Tapi jangan terlalu seram ya, saya penakut.",
+   "after": "Nak, Pak Cik! Tapi jangan terlalu seram ye, saya penakut.",
+   "why": "Mau → Nak, Pak → Pak Cik, ya → ye"
+  },
+  {
+   "where": "turn 3",
+   "before": "Dulu di kampung ada dukun tua, namanya Mbah Karto.",
+   "after": "Dulu di kampung ada bomoh tua, namanya Tok Jamil.",
+   "why": "dukun → bomoh, Mbah Karto → Tok Jamil(인니식 이름)"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "옛날에 마을에 늙은 무당이 있었어요, Karto 어르신이라고.",
+   "after": "옛날에 마을에 늙은 무당이 있었어요, Jamil 어르신이라고.",
+   "why": "dukun → bomoh, Mbah Karto → Tok Jamil(인니식 이름)"
+  },
+  {
+   "where": "turn 4",
+   "before": "Dukun? Beliau bisa menyembuhkan orang sakit, Pak?",
+   "after": "Bomoh? Dia boleh sembuhkan orang sakit, Pak Cik?",
+   "why": "dukun → bomoh, bisa(독) → boleh, beliau → dia"
+  },
+  {
+   "where": "turn 5",
+   "before": "Katanya begitu. Pakde saya pernah diobati beliau waktu menderita demam lama.",
+   "after": "Katanya macam tu. Pak Long saya pernah dirawat dia masa demam lama.",
+   "why": "Katanya begitu → Katanya macam tu, Pakde → Pak Long, diobati → dirawat, waktu → masa"
+  },
+  {
+   "where": "turn 6",
+   "before": "Terus sembuh? Atau cuma kabar yang disebar orang kampung?",
+   "after": "Lepas tu sembuh? Atau cuma khabar yang disebarkan orang kampung?",
+   "why": "Terus → Lepas tu, kabar → khabar"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sembuh. Tapi Emak saya bilang, itu karena Pakde rajin minum jamu.",
+   "after": "Sembuh. Tapi Mak saya kata, itu sebab Pak Long rajin minum jamu.",
+   "why": "Emak → Mak, bilang → kata, karena → sebab"
+  },
+  {
+   "where": "turn 8",
+   "before": "Emak Bapak pintar. Terus cerita seramnya di mana?",
+   "after": "Mak Pak Cik bijak. Lepas tu cerita seramnya kat mana?",
+   "why": "Emak Bapak pintar → Mak Pak Cik bijak, Terus → Lepas tu, di mana → kat mana"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kata orang, ada jin penunggu pohon beringin di tanah warisan keluarga kami.",
+   "after": "Kata orang, ada jin penunggu pokok beringin di tanah pusaka keluarga kami.",
+   "why": "pohon → pokok, warisan → pusaka"
+  },
+  {
+   "where": "turn 10",
+   "before": "Aduh. Wujudnya seperti apa? Bapak pernah lihat arwah atau jin itu?",
+   "after": "Aduh. Rupanya macam mana? Pak Cik pernah nampak roh atau jin tu?",
+   "why": "Wujudnya seperti apa → Rupanya macam mana, Bapak → Pak Cik, lihat → nampak, arwah → roh, itu → tu"
+  },
+  {
+   "where": "turn 11",
+   "before": "Pernah dengar suaranya. Hai, engkau anak kecil, pulanglah sebelum magrib!",
+   "after": "Pernah dengar suaranya. Hai, anak kecil, baliklah sebelum maghrib!",
+   "why": "engkau/pulanglah → baliklah, magrib → maghrib"
+  },
+  {
+   "where": "turn 12",
+   "before": "Seram banget! Terus Bapak lari pulang?",
+   "after": "Seram gila! Lepas tu Pak Cik lari balik rumah?",
+   "why": "banget → gila, Terus → Lepas tu, Bapak → Pak Cik, pulang → balik"
+  },
+  {
+   "where": "turn 13",
+   "before": "Lari kencang. Sampai rumah saya teriak, Kek, Nek, ada jin di pohon!",
+   "after": "Lari laju-laju. Sampai rumah saya menjerit, Atuk, Nenek, ada jin kat pokok!",
+   "why": "kencang → laju-laju, teriak → menjerit, Kek → Atuk, pohon → pokok, di → kat"
+  },
+  {
+   "where": "turn 14",
+   "before": "Terus kakek dan nenek Bapak bilang apa?",
+   "after": "Lepas tu atuk dan nenek Pak Cik cakap apa?",
+   "why": "Terus → Lepas tu, kakek → atuk, bilang → cakap"
+  },
+  {
+   "where": "turn 15",
+   "before": "Nenek ketawa. Ternyata Kakek mengikat kain putih di pohon, lalu sembunyi.",
+   "after": "Nenek ketawa. Rupa-rupanya Atuk ikat kain putih kat pokok, lepas tu menyorok.",
+   "why": "Ternyata → Rupa-rupanya, Kakek → Atuk, mengikat → ikat, sembunyi → menyorok"
+  },
+  {
+   "where": "turn 16",
+   "before": "Jadi jinnya kakek Bapak sendiri!",
+   "after": "Jadi jin tu atuk Pak Cik sendiri!",
+   "why": "jinnya → jin tu, kakek → atuk, Bapak → Pak Cik"
+  }
+ ],
+ "doubt": []
+}

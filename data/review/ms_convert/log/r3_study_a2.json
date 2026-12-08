@@ -1,0 +1,175 @@
+{
+ "ep": "r3_study_a2",
+ "file": "assets/data/dialogues/R3/study/r3_study_a2.json",
+ "turns": 13,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "교환학생 선발 면접. 면접관 Dimas가 한국어로 질문을 던진다",
+   "after": "교환학생 선발 면접. 면접관 Hafiz가 한국어로 질문을 던진다",
+   "why": "Dimas → Hafiz"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Dimas"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Hafiz"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Ceritakan tentang diri Anda",
+    "Alasannya",
+    "Pengalaman"
+   ],
+   "after": [
+    "Ceritakan tentang diri anda",
+    "Sebabnya",
+    "Pengalaman"
+   ],
+   "why": "Anda → anda, Alasannya → Sebabnya"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ceritakan tentang diri Anda.",
+   "after": "Ceritakan tentang diri anda.",
+   "why": "Anda → anda(말레이 표기)"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Ceritakan tentang diri Anda = 자기소개하세요",
+   "after": "Ceritakan tentang diri anda = 자기소개하세요",
+   "why": "Anda → anda(말레이 표기)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Nama saya {name}, mahasiswa tahun ketiga.",
+   "after": "Nama saya {name}, pelajar universiti tahun ketiga.",
+   "why": "mahasiswa → pelajar universiti"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "mahasiswa = 대학생",
+   "after": "pelajar universiti = 대학생",
+   "why": "mahasiswa → pelajar universiti"
+  },
+  {
+   "where": "turn 3",
+   "before": "Alasannya memilih universitas di Korea?",
+   "after": "Apa sebabnya anda memilih universiti di Korea?",
+   "why": "Alasannya → Sebabnya, universitas → universiti"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "Alasannya = 이유",
+   "after": "Sebabnya = 이유",
+   "why": "Alasannya → Sebabnya, universitas → universiti"
+  },
+  {
+   "where": "turn 5",
+   "before": "Pertanyaan berikutnya jawab dalam bahasa Korea.",
+   "after": "Soalan seterusnya jawab dalam bahasa Korea.",
+   "why": "Pertanyaan → Soalan, berikutnya → seterusnya"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "berikutnya = 다음",
+   "after": "seterusnya = 다음",
+   "why": "Pertanyaan → Soalan, berikutnya → seterusnya"
+  },
+  {
+   "where": "turn 6",
+   "before": "Saya belum siap sama sekali, Pak.",
+   "after": "Saya belum bersedia sama sekali, Encik.",
+   "why": "siap → bersedia, Pak → Encik"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "belum siap = 아직 준비 안 됨",
+   "after": "belum bersedia = 아직 준비 안 됨",
+   "why": "siap → bersedia, Pak → Encik"
+  },
+  {
+   "where": "turn 7",
+   "before": "Mudah saja, makanan favorit Anda apa?",
+   "after": "Mudah sahaja, apa makanan kegemaran anda?",
+   "why": "saja → sahaja(정중체), favorit → kegemaran"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "makanan favorit = 좋아하는 음식",
+   "after": "makanan kegemaran = 좋아하는 음식",
+   "why": "saja → sahaja(정중체), favorit → kegemaran"
+  },
+  {
+   "where": "turn 8",
+   "before": "Saya suka kantor... maksudnya kantor?",
+   "after": "Saya suka pejabat... maksudnya pejabat?",
+   "why": "kantor → pejabat"
+  },
+  {
+   "where": "turn 9",
+   "before": "Tadi Anda bilang suka kantor.",
+   "after": "Tadi anda kata suka pejabat.",
+   "why": "bilang → kata, kantor → pejabat"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "bilang = 말하다",
+   "after": "kata = 말하다",
+   "why": "bilang → kata, kantor → pejabat"
+  },
+  {
+   "where": "turn 10",
+   "before": "Mungkin itu tanda cocok kerja di kantor.",
+   "after": "Mungkin itu tanda sesuai kerja di pejabat.",
+   "why": "cocok → sesuai, kantor → pejabat"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "cocok = 딱 맞다",
+   "after": "sesuai = 딱 맞다",
+   "why": "cocok → sesuai, kantor → pejabat"
+  },
+  {
+   "where": "turn 11",
+   "before": "Jawaban kreatif, saya catat.",
+   "after": "Jawapan kreatif, saya catat.",
+   "why": "Jawaban → Jawapan"
+  },
+  {
+   "where": "turn 12",
+   "before": "Itu nilai plus atau minus, Pak?",
+   "after": "Itu markah tambah atau tolak, Encik?",
+   "why": "nilai plus/minus → markah tambah/tolak, Pak → Encik"
+  },
+  {
+   "where": "turn 12 note",
+   "before": "nilai plus = 가산점",
+   "after": "markah tambah = 가산점",
+   "why": "nilai plus/minus → markah tambah/tolak, Pak → Encik"
+  },
+  {
+   "where": "turn 13",
+   "before": "Hasilnya minggu depan. Terus belajar ya.",
+   "after": "Keputusannya minggu depan. Teruskan belajar ye.",
+   "why": "Hasilnya → Keputusannya, Terus belajar ya → Teruskan belajar ye"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "hasilnya = 결과",
+   "after": "keputusan = 결과",
+   "why": "Hasilnya → Keputusannya, Terus belajar ya → Teruskan belajar ye"
+  }
+ ],
+ "doubt": [
+  "턴 8~10: 한국어 발음 혼동 농담이라 kantor → pejabat 로만 바꿈(웃음 구조는 ko 그대로)"
+ ]
+}

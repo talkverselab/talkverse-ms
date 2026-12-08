@@ -1,0 +1,191 @@
+{
+ "ep": "r3_love_a1",
+ "file": "assets/data/dialogues/R3/love/r3_love_a1.json",
+ "turns": 13,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "1년 만에 우연히 만난 옛 연인 Raka. 카페에서 그날 이야기를 꺼낸다",
+   "after": "1년 만에 우연히 만난 옛 연인 Amir. 카페에서 그날 이야기를 꺼낸다",
+   "why": "Raka → Amir"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Raka"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Amir"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Sudah lama",
+    "Sebenarnya waktu itu",
+    "Seandainya"
+   ],
+   "after": [
+    "Dah lama",
+    "Sebenarnya masa tu",
+    "Kalaulah"
+   ],
+   "why": "Sudah → Dah, waktu → masa, Seandainya → Kalaulah"
+  },
+  {
+   "where": "turn 1",
+   "before": "Sudah lama nggak ketemu. Kamu kelihatan bahagia.",
+   "after": "Dah lama tak jumpa. Awak nampak bahagia.",
+   "why": "Sudah → Dah, nggak → tak, ketemu → jumpa, kamu → awak(연인 사이)"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Sudah lama = 오랜만",
+   "after": "Dah lama = 오랜만",
+   "why": "Sudah → Dah, nggak → tak, ketemu → jumpa, kamu → awak(연인 사이)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kamu juga. Apa kabar?",
+   "after": "Awak pun. Apa khabar?",
+   "why": "Kamu juga → Awak pun, kabar → khabar"
+  },
+  {
+   "where": "turn 3",
+   "before": "Bulan depan aku pindah kerja ke Surabaya.",
+   "after": "Bulan depan aku pindah kerja ke Johor Bahru.",
+   "why": "Surabaya → Johor Bahru"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "다음 달 수라바야로 직장 옮겨.",
+   "after": "다음 달 조호르바루로 직장 옮겨.",
+   "why": "Surabaya → Johor Bahru"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sebelum pergi, aku mau jelasin soal hari itu.",
+   "after": "Sebelum pergi, aku nak jelaskan pasal hari tu.",
+   "why": "mau → nak, jelasin → jelaskan, soal → pasal, itu → tu"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "jelasin = 설명하다",
+   "after": "jelaskan = 설명하다",
+   "why": "mau → nak, jelasin → jelaskan, soal → pasal, itu → tu"
+  },
+  {
+   "where": "turn 6",
+   "before": "Hari di stasiun yang kamu nggak datang?",
+   "after": "Hari kat stesen yang awak tak datang tu?",
+   "why": "stasiun → stesen, kamu nggak → awak tak, di → kat"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "stasiun = 역",
+   "after": "stesen = 역",
+   "why": "stasiun → stesen, kamu nggak → awak tak, di → kat"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sebenarnya waktu itu aku ada di sana.",
+   "after": "Sebenarnya masa tu aku ada kat sana.",
+   "why": "waktu itu → masa tu, di → kat"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "Sebenarnya waktu itu = 사실 그때",
+   "after": "Sebenarnya masa tu = 사실 그때",
+   "why": "waktu itu → masa tu, di → kat"
+  },
+  {
+   "where": "turn 8",
+   "before": "Di mana? Kenapa nggak nyamperin?",
+   "after": "Kat mana? Kenapa tak datang dekat?",
+   "why": "Di mana → Kat mana, nggak nyamperin → tak datang dekat"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "nyamperin = 찾아오다",
+   "after": "datang dekat = 찾아오다",
+   "why": "Di mana → Kat mana, nggak nyamperin → tak datang dekat"
+  },
+  {
+   "where": "turn 9",
+   "before": "Aku lihat kamu dari seberang peron.",
+   "after": "Aku nampak awak dari seberang platform.",
+   "why": "lihat → nampak, kamu → awak, peron → platform"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "seberang peron = 승강장 건너편",
+   "after": "seberang platform = 승강장 건너편",
+   "why": "lihat → nampak, kamu → awak, peron → platform"
+  },
+  {
+   "where": "turn 10",
+   "before": "Terus kenapa diam aja?",
+   "after": "Lepas tu kenapa diam je?",
+   "why": "Terus → Lepas tu, aja → je"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "diam aja = 가만히 있다",
+   "after": "diam je = 가만히 있다",
+   "why": "Terus → Lepas tu, aja → je"
+  },
+  {
+   "where": "turn 11",
+   "before": "Seandainya aku datang, kamu nggak jadi pergi.",
+   "after": "Kalaulah aku datang, awak tak jadi pergi.",
+   "why": "Seandainya → Kalaulah, kamu nggak → awak tak"
+  },
+  {
+   "where": "turn 11 note",
+   "before": "Seandainya = 만약 ~라면",
+   "after": "Kalaulah = 만약 ~라면",
+   "why": "Seandainya → Kalaulah, kamu nggak → awak tak"
+  },
+  {
+   "where": "turn 11 tags",
+   "before": [
+    "expr:Seandainya"
+   ],
+   "after": [
+    "expr:Kalaulah"
+   ],
+   "why": "Seandainya → Kalaulah, kamu nggak → awak tak"
+  },
+  {
+   "where": "turn 12",
+   "before": "Itu harusnya aku yang putusin.",
+   "after": "Itu sepatutnya aku yang putuskan.",
+   "why": "harusnya → sepatutnya, putusin → putuskan"
+  },
+  {
+   "where": "turn 12 note",
+   "before": "putusin = 결정하다",
+   "after": "putuskan = 결정하다",
+   "why": "harusnya → sepatutnya, putusin → putuskan"
+  },
+  {
+   "where": "turn 13",
+   "before": "Kamu benar. Maaf, terlambat setahun.",
+   "after": "Awak betul. Maaf, lewat setahun.",
+   "why": "Kamu benar → Awak betul, terlambat → lewat"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "terlambat = 늦다",
+   "after": "lewat = 늦다",
+   "why": "Kamu benar → Awak betul, terlambat → lewat"
+  }
+ ],
+ "doubt": [
+  "턴 3: Surabaya → Johor Bahru(표 그대로)"
+ ]
+}

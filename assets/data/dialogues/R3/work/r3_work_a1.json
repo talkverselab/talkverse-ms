@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r3_work_a1",
  "free": true,
  "island": "work",
  "kind": "short",
  "title": "연봉 협상",
  "emoji": "💰",
- "scene": "1년 차 평가 면담. 팀장 Dimas와 연봉 이야기를 해야 한다",
+ "scene": "1년 차 평가 면담. 팀장 Hafiz와 연봉 이야기를 해야 한다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 5,
@@ -21,7 +22,7 @@
   "work"
  ],
  "expressions": [
-  "Penilaian kinerja",
+  "Penilaian prestasi",
   "Kenaikan gaji",
   "Saya berharap"
  ],
@@ -30,13 +31,13 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Penilaian kinerja tahun ini sangat baik.",
+   "id": "Penilaian prestasi tahun ini sangat baik.",
    "rd": "쁘닐라이안 끼느르자 따훈 이니 상앗 바익.",
    "ko": "올해 성과 평가가 아주 좋아요.",
-   "note": "Penilaian kinerja = 성과 평가",
+   "note": "Penilaian prestasi = 성과 평가",
    "emotion": "warm",
    "tags": [
-    "expr:Penilaian kinerja"
+    "expr:Penilaian prestasi"
    ],
    "lemmas": [
     [
@@ -69,9 +70,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Terima kasih, Pak Dimas.",
+   "id": "Terima kasih, Encik Hafiz.",
    "rd": "뜨리마 까시흐, 빡 디마스.",
-   "ko": "감사합니다, 디마스 팀장님.",
+   "ko": "감사합니다, 하피즈 팀장님.",
    "note": "terima kasih = 감사합니다",
    "emotion": "happy",
    "tags": [],
@@ -91,7 +92,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Kita bicara soal kenaikan gaji.",
+   "id": "Kita bincang pasal kenaikan gaji.",
    "rd": "끼따 비짜라 소알 끄나이깐 가지.",
    "ko": "연봉 인상 이야기 해볼까요.",
    "note": "Kenaikan gaji = 연봉 인상",
@@ -123,7 +124,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Saya berharap naik sepuluh persen.",
+   "id": "Saya berharap naik sepuluh peratus.",
    "rd": "사야 브르하랍 나익 스뿔루흐 쁘르슨.",
    "ko": "10% 인상을 조심스럽게 부탁드립니다.",
    "note": "Saya berharap = 저는 바랍니다",
@@ -157,10 +158,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Alasan spesifiknya apa?",
+   "id": "Apa sebab khususnya?",
    "rd": "알라산 스쁘시픽냐 아빠?",
    "ko": "구체적인 이유가 뭐예요?",
-   "note": "alasan = 이유",
+   "note": "sebab = 이유",
    "emotion": "serious",
    "tags": [
     "twist"
@@ -186,10 +187,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Proyek ekspor yang saya pegang jadi dua kali lipat.",
+   "id": "Projek eksport yang saya kendalikan jadi dua kali ganda.",
    "rd": "쁘로윽 윽스뽀르 양 사야 쁘강 자디 두아 깔리 리빳.",
    "ko": "맡은 수출 프로젝트가 두 배로 늘었어요.",
-   "note": "dua kali lipat = 두 배",
+   "note": "dua kali ganda = 두 배",
    "emotion": "proud",
    "tags": [],
    "lemmas": [
@@ -233,10 +234,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Lembur juga sering ya?",
+   "id": "Kerja lebih masa pun kerap ye?",
    "rd": "름부르 주가 스링 야?",
    "ko": "야근도 자주 하셨죠?",
-   "note": "lembur = 야근",
+   "note": "kerja lebih masa = 야근",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -255,7 +256,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Iya Pak, hampir setiap minggu.",
+   "id": "Ya Encik, hampir setiap minggu.",
    "rd": "이야 빡, 함삐르 스띠압 밍구.",
    "ko": "네, 거의 매주요.",
    "note": "hampir setiap minggu = 거의 매주",
@@ -287,10 +288,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Justru lembur itu masalahnya.",
+   "id": "Kerja lebih masa itulah masalahnya.",
    "rd": "주스뜨루 름부르 이뚜 마살라흐냐.",
    "ko": "바로 그 야근이 문제예요.",
-   "note": "justru = 바로 그",
+   "note": "itulah = 바로 그",
    "emotion": "serious",
    "tags": [],
    "lemmas": [
@@ -341,10 +342,10 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Saya naikkan lima belas persen, plus rekrut satu orang.",
+   "id": "Saya naikkan lima belas peratus, tambah ambil seorang pekerja.",
    "rd": "사야 나익깐 리마 블라스 쁘르슨, 쁘루스 륵룻 사뚜 오랑.",
    "ko": "15% 올리고 사람 한 명 더 뽑을게요.",
-   "note": "rekrut = 채용하다",
+   "note": "ambil pekerja = 채용하다",
    "emotion": "warm",
    "tags": [],
    "lemmas": [
@@ -393,10 +394,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Saya dengar benar, Pak?",
+   "id": "Saya tak salah dengar, Encik?",
    "rd": "사야 등아르 브나르, 빡?",
    "ko": "제가 잘못 들은 거 아니죠?",
-   "note": "dengar benar = 제대로 듣다",
+   "note": "salah dengar = 잘못 듣다",
    "emotion": "shocked",
    "tags": [],
    "lemmas": [
@@ -415,10 +416,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Benar, tapi besok pulang jam enam.",
+   "id": "Betul, tapi esok balik pukul enam.",
    "rd": "브나르, 따삐 베속 뿔랑 잠 에남.",
    "ko": "맞아요, 대신 내일부터 여섯 시에 퇴근하세요.",
-   "note": "pulang jam enam = 6시에 퇴근",
+   "note": "balik pukul enam = 6시에 퇴근",
    "emotion": "teasing",
    "tags": [],
    "lemmas": [

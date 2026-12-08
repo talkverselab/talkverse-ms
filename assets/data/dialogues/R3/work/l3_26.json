@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l3_26",
  "free": false,
  "island": "work",
@@ -13,42 +14,42 @@
  "register": "casual",
  "kick": "집들이에 초대하려고 주소를 불렀더니 아유네 바로 옆집",
  "expressions": [
-  "emangnya ada apa",
-  "Nggak usah repot-repot",
-  "bawa diri aja cukup",
-  "Mana bisa",
-  "jangan kaget, ya",
-  "lurus aja",
-  "persis sebelah rumahku"
+  "ada apa",
+  "Tak payah susah-susah",
+  "bawa diri je dah cukup",
+  "Mana boleh",
+  "jangan terkejut, tau",
+  "terus je",
+  "betul-betul sebelah rumah aku"
  ],
  "expression_notes": [
   {
-   "id": "emangnya ada apa",
+   "id": "ada apa",
    "ko": "왜, 무슨 일인데? — 이유를 가볍게 물을 때"
   },
   {
-   "id": "Nggak usah repot-repot",
+   "id": "Tak payah susah-susah",
    "ko": "번거롭게 그럴 것 없어 — 상대의 수고를 사양할 때"
   },
   {
-   "id": "bawa diri aja cukup",
+   "id": "bawa diri je dah cukup",
    "ko": "몸만 오면 돼 — 빈손으로 오라고 할 때"
   },
   {
-   "id": "Mana bisa",
+   "id": "Mana boleh",
    "ko": "그럴 순 없지 — 그건 안 된다고 받아칠 때"
   },
   {
-   "id": "jangan kaget, ya",
+   "id": "jangan terkejut, tau",
    "ko": "놀라지 마 — 미리 마음의 준비를 시킬 때"
   },
   {
-   "id": "lurus aja",
+   "id": "terus je",
    "ko": "쭉 직진하면 돼 — 길을 알려 줄 때"
   },
   {
-   "id": "persis sebelah rumahku",
-   "ko": "딱 우리 옆집 — persis 로 '바로, 딱'을 강조할 때"
+   "id": "betul-betul sebelah rumah aku",
+   "ko": "딱 우리 옆집 — betul-betul 로 '바로, 딱'을 강조할 때"
   }
  ],
  "region": "R3",
@@ -57,7 +58,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Ayu, Sabtu malam kamu ada acara nggak?",
+   "id": "Ayu, malam Sabtu kau ada program tak?",
    "rd": "아유, 삽뚜 말람 까무 아다 아짜라 응각?",
    "ko": "Ayu, 토요일 밤에 약속 있어?",
    "tags": [],
@@ -88,7 +89,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Kosong sih, emangnya ada apa?",
+   "id": "Kosong je, kenapa, ada apa?",
    "rd": "꼬송 시흐, 으망냐 아다 아빠?",
    "ko": "비어 있긴 한데, 왜?",
    "tags": [],
@@ -119,7 +120,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Aku baru pindah, mau bikin syukuran kecil-kecilan.",
+   "id": "Aku baru pindah, nak buat kenduri kecil-kecilan.",
    "rd": "아꾸 바루 삔다흐, 마우 비낀 슈꾸란 끄찔-끄찔란.",
    "ko": "나 이사했거든, 조촐하게 집들이하려고.",
    "tags": [],
@@ -160,7 +161,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Wah, selamat, ya! Aku bawa apa, nih?",
+   "id": "Wah, tahniah! Aku bawa apa, ni?",
    "rd": "와, 슬라맛, 야! 아꾸 바와 아빠, 니흐?",
    "ko": "와, 축하해! 나 뭐 가져갈까?",
    "tags": [],
@@ -186,7 +187,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Nggak usah repot-repot, bawa diri aja cukup.",
+   "id": "Tak payah susah-susah, bawa diri je dah cukup.",
    "rd": "응각 우사흐 르뽓-르뽓, 바와 디리 아자 쭈꿉.",
    "ko": "번거롭게 뭘, 몸만 오면 돼.",
    "tags": [],
@@ -227,7 +228,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Mana bisa, minimal aku bawa kembang buat ruang tamu.",
+   "id": "Mana boleh, sekurang-kurangnya aku bawa bunga untuk ruang tamu.",
    "rd": "마나 비사, 미니말 아꾸 바와 끔방 부앗 루앙 따무.",
    "ko": "그럴 순 없지, 거실에 둘 꽃이라도 가져갈게.",
    "tags": [],
@@ -273,7 +274,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Makanannya resep ciptaanku sendiri, jangan kaget, ya.",
+   "id": "Makanannya resipi ciptaan aku sendiri, jangan terkejut, tau.",
    "rd": "마까난냐 르습 찝따안꾸 슨디리, 장안 까긋, 야.",
    "ko": "음식은 내가 직접 만든 레시피야, 놀라지 마.",
    "tags": [],
@@ -314,7 +315,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Aduh, kamu kan musuhan sama dapur.",
+   "id": "Aduh, kau kan bermusuh dengan dapur.",
    "rd": "아두흐, 까무 깐 무수한 사마 다뿌르.",
    "ko": "아이고, 너 부엌이랑 원수지간이잖아.",
    "tags": [],
@@ -335,7 +336,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Sekarang udah baikan kok, tenang aja.",
+   "id": "Sekarang dah berbaik, jangan risau.",
    "rd": "스까랑 우다흐 바이깐 꼭, 뜨낭 아자.",
    "ko": "이젠 화해했어, 걱정 마.",
    "tags": [],
@@ -366,7 +367,7 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Acaranya bubar jam berapa? Aku nggak bisa pulang malam.",
+   "id": "Majlis bubar pukul berapa? Aku tak boleh balik lewat malam.",
    "rd": "아짜라냐 부바르 잠 브라빠? 아꾸 응각 비사 뿔랑 말람.",
    "ko": "몇 시에 끝나? 나 늦게는 못 들어가.",
    "tags": [],
@@ -417,7 +418,7 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Jam sembilan juga udah selesai kok.",
+   "id": "Pukul sembilan pun dah habis.",
    "rd": "잠 슴빌란 주가 우다흐 슬르사이 꼭.",
    "ko": "아홉 시면 끝나.",
    "tags": [],
@@ -448,7 +449,7 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Oke, terus alamatnya di mana?",
+   "id": "Okey, lepas tu alamatnya kat mana?",
    "rd": "오께, 뜨루스 알라맛냐 디 마나?",
    "ko": "좋아, 그럼 주소가 어디야?",
    "tags": [],
@@ -474,7 +475,7 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Dari minimarket lurus aja, rumah pagar hijau nomor tujuh.",
+   "id": "Dari kedai serbaneka terus je, rumah pagar hijau nombor tujuh.",
    "rd": "다리 미니마르끗 루루스 아자, 루마흐 빠가르 히자우 노모르 뚜주흐.",
    "ko": "편의점에서 쭉 직진, 초록 대문 7번 집.",
    "tags": [],
@@ -520,7 +521,7 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Pagar hijau nomor tujuh? Itu persis sebelah rumahku!",
+   "id": "Pagar hijau nombor tujuh? Tu betul-betul sebelah rumah aku!",
    "rd": "빠가르 히자우 노모르 뚜주흐? 이뚜 쁘르시스 스블라흐 루마흐꾸!",
    "ko": "초록 대문 7번? 거기 딱 우리 옆집인데!",
    "tags": [],
@@ -566,7 +567,7 @@
   {
    "num": 15,
    "speaker": "A",
-   "id": "Serius? Jadi kita tetanggaan sekarang?",
+   "id": "Serius? Jadi kita jiran sekarang?",
    "rd": "스리우스? 자디 끼따 뜨땅가안 스까랑?",
    "ko": "진짜? 그럼 우리 이제 이웃이야?",
    "tags": [],
@@ -597,7 +598,7 @@
   {
    "num": 16,
    "speaker": "B",
-   "id": "Iya, kembangnya tinggal kuoper lewat pagar.",
+   "id": "Ya, bunganya aku hulur je lalu pagar.",
    "rd": "이야, 끔방냐 띵갈 꾸오쁘르 르왓 빠가르.",
    "ko": "응, 꽃은 담장 너머로 넘겨주면 되겠네.",
    "tags": [],

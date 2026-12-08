@@ -1,0 +1,144 @@
+{
+ "ep": "r3_travel_a2",
+ "file": "assets/data/dialogues/R3/travel/r3_travel_a2.json",
+ "turns": 13,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "족자카르타 골목. 오젝 기사 Pak Darto가 진짜 맛집을 알려 주겠다며 길을 돈다",
+   "after": "믈라카 골목. 택시 기사 Pak Cik Hamid가 진짜 맛집을 알려 주겠다며 길을 돈다",
+   "why": "족자카르타 → 믈라카, 오젝 → 택시(미터 요금 농담 유지), 인물 이름"
+  },
+  {
+   "where": "speakers",
+   "before": {
+    "A": "{name}",
+    "B": "Pak Darto"
+   },
+   "after": {
+    "A": "{name}",
+    "B": "Pak Cik Hamid"
+   },
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kalau mau gudeg yang asli, jangan ke toko besar.",
+   "after": "Kalau nak asam pedas yang asli, jangan pergi kedai besar.",
+   "why": "gudeg(족자 음식) → asam pedas(믈라카 음식), toko → kedai, mau → nak"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "진짜 구덱 드시려면 큰길 가게는 가지 마세요.",
+   "after": "진짜 아삼 페다스 드시려면 큰길 가게는 가지 마세요.",
+   "why": "gudeg(족자 음식) → asam pedas(믈라카 음식), toko → kedai, mau → nak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kenapa, Pak?",
+   "after": "Kenapa, Pak Cik?",
+   "why": "Pak → Pak Cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Itu rasa untuk turis, kurang enak.",
+   "after": "Itu rasa untuk pelancong, kurang sedap.",
+   "why": "turis → pelancong, enak → sedap"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "turis = 관광객",
+   "after": "pelancong = 관광객",
+   "why": "turis → pelancong, enak → sedap"
+  },
+  {
+   "where": "turn 4",
+   "before": "Bawa saya ke langganan Bapak dong.",
+   "after": "Bawalah saya ke kedai langganan Pak Cik.",
+   "why": "Bapak dong → Pak Cik, 'dong' → -lah"
+  },
+  {
+   "where": "turn 5",
+   "before": "Tempatnya di dalam gang, Nak.",
+   "after": "Tempatnya di dalam lorong, Nak.",
+   "why": "gang → lorong"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "gang = 골목",
+   "after": "lorong = 골목",
+   "why": "gang → lorong"
+  },
+  {
+   "where": "turn 6",
+   "before": "Masih jauh, Pak?",
+   "after": "Masih jauh, Pak Cik?",
+   "why": "Pak → Pak Cik"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sedikit lagi, kita lewat masjid ini lagi.",
+   "after": "Sikit lagi, kita lalu masjid ini lagi.",
+   "why": "Sedikit → Sikit(입말), lewat → lalu"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "sedikit lagi = 조금 더",
+   "after": "sikit lagi = 조금 더",
+   "why": "Sedikit → Sikit(입말), lewat → lalu"
+  },
+  {
+   "where": "turn 8",
+   "before": "Tarifnya sudah lumayan tinggi.",
+   "after": "Tambangnya dah agak tinggi.",
+   "why": "Tarif → Tambang, sudah lumayan → dah agak"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "tarif = 요금",
+   "after": "tambang = 요금",
+   "why": "Tarif → Tambang, sudah lumayan → dah agak"
+  },
+  {
+   "where": "turn 10",
+   "before": "Pemiliknya kenal Bapak?",
+   "after": "Tauke kedai kenal Pak Cik?",
+   "why": "Pemiliknya → Tauke kedai, Bapak → Pak Cik"
+  },
+  {
+   "where": "turn 11",
+   "before": "Iya, itu istri saya.",
+   "after": "Ya, itu isteri saya.",
+   "why": "Iya → Ya, istri → isteri"
+  },
+  {
+   "where": "turn 11 note",
+   "before": "istri = 아내",
+   "after": "isteri = 아내",
+   "why": "Iya → Ya, istri → isteri"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kalau enak, saya bayar penuh.",
+   "after": "Kalau sedap, saya bayar penuh.",
+   "why": "enak → sedap"
+  },
+  {
+   "where": "turn 13",
+   "before": "Kalau nggak enak, makanannya gratis.",
+   "after": "Kalau tak sedap, makanannya percuma.",
+   "why": "nggak enak → tak sedap, gratis → percuma(말레이 '공짜')"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "gratis = 공짜",
+   "after": "percuma = 공짜",
+   "why": "nggak enak → tak sedap, gratis → percuma(말레이 '공짜')"
+  }
+ ],
+ "doubt": [
+  "장소 족자카르타 → 믈라카, 음식 gudeg → asam pedas(믈라카 향토 음식)",
+  "오젝 기사 → 택시 기사(미터 요금·길 돌기 농담 유지; 믈라카 트라이쇼도 가능)"
+ ]
+}
