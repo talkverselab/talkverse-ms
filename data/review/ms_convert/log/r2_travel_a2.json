@@ -1,0 +1,96 @@
+{
+ "ep": "r2_travel_a2",
+ "file": "assets/data/dialogues/R2/travel/r2_travel_a2.json",
+ "turns": 9,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "새벽 3시 화산 투어. 가이드 Raka가 정상 직전에 멈춘다",
+   "after": "새벽 3시 산 일출 투어. 가이드 Amir가 정상 직전에 멈춘다",
+   "why": "화산→산(말레이시아엔 투어용 화산 없음), Raka→Amir"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "turn 1",
+   "before": "Sebentar lagi sampai, Kak. Hati-hati, di sini licin.",
+   "after": "Sebentar lagi sampai. Hati-hati, di sini licin.",
+   "why": "호칭 Kak 삭제(성별 불명)"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "거의 다 왔어요. 조심하세요, 여기 미끄러워요.",
+   "after": "거의 다 왔어요. 조심하세요, 여기 미끄러워요.",
+   "why": "호칭 삭제·이름 따라"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kak, kaki saya udah nggak terasa sama sekali.",
+   "after": "Abang, kaki saya dah tak terasa langsung.",
+   "why": "Kak→Abang(가이드 호칭), udah nggak→dah tak, sama sekali→langsung"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "카카, 다리가 완전 감각이 없어요.",
+   "after": "아방, 다리가 완전 감각이 없어요.",
+   "why": "호칭 삭제·이름 따라"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "nggak terasa = 감각이 없다",
+   "after": "tak terasa = 감각이 없다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pegang tangan saya, Kak. Lima menit lagi saja.",
+   "after": "Pegang tangan saya. Lima minit lagi sahaja.",
+   "why": "Kak 삭제, saja→sahaja"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tadi juga bilang lima menit, tiga puluh menit lalu.",
+   "after": "Tadi pun Abang cakap lima minit, tiga puluh minit lepas.",
+   "why": "juga bilang→pun Abang cakap, lalu→lepas"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kali ini benar, Kak. Lihat langitnya yang memerah.",
+   "after": "Kali ini betul. Lihat langit yang memerah.",
+   "why": "benar→betul, Kak 삭제"
+  },
+  {
+   "where": "turn 7",
+   "before": "Saya naik ke sini hampir setiap hari, Kak.",
+   "after": "Saya naik ke sini hampir setiap hari.",
+   "why": "Kak 삭제"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kak, nggak bosan naik setiap hari begini?",
+   "after": "Abang, tak bosan ke naik setiap hari macam ni?",
+   "why": "Kak→Abang, nggak→tak, begini→macam ni"
+  },
+  {
+   "where": "turn 8 ko",
+   "before": "매일 이렇게 오르면 안 질리세요?",
+   "after": "아방, 매일 이렇게 오르면 안 질리세요?",
+   "why": "호칭 삭제·이름 따라"
+  },
+  {
+   "where": "turn 9",
+   "before": "Nggak, karena senyum tamu setiap pagi berbeda.",
+   "after": "Tak, sebab senyuman pelancong setiap pagi berbeza.",
+   "why": "nggak→tak, tamu→pelancong, berbeda→berbeza"
+  }
+ ],
+ "doubt": [
+  "장소: 화산 투어 → 산 일출 투어(말레이시아에 맞는 지명은 정하지 않음)",
+  "'Kak' 은 성별을 알 수 없어 B 쪽은 삭제, A→가이드는 'Abang'"
+ ]
+}

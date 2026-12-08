@@ -1,0 +1,170 @@
+{
+ "ep": "l3_02",
+ "file": "assets/data/dialogues/R3/friends/l3_02.json",
+ "turns": 14,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "동네 와룽 앞에서 이웃 Pak Darto 와 나누는 인사",
+   "after": "동네 와룽 앞에서 이웃 Pak Cik Hamid 와 나누는 인사",
+   "why": "Pak Darto→Pak Cik Hamid"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Pak Darto",
+   "after": "Pak Cik Hamid",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Iya, biasa",
+    "Omong-omong",
+    "Tumben",
+    "ada acara apa",
+    "nyawa saya hampir melayang",
+    "Tiap tahun"
+   ],
+   "after": [
+    "Ha'ah, biasa",
+    "Oh ya",
+    "Jarang-jarang",
+    "Ada apa hari ni",
+    "nyawa saya hampir melayang",
+    "Setiap tahun"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Iya, biasa",
+   "after": "Ha'ah, biasa",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Omong-omong",
+   "after": "Oh ya",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Tumben",
+   "after": "Jarang-jarang",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "ada acara apa",
+   "after": "Ada apa hari ni",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Tiap tahun",
+   "after": "Setiap tahun",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pagi, Pak Darto. Lagi jalan pagi, ya, Pak?",
+   "after": "Pagi, Pak Cik Hamid. Tengah bersiar-siar pagi, ya, Pak Cik?",
+   "why": "Pak Darto→Pak Cik Hamid, lagi jalan pagi→tengah bersiar-siar pagi"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "안녕하세요, Darto 아저씨. 아침 산책 중이세요?",
+   "after": "안녕하세요, Hamid 아저씨. 아침 산책 중이세요?",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": "Pagi, {name}. Iya, biasa, sepuluh ribu langkah sehari.",
+   "after": "Pagi, {name}. Ha'ah, biasa, sepuluh ribu langkah sehari.",
+   "why": "iya→ha'ah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pantas Bapak jalannya tegap, kayak jenderal.",
+   "after": "Patutlah Pak Cik jalan tegap, macam jeneral.",
+   "why": "pantas Bapak→patutlah Pak Cik, kayak→macam, jenderal→jeneral"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ah, jenderal pensiun mungkin. Eh, semalam lampu depan rumah kamu nyala nggak?",
+   "after": "Ah, jeneral bersara kut. Eh, malam tadi lampu depan rumah awak menyala tak?",
+   "why": "pensiun→bersara, mungkin→kut, semalam(말레이=어제)→malam tadi, kamu→awak, nggak→tak"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak, Pak. Gelap banget, saya sampai pakai senter HP.",
+   "after": "Tak, Pak Cik. Gelap sangat, saya sampai guna lampu suluh telefon.",
+   "why": "nggak→tak, banget→sangat, senter HP→lampu suluh telefon"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sama. Nanti saya lapor Pak RT, biar cepat diperbaiki.",
+   "after": "Sama. Nanti Pak Cik lapor ketua kampung, supaya cepat dibaiki.",
+   "why": "Pak RT→ketua kampung, biar→supaya, diperbaiki→dibaiki"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "우리 집도 그래. 내가 통장님한테 말해서 빨리 고치게 할게.",
+   "after": "우리 집도 그래. 내가 이장님한테 말해서 빨리 고치게 할게.",
+   "why": "통장님→이장님(Pak RT 대응)"
+  },
+  {
+   "where": "turn 7",
+   "before": "Makasih, Pak. Omong-omong, Bapak beli kue? Tumben, Pak.",
+   "after": "Terima kasih, Pak Cik. Oh ya, Pak Cik beli kek? Jarang-jarang ni.",
+   "why": "makasih→terima kasih, omong-omong→oh ya, kue→kek, tumben→jarang-jarang"
+  },
+  {
+   "where": "turn 8",
+   "before": "Sst, pelan-pelan. Ini buat istri saya.",
+   "after": "Sst, perlahan-lahan. Ni untuk isteri saya.",
+   "why": "pelan-pelan→perlahan-lahan, buat istri→untuk isteri"
+  },
+  {
+   "where": "turn 9",
+   "before": "Wah, ada acara apa, Pak?",
+   "after": "Wah, ada apa hari ni, Pak Cik?",
+   "why": "ada acara apa→ada apa hari ni"
+  },
+  {
+   "where": "turn 10",
+   "before": "Hari ini ulang tahun pernikahan kami. Sudah empat puluh tahun.",
+   "after": "Hari ni ulang tahun perkahwinan kami. Dah empat puluh tahun.",
+   "why": "pernikahan→perkahwinan, sudah→dah"
+  },
+  {
+   "where": "turn 11",
+   "before": "Empat puluh tahun? Hebat. Tiap tahun Bapak beli kue?",
+   "after": "Empat puluh tahun? Hebat. Setiap tahun Pak Cik beli kek?",
+   "why": "tiap→setiap, Bapak→Pak Cik, kue→kek"
+  },
+  {
+   "where": "turn 12",
+   "before": "Tiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang.",
+   "after": "Setiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang.",
+   "why": "tiap→setiap"
+  },
+  {
+   "where": "turn 13",
+   "before": "Wah, romantis juga ya, Bapak ini.",
+   "after": "Wah, romantik juga ya, Pak Cik ni.",
+   "why": "romantis→romantik, Bapak ini→Pak Cik ni"
+  },
+  {
+   "where": "turn 14",
+   "before": "Bukan romantis, {name}. Takut.",
+   "after": "Bukan romantik, {name}. Takut.",
+   "why": "romantis→romantik"
+  }
+ ],
+ "doubt": [
+  "Pak RT → ketua kampung (말레이시아 동네 대표 호칭, 확신 중간)",
+  "Omong-omong → Oh ya (말레이 입말 화제 전환)"
+ ]
+}

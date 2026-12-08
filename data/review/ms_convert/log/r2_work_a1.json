@@ -1,0 +1,125 @@
+{
+ "ep": "r2_work_a1",
+ "file": "assets/data/dialogues/R2/work/r2_work_a1.json",
+ "turns": 9,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "첫 출근 날. 동료 Dimas가 자리와 사람들을 소개한다",
+   "after": "첫 출근 날. 동료 Hafiz가 자리와 사람들을 소개한다",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Perkenalkan",
+    "Kalau ada apa-apa",
+    "Jangan sungkan"
+   ],
+   "after": [
+    "Perkenalkan",
+    "Kalau ada apa-apa",
+    "Jangan segan"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Perkenalkan, saya Dimas. Selamat datang di kantor, Kak.",
+   "after": "Perkenalkan, saya Hafiz. Selamat datang ke pejabat.",
+   "why": "Dimas→Hafiz, kantor→pejabat, di→ke"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "소개할게요, 저 디마스예요. 회사에 오신 걸 환영합니다.",
+   "after": "소개할게요, 저 하피즈예요. 회사에 오신 걸 환영합니다.",
+   "why": "호칭 삭제·이름 따라"
+  },
+  {
+   "where": "turn 3",
+   "before": "Ini meja Kak, komputernya sudah siap dipakai.",
+   "after": "Ini meja anda, komputernya dah sedia digunakan.",
+   "why": "Kak→anda, sudah siap dipakai→dah sedia digunakan"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kak, siapa yang jadi kepala tim di sini?",
+   "after": "Siapa yang jadi ketua pasukan di sini?",
+   "why": "kepala tim→ketua pasukan, Kak 삭제"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "카카, 여기 팀장님이 누구세요?",
+   "after": "여기 팀장님이 누구세요?",
+   "why": "호칭 삭제·이름 따라"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "kepala tim = 팀장",
+   "after": "ketua pasukan = 팀장",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 5",
+   "before": "Yang pakai baju kuning di sana, Kak.",
+   "after": "Yang pakai baju kuning kat sana.",
+   "why": "di→kat, Kak 삭제"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tadi pagi saya kira beliau petugas parkir.",
+   "after": "Pagi tadi saya ingat beliau pekerja parkir.",
+   "why": "tadi pagi→pagi tadi, kira→ingat, petugas→pekerja"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "petugas parkir = 주차 요원",
+   "after": "pekerja parkir = 주차 요원",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kak sempat kasih uang parkir ke beliau?",
+   "after": "Anda sempat bagi duit parkir kat beliau?",
+   "why": "Kak→anda, kasih uang→bagi duit"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "uang parkir = 주차비",
+   "after": "duit parkir = 주차비",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 8",
+   "before": "Iya Kak, saya kasih untuk parkir motor.",
+   "after": "Ya, saya bagi untuk parkir motosikal.",
+   "why": "iya Kak→ya, kasih→bagi, motor→motosikal"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "parkir motor = 오토바이 주차",
+   "after": "parkir motosikal = 오토바이 주차",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kalau ada apa-apa, tanya saya dulu. Jangan sungkan, Kak.",
+   "after": "Kalau ada apa-apa, tanya saya dulu. Jangan segan.",
+   "why": "sungkan→segan, Kak 삭제"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "Jangan sungkan = 부담 갖지 마세요",
+   "after": "Jangan segan = 부담 갖지 마세요",
+   "why": "주석 따라"
+  }
+ ],
+ "doubt": []
+}

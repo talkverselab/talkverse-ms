@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r2_work_a2",
  "island": "work",
  "kind": "short",
@@ -7,7 +8,7 @@
  "scene": "온라인 회의. 내 마이크가 켜진 줄 모르고 혼잣말을 했다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 6,
@@ -21,17 +22,17 @@
  ],
  "expressions": [
   "Mikrofonnya",
-  "Bisa didengar?",
-  "Maaf, Pak"
+  "Boleh didengar?",
+  "Maaf, Encik"
  ],
  "region": "R2",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Kak, mikrofonnya masih nyala dari tadi.",
+   "id": "Mikrofonnya masih terbuka dari tadi.",
    "rd": "깍, 믹로폰냐 마시흐 냘라 다리 따디.",
-   "ko": "카카, 마이크가 계속 켜져 있어요.",
+   "ko": "마이크가 계속 켜져 있어요.",
    "note": "mikrofonnya = 마이크가",
    "emotion": "worried",
    "tags": [],
@@ -61,10 +62,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Dari kapan, Kak? Bisa didengar semua?",
+   "id": "Dari bila? Boleh didengar semua?",
    "rd": "다리 까빤, 깍? 비사 디등아르 스무아?",
    "ko": "언제부터요? 다들 들었어요?",
-   "note": "Bisa didengar = 들릴 수 있다",
+   "note": "Boleh didengar = 들릴 수 있다",
    "emotion": "panicked",
    "tags": [],
    "lemmas": [
@@ -93,7 +94,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Dari Kak bilang rapatnya membosankan.",
+   "id": "Dari awak cakap mesyuarat ni membosankan.",
    "rd": "다리 깍 빌랑 라빳냐 믐보산깐.",
    "ko": "회의가 지루하다고 혼잣말하신 때부터요.",
    "note": "membosankan = 지루한",
@@ -120,7 +121,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Semua orang dengar ya, Kak?",
+   "id": "Semua orang dengar ke?",
    "rd": "스무아 오랑 등아르 야, 깍?",
    "ko": "다들 들으신 거예요?",
    "note": "semua orang = 모든 사람",
@@ -147,10 +148,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Pak bos juga dengar, lalu ketawa.",
+   "id": "Bos pun dengar, lepas tu ketawa.",
    "rd": "빡 보스 주가 등아르, 랄루 끄따와.",
    "ko": "사장님도 들으시고 웃으셨어요.",
-   "note": "Pak bos = 사장님",
+   "note": "bos = 사장님",
    "emotion": "teasing",
    "tags": [],
    "lemmas": [
@@ -174,10 +175,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Maaf, Pak! Saya harus minta maaf sekarang.",
+   "id": "Maaf, Encik! Saya kena minta maaf sekarang.",
    "rd": "마아프, 빡! 사야 하루스 민따 마아프 스까랑.",
    "ko": "죄송합니다, 사장님! 지금 바로 사과해야겠어요.",
-   "note": "Maaf, Pak = 죄송합니다, 사장님",
+   "note": "Maaf, Encik = 죄송합니다, 사장님",
    "emotion": "embarrassed",
    "tags": [
     "twist"
@@ -208,7 +209,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Tapi Pak bos setuju dengan kata Kak.",
+   "id": "Tapi bos setuju dengan kata awak.",
    "rd": "따삐 빡 보스 스뚜주 등안 까따 깍.",
    "ko": "그런데 사장님이 그 말에 동의하셨어요.",
    "note": "setuju = 동의하다",
@@ -235,10 +236,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Setuju? Benarkah, Kak?",
+   "id": "Setuju? Betul ke?",
    "rd": "스뚜주? 브나르까흐, 깍?",
    "ko": "동의하셨어요? 진짜요?",
-   "note": "benarkah = 진짜냐",
+   "note": "betul ke = 진짜냐",
    "emotion": "surprised",
    "tags": [],
    "lemmas": [
@@ -252,7 +253,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Iya, mulai minggu depan rapat cuma lima belas menit.",
+   "id": "Ya, mulai minggu depan mesyuarat cuma lima belas minit.",
    "rd": "이야, 물라이 밍구 드빤 라빳 쭈마 리마 블라스 므닛.",
    "ko": "네, 다음 주부터 회의는 15분만 하기로 하셨어요.",
    "note": "minggu depan = 다음 주",

@@ -1,0 +1,181 @@
+{
+ "ep": "l2_39",
+ "file": "assets/data/dialogues/R2/love/l2_39.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "반둥에 사는 Ayu 의 친척 집에서 호칭 때문에 헷갈리는 대화",
+   "after": "이포에 사는 Ayu 의 친척 집에서 호칭 때문에 헷갈리는 대화",
+   "why": "Bandung→Ipoh"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Cium tangan dulu",
+    "salah lagi",
+    "Panggil aja",
+    "Kamu kayak buku pelajaran",
+    "di dunia maya"
+   ],
+   "after": [
+    "Salam tangan dulu",
+    "salah lagi",
+    "Panggil je",
+    "Awak macam buku teks",
+    "di dunia maya"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Cium tangan dulu",
+   "after": "Salam tangan dulu",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Panggil aja",
+   "after": "Panggil je",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kamu kayak buku pelajaran",
+   "after": "Awak macam buku teks",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ini Abah, pamanku. Cium tangan dulu ya.",
+   "after": "Ni Pak Ngah, bapa saudara aku. Salam tangan dulu ya.",
+   "why": "순다어 호칭 Abah→Pak Ngah, cium tangan→salam tangan"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "이분은 아바, 우리 삼촌이야. 손등에 인사부터 드려.",
+   "after": "이분은 Pak Ngah, 우리 삼촌이야. 손등에 인사부터 드려.",
+   "why": "아바→Pak Ngah"
+  },
+  {
+   "where": "turn 2",
+   "before": "Selamat sore, Abah. Terus yang itu Teteh atau Mbok?",
+   "after": "Selamat petang, Pak Ngah. Lepas tu yang tu Kak Long atau Mak Ngah?",
+   "why": "Teteh/Mbok→Kak Long/Mak Ngah, sore→petang"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "안녕하세요, 아바. 그럼 저분은 테테야, 음복이야?",
+   "after": "안녕하세요, Pak Ngah. 그럼 저분은 Kak Long 이야, Mak Ngah 야?",
+   "why": "테테/음복→Kak Long/Mak Ngah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Teteh Maria, kakak sepupuku. Mbok itu panggilan Jawa, bukan Sunda.",
+   "after": "Kak Mariam, sepupu aku. Mak Ngah tu panggilan untuk mak saudara, bukan sepupu.",
+   "why": "자와/순다 호칭 구분을 말레이 친족 호칭 구분으로"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "Maria 테테, 내 사촌 언니야. 음복은 자와 호칭이지 순다 말이 아니야.",
+   "after": "Mariam 언니, 내 사촌 언니야. Mak Ngah 는 이모·고모뻘 어른한테 쓰는 호칭이지 사촌한테 쓰는 말이 아니야.",
+   "why": "Maria 테테·음복·자와/순다 설명 교체"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aduh, salah lagi. Kalau suaminya, aku panggil Bung?",
+   "after": "Aduh, salah lagi. Kalau suaminya, aku panggil Tuan?",
+   "why": "Bung→Tuan(옛 호칭)"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "아이고, 또 틀렸네. 그 남편분은 붕이라고 불러?",
+   "after": "아이고, 또 틀렸네. 그 남편분은 투안이라고 불러?",
+   "why": "붕→투안"
+  },
+  {
+   "where": "turn 5",
+   "before": "Jangan Bung, itu zaman dulu! Panggil aja Kang Asep.",
+   "after": "Jangan Tuan, tu zaman dulu! Panggil je Abang Asri.",
+   "why": "Kang Asep→Abang Asri, aja→je"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "붕은 안 돼, 그건 옛날 말이야! 그냥 Asep 캉이라고 불러.",
+   "after": "투안은 안 돼, 그건 옛날 말이야! 그냥 Asri 오빠라고 불러.",
+   "why": "Asep 캉→Asri 오빠"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kang Asep. Terus mengapa adikmu dipanggil Neng?",
+   "after": "Abang Asri. Lepas tu mengapa adik awak dipanggil Cik Adik?",
+   "why": "Neng→Cik Adik, mengapa(문어체 농담) 유지"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "Asep 캉. 그런데 어찌하여 네 동생은 넹이라고 불려?",
+   "after": "Asri 오빠. 그런데 어찌하여 네 동생은 Cik Adik 라고 불려?",
+   "why": "넹→Cik Adik"
+  },
+  {
+   "where": "turn 7",
+   "before": "Mengapa? Kamu kayak buku pelajaran. Neng itu buat anak perempuan.",
+   "after": "Mengapa? Awak macam buku teks. Cik Adik tu untuk budak perempuan.",
+   "why": "buku pelajaran→buku teks, Neng→Cik Adik"
+  },
+  {
+   "where": "turn 7 ko",
+   "before": "어찌하여? 너 교과서 같다. 넹은 여자아이한테 쓰는 말이야.",
+   "after": "어찌하여? 너 교과서 같다. Cik Adik 는 여자아이한테 쓰는 말이야.",
+   "why": "넹→Cik Adik"
+  },
+  {
+   "where": "turn 8",
+   "before": "Oke. Yang pakai jas putih itu Nona siapa?",
+   "after": "Okey. Yang pakai kot putih tu Cik siapa?",
+   "why": "oke→okey, jas putih→kot putih, Nona→Cik"
+  },
+  {
+   "where": "turn 9",
+   "before": "Itu bukan Nona, itu dokter. Panggil Dok aja.",
+   "after": "Tu bukan Cik, tu doktor. Panggil Doktor je.",
+   "why": "Dok→Doktor(말레이식)"
+  },
+  {
+   "where": "turn 9 ko",
+   "before": "아가씨가 아니라 의사 선생님이야. 그냥 독이라고 불러.",
+   "after": "아가씨가 아니라 의사 선생님이야. 그냥 닥터라고 불러.",
+   "why": "독→닥터"
+  },
+  {
+   "where": "turn 10",
+   "before": "Susah banget, cing! Eh, cing itu boleh kan?",
+   "after": "Susah gila, bro! Eh, bro tu boleh kan?",
+   "why": "cing(순다 속어)→bro"
+  },
+  {
+   "where": "turn 10 ko",
+   "before": "너무 어렵다, 칭! 어, 칭은 써도 되지?",
+   "after": "너무 어렵다, 브로! 어, 브로는 써도 되지?",
+   "why": "칭→브로"
+  },
+  {
+   "where": "turn 11",
+   "before": "Boleh, tapi itu gaul banget. Belajar di dunia maya ya?",
+   "after": "Boleh, tapi tu slang sangat. Belajar di dunia maya ke?",
+   "why": "itu gaul banget→tu slang sangat, ya→ke"
+  },
+  {
+   "where": "turn 12",
+   "before": "Iya. Biar keluargamu cepat suka sama aku.",
+   "after": "Ya. Supaya keluarga awak cepat sukakan aku.",
+   "why": "biar→supaya, keluargamu→keluarga awak"
+  }
+ ],
+ "doubt": [
+  "전체: 순다·자와 호칭(Abah, Teteh, Mbok, Kang, Neng, cing)은 말레이에 없어 Pak Ngah·Kak Long·Mak Ngah·Abang·Cik Adik·bro 로 구조 재작성(웃음 포인트=호칭 헷갈림은 유지)",
+  "턴 3: 이름 Maria → Mariam, Kang Asep → Abang Asri",
+  "턴 4: 'Bung' → 'Tuan' (말레이에서 옛 호칭, 확신 중간)"
+ ]
+}

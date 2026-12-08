@@ -1,0 +1,171 @@
+{
+ "ep": "l3_16",
+ "file": "assets/data/dialogues/R3/culture/l3_16.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "ada acara nggak",
+    "kalau kamu mau",
+    "sayang banget",
+    "Kayaknya nggak bisa",
+    "Oh, gitu",
+    "Sama kamu, lah",
+    "siap-siap"
+   ],
+   "after": [
+    "ada rancangan tak",
+    "kalau awak nak",
+    "sayang betul",
+    "Rasanya tak boleh",
+    "Oh, macam tu",
+    "Dengan awak lah",
+    "bersedia"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "ada acara nggak",
+   "after": "ada rancangan tak",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kalau kamu mau",
+   "after": "kalau awak nak",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "sayang banget",
+   "after": "sayang betul",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kayaknya nggak bisa",
+   "after": "Rasanya tak boleh",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Oh, gitu",
+   "after": "Oh, macam tu",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Sama kamu, lah",
+   "after": "Dengan awak lah",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "siap-siap",
+   "after": "bersedia",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ayu, Sabtu ini kamu ada acara nggak?",
+   "after": "Ayu, Sabtu ni awak ada rancangan tak?",
+   "why": "ini→ni, kamu→awak, acara nggak→rancangan tak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Sabtu? Siangnya aku antar bahan masakan ke rumah nenek. Kenapa?",
+   "after": "Sabtu? Tengah hari aku hantar bahan masakan ke rumah nenek. Kenapa?",
+   "why": "siangnya→tengah hari, antar→hantar"
+  },
+  {
+   "where": "turn 3",
+   "before": "Ada film baru, ceritanya tentang chef muda. Katanya bagus.",
+   "after": "Ada filem baru, ceritanya pasal chef muda. Katanya best.",
+   "why": "film→filem, tentang→pasal, bagus→best"
+  },
+  {
+   "where": "turn 4",
+   "before": "Oh, film yang itu. Kamu mau ngajak aku nonton?",
+   "after": "Oh, filem tu. Awak nak ajak aku tengok?",
+   "why": "film yang itu→filem tu, mau ngajak→nak ajak, nonton→tengok"
+  },
+  {
+   "where": "turn 5",
+   "before": "Iya, kalau kamu mau. Aku yang beli tiketnya.",
+   "after": "Ya, kalau awak nak. Aku yang beli tiketnya.",
+   "why": "iya→ya, kamu mau→awak nak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Aduh, sayang banget. Kayaknya nggak bisa, deh.",
+   "after": "Aduh, sayang betul. Rasanya tak boleh lah.",
+   "why": "banget→betul, kayaknya nggak bisa deh→rasanya tak boleh lah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Oh, gitu. Ya sudah, nggak apa-apa, kok.",
+   "after": "Oh, macam tu. Tak apa lah, tak apa.",
+   "why": "gitu→macam tu, ya sudah nggak apa-apa kok→tak apa lah"
+  },
+  {
+   "where": "turn 8",
+   "before": "Soalnya aku sudah beli tiketnya. Dua.",
+   "after": "Sebab aku dah beli tiketnya. Dua.",
+   "why": "soalnya→sebab, sudah→dah"
+  },
+  {
+   "where": "turn 9",
+   "before": "Dua? Kamu mau nonton sama siapa?",
+   "after": "Dua? Awak nak tengok dengan siapa?",
+   "why": "kamu mau nonton sama→awak nak tengok dengan"
+  },
+  {
+   "where": "turn 10",
+   "before": "Sama kamu, lah. Aku baru mau ngajak, eh, keduluan.",
+   "after": "Dengan awak lah. Aku baru nak ajak, eh, awak dulu pula.",
+   "why": "sama kamu→dengan awak, mau ngajak→nak ajak, keduluan→awak dulu pula"
+  },
+  {
+   "where": "turn 11",
+   "before": "Ya ampun, Ayu. Aku sudah lemas duluan tadi.",
+   "after": "Alamak, Ayu. Aku dah lemah lutut tadi.",
+   "why": "ya ampun→alamak, lemas(말레이=익사)→lemah lutut, duluan→dah"
+  },
+  {
+   "where": "turn 12",
+   "before": "Maaf, maaf. Habis mukamu lucu banget pas tegang.",
+   "after": "Maaf, maaf. Muka awak comel sangat masa tegang.",
+   "why": "habis→(삭제), mukamu lucu banget→muka awak comel sangat, pas→masa"
+  },
+  {
+   "where": "turn 13",
+   "before": "Jahat. Jadi Sabtu jam berapa? Kita naik taksi aja, ya.",
+   "after": "Jahat. Jadi Sabtu pukul berapa? Kita naik teksi je, ya.",
+   "why": "jam→pukul, taksi→teksi, aja→je"
+  },
+  {
+   "where": "turn 14",
+   "before": "Jam tujuh. Nanti aku kirim alamat rumah nenek, jemput di sana.",
+   "after": "Pukul tujuh. Nanti aku hantar alamat rumah nenek, ambil kat sana.",
+   "why": "jam→pukul, kirim→hantar, jemput(말레이=초대)→ambil, di→kat"
+  },
+  {
+   "where": "turn 15",
+   "before": "Siap. Sekalian aku kenalan sama nenekmu, ya.",
+   "after": "Okey. Sekali gus aku berkenalan dengan nenek awak, ya.",
+   "why": "siap→okey, sekalian→sekali gus, kenalan sama nenekmu→berkenalan dengan nenek awak"
+  },
+  {
+   "where": "turn 16",
+   "before": "Boleh, tapi siap-siap disuruh makan tiga piring.",
+   "after": "Boleh, tapi bersedia disuruh makan tiga pinggan.",
+   "why": "siap-siap→bersedia, piring(말레이=접시 아님? 인니 piring)→pinggan"
+  }
+ ],
+ "doubt": [
+  "턴 11: 'lemas'(말레이=익사)를 피해 'lemah lutut' 로 바꿈"
+ ]
+}

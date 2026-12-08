@@ -1,0 +1,143 @@
+{
+ "ep": "l2_34",
+ "file": "assets/data/dialogues/R2/love/l2_34.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 와 같이 뉴스를 보며 티격태격하는 대화",
+   "after": "Amir 와 같이 뉴스를 보며 티격태격하는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "kick",
+   "before": "도둑맞았다던 지갑은 Raka 가 직접 A 가방에 맡겨 둔 것이었다.",
+   "after": "도둑맞았다던 지갑은 Amir 가 직접 A 가방에 맡겨 둔 것이었다.",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "baik-baik aja",
+    "Syukurlah",
+    "Jangan sembarangan",
+    "Maka dari itu",
+    "Kamu sendiri yang titip"
+   ],
+   "after": [
+    "okey tak",
+    "Syukurlah",
+    "Jangan sembarangan",
+    "Sebab itulah",
+    "Awak sendiri yang suruh simpan"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "baik-baik aja",
+   "after": "okey tak",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Maka dari itu",
+   "after": "Sebab itulah",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kamu sendiri yang titip",
+   "after": "Awak sendiri yang suruh simpan",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Lihat berita ini, ada pencuri motor yang ditangkap warga.",
+   "after": "Tengok berita ni, ada pencuri motosikal yang ditangkap penduduk kampung.",
+   "why": "Lihat→tengok, motor→motosikal, warga→penduduk"
+  },
+  {
+   "where": "turn 2",
+   "before": "Korbannya gimana? Kondisinya baik-baik aja?",
+   "after": "Mangsa macam mana? Dia okey tak?",
+   "why": "gimana→macam mana; baik-baik aja→okey tak"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aman. Pencurinya nggak bawa senjata, cuma kunci palsu.",
+   "after": "Selamat. Pencuri tu tak bawa senjata, cuma kunci palsu.",
+   "why": "nggak→tak, ini→tu"
+  },
+  {
+   "where": "turn 4",
+   "before": "Syukurlah. Dia pasti dihukum, masuk penjara.",
+   "after": "Syukurlah. Dia mesti dihukum, masuk penjara.",
+   "why": "pasti→mesti"
+  },
+  {
+   "where": "turn 5",
+   "before": "Ada saksinya juga, tukang bakso yang lagi lewat.",
+   "after": "Ada saksi juga, penjual mi bebola yang tengah lalu.",
+   "why": "tukang bakso→penjual mi bebola; lagi→tengah"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "목격자도 있어, 지나가던 박소 장수.",
+   "after": "목격자도 있어, 지나가던 미 버볼라 장수.",
+   "why": "박소→미 버볼라"
+  },
+  {
+   "where": "turn 6",
+   "before": "Habis ini jangan berita perang lagi ya, aku capek.",
+   "after": "Lepas ni jangan berita perang lagi tau, aku penat.",
+   "why": "habis ini→lepas ni, capek→penat"
+  },
+  {
+   "where": "turn 7",
+   "before": "Jangan sembarangan ganti saluran, aku lagi serius nonton!",
+   "after": "Jangan sembarangan tukar saluran, aku tengah serius tengok!",
+   "why": "ganti→tukar, lagi→tengah, nonton→tengok"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kamu serius banget, kayak mau diserang pencuri.",
+   "after": "Awak serius gila, macam nak diserang pencuri.",
+   "why": "kamu→awak, banget→gila, kayak→macam"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kemarin dompetku hilang, kayaknya dicuri. Maka dari itu aku waspada.",
+   "after": "Semalam dompet aku hilang, macam kena curi. Sebab itulah aku berhati-hati.",
+   "why": "kemarin→semalam, kayaknya→macam, maka dari itu→sebab itulah, waspada→berhati-hati"
+  },
+  {
+   "where": "turn 10",
+   "before": "Dompet hitam? Itu ada di tasku dari kemarin.",
+   "after": "Dompet hitam? Ada dalam beg aku sejak semalam.",
+   "why": "itu ada di tasku→dalam beg aku; kemarin→semalam"
+  },
+  {
+   "where": "turn 11",
+   "before": "Hah? Jadi pencurinya kamu? Aku terkejut, sumpah!",
+   "after": "Hah? Jadi pencurinya awak? Aku terkejut, betul-betul!",
+   "why": "kamu→awak, sumpah→betul-betul"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kamu sendiri yang titip, Pak Saksi!",
+   "after": "Awak sendiri yang suruh simpan, Encik Saksi!",
+   "why": "kamu→awak, titip→suruh simpan, Pak→Encik"
+  }
+ ],
+ "doubt": [
+  "표현 'titip'(맡기다) → 'suruh simpan' 으로 바꿈, 뜻은 같지만 입말 확신 중간"
+ ]
+}

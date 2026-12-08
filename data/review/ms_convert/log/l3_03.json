@@ -1,0 +1,182 @@
+{
+ "ep": "l3_03",
+ "file": "assets/data/dialogues/R3/friends/l3_03.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "title",
+   "before": "청혼인 줄 알고 철렁",
+   "after": "데이트인 줄 알고 철렁",
+   "why": "lamaran(청혼·입사 지원) 말장난이 말레이에 없어 temu janji(약속·데이트)로 교체"
+  },
+  {
+   "where": "kick",
+   "before": "lamaran(청혼·입사 지원) 한마디에 청혼인 줄 알고 혼자 철렁, 들켜서 더 철렁.",
+   "after": "temu janji(약속·데이트) 한마디에 데이트인 줄 알고 혼자 철렁, 들켜서 더 철렁.",
+   "why": "말장난 단어 교체"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Kesal banget",
+    "Sabar, sabar",
+    "Kok nggak cerita-cerita",
+    "deg-degan",
+    "untung ketemu kamu",
+    "kamu aku traktir"
+   ],
+   "after": [
+    "Geram betul",
+    "Sabar, sabar",
+    "Kenapa tak cerita-cerita",
+    "berdebar-debar",
+    "nasib baik jumpa kau",
+    "aku belanja kau"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kesal banget",
+   "after": "Geram betul",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kok nggak cerita-cerita",
+   "after": "Kenapa tak cerita-cerita",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "deg-degan",
+   "after": "berdebar-debar",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "untung ketemu kamu",
+   "after": "nasib baik jumpa kau",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kamu aku traktir",
+   "after": "aku belanja kau",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Lho, Nadia? Kok kamu ada di sini?",
+   "after": "Eh, Nadia? Kenapa kau ada kat sini?",
+   "why": "lho→eh, kok kamu→kenapa kau, di→kat"
+  },
+  {
+   "where": "turn 2",
+   "before": "Eh, {name}! Aduh, jangan lihat kakiku dulu.",
+   "after": "Eh, {name}! Aduh, jangan tengok kaki aku dulu.",
+   "why": "lihat→tengok, kakiku→kaki aku"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kenapa? Lho, hak sepatumu patah?",
+   "after": "Kenapa? Eh, tumit kasut kau patah?",
+   "why": "hak sepatumu→tumit kasut kau"
+  },
+  {
+   "where": "turn 4",
+   "before": "Iya, baru sampai mal langsung patah. Kesal banget aku.",
+   "after": "Ya, baru sampai mall terus patah. Geram betul aku.",
+   "why": "iya→ya, mal→mall, langsung→terus, kesal banget→geram betul"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sabar, sabar. Emang kamu mau ke mana, rapi banget?",
+   "after": "Sabar, sabar. Kau nak ke mana, kemas sangat?",
+   "why": "emang kamu mau ke mana→kau nak ke mana, rapi banget→kemas sangat"
+  },
+  {
+   "where": "turn 6",
+   "before": "Hari ini aku ada lamaran, satu jam lagi.",
+   "after": "Hari ni aku ada temu janji, sejam lagi.",
+   "why": "lamaran→temu janji(말장난 교체)"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "나 오늘 '라마란'이 있어, 한 시간 뒤에.",
+   "after": "나 오늘 '약속(temu janji)'이 있어, 한 시간 뒤에.",
+   "why": "lamaran 말장난 교체"
+  },
+  {
+   "where": "turn 7",
+   "before": "Hah, lamaran? Kamu mau nikah? Kok nggak cerita-cerita?",
+   "after": "Hah, temu janji? Kau nak keluar dating? Kenapa tak cerita-cerita?",
+   "why": "lamaran→temu janji, mau nikah→keluar dating, nggak→tak"
+  },
+  {
+   "where": "turn 7 ko",
+   "before": "뭐, 청혼받는다고? 너 결혼해? 왜 말도 안 했어?",
+   "after": "뭐, 약속? 너 데이트하러 가? 왜 말도 안 했어?",
+   "why": "청혼 오해→데이트 오해"
+  },
+  {
+   "where": "turn 8",
+   "before": "Bukan dilamar orang, {name}. Aku melamar kerja di lantai tiga.",
+   "after": "Bukan dating, {name}. Aku nak pergi temu duga kerja kat tingkat tiga.",
+   "why": "dilamar orang→dating, melamar kerja→temu duga kerja, lantai→tingkat"
+  },
+  {
+   "where": "turn 8 ko",
+   "before": "청혼받는 게 아니라, {name}. 삼 층에 일자리 지원하러 가는 거야.",
+   "after": "데이트가 아니라, {name}. 삼 층에 면접 보러 가는 거야.",
+   "why": "청혼→데이트, 일자리 지원→면접"
+  },
+  {
+   "where": "turn 9",
+   "before": "Oh, kerja. Aku sudah deg-degan duluan tadi.",
+   "after": "Oh, kerja. Aku dah berdebar-debar dulu tadi.",
+   "why": "sudah→dah, deg-degan→berdebar-debar"
+  },
+  {
+   "where": "turn 10",
+   "before": "Kok kamu yang deg-degan? Hayo, kenapa?",
+   "after": "Kenapa kau yang berdebar-debar? Hah, kenapa?",
+   "why": "kok kamu→kenapa kau, hayo→hah"
+  },
+  {
+   "where": "turn 11",
+   "before": "Nggak, nggak apa-apa. Yuk, kita cari sepatu dulu.",
+   "after": "Tak, tak ada apa-apa. Jom, kita cari kasut dulu.",
+   "why": "nggak apa-apa→tak ada apa-apa, yuk→jom, sepatu→kasut"
+  },
+  {
+   "where": "turn 12",
+   "before": "Makasih, ya. Hari ini kacau banget, untung ketemu kamu.",
+   "after": "Terima kasih, ya. Hari ni kacau gila, nasib baik jumpa kau.",
+   "why": "makasih→terima kasih, banget→gila, untung ketemu kamu→nasib baik jumpa kau"
+  },
+  {
+   "where": "turn 13",
+   "before": "Tenang, pakai sepatu baru pasti langsung mantap.",
+   "after": "Rilek, pakai kasut baru mesti terus hebat.",
+   "why": "tenang→rilek, sepatu→kasut, pasti langsung mantap→mesti terus hebat"
+  },
+  {
+   "where": "turn 14",
+   "before": "Kalau aku diterima, kamu aku traktir, ya.",
+   "after": "Kalau aku diterima, aku belanja kau, ya.",
+   "why": "kamu aku traktir→aku belanja kau"
+  },
+  {
+   "where": "turn 15",
+   "before": "Oke, asal sepatunya jangan patah lagi.",
+   "after": "Okey, asalkan kasut tu jangan patah lagi.",
+   "why": "oke asal sepatunya→okey asalkan kasut tu"
+  }
+ ],
+ "doubt": [
+  "핵심: 'lamaran'(청혼·입사 지원 이중 의미)은 말레이어에 없어 'temu janji'(약속·데이트) ↔ 'temu duga'(면접) 말장난으로 바꿈 — 청혼 오해가 데이트 오해로 약해짐, 제목·kick·턴 6·7·8 의 ko 도 맞춤",
+  "턴 4: mall 표기 확신 중간"
+ ]
+}

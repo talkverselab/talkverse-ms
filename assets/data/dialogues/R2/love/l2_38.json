@@ -1,43 +1,44 @@
 {
+ "lang": "ms",
  "id": "l2_38",
  "free": false,
  "island": "love",
  "kind": "short",
  "title": "길이 막혀도 네 생각",
  "emoji": "💘",
- "scene": "Raka 가 금요일 기도 뒤 삶과 믿음 얘기를 꺼내는 긴 통화",
+ "scene": "Amir 가 금요일 기도 뒤 삶과 믿음 얘기를 꺼내는 긴 통화",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
- "kick": "길 막혀 화날 뻔한 순간에도 A 생각에 웃었다는 Raka.",
+ "kick": "길 막혀 화날 뻔한 순간에도 A 생각에 웃었다는 Amir.",
  "expressions": [
-  "Kamu lagi apa",
-  "nggak sesuai harapan",
-  "kamu pasti bisa",
-  "cuma buang waktu",
-  "Jangan bilang"
+  "Awak tengah buat apa",
+  "tak seperti yang diharapkan",
+  "awak mesti boleh",
+  "cuma buang masa",
+  "Jangan cakap"
  ],
  "expression_notes": [
   {
-   "id": "Kamu lagi apa",
+   "id": "Awak tengah buat apa",
    "ko": "뭐 하고 있어 — 전화·채팅 첫 안부"
   },
   {
-   "id": "nggak sesuai harapan",
+   "id": "tak seperti yang diharapkan",
    "ko": "기대한 대로 안 되다 — 결과가 기대에 못 미칠 때"
   },
   {
-   "id": "kamu pasti bisa",
+   "id": "awak mesti boleh",
    "ko": "넌 꼭 할 수 있어 — 힘든 사람을 북돋울 때"
   },
   {
-   "id": "cuma buang waktu",
+   "id": "cuma buang masa",
    "ko": "시간 낭비일 뿐이야 — 해 봐야 소용없는 일을 두고 할 때"
   },
   {
-   "id": "Jangan bilang",
+   "id": "Jangan cakap",
    "ko": "설마 ~한 건 아니지 — 나쁜 짐작이 맞을까 걱정될 때"
   }
  ],
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Halo, aku baru pulang salat Jumat. Kamu lagi apa?",
+   "id": "Helo, aku baru balik solat Jumaat. Awak tengah buat apa?",
    "rd": "할로, 아꾸 바루 뿔랑 살랏 주맛. 까무 라기 아빠?",
    "ko": "여보세요, 나 금요 예배 마치고 막 왔어. 넌 뭐 해?",
    "tags": [],
@@ -83,7 +84,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Baru selesai kelas. Tadi khotbahnya tentang apa?",
+   "id": "Baru habis kelas. Tadi khutbah tentang apa?",
    "rd": "바루 슬르사이 끌라스. 따디 홋바흐냐 뜬땅 아빠?",
    "ko": "수업이 막 끝났어. 오늘 설교는 무슨 내용이었어?",
    "tags": [],
@@ -124,7 +125,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Tentang ikhlas. Katanya ilmu tanpa hati itu percuma.",
+   "id": "Tentang ikhlas. Katanya ilmu tanpa hati tu sia-sia.",
    "rd": "뜬땅 익흐라스. 까따냐 일무 딴빠 하띠 이뚜 쁘르쭈마.",
    "ko": "진심으로 받아들이는 마음에 대해서. 마음 없는 지식은 소용없대.",
    "tags": [],
@@ -160,7 +161,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Dalam banget. Kamu lagi mengalami sesuatu ya?",
+   "id": "Dalam betul. Awak tengah lalui sesuatu ke?",
    "rd": "달람 방읏. 까무 라기 믕알라미 스수아뚜 야?",
    "ko": "깊다. 너 요즘 무슨 일 겪고 있구나?",
    "tags": [],
@@ -191,7 +192,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Bisnis kopiku rugi. Rasanya nggak sesuai harapan.",
+   "id": "Bisnes kopi aku rugi. Rasanya tak seperti yang diharapkan.",
    "rd": "비스니스 꼬삐꾸 루기. 라사냐 응각 스수아이 하라빤.",
    "ko": "내 커피 사업이 손해를 봤어. 기대한 대로 안 되네.",
    "tags": [],
@@ -232,7 +233,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Aduh. Ikhlas itu nggak mudah, tapi kamu pasti bisa.",
+   "id": "Aduh. Ikhlas tu tak mudah, tapi awak mesti boleh.",
    "rd": "아두흐. 익흐라스 이뚜 응각 무다흐, 따삐 까무 빠스띠 비사.",
    "ko": "저런. 받아들이는 게 쉽진 않지만 넌 꼭 할 수 있어.",
    "tags": [],
@@ -263,7 +264,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Makanya tadi aku berdoa, ya Tuhan Yang Maha Tahu, kepada-Mu aku berserah.",
+   "id": "Sebab tu tadi aku berdoa, ya Tuhan Yang Maha Mengetahui, kepada-Mu aku berserah.",
    "rd": "마까냐 따디 아꾸 브르도아, 야 뚜한 양 마하 따후, 끄빠다-무 아꾸 브르스라흐.",
    "ko": "그래서 아까 기도했어. 모든 걸 아시는 신이시여, 당신께 다 맡깁니다, 하고.",
    "tags": [],
@@ -304,7 +305,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Bagus. Di agama mana pun, mengeluh terus cuma buang waktu.",
+   "id": "Bagus. Dalam agama mana pun, asyik mengeluh cuma buang masa.",
    "rd": "바구스. 디 아가마 마나 뿐, 믕을루흐 뜨루스 쭈마 부앙 왁뚜.",
    "ko": "잘했어. 어느 종교에서든 계속 불평만 하는 건 시간 낭비지.",
    "tags": [],
@@ -345,7 +346,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Tadi juga aku hampir marah. Ada motor nggak mau minggir.",
+   "id": "Tadi pun aku hampir marah. Ada motosikal tak nak bagi laluan.",
    "rd": "따디 주가 아꾸 함삐르 마라흐. 아다 모또르 응각 마우 밍기르.",
    "ko": "아까도 화낼 뻔했어. 어떤 오토바이가 안 비켜 주더라고.",
    "tags": [],
@@ -396,7 +397,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Terus? Jangan bilang kamu pukul orangnya.",
+   "id": "Lepas tu? Jangan cakap awak pukul orang tu.",
    "rd": "뜨루스? 장안 빌랑 까무 뿌꿀 오랑냐.",
    "ko": "그래서? 설마 그 사람을 때린 건 아니지.",
    "tags": [],
@@ -427,7 +428,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Nggak lah, dosa. Aku malah senyum karena ingat kamu.",
+   "id": "Tak lah, berdosa. Aku senyum pula sebab teringat awak.",
    "rd": "응각 라흐, 도사. 아꾸 말라흐 스늄 까르나 잉앗 까무.",
    "ko": "아니지, 그건 죄야. 오히려 네 생각이 나서 웃었어.",
    "tags": [],
@@ -463,7 +464,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Ingat aku pas macet? Romantis juga kamu.",
+   "id": "Teringat aku masa jem? Romantik juga awak.",
    "rd": "잉앗 아꾸 빠스 마쯧? 로만띠스 주가 까무.",
    "ko": "길 막힐 때 내 생각을 해? 너 은근 로맨틱하다.",
    "tags": [],

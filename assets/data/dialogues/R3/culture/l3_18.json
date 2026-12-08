@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l3_18",
  "free": false,
  "island": "culture",
@@ -13,36 +14,36 @@
  "register": "casual",
  "kick": "석 달에 두 번 온 회원의 운동 순서는 사진 먼저, 운동은 언젠가.",
  "expressions": [
-  "Jangan kaget begitu",
-  "Percuma bayar mahal-mahal",
-  "Oh, pantas",
-  "sama sekali",
-  "Justru itu",
-  "Dua-duanya"
+  "Jangan terkejut macam tu",
+  "Sia-sia bayar mahal-mahal",
+  "Oh, patutlah",
+  "langsung",
+  "Sebab itulah",
+  "Kedua-duanya"
  ],
  "expression_notes": [
   {
-   "id": "Jangan kaget begitu",
+   "id": "Jangan terkejut macam tu",
    "ko": "그렇게 놀라지 마 — 의외라는 반응을 받았을 때"
   },
   {
-   "id": "Percuma bayar mahal-mahal",
-   "ko": "비싼 돈 낸 게 헛일이다 — 돈값을 못 할 때(Percuma ~)"
+   "id": "Sia-sia bayar mahal-mahal",
+   "ko": "비싼 돈 낸 게 헛일이다 — 돈값을 못 할 때(Sia-sia ~)"
   },
   {
-   "id": "Oh, pantas",
+   "id": "Oh, patutlah",
    "ko": "아, 어쩐지 — 이유를 알고 납득할 때"
   },
   {
-   "id": "sama sekali",
+   "id": "langsung",
    "ko": "전혀, 하나도 — 부정을 강조할 때"
   },
   {
-   "id": "Justru itu",
+   "id": "Sebab itulah",
    "ko": "그러니까 그런 거야 — 상대 지적을 오히려 이유로 삼을 때"
   },
   {
-   "id": "Dua-duanya",
+   "id": "Kedua-duanya",
    "ko": "둘 다 — 둘 중 고르라는 말에"
   }
  ],
@@ -52,7 +53,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Lho, Nadia? Sejak kapan kamu jadi anggota di sini?",
+   "id": "Eh, Nadia? Sejak bila kau jadi ahli kat sini?",
    "rd": "로, 나디아? 스작 까빤 까무 자디 앙고따 디 시니?",
    "ko": "어, Nadia? 너 언제부터 여기 회원이었어?",
    "tags": [],
@@ -78,7 +79,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Sudah tiga bulan, dong. Jangan kaget begitu.",
+   "id": "Dah tiga bulan lah. Jangan terkejut macam tu.",
    "rd": "수다흐 띠가 불란, 동. 장안 까긋 브기뚜.",
    "ko": "벌써 석 달 됐지. 그렇게 놀라지 마.",
    "tags": [],
@@ -114,7 +115,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Tiga bulan? Kok aku nggak pernah lihat kamu?",
+   "id": "Tiga bulan? Kenapa aku tak pernah nampak kau?",
    "rd": "띠가 불란? 꼭 아꾸 응각 쁘르나흐 리핫 까무?",
    "ko": "석 달? 근데 왜 한 번도 못 봤지?",
    "tags": [],
@@ -150,7 +151,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Ya, soalnya aku baru datang dua kali.",
+   "id": "Yalah, sebab aku baru datang dua kali.",
    "rd": "야, 소알냐 아꾸 바루 다땅 두아 깔리.",
    "ko": "그게, 이제 겨우 두 번 왔거든.",
    "tags": [],
@@ -186,7 +187,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Dua kali dalam tiga bulan? Percuma bayar mahal-mahal, dong.",
+   "id": "Dua kali dalam tiga bulan? Sia-sia bayar mahal-mahal.",
    "rd": "두아 깔리 달람 띠가 불란? 쁘르쭈마 바야르 마할-마할, 동.",
    "ko": "석 달에 두 번? 비싼 돈 낸 게 아깝잖아.",
    "tags": [],
@@ -227,7 +228,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Makanya sekarang aku serius. Bulan depan aku mau ke pantai.",
+   "id": "Sebab tu sekarang aku serius. Bulan depan aku nak ke pantai.",
    "rd": "마까냐 스까랑 아꾸 스리우스. 불란 드빤 아꾸 마우 끄 빤따이.",
    "ko": "그래서 이제 진지하게 하려고. 다음 달에 바다 가거든.",
    "tags": [],
@@ -268,7 +269,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Oh, pantas. Mau kelihatan kayak artis, ya?",
+   "id": "Oh, patutlah. Nak nampak macam artis, ya?",
    "rd": "오, 빤따스. 마우 끌리하딴 까약 아르띠스, 야?",
    "ko": "아, 어쩐지. 연예인처럼 보이고 싶은 거구나?",
    "tags": [],
@@ -304,7 +305,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Iya, dong. Fotonya harus bagus dari semua sisi.",
+   "id": "Ya lah. Gambarnya mesti cantik dari semua sudut.",
    "rd": "이야, 동. 포또냐 하루스 바구스 다리 스무아 시시.",
    "ko": "당연하지. 사진이 어느 쪽에서 찍어도 잘 나와야 해.",
    "tags": [],
@@ -340,7 +341,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Ya sudah, ayo mulai. Lari sepuluh menit dulu.",
+   "id": "Okeylah, jom mula. Lari sepuluh minit dulu.",
    "rd": "야 수다흐, 아요 물라이. 라리 스뿔루흐 므닛 둘루.",
    "ko": "그럼 시작하자. 먼저 십 분 달리기.",
    "tags": [],
@@ -381,7 +382,7 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Bentar, aku foto di depan kaca dulu.",
+   "id": "Kejap, aku ambil gambar depan cermin dulu.",
    "rd": "븐따르, 아꾸 포또 디 드빤 까짜 둘루.",
    "ko": "잠깐, 거울 앞에서 사진부터 찍고.",
    "tags": [],
@@ -417,7 +418,7 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Nadia, kamu belum keringetan sama sekali.",
+   "id": "Nadia, kau belum berpeluh langsung.",
    "rd": "나디아, 까무 블룸 끄링으딴 사마 스깔리.",
    "ko": "Nadia, 너 아직 땀 한 방울도 안 났어.",
    "tags": [],
@@ -443,7 +444,7 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Justru itu. Kalau sudah keringetan, bajuku kotor, fotonya jelek.",
+   "id": "Sebab itulah. Kalau dah berpeluh, baju aku kotor, gambar pun hodoh.",
    "rd": "주스뜨루 이뚜. 깔라우 수다흐 끄링으딴, 바주꾸 꼬또르, 포또냐 즐륵.",
    "ko": "그러니까 지금 찍지. 땀 나면 옷 더러워지고 사진도 안 예뻐.",
    "tags": [],
@@ -489,7 +490,7 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Jadi kamu ke sini buat olahraga atau buat foto?",
+   "id": "Jadi kau datang sini nak bersenam ke nak ambil gambar?",
    "rd": "자디 까무 끄 시니 부앗 올라흐라가 아따우 부앗 포또?",
    "ko": "그래서 넌 운동하러 온 거야, 사진 찍으러 온 거야?",
    "tags": [],
@@ -515,7 +516,7 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Dua-duanya. Tapi fotonya dulu, olahraganya menyusul.",
+   "id": "Kedua-duanya. Tapi ambil gambar dulu, bersenam kemudian.",
    "rd": "두아-두아냐. 따삐 포또냐 둘루, 올라흐라가냐 므뉴술.",
    "ko": "둘 다. 근데 사진이 먼저고 운동은 그다음이야.",
    "tags": [],
@@ -551,7 +552,7 @@
   {
    "num": 15,
    "speaker": "A",
-   "id": "Menyusul kapan? Tiga bulan lagi?",
+   "id": "Kemudian bila? Tiga bulan lagi?",
    "rd": "므뉴술 까빤? 띠가 불란 라기?",
    "ko": "그다음이 언젠데? 또 석 달 뒤?",
    "tags": [],
@@ -587,7 +588,7 @@
   {
    "num": 16,
    "speaker": "B",
-   "id": "Sst, senyum. Kamu ikut masuk foto, nih.",
+   "id": "Sst, senyum. Kau ikut masuk gambar ni.",
    "rd": "쉿, 스늄. 까무 이꿋 마숙 포또, 니흐.",
    "ko": "쉿, 웃어. 너도 사진에 같이 나와.",
    "tags": [],

@@ -1,0 +1,101 @@
+{
+ "ep": "r2_love_a2",
+ "file": "assets/data/dialogues/R2/love/r2_love_a2.json",
+ "turns": 10,
+ "same": 3,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Salah kirim",
+    "Untuk siapa?",
+    "Sudah terlanjur"
+   ],
+   "after": [
+    "Salah hantar",
+    "Untuk siapa?",
+    "Dah terlanjur"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Untuk siapa pesan itu?",
+   "after": "Untuk siapa mesej tu?",
+   "why": "pesan itu→mesej tu"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "pesan = 메시지",
+   "after": "mesej = 메시지",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aku nggak kirim apa-apa",
+   "after": "Aku tak hantar apa-apa",
+   "why": "nggak kirim→tak hantar"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "kirim = 보내다",
+   "after": "hantar = 보내다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 3",
+   "before": "\"Kangen\" plus hati, lho",
+   "after": "\"Rindu\" plus hati, tau",
+   "why": "kangen→rindu, lho→tau"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "kangen = 보고 싶다",
+   "after": "rindu = 보고 싶다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 4",
+   "before": "Salah kirim, hapus dong",
+   "after": "Salah hantar, padamlah",
+   "why": "kirim→hantar, hapus dong→padamlah"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "salah = 잘못",
+   "after": "salah = 잘못",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sudah terlanjur dibaca. Untuk siapa?",
+   "after": "Dah terlanjur dibaca. Untuk siapa?",
+   "why": "sudah→dah"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kucing punya HP? wkwk",
+   "after": "Kucing ada telefon? hahaha",
+   "why": "punya HP→ada telefon, wkwk→hahaha"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "HP = 휴대폰",
+   "after": "telefon = 휴대폰",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 9",
+   "before": "Terus untuk siapa?",
+   "after": "Lepas tu untuk siapa?",
+   "why": "terus→lepas tu"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "terus = 그럼",
+   "after": "lepas tu = 그럼",
+   "why": "주석 따라"
+  }
+ ],
+ "doubt": []
+}

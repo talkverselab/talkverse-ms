@@ -1,0 +1,169 @@
+{
+ "ep": "l3_18",
+ "file": "assets/data/dialogues/R3/culture/l3_18.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Jangan kaget begitu",
+    "Percuma bayar mahal-mahal",
+    "Oh, pantas",
+    "sama sekali",
+    "Justru itu",
+    "Dua-duanya"
+   ],
+   "after": [
+    "Jangan terkejut macam tu",
+    "Sia-sia bayar mahal-mahal",
+    "Oh, patutlah",
+    "langsung",
+    "Sebab itulah",
+    "Kedua-duanya"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan kaget begitu",
+   "after": "Jangan terkejut macam tu",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Percuma bayar mahal-mahal",
+   "after": "Sia-sia bayar mahal-mahal",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Oh, pantas",
+   "after": "Oh, patutlah",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "sama sekali",
+   "after": "langsung",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Justru itu",
+   "after": "Sebab itulah",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Dua-duanya",
+   "after": "Kedua-duanya",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes.ko",
+   "before": "비싼 돈 낸 게 헛일이다 — 돈값을 못 할 때(Percuma ~)",
+   "after": "비싼 돈 낸 게 헛일이다 — 돈값을 못 할 때(Sia-sia ~)",
+   "why": "뜻 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Lho, Nadia? Sejak kapan kamu jadi anggota di sini?",
+   "after": "Eh, Nadia? Sejak bila kau jadi ahli kat sini?",
+   "why": "lho→eh, kapan→bila, kamu→kau, anggota→ahli, di→kat"
+  },
+  {
+   "where": "turn 2",
+   "before": "Sudah tiga bulan, dong. Jangan kaget begitu.",
+   "after": "Dah tiga bulan lah. Jangan terkejut macam tu.",
+   "why": "sudah→dah, dong→lah, kaget begitu→terkejut macam tu"
+  },
+  {
+   "where": "turn 3",
+   "before": "Tiga bulan? Kok aku nggak pernah lihat kamu?",
+   "after": "Tiga bulan? Kenapa aku tak pernah nampak kau?",
+   "why": "kok→kenapa, nggak→tak, lihat→nampak"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ya, soalnya aku baru datang dua kali.",
+   "after": "Yalah, sebab aku baru datang dua kali.",
+   "why": "ya soalnya→yalah sebab"
+  },
+  {
+   "where": "turn 5",
+   "before": "Dua kali dalam tiga bulan? Percuma bayar mahal-mahal, dong.",
+   "after": "Dua kali dalam tiga bulan? Sia-sia bayar mahal-mahal.",
+   "why": "percuma(말레이=공짜)→sia-sia"
+  },
+  {
+   "where": "turn 6",
+   "before": "Makanya sekarang aku serius. Bulan depan aku mau ke pantai.",
+   "after": "Sebab tu sekarang aku serius. Bulan depan aku nak ke pantai.",
+   "why": "makanya→sebab tu, mau→nak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Oh, pantas. Mau kelihatan kayak artis, ya?",
+   "after": "Oh, patutlah. Nak nampak macam artis, ya?",
+   "why": "pantas→patutlah, mau kelihatan kayak→nak nampak macam"
+  },
+  {
+   "where": "turn 8",
+   "before": "Iya, dong. Fotonya harus bagus dari semua sisi.",
+   "after": "Ya lah. Gambarnya mesti cantik dari semua sudut.",
+   "why": "iya dong→ya lah, foto→gambar, harus bagus→mesti cantik, sisi→sudut"
+  },
+  {
+   "where": "turn 9",
+   "before": "Ya sudah, ayo mulai. Lari sepuluh menit dulu.",
+   "after": "Okeylah, jom mula. Lari sepuluh minit dulu.",
+   "why": "ya sudah→okeylah, ayo→jom, menit→minit"
+  },
+  {
+   "where": "turn 10",
+   "before": "Bentar, aku foto di depan kaca dulu.",
+   "after": "Kejap, aku ambil gambar depan cermin dulu.",
+   "why": "bentar→kejap, foto di depan kaca→ambil gambar depan cermin"
+  },
+  {
+   "where": "turn 11",
+   "before": "Nadia, kamu belum keringetan sama sekali.",
+   "after": "Nadia, kau belum berpeluh langsung.",
+   "why": "kamu→kau, keringetan sama sekali→berpeluh langsung"
+  },
+  {
+   "where": "turn 12",
+   "before": "Justru itu. Kalau sudah keringetan, bajuku kotor, fotonya jelek.",
+   "after": "Sebab itulah. Kalau dah berpeluh, baju aku kotor, gambar pun hodoh.",
+   "why": "justru itu→sebab itulah, sudah→dah, jelek→hodoh"
+  },
+  {
+   "where": "turn 13",
+   "before": "Jadi kamu ke sini buat olahraga atau buat foto?",
+   "after": "Jadi kau datang sini nak bersenam ke nak ambil gambar?",
+   "why": "kamu ke sini buat olahraga→kau datang sini nak bersenam"
+  },
+  {
+   "where": "turn 14",
+   "before": "Dua-duanya. Tapi fotonya dulu, olahraganya menyusul.",
+   "after": "Kedua-duanya. Tapi ambil gambar dulu, bersenam kemudian.",
+   "why": "dua-duanya→kedua-duanya, menyusul→kemudian"
+  },
+  {
+   "where": "turn 15",
+   "before": "Menyusul kapan? Tiga bulan lagi?",
+   "after": "Kemudian bila? Tiga bulan lagi?",
+   "why": "menyusul kapan→kemudian bila, menit→minit 없음"
+  },
+  {
+   "where": "turn 16",
+   "before": "Sst, senyum. Kamu ikut masuk foto, nih.",
+   "after": "Sst, senyum. Kau ikut masuk gambar ni.",
+   "why": "kamu→kau, foto→gambar, nih→ni"
+  }
+ ],
+ "doubt": [
+  "'foto' → 'gambar' (말레이 입말; 'foto' 도 통함)"
+ ]
+}

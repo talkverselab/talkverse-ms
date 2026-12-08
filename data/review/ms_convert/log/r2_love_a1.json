@@ -1,0 +1,115 @@
+{
+ "ep": "r2_love_a1",
+ "file": "assets/data/dialogues/R2/love/r2_love_a1.json",
+ "turns": 9,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "퇴근길 갑자기 쏟아지는 비. Raka 가 작은 우산을 펴 든다",
+   "after": "퇴근길 갑자기 쏟아지는 비. Amir 가 작은 우산을 펴 든다",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Bareng saja",
+    "Nanti basah",
+    "Tidak apa-apa"
+   ],
+   "after": [
+    "Kongsi je",
+    "Nanti basah",
+    "Tak apa"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Hujan deras, bareng saja.",
+   "after": "Hujan lebat, kongsi je.",
+   "why": "bareng saja→kongsi je(sama-sama 는 '천만에' 로 오해), deras→lebat"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "「Bareng saja = 같이」",
+   "after": "「Kongsi je = 같이」",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aku biasa basah, tidak apa-apa.",
+   "after": "Aku biasa basah, tak apa.",
+   "why": "tidak→tak"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "「Tidak apa-apa = 괜찮아」",
+   "after": "「Tak apa = 괜찮아」",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 4",
+   "before": "Bahumu udah basah semua.",
+   "after": "Bahu awak dah basah semua.",
+   "why": "bahumu→bahu awak, udah→dah"
+  },
+  {
+   "where": "turn 5",
+   "before": "Emang, nggak apa-apa sih.",
+   "after": "Betul, tak apa pun.",
+   "why": "emang→betul, nggak apa-apa sih→tak apa pun"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "「sih = 진짜/말이지」",
+   "after": "「pun = 진짜/말이지」",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kenapa hari ini baik banget?",
+   "after": "Kenapa hari ni baik sangat?",
+   "why": "ini→ni, banget→sangat"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aku sengaja nggak bawa yang besar.",
+   "after": "Aku sengaja tak bawa yang besar.",
+   "why": "nggak→tak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kenapa nggak bawa yang besar?",
+   "after": "Kenapa tak bawa yang besar?",
+   "why": "nggak→tak"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "「nggak = 안」",
+   "after": "「tak = 안」",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 9",
+   "before": "Mau jalan deket sama kamu.",
+   "after": "Nak jalan dekat dengan awak.",
+   "why": "mau→nak, deket sama kamu→dekat dengan awak"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "「deket = 가까이」",
+   "after": "「dekat = 가까이」",
+   "why": "주석 따라"
+  }
+ ],
+ "doubt": [
+  "'Bareng saja' → 'Kongsi je' (Malay 'sama-sama' 는 '천만에' 로도 쓰여 피함)"
+ ]
+}

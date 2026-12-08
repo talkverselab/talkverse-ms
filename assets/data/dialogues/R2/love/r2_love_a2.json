@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r2_love_a2",
  "island": "love",
  "kind": "short",
@@ -20,19 +21,19 @@
   "love"
  ],
  "expressions": [
-  "Salah kirim",
+  "Salah hantar",
   "Untuk siapa?",
-  "Sudah terlanjur"
+  "Dah terlanjur"
  ],
  "region": "R2",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "id": "Untuk siapa pesan itu?",
+   "id": "Untuk siapa mesej tu?",
    "rd": "운뚝 시아빠 쁘산 이뚜?",
    "ko": "그 메시지 누구한테 보낸 거야?",
-   "note": "pesan = 메시지",
+   "note": "mesej = 메시지",
    "emotion": "curious",
    "tags": [
     "expr:Untuk siapa?"
@@ -53,10 +54,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Aku nggak kirim apa-apa",
+   "id": "Aku tak hantar apa-apa",
    "rd": "아꾸 응각 끼림 아빠-아빠",
    "ko": "나 아무것도 안 보냈는데",
-   "note": "kirim = 보내다",
+   "note": "hantar = 보내다",
    "emotion": "confused",
    "tags": [],
    "lemmas": [
@@ -80,10 +81,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "\"Kangen\" plus hati, lho",
+   "id": "\"Rindu\" plus hati, tau",
    "rd": "\"깡은\" 쁘루스 하띠, 로",
    "ko": "\"보고 싶다\"에 하트까지 있잖아",
-   "note": "kangen = 보고 싶다",
+   "note": "rindu = 보고 싶다",
    "emotion": "teasing",
    "tags": [],
    "lemmas": [
@@ -107,13 +108,13 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Salah kirim, hapus dong",
+   "id": "Salah hantar, padamlah",
    "rd": "살라흐 끼림, 하뿌스 동",
    "ko": "잘못 보낸 거야, 지워 줘",
    "note": "salah = 잘못",
    "emotion": "embarrassed",
    "tags": [
-    "expr:Salah kirim"
+    "expr:Salah hantar"
    ],
    "lemmas": [
     [
@@ -136,14 +137,14 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Sudah terlanjur dibaca. Untuk siapa?",
+   "id": "Dah terlanjur dibaca. Untuk siapa?",
    "rd": "수다흐 뜨르란주르 디바짜. 운뚝 시아빠?",
    "ko": "이미 읽었어. 누구한테?",
    "note": "terlanjur = 이미",
    "emotion": "teasing",
    "tags": [
     "expr:Untuk siapa?",
-    "expr:Sudah terlanjur"
+    "expr:Dah terlanjur"
    ],
    "lemmas": [
     [
@@ -193,10 +194,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Kucing punya HP? wkwk",
+   "id": "Kucing ada telefon? hahaha",
    "rd": "꾸찡 뿌냐 흐쁘? 웍웍",
    "ko": "고양이가 휴대폰이 있어? ㅋㅋ",
-   "note": "HP = 휴대폰",
+   "note": "telefon = 휴대폰",
    "emotion": "laughing",
    "tags": [
     "twist"
@@ -244,10 +245,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Terus untuk siapa?",
+   "id": "Lepas tu untuk siapa?",
    "rd": "뜨루스 운뚝 시아빠?",
    "ko": "그럼 누구한테?",
-   "note": "terus = 그럼",
+   "note": "lepas tu = 그럼",
    "emotion": "curious",
    "tags": [
     "expr:Untuk siapa?"

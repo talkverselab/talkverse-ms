@@ -1,0 +1,125 @@
+{
+ "ep": "r2_love_a3",
+ "file": "assets/data/dialogues/R2/love/r2_love_a3.json",
+ "turns": 9,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "첫 데이트. Dimas가 고른 식당은 그의 어머니 가게였다",
+   "after": "첫 데이트. Hafiz가 고른 식당은 그의 어머니 가게였다",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Pesan apa?",
+    "Rekomendasi",
+    "Kok tahu?"
+   ],
+   "after": [
+    "Nak pesan apa?",
+    "Cadangan",
+    "Macam mana tahu?"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Soto di sini paling enak di Jakarta",
+   "after": "Soto di sini paling sedap di Kuala Lumpur",
+   "why": "enak→sedap, Jakarta→Kuala Lumpur"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "여기 소토가 자카르타에서 제일 맛있어요",
+   "after": "여기 소토가 쿠알라룸푸르에서 제일 맛있어요",
+   "why": "자카르타→쿠알라룸푸르"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pesan apa? Mau saya pilih?",
+   "after": "Nak pesan apa? Mahu saya pilihkan?",
+   "why": "mau saya pilih→mahu saya pilihkan"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "pesan = 주문하다",
+   "after": "pesan = 주문하다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 4",
+   "before": "Rekomendasi kamu aja",
+   "after": "Cadangan awak je",
+   "why": "rekomendasi→cadangan, kamu aja→awak je"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "rekomendasi = 추천",
+   "after": "cadangan = 추천",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 5",
+   "before": "Yang ini tanpa seledri ya",
+   "after": "Yang ni tanpa daun sup ya",
+   "why": "ini→ni, seledri→daun sup"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "seledri = 셀러리",
+   "after": "daun sup = 셀러리",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kok tahu saya nggak suka seledri?",
+   "after": "Macam mana tahu saya tak suka daun sup?",
+   "why": "kok→macam mana, nggak→tak, seledri→daun sup"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "kok = 어떻게",
+   "after": "macam mana = 어떻게",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lihat di kantin, selalu dipisah",
+   "after": "Nampak kat kantin, awak selalu asingkan",
+   "why": "lihat→nampak, dipisah→awak asingkan"
+  },
+  {
+   "where": "turn 8",
+   "before": "Ibu di sana terus lihat kita",
+   "after": "Mak cik kat sana asyik tengok kita",
+   "why": "ibu→mak cik, terus lihat→asyik tengok"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "terus = 계속",
+   "after": "asyik = 계속",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 9",
+   "before": "Itu mama saya, ini warungnya",
+   "after": "Itu mak saya, ini kedai makan kami",
+   "why": "mama→mak, warungnya→kedai makan kami"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "warung = 식당",
+   "after": "kedai makan = 식당",
+   "why": "주석 따라"
+  }
+ ],
+ "doubt": []
+}

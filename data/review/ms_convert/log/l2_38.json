@@ -1,0 +1,149 @@
+{
+ "ep": "l2_38",
+ "file": "assets/data/dialogues/R2/love/l2_38.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 가 금요일 기도 뒤 삶과 믿음 얘기를 꺼내는 긴 통화",
+   "after": "Amir 가 금요일 기도 뒤 삶과 믿음 얘기를 꺼내는 긴 통화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "kick",
+   "before": "길 막혀 화날 뻔한 순간에도 A 생각에 웃었다는 Raka.",
+   "after": "길 막혀 화날 뻔한 순간에도 A 생각에 웃었다는 Amir.",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Kamu lagi apa",
+    "nggak sesuai harapan",
+    "kamu pasti bisa",
+    "cuma buang waktu",
+    "Jangan bilang"
+   ],
+   "after": [
+    "Awak tengah buat apa",
+    "tak seperti yang diharapkan",
+    "awak mesti boleh",
+    "cuma buang masa",
+    "Jangan cakap"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kamu lagi apa",
+   "after": "Awak tengah buat apa",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "nggak sesuai harapan",
+   "after": "tak seperti yang diharapkan",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kamu pasti bisa",
+   "after": "awak mesti boleh",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "cuma buang waktu",
+   "after": "cuma buang masa",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan bilang",
+   "after": "Jangan cakap",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Halo, aku baru pulang salat Jumat. Kamu lagi apa?",
+   "after": "Helo, aku baru balik solat Jumaat. Awak tengah buat apa?",
+   "why": "halo→helo, salat Jumat→solat Jumaat, kamu lagi→awak tengah"
+  },
+  {
+   "where": "turn 2",
+   "before": "Baru selesai kelas. Tadi khotbahnya tentang apa?",
+   "after": "Baru habis kelas. Tadi khutbah tentang apa?",
+   "why": "selesai→habis, khotbah→khutbah"
+  },
+  {
+   "where": "turn 3",
+   "before": "Tentang ikhlas. Katanya ilmu tanpa hati itu percuma.",
+   "after": "Tentang ikhlas. Katanya ilmu tanpa hati tu sia-sia.",
+   "why": "percuma(말레이=공짜)→sia-sia, itu→tu"
+  },
+  {
+   "where": "turn 4",
+   "before": "Dalam banget. Kamu lagi mengalami sesuatu ya?",
+   "after": "Dalam betul. Awak tengah lalui sesuatu ke?",
+   "why": "banget→betul, mengalami→lalui, ya→ke"
+  },
+  {
+   "where": "turn 5",
+   "before": "Bisnis kopiku rugi. Rasanya nggak sesuai harapan.",
+   "after": "Bisnes kopi aku rugi. Rasanya tak seperti yang diharapkan.",
+   "why": "bisnis→bisnes, nggak sesuai harapan→tak seperti yang diharapkan"
+  },
+  {
+   "where": "turn 6",
+   "before": "Aduh. Ikhlas itu nggak mudah, tapi kamu pasti bisa.",
+   "after": "Aduh. Ikhlas tu tak mudah, tapi awak mesti boleh.",
+   "why": "nggak→tak, pasti bisa→mesti boleh"
+  },
+  {
+   "where": "turn 7",
+   "before": "Makanya tadi aku berdoa, ya Tuhan Yang Maha Tahu, kepada-Mu aku berserah.",
+   "after": "Sebab tu tadi aku berdoa, ya Tuhan Yang Maha Mengetahui, kepada-Mu aku berserah.",
+   "why": "makanya→sebab tu, Maha Tahu→Maha Mengetahui"
+  },
+  {
+   "where": "turn 8",
+   "before": "Bagus. Di agama mana pun, mengeluh terus cuma buang waktu.",
+   "after": "Bagus. Dalam agama mana pun, asyik mengeluh cuma buang masa.",
+   "why": "waktu→masa, terus→asyik"
+  },
+  {
+   "where": "turn 9",
+   "before": "Tadi juga aku hampir marah. Ada motor nggak mau minggir.",
+   "after": "Tadi pun aku hampir marah. Ada motosikal tak nak bagi laluan.",
+   "why": "motor→motosikal, nggak mau minggir→tak nak bagi laluan"
+  },
+  {
+   "where": "turn 10",
+   "before": "Terus? Jangan bilang kamu pukul orangnya.",
+   "after": "Lepas tu? Jangan cakap awak pukul orang tu.",
+   "why": "terus→lepas tu, bilang→cakap, kamu→awak"
+  },
+  {
+   "where": "turn 11",
+   "before": "Nggak lah, dosa. Aku malah senyum karena ingat kamu.",
+   "after": "Tak lah, berdosa. Aku senyum pula sebab teringat awak.",
+   "why": "nggak→tak, malah→pula, karena ingat→sebab teringat"
+  },
+  {
+   "where": "turn 12",
+   "before": "Ingat aku pas macet? Romantis juga kamu.",
+   "after": "Teringat aku masa jem? Romantik juga awak.",
+   "why": "macet→jem, pas→masa, romantis→romantik"
+  }
+ ],
+ "doubt": [
+  "턴 3·8: 'percuma'(공짜) 오해 피해 sia-sia, 'waktu'→'masa' 로 바꿈"
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "ep": "l3_01",
+ "file": "assets/data/dialogues/R3/friends/l3_01.json",
+ "turns": 14,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "하숙집(kos) 주인 Bu Sri 와 아침에 마주쳐 나누는 인사",
+   "after": "하숙집(rumah sewa) 주인 Mak Cik Rosnah 와 아침에 마주쳐 나누는 인사",
+   "why": "Bu Sri→Mak Cik Rosnah, kos→rumah sewa"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "bisa aja",
+    "Nah, itu",
+    "jadi nggak enak",
+    "Nggak apa-apa",
+    "ada maunya",
+    "Namanya juga"
+   ],
+   "after": [
+    "pandai je",
+    "Ha, tu dia",
+    "rasa segan",
+    "Tak apa",
+    "ada udang sebalik batu",
+    "Namanya pun"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "bisa aja",
+   "after": "pandai je",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Nah, itu",
+   "after": "Ha, tu dia",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "jadi nggak enak",
+   "after": "rasa segan",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Nggak apa-apa",
+   "after": "Tak apa",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "ada maunya",
+   "after": "ada udang sebalik batu",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Namanya juga",
+   "after": "Namanya pun",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pagi, Bu Sri. Wah, rapi banget, mau ke mana, Bu?",
+   "after": "Pagi, Mak Cik. Wah, kemas sangat, nak ke mana, Mak Cik?",
+   "why": "Bu→Mak Cik, rapi banget→kemas sangat, mau→nak"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "안녕하세요, Sri 아주머니. 와, 쫙 빼입으셨네요. 어디 가세요?",
+   "after": "안녕하세요, Rosnah 아주머니. 와, 쫙 빼입으셨네요. 어디 가세요?",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": "Pagi, {name}. Mau ke pasar, Ibu kan sekarang dagang kue.",
+   "after": "Pagi, {name}. Nak ke pasar, Mak Cik kan sekarang jual kuih.",
+   "why": "mau→nak, Ibu→Mak Cik, dagang kue→jual kuih"
+  },
+  {
+   "where": "turn 3",
+   "before": "Oh ya? Saya kira Ibu mau ketemu presiden.",
+   "after": "Oh ya? Saya ingat Mak Cik nak jumpa Perdana Menteri.",
+   "why": "kira→ingat, Ibu mau ketemu presiden→Mak Cik nak jumpa Perdana Menteri"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "아, 그래요? 전 대통령이라도 만나러 가시는 줄 알았어요.",
+   "after": "아, 그래요? 전 총리라도 만나러 가시는 줄 알았어요.",
+   "why": "presiden→총리"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ah, kamu bisa aja. Eh, kamu lihat mangga di kebun belakang?",
+   "after": "Ah, awak ni pandai je. Eh, awak ada nampak mangga kat kebun belakang?",
+   "why": "kamu bisa aja→awak ni pandai je, lihat→nampak, di→kat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Lihat, Bu. Sudah kuning semua, kelihatannya manis banget.",
+   "after": "Nampak, Mak Cik. Dah kuning semua, nampak manis sangat.",
+   "why": "lihat→nampak, sudah→dah, kelihatannya→nampak, banget→sangat"
+  },
+  {
+   "where": "turn 6",
+   "before": "Nah, itu. Jangan disentuh dulu, ya. Ibu larang semua anak kos.",
+   "after": "Ha, tu dia. Jangan sentuh dulu, ya. Mak Cik dah larang semua penyewa.",
+   "why": "nah itu→ha tu dia, disentuh→sentuh, anak kos→penyewa"
+  },
+  {
+   "where": "turn 7",
+   "before": "Siap, Bu. Saya nggak berani, kok. Mau dijual, ya?",
+   "after": "Baik, Mak Cik. Saya tak berani lah. Nak dijual, ya?",
+   "why": "siap Bu→baik Mak Cik, nggak kok→tak lah, mau→nak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Dijual? Di pasar mangga lagi murah, rugi dong.",
+   "after": "Dijual? Kat pasar mangga tengah murah, rugi lah.",
+   "why": "di→kat, lagi→tengah, dong→lah"
+  },
+  {
+   "where": "turn 9",
+   "before": "Terus, mangganya buat apa, Bu?",
+   "after": "Habis tu, mangga tu untuk apa, Mak Cik?",
+   "why": "terus→habis tu, buat→untuk, Bu→Mak Cik"
+  },
+  {
+   "where": "turn 10",
+   "before": "Buat kamu. Kamu kan belum pernah coba mangga dari kebun sini.",
+   "after": "Untuk awak. Awak kan belum pernah cuba mangga dari kebun ni.",
+   "why": "buat kamu→untuk awak, coba→cuba, sini→ni"
+  },
+  {
+   "where": "turn 11",
+   "before": "Lho, buat saya? Aduh, saya jadi nggak enak, Bu.",
+   "after": "Eh, untuk saya? Aduh, saya rasa segan, Mak Cik.",
+   "why": "lho→eh, jadi nggak enak→rasa segan"
+  },
+  {
+   "where": "turn 12",
+   "before": "Nggak apa-apa. Tapi nanti kamu yang panjat pohonnya, ya.",
+   "after": "Tak apa. Tapi nanti awak yang panjat pokoknya, ya.",
+   "why": "nggak apa-apa→tak apa, kamu→awak, pohon→pokok"
+  },
+  {
+   "where": "turn 13",
+   "before": "Waduh, ternyata ada maunya juga, Bu.",
+   "after": "Alamak, rupa-rupanya ada udang sebalik batu juga, Mak Cik.",
+   "why": "waduh→alamak, ternyata ada maunya→rupa-rupanya ada udang sebalik batu"
+  },
+  {
+   "where": "turn 14",
+   "before": "Namanya juga ibu kos.",
+   "after": "Namanya pun tuan rumah sewa.",
+   "why": "namanya juga ibu kos→namanya pun tuan rumah sewa"
+  }
+ ],
+ "doubt": [
+  "턴 3: presiden → Perdana Menteri (ko '대통령' → '총리')",
+  "mangga: 표준은 mempelam 이나 입말 mangga 선택(확신 중간)",
+  "ada maunya → 관용구 ada udang sebalik batu(속셈)"
+ ]
+}

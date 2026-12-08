@@ -1,0 +1,183 @@
+{
+ "ep": "l3_19",
+ "file": "assets/data/dialogues/R3/culture/l3_19.json",
+ "turns": 16,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "요리를 잘하는 Dimas 와 늘 사 먹는 내가 나누는 대화",
+   "after": "요리를 잘하는 Hafiz 와 늘 사 먹는 내가 나누는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Nggak usah",
+    "Repot apanya",
+    "sepuluh menit jadi",
+    "wanginya enak banget",
+    "Gampang, kok",
+    "kasih contoh dulu",
+    "Aku pikir-pikir dulu"
+   ],
+   "after": [
+    "Tak payah",
+    "Susah apa pula",
+    "sepuluh minit siap",
+    "sedapnya bau",
+    "Senang je",
+    "tunjuk cara dulu",
+    "Aku fikir dulu"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Nggak usah",
+   "after": "Tak payah",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Repot apanya",
+   "after": "Susah apa pula",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "sepuluh menit jadi",
+   "after": "sepuluh minit siap",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "wanginya enak banget",
+   "after": "sedapnya bau",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Gampang, kok",
+   "after": "Senang je",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kasih contoh dulu",
+   "after": "tunjuk cara dulu",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku pikir-pikir dulu",
+   "after": "Aku fikir dulu",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Aduh, pesananku batal lagi. Sudah tiga kali malam ini.",
+   "after": "Aduh, pesanan aku dibatalkan lagi. Dah tiga kali malam ni.",
+   "why": "pesananku batal→pesanan aku dibatalkan, sudah→dah, ini→ni"
+  },
+  {
+   "where": "turn 2",
+   "before": "Makanya jangan beli terus. Sini, aku masakin aja.",
+   "after": "Sebab tu jangan asyik beli. Sini, aku masakkan je.",
+   "why": "makanya→sebab tu, terus→asyik, masakin aja→masakkan je"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nggak usah, entar kamu repot.",
+   "after": "Tak payah, nanti kau susah.",
+   "why": "nggak usah→tak payah, entar→nanti, kamu repot→kau susah"
+  },
+  {
+   "where": "turn 4",
+   "before": "Repot apanya? Nasi goreng doang, sepuluh menit jadi.",
+   "after": "Susah apa pula? Nasi goreng je, sepuluh minit siap.",
+   "why": "repot apanya→susah apa pula, doang→je, jadi→siap"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sepuluh menit? Aku masak mi instan aja lebih lama.",
+   "after": "Sepuluh minit? Aku masak mi segera pun lebih lama.",
+   "why": "mi instan→mi segera, aja→pun"
+  },
+  {
+   "where": "turn 6",
+   "before": "Itu karena kamu masaknya sambil main HP.",
+   "after": "Tu sebab kau masak sambil main telefon.",
+   "why": "itu karena kamu→tu sebab kau, HP→telefon"
+  },
+  {
+   "where": "turn 7",
+   "before": "Wah, wanginya enak banget. Ini resep dari mana?",
+   "after": "Wah, sedapnya bau. Resipi ni dari mana?",
+   "why": "wanginya enak banget→sedapnya bau, resep→resipi"
+  },
+  {
+   "where": "turn 8",
+   "before": "Resep emakku. Dari kecil aku sering bantuin di dapur.",
+   "after": "Resipi mak aku. Dari kecil aku selalu tolong kat dapur.",
+   "why": "emakku→mak aku, sering bantuin→selalu tolong, di→kat"
+  },
+  {
+   "where": "turn 9",
+   "before": "Hmm, enak banget! Aku puas, lebih enak dari yang biasa kubeli.",
+   "after": "Hmm, sedap gila! Aku puas hati, lebih sedap daripada yang biasa aku beli.",
+   "why": "enak banget→sedap gila, kubeli→aku beli"
+  },
+  {
+   "where": "turn 10",
+   "before": "Nah, kan. Mau aku ajarin? Gampang, kok.",
+   "after": "Tengok, kan. Nak aku ajar? Senang je.",
+   "why": "nah→tengok, mau→nak, ajarin→ajar, gampang kok→senang je"
+  },
+  {
+   "where": "turn 11",
+   "before": "Mau. Tapi kasih contoh dulu, aku lihat dari jauh.",
+   "after": "Nak. Tapi tunjuk cara dulu, aku tengok dari jauh.",
+   "why": "mau→nak, kasih contoh→tunjuk cara, lihat→tengok"
+  },
+  {
+   "where": "turn 12",
+   "before": "Dari jauh gimana? Sini, potong bawangnya.",
+   "after": "Dari jauh macam mana? Sini, potong bawang tu.",
+   "why": "gimana→macam mana, bawangnya→bawang tu"
+  },
+  {
+   "where": "turn 13",
+   "before": "Aduh, mataku perih. Aku nangis beneran, nih.",
+   "after": "Aduh, mata aku pedih. Aku menangis betul-betul ni.",
+   "why": "mataku perih→mata aku pedih, nangis beneran→menangis betul-betul"
+  },
+  {
+   "where": "turn 15",
+   "before": "Dimas, gimana kalau kamu aja yang masak tiap hari?",
+   "after": "Hafiz, macam mana kalau kau je yang masak setiap hari?",
+   "why": "Dimas→Hafiz, gimana→macam mana, kamu aja→kau je, tiap→setiap"
+  },
+  {
+   "where": "turn 15 ko",
+   "before": "Dimas, 그냥 네가 날마다 해 주면 안 돼?",
+   "after": "Hafiz, 그냥 네가 날마다 해 주면 안 돼?",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 16",
+   "before": "Itu lamaran, bukan? Aku pikir-pikir dulu, ya.",
+   "after": "Tu pinangan ke? Aku fikir dulu, ya.",
+   "why": "lamaran→pinangan, pikir-pikir→fikir"
+  }
+ ],
+ "doubt": [
+  "턴 4·표현: 'repot'(귀찮다) → 'susah' 로 바꿈; 'gampang' → 'senang'(말레이=쉽다, 여기선 맞는 뜻)"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "ep": "r2_work_a2",
+ "file": "assets/data/dialogues/R2/work/r2_work_a2.json",
+ "turns": 9,
+ "same": 0,
+ "changes": [
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Mikrofonnya",
+    "Bisa didengar?",
+    "Maaf, Pak"
+   ],
+   "after": [
+    "Mikrofonnya",
+    "Boleh didengar?",
+    "Maaf, Encik"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kak, mikrofonnya masih nyala dari tadi.",
+   "after": "Mikrofonnya masih terbuka dari tadi.",
+   "why": "nyala→terbuka, Kak 삭제"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "카카, 마이크가 계속 켜져 있어요.",
+   "after": "마이크가 계속 켜져 있어요.",
+   "why": "호칭 삭제·이름 따라"
+  },
+  {
+   "where": "turn 2",
+   "before": "Dari kapan, Kak? Bisa didengar semua?",
+   "after": "Dari bila? Boleh didengar semua?",
+   "why": "kapan→bila, bisa→boleh, Kak 삭제"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "Bisa didengar = 들릴 수 있다",
+   "after": "Boleh didengar = 들릴 수 있다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 3",
+   "before": "Dari Kak bilang rapatnya membosankan.",
+   "after": "Dari awak cakap mesyuarat ni membosankan.",
+   "why": "bilang→cakap, rapatnya→mesyuarat ni, Kak→awak"
+  },
+  {
+   "where": "turn 4",
+   "before": "Semua orang dengar ya, Kak?",
+   "after": "Semua orang dengar ke?",
+   "why": "ya Kak→ke"
+  },
+  {
+   "where": "turn 5",
+   "before": "Pak bos juga dengar, lalu ketawa.",
+   "after": "Bos pun dengar, lepas tu ketawa.",
+   "why": "Pak bos→bos, juga→pun, lalu→lepas tu, ketawa 유지"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "Pak bos = 사장님",
+   "after": "bos = 사장님",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 6",
+   "before": "Maaf, Pak! Saya harus minta maaf sekarang.",
+   "after": "Maaf, Encik! Saya kena minta maaf sekarang.",
+   "why": "Pak→Encik, harus→kena"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "Maaf, Pak = 죄송합니다, 사장님",
+   "after": "Maaf, Encik = 죄송합니다, 사장님",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tapi Pak bos setuju dengan kata Kak.",
+   "after": "Tapi bos setuju dengan kata awak.",
+   "why": "Pak bos→bos, Kak→awak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Setuju? Benarkah, Kak?",
+   "after": "Setuju? Betul ke?",
+   "why": "benarkah→betul ke, Kak 삭제"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "benarkah = 진짜냐",
+   "after": "betul ke = 진짜냐",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 9",
+   "before": "Iya, mulai minggu depan rapat cuma lima belas menit.",
+   "after": "Ya, mulai minggu depan mesyuarat cuma lima belas minit.",
+   "why": "iya→ya, rapat→mesyuarat"
+  }
+ ],
+ "doubt": [
+  "'Pak bos' → 'bos'/'Encik' (사장님 호칭)"
+ ]
+}

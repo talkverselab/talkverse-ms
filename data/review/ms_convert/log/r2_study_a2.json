@@ -1,0 +1,119 @@
+{
+ "ep": "r2_study_a2",
+ "file": "assets/data/dialogues/R2/study/r2_study_a2.json",
+ "turns": 10,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "밤 11시. 조장 Dimas가 영상 통화를 건다",
+   "after": "밤 11시. 조장 Hafiz가 영상 통화를 건다",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Bagian kamu",
+    "Sudah dikerjakan?",
+    "Tenang saja"
+   ],
+   "after": [
+    "Bahagian awak",
+    "Dah siap?",
+    "Tenang je"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Bagian kamu sudah dikerjakan?",
+   "after": "Bahagian awak dah siap?",
+   "why": "bagian kamu sudah dikerjakan→bahagian awak dah siap"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "bagian = 몫",
+   "after": "bahagian = 몫",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kesimpulan aja yang belum",
+   "after": "Kesimpulan je yang belum",
+   "why": "aja→je"
+  },
+  {
+   "where": "turn 3",
+   "before": "Yang lain belum mulai sama sekali",
+   "after": "Yang lain belum mula langsung",
+   "why": "mulai→mula, sama sekali→langsung"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "mulai = 시작하다",
+   "after": "mula = 시작하다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 4",
+   "before": "Besok pagi kumpul, kan?",
+   "after": "Esok pagi hantar, kan?",
+   "why": "besok→esok, kumpul→hantar"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "kumpul = 제출",
+   "after": "hantar = 제출",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 5",
+   "before": "Makanya aku telepon. Tenang saja",
+   "after": "Sebab tu aku telefon. Tenang je",
+   "why": "makanya→sebab tu, saja→je"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "telepon = 전화",
+   "after": "telefon = 전화",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 6",
+   "before": "Jangan-jangan mau lempar semua ke aku",
+   "after": "Entah-entah nak lempar semua kat aku",
+   "why": "jangan-jangan→entah-entah, mau→nak, ke→kat"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak, bagian mereka sudah aku selesaiin",
+   "after": "Tak, bahagian diorang dah aku siapkan",
+   "why": "nggak→tak, mereka→diorang, selesaiin→siapkan"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "selesaiin = 끝내다",
+   "after": "siapkan = 끝내다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kamu yang kerjain semuanya?",
+   "after": "Awak yang buat semuanya?",
+   "why": "kamu kerjain→awak buat"
+  },
+  {
+   "where": "turn 9",
+   "before": "Dua hari nggak tidur",
+   "after": "Dua hari tak tidur",
+   "why": "nggak→tak"
+  }
+ ],
+ "doubt": []
+}

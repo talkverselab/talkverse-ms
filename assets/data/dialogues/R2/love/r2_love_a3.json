@@ -1,13 +1,14 @@
 {
+ "lang": "ms",
  "id": "r2_love_a3",
  "island": "love",
  "kind": "short",
  "title": "첫 데이트 식당",
  "emoji": "🍲",
- "scene": "첫 데이트. Dimas가 고른 식당은 그의 어머니 가게였다",
+ "scene": "첫 데이트. Hafiz가 고른 식당은 그의 어머니 가게였다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 6,
@@ -20,18 +21,18 @@
   "love"
  ],
  "expressions": [
-  "Pesan apa?",
-  "Rekomendasi",
-  "Kok tahu?"
+  "Nak pesan apa?",
+  "Cadangan",
+  "Macam mana tahu?"
  ],
  "region": "R2",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Soto di sini paling enak di Jakarta",
+   "id": "Soto di sini paling sedap di Kuala Lumpur",
    "rd": "소또 디 시니 빨링 에낙 디 자까르따",
-   "ko": "여기 소토가 자카르타에서 제일 맛있어요",
+   "ko": "여기 소토가 쿠알라룸푸르에서 제일 맛있어요",
    "note": "soto = 소토",
    "emotion": "proud",
    "tags": [],
@@ -73,13 +74,13 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Pesan apa? Mau saya pilih?",
+   "id": "Nak pesan apa? Mahu saya pilihkan?",
    "rd": "쁘산 아빠? 마우 사야 삘리흐?",
    "ko": "뭐 시킬까요? 제가 골라 줄까요?",
    "note": "pesan = 주문하다",
    "emotion": "nervous",
    "tags": [
-    "expr:Pesan apa?"
+    "expr:Nak pesan apa?"
    ],
    "lemmas": [
     [
@@ -107,13 +108,13 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Rekomendasi kamu aja",
+   "id": "Cadangan awak je",
    "rd": "르꼬믄다시 까무 아자",
    "ko": "당신 추천으로 할게요",
-   "note": "rekomendasi = 추천",
+   "note": "cadangan = 추천",
    "emotion": "shy",
    "tags": [
-    "expr:Rekomendasi"
+    "expr:Cadangan"
    ],
    "lemmas": [
     [
@@ -126,10 +127,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Yang ini tanpa seledri ya",
+   "id": "Yang ni tanpa daun sup ya",
    "rd": "양 이니 딴빠 슬릇리 야",
    "ko": "이거는 셀러리 빼 주세요",
-   "note": "seledri = 셀러리",
+   "note": "daun sup = 셀러리",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -148,13 +149,13 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Kok tahu saya nggak suka seledri?",
+   "id": "Macam mana tahu saya tak suka daun sup?",
    "rd": "꼭 따후 사야 응각 수까 슬릇리?",
    "ko": "제가 셀러리 싫어하는 걸 어떻게 알았어요?",
-   "note": "kok = 어떻게",
+   "note": "macam mana = 어떻게",
    "emotion": "surprised",
    "tags": [
-    "expr:Kok tahu?",
+    "expr:Macam mana tahu?",
     "twist"
    ],
    "lemmas": [
@@ -183,7 +184,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Lihat di kantin, selalu dipisah",
+   "id": "Nampak kat kantin, awak selalu asingkan",
    "rd": "리핫 디 깐띤, 슬랄루 디삐사흐",
    "ko": "구내식당에서 늘 골라내는 거 봤어요",
    "note": "kantin = 구내식당",
@@ -215,10 +216,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Ibu di sana terus lihat kita",
+   "id": "Mak cik kat sana asyik tengok kita",
    "rd": "이부 디 사나 뜨루스 리핫 끼따",
    "ko": "저기 아주머니가 계속 우리 보시고 웃어요",
-   "note": "terus = 계속",
+   "note": "asyik = 계속",
    "emotion": "curious",
    "tags": [],
    "lemmas": [
@@ -232,10 +233,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Itu mama saya, ini warungnya",
+   "id": "Itu mak saya, ini kedai makan kami",
    "rd": "이뚜 마마 사야, 이니 와룽냐",
    "ko": "저분이 우리 엄마고, 여기가 우리 집 식당이에요",
-   "note": "warung = 식당",
+   "note": "kedai makan = 식당",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [

@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r2_travel_a1",
  "free": true,
  "island": "travel",
  "kind": "short",
  "title": "렌터카 대신",
  "emoji": "🏍️",
- "scene": "발리 공항. 예약한 차가 없어서 Pak Darto가 오토바이를 권한다",
+ "scene": "랑카위 공항. 예약한 차가 없어서 Pak Cik Hamid가 오토바이를 권한다",
  "speakers": {
   "A": "{name}",
-  "B": "Pak Darto"
+  "B": "Pak Cik Hamid"
  },
  "register": "polite",
  "twist": 5,
@@ -21,8 +22,8 @@
   "travel"
  ],
  "expressions": [
-  "Mobilnya tidak ada",
-  "Bisa diganti?",
+  "Keretanya tiada",
+  "Boleh ditukar?",
   "Lebih murah"
  ],
  "region": "R2",
@@ -30,10 +31,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Mobilnya di mana? Sudah booking",
+   "id": "Mana keretanya? Dah tempah",
    "rd": "모빌냐 디 마나? 수다흐 보오낑",
    "ko": "차는 어디예요? 예약했어요",
-   "note": "booking = 예약",
+   "note": "tempah = 예약",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -62,10 +63,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Maaf, mobilnya tidak ada, dipakai orang",
+   "id": "Maaf, keretanya tiada, sedang digunakan orang lain",
    "rd": "마아프, 모빌냐 띠닥 아다, 디빠까이 오랑",
    "ko": "죄송해요, 차가 없어서 다른 사람이 쓰고 있어요",
-   "note": "dipakai = 쓰이다",
+   "note": "digunakan = 쓰이다",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
@@ -104,7 +105,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Saya bayar seminggu lalu",
+   "id": "Saya dah bayar seminggu lalu",
    "rd": "사야 바야르 스밍구 랄루",
    "ko": "일주일 전에 돈 냈어요",
    "note": "bayar = 지불하다",
@@ -126,13 +127,13 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Bisa diganti motor, lebih murah dan cepat",
+   "id": "Boleh ditukar dengan motosikal, lebih murah dan cepat",
    "rd": "비사 디간띠 모또르, 르비흐 무라흐 단 쯔빳",
    "ko": "오토바이로 바꿔 드릴게요, 더 싸고 빨라요",
-   "note": "motor = 오토바이",
+   "note": "motosikal = 오토바이",
    "emotion": "warm",
    "tags": [
-    "expr:Bisa diganti?",
+    "expr:Boleh ditukar?",
     "expr:Lebih murah"
    ],
    "lemmas": [
@@ -171,10 +172,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Koper saya besar dua buah",
+   "id": "Beg bagasi saya besar, dua buah",
    "rd": "꼬쁘르 사야 브사르 두아 부아흐",
    "ko": "캐리어가 큰 거 두 개예요",
-   "note": "koper = 캐리어",
+   "note": "beg bagasi = 캐리어",
    "emotion": "worried",
    "tags": [
     "twist"
@@ -205,10 +206,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Tenang, kulkas pun pernah saya angkut",
+   "id": "Jangan risau, peti sejuk pun pernah saya angkut",
    "rd": "뜨낭, 꿀까스 뿐 쁘르나흐 사야 앙꿋",
    "ko": "걱정 마세요, 냉장고도 실어 봤어요",
-   "note": "kulkas = 냉장고",
+   "note": "peti sejuk = 냉장고",
    "emotion": "proud",
    "tags": [],
    "lemmas": [
@@ -237,7 +238,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Bagaimana caranya?",
+   "id": "Macam mana caranya?",
    "rd": "바가이마나 짜라냐?",
    "ko": "어떻게 실어요?",
    "note": "bagaimana = 어떻게",
@@ -259,7 +260,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Satu depan, satu belakang, Anda di tengah",
+   "id": "Satu depan, satu belakang, anda di tengah",
    "rd": "사뚜 드빤, 사뚜 블라깡, 안다 디 뜽아흐",
    "ko": "하나는 앞, 하나는 뒤, 손님은 가운데",
    "note": "tengah = 가운데",
@@ -291,10 +292,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Tolong pelan-pelan ya",
+   "id": "Tolong perlahan-lahan ya",
    "rd": "똘롱 쁠란-쁠란 야",
    "ko": "제발 천천히 가 주세요",
-   "note": "pelan = 천천히",
+   "note": "perlahan = 천천히",
    "emotion": "worried",
    "tags": [],
    "lemmas": [

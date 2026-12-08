@@ -1,0 +1,190 @@
+{
+ "ep": "l3_15",
+ "file": "assets/data/dialogues/R3/culture/l3_15.json",
+ "turns": 16,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 와 어떤 음악을 듣는지 얘기하는 대화",
+   "after": "Hafiz 와 어떤 음악을 듣는지 얘기하는 대화",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Ada, deh",
+    "nggak bakal nyangka",
+    "Salah besar",
+    "Jadi kangen",
+    "harta karunku",
+    "Jangan ketawa",
+    "Nah, kan"
+   ],
+   "after": [
+    "Rahsia lah",
+    "tak akan sangka",
+    "Salah besar",
+    "Jadi rindu",
+    "harta karun aku",
+    "Jangan gelak",
+    "Tengok, kan"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Ada, deh",
+   "after": "Rahsia lah",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "nggak bakal nyangka",
+   "after": "tak akan sangka",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jadi kangen",
+   "after": "Jadi rindu",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "harta karunku",
+   "after": "harta karun aku",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan ketawa",
+   "after": "Jangan gelak",
+   "why": "표현 따라"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Nah, kan",
+   "after": "Tengok, kan",
+   "why": "표현 따라"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dimas, dari tadi pakai earphone. Lagi dengerin apa?",
+   "after": "Hafiz, dari tadi pakai fon telinga. Tengah dengar apa?",
+   "why": "Dimas→Hafiz, earphone→fon telinga, lagi→tengah"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Dimas, 아까부터 이어폰 끼고 있네. 뭐 들어?",
+   "after": "Hafiz, 아까부터 이어폰 끼고 있네. 뭐 들어?",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ada, deh. Kamu pasti nggak bakal nyangka.",
+   "after": "Rahsia lah. Kau mesti tak akan sangka.",
+   "why": "ada deh→rahsia lah, kamu pasti nggak bakal nyangka→kau mesti tak akan sangka"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pasti musik rock yang teriak-teriak itu, kan?",
+   "after": "Mesti muzik rock yang menjerit-jerit tu, kan?",
+   "why": "pasti→mesti, musik→muzik, teriak-teriak itu→menjerit-jerit tu"
+  },
+  {
+   "where": "turn 4",
+   "before": "Salah besar. Nih, dengerin sendiri.",
+   "after": "Salah besar. Nah, dengar sendiri.",
+   "why": "dengerin→dengar"
+  },
+  {
+   "where": "turn 5",
+   "before": "Lho, ini kan dangdut lawas? Serius kamu?",
+   "after": "Eh, ni kan dangdut lama? Serius ke kau?",
+   "why": "lho→eh, lawas→lama, kamu→kau"
+  },
+  {
+   "where": "turn 6",
+   "before": "Serius. Ini lagu kesukaan budeku dulu.",
+   "after": "Serius. Ni lagu kegemaran Mak Long aku dulu.",
+   "why": "budeku→Mak Long aku(큰이모), kesukaan→kegemaran"
+  },
+  {
+   "where": "turn 7",
+   "before": "Bude yang sering kamu ceritain itu?",
+   "after": "Mak Long yang kau selalu ceritakan tu?",
+   "why": "bude→Mak Long, kamu ceritain→kau ceritakan"
+  },
+  {
+   "where": "turn 8",
+   "before": "Iya. Dulu tiap diajak belanja ke pasar, bude selalu nyanyi lagu ini.",
+   "after": "Ha'ah. Dulu setiap kali ikut pergi pasar, Mak Long mesti menyanyi lagu ni.",
+   "why": "iya→ha'ah, diajak belanja→ikut pergi, nyanyi→menyanyi"
+  },
+  {
+   "where": "turn 9",
+   "before": "Pantas kamu hafal banget. Jadi kangen, ya?",
+   "after": "Patutlah kau hafal sangat. Jadi rindu, ya?",
+   "why": "pantas→patutlah, banget→sangat, kangen→rindu"
+  },
+  {
+   "where": "turn 10",
+   "before": "Banget. Kasetnya masih aku simpan, itu harta karunku.",
+   "after": "Betul. Kaset tu masih aku simpan, tu harta karun aku.",
+   "why": "banget→betul, kasetnya→kaset tu"
+  },
+  {
+   "where": "turn 11",
+   "before": "Dimas, matamu merah. Kamu nangis, ya?",
+   "after": "Hafiz, mata kau merah. Kau menangis, ya?",
+   "why": "Dimas→Hafiz, matamu→mata kau, nangis→menangis"
+  },
+  {
+   "where": "turn 11 ko",
+   "before": "Dimas, 눈 빨개졌어. 너 울어?",
+   "after": "Hafiz, 눈 빨개졌어. 너 울어?",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 12",
+   "before": "Nggak, ini kelilipan. Sudah, giliran kamu, dengerin apa?",
+   "after": "Tak, ni masuk habuk. Dah, giliran kau, dengar apa?",
+   "why": "nggak→tak, kelilipan→masuk habuk, sudah→dah"
+  },
+  {
+   "where": "turn 13",
+   "before": "Jangan ketawa. Sebenarnya aku juga suka dangdut.",
+   "after": "Jangan gelak. Sebenarnya aku pun suka dangdut.",
+   "why": "ketawa→gelak, juga→pun"
+  },
+  {
+   "where": "turn 14",
+   "before": "Nah, kan! Ayo, nyanyi bareng bagian ini.",
+   "after": "Tengok, kan! Jom, nyanyi sama-sama bahagian ni.",
+   "why": "nah→tengok, ayo→jom, bareng→sama-sama"
+  },
+  {
+   "where": "turn 15",
+   "before": "Oke, tapi jangan protes kalau suaraku pecah.",
+   "after": "Okey, tapi jangan komplen kalau suara aku pecah.",
+   "why": "oke→okey, protes→komplen"
+  },
+  {
+   "where": "turn 16",
+   "before": "Tenang, suaraku lebih parah.",
+   "after": "Rilekslah, suara aku lagi teruk.",
+   "why": "tenang→rilekslah, lebih parah→lagi teruk"
+  }
+ ],
+ "doubt": [
+  "dangdut 는 말레이시아에서도 알려진 장르라 그대로 둠(확신 중간)",
+  "budeku(큰이모) → Mak Long(맏이모/고모뻘), ko 는 그대로 '큰이모'"
+ ]
+}

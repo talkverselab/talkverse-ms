@@ -1,0 +1,105 @@
+{
+ "ep": "r2_study_a1",
+ "file": "assets/data/dialogues/R2/study/r2_study_a1.json",
+ "turns": 10,
+ "same": 0,
+ "changes": [
+  {
+   "where": "turn 1",
+   "before": "Maaf, ini tempat saya. Aku cuma ke toilet sebentar.",
+   "after": "Maaf, ini tempat saya. Aku cuma ke tandas sekejap.",
+   "why": "toilet→tandas, sebentar→sekejap"
+  },
+  {
+   "where": "turn 2",
+   "before": "Hah? Aku kira tasnya ditinggal orang, sih.",
+   "after": "Hah? Aku ingat beg ni ditinggalkan orang.",
+   "why": "kira→ingat, tasnya→beg, sih 삭제"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "kira = ~라고 생각하다",
+   "after": "ingat = ~라고 생각하다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 3",
+   "before": "Lima menit doang, kok. Kenapa kamu duduk di situ?",
+   "after": "Lima minit je pun. Kenapa awak duduk kat situ?",
+   "why": "doang kok→je pun, kamu→awak, di→kat"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "doang = 뿐이야",
+   "after": "je = 뿐이야",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 4",
+   "before": "Dari tadi aku di sini, udah hampir sejam.",
+   "after": "Dari tadi aku kat sini, dah hampir sejam.",
+   "why": "di→kat, udah→dah"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sejam? Nggak mungkin, aku lima menit aja.",
+   "after": "Sejam? Tak mungkin, aku lima minit je.",
+   "why": "nggak→tak, aja→je"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "nggak mungkin = 말도 안 돼",
+   "after": "tak mungkin = 말도 안 돼",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tas kamu getar-getar mulu, alarm ujian kali?",
+   "after": "Beg awak bergetar je dari tadi, alarm ujian kot?",
+   "why": "tas kamu→beg awak, getar-getar mulu→bergetar je dari tadi, kali→kot"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "getar = 진동하다",
+   "after": "bergetar = 진동하다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 7",
+   "before": "Alarm? Kalau begitu ujian jam sepuluh!",
+   "after": "Alarm? Kalau begitu ujian pukul sepuluh!",
+   "why": "jam→pukul"
+  },
+  {
+   "where": "turn 8",
+   "before": "Sekarang udah lewat sepuluh, loh.",
+   "after": "Sekarang dah lepas pukul sepuluh, tau.",
+   "why": "udah→dah, loh→tau, lewat→lepas"
+  },
+  {
+   "where": "turn 9",
+   "before": "Hah? Aku telat banget!",
+   "after": "Hah? Aku dah lambat sangat!",
+   "why": "telat banget→lambat sangat"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "telat = 늦다",
+   "after": "lambat = 늦다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 10",
+   "before": "Lari sekarang juga! Cepetan!",
+   "after": "Lari sekarang juga! Cepat!",
+   "why": "cepetan→cepat"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "cepetan = 빨리",
+   "after": "cepat = 빨리",
+   "why": "주석 따라"
+  }
+ ],
+ "doubt": []
+}

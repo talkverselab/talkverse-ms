@@ -1,0 +1,125 @@
+{
+ "ep": "r3_culture_a1",
+ "file": "assets/data/dialogues/R3/culture/r3_culture_a1.json",
+ "turns": 13,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Buka puasa",
+    "Menahan",
+    "Bareng-bareng"
+   ],
+   "after": [
+    "Buka puasa",
+    "Menahan",
+    "Sama-sama"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nanti sore buka puasa bareng-bareng yuk.",
+   "after": "Nanti petang jom buka puasa sama-sama.",
+   "why": "sore→petang, yuk→jom, bareng-bareng→sama-sama"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aku kan nggak puasa, boleh ikut?",
+   "after": "Aku kan tak puasa, boleh ikut?",
+   "why": "nggak→tak"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "nggak puasa = 금식 안 하다",
+   "after": "「tak puasa = 금식 안 하다」",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 3",
+   "before": "Justru karena itu, buka puasa itu untuk berbagi.",
+   "after": "Sebab itulah, buka puasa tu untuk berkongsi.",
+   "why": "justru karena itu→sebab itulah, berbagi→berkongsi"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "berbagi = 나누다",
+   "after": "「berkongsi = 나누다」",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 4",
+   "before": "Dari subuh nggak makan sama sekali?",
+   "after": "Dari subuh tak makan langsung?",
+   "why": "nggak makan sama sekali→tak makan langsung"
+  },
+  {
+   "where": "turn 6",
+   "before": "Maaf ya, tadi siang aku minum kopi di depanmu.",
+   "after": "Maaf ya, tadi tengah hari aku minum kopi depan awak.",
+   "why": "siang→tengah hari, depanmu→depan awak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak apa-apa, menahan godaan juga bagian puasa.",
+   "after": "Tak apa, menahan godaan pun sebahagian daripada puasa.",
+   "why": "nggak→tak, juga→pun, bagian→sebahagian daripada"
+  },
+  {
+   "where": "turn 8",
+   "before": "Aku bawa apa nanti?",
+   "after": "Nanti aku bawa apa?",
+   "why": "urutan 어순 맞춤"
+  },
+  {
+   "where": "turn 9",
+   "before": "Bawa yang manis-manis aja.",
+   "after": "Bawa yang manis-manis je.",
+   "why": "aja→je"
+  },
+  {
+   "where": "turn 10",
+   "before": "Kenapa harus yang manis?",
+   "after": "Kenapa mesti yang manis?",
+   "why": "harus→mesti"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "harus = 해야 하다",
+   "after": "「mesti = 해야 하다」",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 11",
+   "before": "Orang tua bilang, buka dengan yang manis lebih baik.",
+   "after": "Orang tua cakap, berbuka dengan yang manis lebih baik.",
+   "why": "bilang→cakap, buka→berbuka"
+  },
+  {
+   "where": "turn 12",
+   "before": "Aku coba bikin sendiri boleh?",
+   "after": "Boleh aku cuba buat sendiri?",
+   "why": "coba bikin→cuba buat"
+  },
+  {
+   "where": "turn 12 note",
+   "before": "bikin sendiri = 직접 만들다",
+   "after": "「buat sendiri = 직접 만들다」",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 13",
+   "before": "Ini resep nenek, nanti aku ajarin deh.",
+   "after": "Ni resipi nenek, nanti aku ajar lah.",
+   "why": "ini→ni, resep→resipi, ajarin deh→ajar lah"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "ajarin = 가르쳐 주다",
+   "after": "「ajar = 가르쳐 주다」",
+   "why": "주석 따라"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,127 @@
+{
+ "ep": "r2_travel_a1",
+ "file": "assets/data/dialogues/R2/travel/r2_travel_a1.json",
+ "turns": 9,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "발리 공항. 예약한 차가 없어서 Pak Darto가 오토바이를 권한다",
+   "after": "랑카위 공항. 예약한 차가 없어서 Pak Cik Hamid가 오토바이를 권한다",
+   "why": "Bali→Langkawi, Pak Darto→Pak Cik Hamid"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Pak Darto",
+   "after": "Pak Cik Hamid",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Mobilnya tidak ada",
+    "Bisa diganti?",
+    "Lebih murah"
+   ],
+   "after": [
+    "Keretanya tiada",
+    "Boleh ditukar?",
+    "Lebih murah"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Mobilnya di mana? Sudah booking",
+   "after": "Mana keretanya? Dah tempah",
+   "why": "mobil→kereta, booking→tempah, sudah→dah"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "booking = 예약",
+   "after": "tempah = 예약",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 2",
+   "before": "Maaf, mobilnya tidak ada, dipakai orang",
+   "after": "Maaf, keretanya tiada, sedang digunakan orang lain",
+   "why": "mobilnya tidak ada→keretanya tiada, dipakai→sedang digunakan"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "dipakai = 쓰이다",
+   "after": "digunakan = 쓰이다",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 3",
+   "before": "Saya bayar seminggu lalu",
+   "after": "Saya dah bayar seminggu lalu",
+   "why": "sudah→dah"
+  },
+  {
+   "where": "turn 4",
+   "before": "Bisa diganti motor, lebih murah dan cepat",
+   "after": "Boleh ditukar dengan motosikal, lebih murah dan cepat",
+   "why": "bisa→boleh, motor→motosikal"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "motor = 오토바이",
+   "after": "motosikal = 오토바이",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 5",
+   "before": "Koper saya besar dua buah",
+   "after": "Beg bagasi saya besar, dua buah",
+   "why": "koper→beg bagasi"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "koper = 캐리어",
+   "after": "beg bagasi = 캐리어",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tenang, kulkas pun pernah saya angkut",
+   "after": "Jangan risau, peti sejuk pun pernah saya angkut",
+   "why": "tenang→jangan risau, kulkas→peti sejuk"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "kulkas = 냉장고",
+   "after": "peti sejuk = 냉장고",
+   "why": "주석 따라"
+  },
+  {
+   "where": "turn 7",
+   "before": "Bagaimana caranya?",
+   "after": "Macam mana caranya?",
+   "why": "bagaimana→macam mana"
+  },
+  {
+   "where": "turn 8",
+   "before": "Satu depan, satu belakang, Anda di tengah",
+   "after": "Satu depan, satu belakang, anda di tengah",
+   "why": "Anda→anda"
+  },
+  {
+   "where": "turn 9",
+   "before": "Tolong pelan-pelan ya",
+   "after": "Tolong perlahan-lahan ya",
+   "why": "pelan-pelan→perlahan-lahan"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "pelan = 천천히",
+   "after": "perlahan = 천천히",
+   "why": "주석 따라"
+  }
+ ],
+ "doubt": [
+  "장소: 발리 → 랑카위(오토바이 대여가 흔한 섬)"
+ ]
+}
