@@ -274,6 +274,10 @@
 "id": "pendengar"
 },
 {
+"ko": "cakap (더 흔함)",
+"id": "bicara"
+},
+{
 "ko": "대화·논의",
 "id": "pembicaraan"
 },
@@ -335,6 +339,10 @@
 },
 {
 "ko": "원하다·~할 것이다",
+"id": "mahu"
+},
+{
+"ko": "nak (입말) · hendak",
 "id": "mahu"
 },
 {
@@ -646,7 +654,7 @@
 "id": "pakai"
 },
 {
-"ko": "guna (사용)",
+"ko": "guna (사용하다)",
 "id": "pakai"
 },
 {
@@ -751,6 +759,10 @@
 },
 {
 "ko": "만나다(어근)",
+"id": "temu"
+},
+{
+"ko": "jumpa (더 흔함)",
 "id": "temu"
 },
 {
@@ -1006,10 +1018,6 @@
 "id": "mematikan"
 },
 {
-"ko": "MS 에선 '쉽다' 뜻 주의",
-"id": "gembira"
-},
-{
 "ko": "기쁨",
 "id": "kegembiraan"
 },
@@ -1154,12 +1162,20 @@
 "id": "mudah"
 },
 {
+"ko": "senang (같은 뜻)",
+"id": "mudah"
+},
+{
 "ko": "편의·용이함",
 "id": "kemudahan"
 },
 {
 "ko": "쉽게 하다",
 "id": "mempermudah"
+},
+{
+"ko": "susah · payah (더 흔함)",
+"id": "sukar"
 },
 {
 "ko": "어려움",
@@ -1204,6 +1220,10 @@
 {
 "ko": "데우다",
 "id": "memanaskan"
+},
+{
+"ko": "sejuk (더 흔함)",
+"id": "dingin"
 },
 {
 "ko": "추위에 떨다",
