@@ -5,7 +5,7 @@
 - **검토 페이지** https://claude.ai/artifact/CqRuV6JSiAciUPtvxpmBqY (slug 5fd7930c-9db8-49cb-b462-9962fedc1b57) — 고친 곳 4,093 · 확인할 것 148. 다시 만들기 `python3 tools/review/ms_convert_review.py <폴더>` → 그 폴더 index.html(스크래치에 있던 틀 — 없으면 새로) + data.json 을 publish_files.
 - **절벽구간(말레이어)**: 끝 순위 86·111·363·856·1,037·1,299(id 는 99·128·390·875·1,062·1,330) — `data/freq/cliff_ms.json`. 앱의 「절벽 단어」 화면은 아직 인도네시아어 표(`assets/data/freq/lang_id_cliff2000.csv`) — 말레이어 표로 바꾸는 것은 사용자 결정 전. 사전 밖 낱말 1,038개 분류(`ms_reviewed.json`·`ms_roots_extra.txt`).
 - **남은 것**: 화면 언어 목록(ms 빼고 id 넣기) · 뜻풀이 번역(12-08 uk 공지 ①, 사용자에게 시작 여부 묻는 중) · 절벽 단어 화면 · 알파벳과 발음 예시 낱말 · 앱 소개 숫자 · `assets/curriculum_id.json`(lang 칸) · 서버 자리(uk) · 그림·음성 · 원어민 검수.
-- 심사 점검표 `~/talkverse/READY/ms.md`(12-08 uk 공지 ②) — uk 판정이 맨 아래에 붙으면 따른다.
+- 심사 점검표 `~/talkverse/READY/ms.md`(12-08 uk 공지 ②) — **uk 판정 「보류」**(빌드 금지 중이라 통합 앱에 넣지 않음). 빌드가 풀리면 uk 에 알린다 → uk 가 서버 자리(art/ms·script/ms·curriculum/ms)를 만든다.
 - **방향 바뀜(12-08 사용자 「말레이어앱은 인도시네아 앱을 그대로 복사하고 리뷰식으로 말레이어로 바꿔줘」)**: 새로 쓰지 않고 인도네시아어 자료를 한 줄씩 검토해 말레이어로 바꾼다. 지침 `data/review/ms_convert/GUIDE.md`(말씨·같은 꼴 다른 뜻·낱말·철자·인물/지명/음식 대응표), 편마다 바꾼 기록 `data/review/ms_convert/log/<편>.json`(before/after/why/doubt). 회화 201편 → 시험 6편(`batches/pilot.txt`) 뒤 b1~b8(25편씩, Sonnet 하위 에이전트 동시 2개).
 - 칸 이름: 턴의 목표어 문장 칸은 코드 때문에 `id` 그대로(내용은 말레이어), 편 파일 맨 위 `"lang": "ms"`. `rd`·`lemmas` 는 바꾼 뒤 도구로 다시 만든다.
 - 인물: Ayu→Aisyah · Dimas→Hafiz · Nadia 그대로 · Raka→Amir · Bu Sri→Mak Cik Rosnah · Pak Darto→Pak Cik Hamid (사용자가 바꾸라면 GUIDE 표만 고치고 다시 돌림).
