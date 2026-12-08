@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r4_love_a1",
  "free": true,
  "island": "love",
  "kind": "short",
  "title": "마지막 편지",
  "emoji": "✉️",
- "scene": "결혼식 전날 밤. 오래 사귄 Raka가 처음 만난 날 썼던 편지를 꺼낸다",
+ "scene": "결혼식 전날 밤. 오래 사귄 Amir가 처음 만난 날 썼던 편지를 꺼낸다",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "twist": 8,
@@ -30,7 +31,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Besok kita resmi jadi suami istri, masih nggak percaya.",
+   "id": "Esok kita rasmi jadi suami isteri, masih tak percaya.",
    "rd": "베속 끼따 르스미 자디 수아미 이스뜨리, 마시흐 응각 쁘르짜야.",
    "ko": "내일이면 정식 부부인데, 아직 안 믿겨.",
    "note": "resmi = 정식으로",
@@ -82,10 +83,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Amplop tua itu apa?",
+   "id": "Sampul surat lama tu apa?",
    "rd": "암쁘롭 뚜아 이뚜 아빠?",
    "ko": "그 낡은 봉투는 뭐야?",
-   "note": "amplop = 봉투",
+   "note": "sampul surat = 봉투",
    "emotion": "curious",
    "tags": [],
    "lemmas": [
@@ -109,7 +110,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Surat yang aku tulis hari pertama ketemu.",
+   "id": "Surat yang aku tulis hari pertama kita jumpa.",
    "rd": "수랏 양 아꾸 뚤리스 하리 쁘르따마 끄뜨무.",
    "ko": "처음 만난 날 쓴 편지야.",
    "note": "surat = 편지",
@@ -146,10 +147,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Hari itu cuma ngobrol lima menit di halte.",
+   "id": "Hari tu cuma sembang lima minit kat perhentian bas.",
    "rd": "하리 이뚜 쭈마 은곱롤 리마 므닛 디 할뜨.",
    "ko": "그날은 정류장에서 5분 이야기한 게 다였는데.",
-   "note": "halte = 정류장",
+   "note": "perhentian bas = 정류장",
    "emotion": "surprised",
    "tags": [],
    "lemmas": [
@@ -183,7 +184,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Lima menit cukup buat nulis tiga lembar.",
+   "id": "Lima minit cukup untuk tulis tiga helai.",
    "rd": "리마 므닛 쭈꿉 부앗 눌리스 띠가 름바르.",
    "ko": "그 5분이면 세 장 쓰기에 충분했어.",
    "note": "cukup = 충분하다",
@@ -225,10 +226,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Kenapa nggak pernah dikasih?",
+   "id": "Kenapa tak pernah bagi?",
    "rd": "끄나빠 응각 쁘르나흐 디까시흐?",
    "ko": "왜 한 번도 안 줬어?",
-   "note": "nggak pernah = 한 번도",
+   "note": "tak pernah = 한 번도",
    "emotion": "moved",
    "tags": [],
    "lemmas": [
@@ -257,10 +258,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Terlalu jujur, takut kamu kabur.",
+   "id": "Terlalu jujur, takut awak lari.",
    "rd": "뜨르랄루 주주르, 따꿋 까무 까부르.",
    "ko": "너무 솔직해서 네가 도망갈까 봐 무서웠어.",
-   "note": "kabur = 도망가다",
+   "note": "lari = 도망가다",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
@@ -289,10 +290,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Sekarang nggak bisa kabur lagi.",
+   "id": "Sekarang dah tak boleh lari lagi.",
    "rd": "스까랑 응각 비사 까부르 라기.",
    "ko": "이젠 도망 못 가.",
-   "note": "nggak bisa kabur = 도망 못 가다",
+   "note": "tak boleh lari = 도망 못 가다",
    "emotion": "teasing",
    "tags": [
     "twist"
@@ -328,10 +329,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Malam ini aku bacain yang terakhir.",
+   "id": "Malam ni aku bacakan yang terakhir.",
    "rd": "말람 이니 아꾸 바짜인 양 뜨르악히르.",
    "ko": "오늘 밤 마지막 문장 읽어 줄게.",
-   "note": "bacain = 읽어 주다",
+   "note": "bacakan = 읽어 주다",
    "emotion": "nervous",
    "tags": [],
    "lemmas": [
@@ -355,10 +356,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Aku dengerin.",
+   "id": "Aku dengar.",
    "rd": "아꾸 등으린.",
    "ko": "듣고 있어.",
-   "note": "dengerin = 듣다",
+   "note": "dengar = 듣다",
    "emotion": "gentle",
    "tags": [],
    "lemmas": [
@@ -372,7 +373,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Seandainya besok naik bus yang sama, aku nikah.",
+   "id": "Seandainya esok naik bas yang sama, aku kahwin.",
    "rd": "스안다이냐 베속 나익 부스 양 사마, 아꾸 니까흐.",
    "ko": "내일도 같은 버스를 타면 결혼하겠다고.",
    "note": "Seandainya = 만약 ~라면",
@@ -450,10 +451,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Aku nunggu di halte dari subuh.",
+   "id": "Aku tunggu kat perhentian bas dari subuh.",
    "rd": "아꾸 눙구 디 할뜨 다리 수부흐.",
    "ko": "새벽부터 정류장에서 기다렸어.",
-   "note": "nunggu = 기다리다",
+   "note": "tunggu = 기다리다",
    "emotion": "warm",
    "tags": [],
    "lemmas": [
@@ -477,7 +478,7 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Bukan kebetulan ya?",
+   "id": "Bukan kebetulan kan?",
    "rd": "부깐 끄브뚤란 야?",
    "ko": "우연이 아니었구나.",
    "note": "kebetulan = 우연",
@@ -499,10 +500,10 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Besok aku nunggu lagi di ujung lorong.",
+   "id": "Esok aku tunggu lagi kat hujung lorong.",
    "rd": "베속 아꾸 눙구 라기 디 우중 로롱.",
    "ko": "내일도 식장 복도 끝에서 기다릴게.",
-   "note": "ujung lorong = 복도 끝",
+   "note": "hujung lorong = 복도 끝",
    "emotion": "warm",
    "tags": [],
    "lemmas": [

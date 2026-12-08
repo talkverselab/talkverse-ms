@@ -16,6 +16,7 @@
 - 입말 표지: `nggak/gak/enggak/ga` → `tak`, `udah` → `dah`, `aja` → `je`, `banget` → `sangat`·`sungguh`·`betul-betul`(친구 입말이면 `gila`), `dong/sih/deh/kok` → 문맥에 맞게 `lah`·`kan`·`pun`·`ke`·`tu` 또는 없앰, `ayo/yuk` → `jom`, `gimana` → `macam mana`, `kayaknya` → `nampaknya`·`rasanya`·`macam`, `lagi`(~하는 중) → `tengah`, `ngomong/bilang` → `cakap`·`kata`·`beritahu`, `ngobrol` → `sembang`·`berbual`, `mau` → `nak`(입말)·`mahu`(정중), `bisa` → `boleh`·`dapat`, `aku nggak tahu` → `aku tak tahu`.
 - 꼭 피할 「같은 꼴 다른 뜻」(인니 → 말레이에서 다른 뜻/금기):
   `bisa`(말레이 = 독) → `boleh`/`dapat` · `butuh`(말레이에서 비속어) → `perlu` · `percuma`(말레이 = 공짜) → 「소용없다」는 `sia-sia`·`tak guna` · `senang`(말레이 = 쉽다) → 「기쁘다」는 `gembira`·`seronok`·`suka` · `pusing`(말레이 = 돌다) → `pening` · `semalam`(말레이 = 어제) → 「어젯밤」은 `malam tadi`, 「어제」는 `semalam` · `kemarin` → `semalam` · `lucu`(말레이 = 이상한/웃긴 둘 다) → 「웃기다」는 `kelakar`·`lawak` · `budak`(말레이 = 아이) · `jemput`(말레이 = 초대하다) → 「데리러 가다」는 `ambil` · `seronok`/`kacau`/`bosan` 뜻 확인.
+- `melamar`(청혼) → `meminang`.
 - 낱말: `pacar` → `teman lelaki`/`teman wanita`(입말 `pakwe`/`awek`은 쓰지 않음) · `cowok/cewek` → `lelaki/perempuan` · `ganteng` → `kacak` · `keren` → `hebat`·`best` · `capek` → `penat` · `teman` → `kawan` · `kantor` → `pejabat` · `kamar` → `bilik` · `mobil` → `kereta` · `kereta`(기차) → `tren`·`LRT`·`KTM` · `motor` → `motosikal` · `uang` → `duit`(입말)·`wang` · `toko` → `kedai` · `HP` → `telefon` · `bus` → `bas` · `taksi` → `teksi` · `polisi` → `polis` · `dokter` → `doktor` · `apotek` → `farmasi` · `universitas` → `universiti` · `mahasiswa` → `pelajar universiti` · `SMA` → `sekolah menengah` · `makan siang` → `makan tengah hari` · `sore` → `petang` · `besok` → `esok` · `nonton` → `tengok` · `lihat` 그대로 · `kasih` → `bagi` · `sakit perut` 그대로 · `permisi` → `tumpang lalu`(지나갈 때)·`maaf`(부를 때) · `oke` → `okey` · `halo` → `helo`·`hai`.
 - 철자: `-tas` → `-ti`(`kualitas` → `kualiti`, `aktivitas` → `aktiviti`) · `musik` → `muzik` · `Agustus` → `Ogos` · `Juni/Juli` → `Jun/Julai` · `Desember` → `Disember` · 요일 `Senin` → `Isnin`, `Kamis` → `Khamis`, `Jumat` → `Jumaat`, `Minggu`(일요일) → `Ahad`.
 - 호칭: `Pak` → `Encik`(공식)·`Pak Cik`(나이 든 이웃) · `Bu` → `Puan`·`Mak Cik` · `Mas` → `Bang`/`Abang` · `Mbak` → `Kak`/`Kakak` · `Om/Tante` → `Pak Cik/Mak Cik`.
@@ -24,7 +25,7 @@
 ## 등장인물·장소 (모든 편 같게 — 바꾸지 말 것)
 | 인니 | 말레이 | 비고 |
 |---|---|---|
-| Ayu | Aisyah | 주인공 여성 |
+| Ayu | Ayu | 그대로 — 말레이시아에도 흔한 이름, 「Ayu = 예쁘다」 농담이 살아 있음 |
 | Dimas | Hafiz | |
 | Nadia | Nadia | 그대로 |
 | Raka | Amir | |
@@ -40,6 +41,8 @@
 | Pemilik toko | Tauke kedai | |
 | Turis | Pelancong | |
 | Bapak | Encik | |
+| Sinta | Sofea | |
+| (표에 없는 인니 이름) | 말레이시아에 흔한 이름 | 고르면 로그 `doubt` 에 적는다 |
 - 이름은 대사(`id`)·한국어 칸(`ko`·`title`·`scene`·`kick`·`note`) 모두에서 바꾼다. `{name}` 은 그대로.
 - 지명: Jakarta → Kuala Lumpur(KL) · Surabaya → Johor Bahru · Jogja/Yogyakarta → Melaka · Bandung → Ipoh · Bali → Langkawi · Malang → Cameron Highlands · Solo → Kuching · Indonesia(나라 자체를 말할 때) → Malaysia, 「인도네시아」 → 「말레이시아」. 이야기가 「외국인이 인도네시아에 온」 설정이면 말레이시아로.
 - 음식: 이야기에 필요한 음식은 말레이시아에서 흔한 것으로 — `bakso` → `mi bebola`(또는 `mee sup`), `martabak` → `murtabak`, `soto` → `soto`(그대로, 조호르 음식), `sate` → `satay`, `nasi goreng`·`rendang`·`tempe`·`tahu` 그대로, `gado-gado` → `rojak`, `warteg` → `kedai makan`/`warung`, `es teh` → `teh ais`/`teh tarik`, `indomie` → `mi segera`. 가게·앱: `Indomaret/Alfamart` → `7-Eleven`/`kedai serbaneka`, `Gojek` → `Grab`, `ojek` → `Grab`(오토바이 택시가 꼭 필요하면 `teksi motosikal`), `TransJakarta/KRL` → `LRT`/`MRT`/`bas`.

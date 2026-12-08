@@ -1,0 +1,71 @@
+{
+ "ep": "r1_life_a3",
+ "file": "assets/data/dialogues/R1/life/r1_life_a3.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Bu Sri 의 와룽. 아주머니가 오늘은 돈 내지 말라고 한다",
+   "after": "Mak Cik Rosnah 의 와룽. 아주머니가 오늘은 돈 내지 말라고 한다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nak, mau makan apa hari ini?",
+   "after": "Dik, nak makan apa hari ini?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "Nak = (아이·젊은이를 부를 때) 얘야",
+   "after": "Dik = (젊은이·손님을 부를 때) 얘야",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 2",
+   "before": "Nasi goreng pedas satu, Bu.",
+   "after": "Nasi goreng pedas satu, Mak Cik.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nih, makan banyak-banyak ya.",
+   "after": "Nah, makan banyak-banyak ya.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 4",
+   "before": "Makasih, Bu. Berapa harganya?",
+   "after": "Terima kasih, Mak Cik. Berapa harganya?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak usah bayar. Kayak anak sendiri.",
+   "after": "Tak payah bayar. Seperti anak sendiri.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 6",
+   "before": "Wah, Bu baik banget sih!",
+   "after": "Wah, Mak Cik baik sekali!",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 7",
+   "before": "Eh, tapi kemarin belum bayar lho!",
+   "after": "Eh, tapi semalam belum bayar lagi tau!",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  }
+ ],
+ "doubt": [
+  "턴 1: Nak → Dik (말레이 nak=원하다와 겹침). lemmas 의 Nak 은 손대지 않음"
+ ]
+}

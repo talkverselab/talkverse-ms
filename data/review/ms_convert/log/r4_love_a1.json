@@ -1,0 +1,159 @@
+{
+ "ep": "r4_love_a1",
+ "file": "assets/data/dialogues/R4/love/r4_love_a1.json",
+ "turns": 15,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "결혼식 전날 밤. 오래 사귄 Raka가 처음 만난 날 썼던 편지를 꺼낸다",
+   "after": "결혼식 전날 밤. 오래 사귄 Amir가 처음 만난 날 썼던 편지를 꺼낸다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "turn 1",
+   "before": "Besok kita resmi jadi suami istri, masih nggak percaya.",
+   "after": "Esok kita rasmi jadi suami isteri, masih tak percaya.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 2",
+   "before": "Amplop tua itu apa?",
+   "after": "Sampul surat lama tu apa?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 2 note",
+   "before": "amplop = 봉투",
+   "after": "sampul surat = 봉투",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 3",
+   "before": "Surat yang aku tulis hari pertama ketemu.",
+   "after": "Surat yang aku tulis hari pertama kita jumpa.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 4",
+   "before": "Hari itu cuma ngobrol lima menit di halte.",
+   "after": "Hari tu cuma sembang lima minit kat perhentian bas.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "halte = 정류장",
+   "after": "perhentian bas = 정류장",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 5",
+   "before": "Lima menit cukup buat nulis tiga lembar.",
+   "after": "Lima minit cukup untuk tulis tiga helai.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kenapa nggak pernah dikasih?",
+   "after": "Kenapa tak pernah bagi?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "nggak pernah = 한 번도",
+   "after": "tak pernah = 한 번도",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 7",
+   "before": "Terlalu jujur, takut kamu kabur.",
+   "after": "Terlalu jujur, takut awak lari.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 7 note",
+   "before": "kabur = 도망가다",
+   "after": "lari = 도망가다",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 8",
+   "before": "Sekarang nggak bisa kabur lagi.",
+   "after": "Sekarang dah tak boleh lari lagi.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 8 note",
+   "before": "nggak bisa kabur = 도망 못 가다",
+   "after": "tak boleh lari = 도망 못 가다",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 9",
+   "before": "Malam ini aku bacain yang terakhir.",
+   "after": "Malam ni aku bacakan yang terakhir.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 9 note",
+   "before": "bacain = 읽어 주다",
+   "after": "bacakan = 읽어 주다",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 10",
+   "before": "Aku dengerin.",
+   "after": "Aku dengar.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 10 note",
+   "before": "dengerin = 듣다",
+   "after": "dengar = 듣다",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 11",
+   "before": "Seandainya besok naik bus yang sama, aku nikah.",
+   "after": "Seandainya esok naik bas yang sama, aku kahwin.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 13",
+   "before": "Aku nunggu di halte dari subuh.",
+   "after": "Aku tunggu kat perhentian bas dari subuh.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 13 note",
+   "before": "nunggu = 기다리다",
+   "after": "tunggu = 기다리다",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 14",
+   "before": "Bukan kebetulan ya?",
+   "after": "Bukan kebetulan kan?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 15",
+   "before": "Besok aku nunggu lagi di ujung lorong.",
+   "after": "Esok aku tunggu lagi kat hujung lorong.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 15 note",
+   "before": "ujung lorong = 복도 끝",
+   "after": "hujung lorong = 복도 끝",
+   "why": "노트 낱말을 말레이로"
+  }
+ ],
+ "doubt": []
+}

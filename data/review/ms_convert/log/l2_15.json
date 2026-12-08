@@ -1,0 +1,129 @@
+{
+ "ep": "l2_15",
+ "file": "assets/data/dialogues/R2/love/l2_15.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Nah, ini dia",
+    "Cobain dulu",
+    "Kepedasan ya",
+    "Tapi enak kok",
+    "Aku habisin semua"
+   ],
+   "after": [
+    "Nah, ini dia",
+    "Cuba dulu",
+    "Terlalu pedas ke",
+    "Tapi sedap tau",
+    "Aku habiskan semua"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Cobain dulu",
+   "after": "Cuba dulu",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kepedasan ya",
+   "after": "Terlalu pedas ke",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes.ko",
+   "before": "너무 매워? — ke-an 으로 \"지나치게 ~하다\"를 물을 때",
+   "after": "너무 매워? — terlalu 로 \"지나치게 ~하다\"를 물을 때",
+   "why": "인니 문법 설명 → 말레이"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Tapi enak kok",
+   "after": "Tapi sedap tau",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku habisin semua",
+   "after": "Aku habiskan semua",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nah, ini dia. Aku taruh di sini ya.",
+   "after": "Nah, ini dia. Aku letak kat sini.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 2",
+   "before": "Wah, kamu masak sendiri? Wanginya enak banget.",
+   "after": "Wah, awak masak sendiri? Bau pun dah sedap.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 3",
+   "before": "Resep mbah aku. Tapi awalnya hancur, lho.",
+   "after": "Resipi nenek aku. Tapi mula-mula teruk betul.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 4",
+   "before": "Hancur gimana? Ini kelihatannya bagus kok.",
+   "after": "Teruk macam mana? Ini nampak elok je.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 5",
+   "before": "Itu percobaan ketiga. Jariku aja sampai berdarah.",
+   "after": "Itu percubaan ketiga. Jari aku sampai berdarah.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kasihan... Sini, coba aku lihat jarinya.",
+   "after": "Kesian... Sini, cuba aku tengok jari awak.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 7",
+   "before": "Udah nggak apa-apa. Cobain dulu, aku deg-degan.",
+   "after": "Dah tak apa. Cuba dulu, aku berdebar-debar.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 8",
+   "before": "Hmm... Aduh, pedas! Ini sambal setan ya?",
+   "after": "Hmm... Aduh, pedas! Ini sambal setan ke?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 9",
+   "before": "Maaf! Kepedasan ya? Bentar, aku ambilin minum!",
+   "after": "Maaf! Terlalu pedas ke? Sekejap, aku ambilkan air!",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 10",
+   "before": "Tapi enak kok. Asinnya tepat, aku suka.",
+   "after": "Tapi sedap tau. Masinnya tepat, aku suka.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 11",
+   "before": "Beneran? Aku belum pernah masak buat orang lain.",
+   "after": "Betul ke? Aku belum pernah masak untuk orang lain.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 12",
+   "before": "Berarti aku yang pertama? Aku habisin semua!",
+   "after": "Maknanya aku yang pertama? Aku habiskan semua!",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,59 @@
+{
+ "ep": "r0_culture_a1",
+ "file": "assets/data/dialogues/R0/culture/r0_culture_a1.json",
+ "turns": 6,
+ "same": 3,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "와룽. Bu Sri 가 삼발을 듬뿍 얹어 준다",
+   "after": "와룽. Mak Cik Rosnah 가 삼발을 듬뿍 얹어 준다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Pedas?",
+    "Sedikit saja",
+    "Enak"
+   ],
+   "after": [
+    "Pedas?",
+    "Sedikit saja",
+    "Sedap"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 2",
+   "before": "Sedikit saja, Bu.",
+   "after": "Sedikit saja, Mak Cik.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 3",
+   "before": "Enak, coba.",
+   "after": "Sedap, cuba.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "「Enak = 맛있다」",
+   "after": "「Sedap = 맛있다」",
+   "why": "노트 낱말을 말레이로"
+  },
+  {
+   "where": "turn 6",
+   "before": "Air, Bu!",
+   "after": "Air, Mak Cik!",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  }
+ ],
+ "doubt": []
+}

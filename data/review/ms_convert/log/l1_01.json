@@ -1,0 +1,128 @@
+{
+ "ep": "l1_01",
+ "file": "assets/data/dialogues/R1/friends/l1_01.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "언어교류 앱에서 처음 연결된 Ayu 와 첫 인사를 주고받는 채팅",
+   "after": "언어교류 앱에서 처음 연결된 Ayu 와 첫 인사를 주고받는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "이름 뜻을 사전에서 찾아 온 학습자의 「사전이 거짓말은 안 했네요」 한마디에 Ayu 가 부끄러워한다",
+   "after": "이름 뜻을 사전에서 찾아 온 학습자의 「사전이 거짓말은 안 했네요」 한마디에 Ayu 가 부끄러워한다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Ayu",
+   "after": "Ayu",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "salam kenal",
+    "Nggak apa-apa",
+    "pelan-pelan aja"
+   ],
+   "after": [
+    "salam perkenalan",
+    "Tak apa",
+    "perlahan-lahan je"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "salam kenal",
+   "after": "salam perkenalan",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Nggak apa-apa",
+   "after": "Tak apa",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "pelan-pelan aja",
+   "after": "perlahan-lahan je",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1",
+   "before": "Hai {name}, salam kenal ya!",
+   "after": "Hai {name}, salam perkenalan!",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 2",
+   "before": "Halo Ayu, senang kenalan sama Ayu juga.",
+   "after": "Helo Ayu, gembira berkenalan dengan awak juga.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "안녕하세요 Ayu 님, 저도 알게 돼서 반가워요.",
+   "after": "안녕하세요 Ayu 님, 저도 알게 돼서 반가워요.",
+   "why": "말레이 문장에 맞춤"
+  },
+  {
+   "where": "turn 3",
+   "before": "Bahasa Indonesianya sudah oke banget, ya!",
+   "after": "Bahasa Melayu awak dah bagus sangat!",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 3 ko",
+   "before": "인도네시아어 벌써 엄청 잘하시네요!",
+   "after": "말레이어 벌써 엄청 잘하시네요!",
+   "why": "말레이 문장에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Makasih, cuma saya masih kurang ngerti banyak hal.",
+   "after": "Terima kasih, tapi saya masih kurang faham banyak perkara.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak apa-apa, belajarnya pelan-pelan aja ya.",
+   "after": "Tak apa, belajar perlahan-lahan je.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 6",
+   "before": "Eh iya, Ayu itu maksudnya cantik, ya?",
+   "after": "Eh ya, Ayu tu maksudnya 'bahagia', kan?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "아 맞다, Ayu 는 예쁘다는 뜻이죠?",
+   "after": "아 맞다, Ayu 는 「행복한」이라는 뜻이죠?",
+   "why": "말레이 문장에 맞춤"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kok bisa langsung tahu? Saya jadi makin malu.",
+   "after": "Macam mana boleh terus tahu? Saya makin malu pula.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 8",
+   "before": "Ternyata isi kamusnya benar ya.",
+   "after": "Rupa-rupanya isi kamus tu betul.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  }
+ ],
+ "doubt": [
+  "턴 6: Ayu(=cantik)→Ayu 로 바뀌며 이름 뜻 개그가 어긋남. Ayu 풀이를 'bahagia' 로 맞췄으나 확신 낮음; 「이름 뜻이 예쁘다」 title 은 유지",
+  "턴 2: senang → gembira (false friend 회피)"
+ ]
+}

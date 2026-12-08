@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r0_culture_a1",
  "free": true,
  "island": "culture",
  "kind": "short",
  "title": "맵지 않아요?",
  "emoji": "🌶️",
- "scene": "와룽. Bu Sri 가 삼발을 듬뿍 얹어 준다",
+ "scene": "와룽. Mak Cik Rosnah 가 삼발을 듬뿍 얹어 준다",
  "speakers": {
   "A": "{name}",
-  "B": "Bu Sri"
+  "B": "Mak Cik Rosnah"
  },
  "register": "polite",
  "twist": 5,
@@ -23,7 +24,7 @@
  "expressions": [
   "Pedas?",
   "Sedikit saja",
-  "Enak"
+  "Sedap"
  ],
  "region": "R0",
  "turns": [
@@ -52,7 +53,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Sedikit saja, Bu.",
+   "id": "Sedikit saja, Mak Cik.",
    "rd": "스디낏 사자, 부.",
    "ko": "조금만 주세요, 아주머니.",
    "note": "「Sedikit saja = 조금만」",
@@ -71,10 +72,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Enak, coba.",
+   "id": "Sedap, cuba.",
    "rd": "에낙, 쪼바.",
    "ko": "맛있어요, 드세요.",
-   "note": "「Enak = 맛있다」",
+   "note": "「Sedap = 맛있다」",
    "emotion": "happy",
    "tags": [],
    "lemmas": [
@@ -134,7 +135,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Air, Bu!",
+   "id": "Air, Mak Cik!",
    "rd": "아이르, 부!",
    "ko": "물요, 아주머니!",
    "note": "「air = 물」",

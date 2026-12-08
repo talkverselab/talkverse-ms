@@ -1,0 +1,182 @@
+{
+ "ep": "l3_21",
+ "file": "assets/data/dialogues/R3/culture/l3_21.json",
+ "turns": 15,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "운전이 거친 Raka 의 차를 타고 가는 대화",
+   "after": "운전이 거친 Amir 의 차를 타고 가는 대화",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "면허 딴 지 일주일 된 라카가 밟아 댄 이유는 다섯 시에 닫는 보석 가게의 청혼 반지",
+   "after": "면허 딴 지 일주일 된 아미르가 밟아 댄 이유는 다섯 시에 닫는 보석 가게의 청혼 반지",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "pelan-pelan dong",
+    "Tenang aja",
+    "tahu nggak",
+    "Aku jadi curiga",
+    "jangan bilang siapa-siapa",
+    "gitu dong"
+   ],
+   "after": [
+    "perlahan sikit lah",
+    "Rilek je",
+    "tahu tak",
+    "Aku mula curiga",
+    "jangan beritahu sesiapa",
+    "macam tu lah"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "pelan-pelan dong",
+   "after": "perlahan sikit lah",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Tenang aja",
+   "after": "Rilek je",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "tahu nggak",
+   "after": "tahu tak",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku jadi curiga",
+   "after": "Aku mula curiga",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "jangan bilang siapa-siapa",
+   "after": "jangan beritahu sesiapa",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "gitu dong",
+   "after": "macam tu lah",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1",
+   "before": "Raka, pelan-pelan dong, ini bukan sirkuit balap!",
+   "after": "Amir, perlahan sikit lah, ini bukan litar lumba!",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Raka, 좀 천천히 가, 여기 레이싱 서킷 아니거든!",
+   "after": "Amir, 좀 천천히 가, 여기 레이싱 서킷 아니거든!",
+   "why": "말레이 문장에 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Tenang aja, aku jamin kita sampai dengan selamat.",
+   "after": "Rilek je, aku jamin kita sampai dengan selamat.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kamu nyetir kayak lagi dikejar api, tahu nggak?",
+   "after": "Kau bawa kereta macam dikejar api, tahu tak?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ini namanya gesit, bukan ngebut.",
+   "after": "Ini namanya pantas, bukan bawa laju.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 5",
+   "before": "Aku jadi curiga, kamu beneran punya SIM nggak sih?",
+   "after": "Aku mula curiga, kau betul-betul ada lesen ke tak?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 6",
+   "before": "Punya dong, baru jadi minggu lalu.",
+   "after": "Ada lah, baru dapat minggu lepas.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 7",
+   "before": "Minggu lalu? Pantas gantungan di spion itu muter terus dari tadi.",
+   "after": "Minggu lepas? Patutlah penggantung kat cermin tu asyik berpusing dari tadi.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 8",
+   "before": "Sebenarnya aku buru-buru karena tokonya tutup jam lima.",
+   "after": "Sebenarnya aku tergesa-gesa sebab kedai tu tutup pukul lima.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 9",
+   "before": "Toko apa sampai harus ngebut begini?",
+   "after": "Kedai apa sampai kena bawa laju macam ni?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 10",
+   "before": "Toko perhiasan, aku mau ambil cincin buat Sofea.",
+   "after": "Kedai barang kemas, aku nak ambil cincin untuk Sofea.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 11",
+   "before": "Tunggu, kamu mau melamar dia malam ini?",
+   "after": "Tunggu, kau nak melamar dia malam ni?",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 12",
+   "before": "Iya, makanya jangan bilang siapa-siapa dulu, ya.",
+   "after": "Ya, sebab tu jangan beritahu sesiapa dulu.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 13",
+   "before": "Selamat, ya! Tapi calon pengantin harus sampai hidup-hidup.",
+   "after": "Tahniah! Tapi bakal pengantin kena sampai hidup-hidup.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 14",
+   "before": "Oke, oke, demi Sofea aku pelan-pelan.",
+   "after": "Okey, okey, demi Sofea aku perlahan.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 15",
+   "before": "Nah, gitu dong, Pak Sopir.",
+   "after": "Nah, macam tu lah, Encik Pemandu.",
+   "why": "인니 → 말레이 입말·낱말·호칭"
+  }
+ ],
+ "doubt": [
+  "Sofea 는 매핑표에 없어 그대로 둠(인도네시아풍 이름일 수 있음)",
+  "턴 11: melamar(청혼) 말레이에서도 쓰이나 meminang 이 더 표준"
+ ]
+}

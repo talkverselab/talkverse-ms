@@ -1,48 +1,49 @@
 {
+ "lang": "ms",
  "id": "l3_21",
  "free": false,
  "island": "culture",
  "kind": "short",
  "title": "폭주 운전의 이유",
  "emoji": "🎬",
- "scene": "운전이 거친 Raka 의 차를 타고 가는 대화",
+ "scene": "운전이 거친 Amir 의 차를 타고 가는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
- "kick": "면허 딴 지 일주일 된 라카가 밟아 댄 이유는 다섯 시에 닫는 보석 가게의 청혼 반지",
+ "kick": "면허 딴 지 일주일 된 아미르가 밟아 댄 이유는 다섯 시에 닫는 보석 가게의 청혼 반지",
  "expressions": [
-  "pelan-pelan dong",
-  "Tenang aja",
-  "tahu nggak",
-  "Aku jadi curiga",
-  "jangan bilang siapa-siapa",
-  "gitu dong"
+  "perlahan sikit lah",
+  "Rilek je",
+  "tahu tak",
+  "Aku mula curiga",
+  "jangan beritahu sesiapa",
+  "macam tu lah"
  ],
  "expression_notes": [
   {
-   "id": "pelan-pelan dong",
+   "id": "perlahan sikit lah",
    "ko": "좀 천천히 해 — 상대가 너무 서두를 때 말리는 말"
   },
   {
-   "id": "Tenang aja",
+   "id": "Rilek je",
    "ko": "걱정 마, 진정해 — 불안해하는 상대를 안심시킬 때"
   },
   {
-   "id": "tahu nggak",
+   "id": "tahu tak",
    "ko": "알아?, 있잖아 — 내 말을 강조하며 덧붙일 때"
   },
   {
-   "id": "Aku jadi curiga",
+   "id": "Aku mula curiga",
    "ko": "슬슬 의심이 드는데 — 뭔가 수상하다고 느낄 때"
   },
   {
-   "id": "jangan bilang siapa-siapa",
+   "id": "jangan beritahu sesiapa",
    "ko": "아무한테도 말하지 마 — 비밀을 지켜 달라고 할 때"
   },
   {
-   "id": "gitu dong",
+   "id": "macam tu lah",
    "ko": "그래, 그래야지 — 상대가 드디어 내 말대로 할 때"
   }
  ],
@@ -52,9 +53,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Raka, pelan-pelan dong, ini bukan sirkuit balap!",
+   "id": "Amir, perlahan sikit lah, ini bukan litar lumba!",
    "rd": "라까, 쁠란-쁠란 동, 이니 부깐 시르꾸잇 발랍!",
-   "ko": "Raka, 좀 천천히 가, 여기 레이싱 서킷 아니거든!",
+   "ko": "Amir, 좀 천천히 가, 여기 레이싱 서킷 아니거든!",
    "tags": [],
    "emotion": "shout",
    "lemmas": [
@@ -83,7 +84,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Tenang aja, aku jamin kita sampai dengan selamat.",
+   "id": "Rilek je, aku jamin kita sampai dengan selamat.",
    "rd": "뜨낭 아자, 아꾸 자민 끼따 삼빠이 등안 슬라맛.",
    "ko": "걱정 마, 무사히 도착하는 건 내가 보장할게.",
    "tags": [],
@@ -109,7 +110,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Kamu nyetir kayak lagi dikejar api, tahu nggak?",
+   "id": "Kau bawa kereta macam dikejar api, tahu tak?",
    "rd": "까무 느띠르 까약 라기 디끄자르 아삐, 따후 응각?",
    "ko": "너 운전하는 게 꼭 불에 쫓기는 사람 같아, 알아?",
    "tags": [],
@@ -155,7 +156,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Ini namanya gesit, bukan ngebut.",
+   "id": "Ini namanya pantas, bukan bawa laju.",
    "rd": "이니 나마냐 그싯, 부깐 은그붓.",
    "ko": "이건 날쌘 거지, 과속이 아니야.",
    "tags": [],
@@ -186,7 +187,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Aku jadi curiga, kamu beneran punya SIM nggak sih?",
+   "id": "Aku mula curiga, kau betul-betul ada lesen ke tak?",
    "rd": "아꾸 자디 쭈리가, 까무 브느란 뿌냐 심 응각 시흐?",
    "ko": "슬슬 의심되는데, 너 면허 진짜 있긴 해?",
    "tags": [],
@@ -222,7 +223,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Punya dong, baru jadi minggu lalu.",
+   "id": "Ada lah, baru dapat minggu lepas.",
    "rd": "뿌냐 동, 바루 자디 밍구 랄루.",
    "ko": "있지, 지난주에 막 나왔어.",
    "tags": [],
@@ -253,7 +254,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Minggu lalu? Pantas gantungan di spion itu muter terus dari tadi.",
+   "id": "Minggu lepas? Patutlah penggantung kat cermin tu asyik berpusing dari tadi.",
    "rd": "밍구 랄루? 빤따스 간뚱안 디 스삐온 이뚜 무뜨르 뜨루스 다리 따디.",
    "ko": "지난주? 어쩐지 거울에 달린 고리가 아까부터 계속 돌더라.",
    "tags": [],
@@ -289,7 +290,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Sebenarnya aku buru-buru karena tokonya tutup jam lima.",
+   "id": "Sebenarnya aku tergesa-gesa sebab kedai tu tutup pukul lima.",
    "rd": "스브나르냐 아꾸 부루-부루 까르나 또꼬냐 뚜뚭 잠 리마.",
    "ko": "사실 가게가 다섯 시에 닫아서 서두르는 거야.",
    "tags": [],
@@ -330,7 +331,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Toko apa sampai harus ngebut begini?",
+   "id": "Kedai apa sampai kena bawa laju macam ni?",
    "rd": "또꼬 아빠 삼빠이 하루스 은그붓 브기니?",
    "ko": "무슨 가게길래 이렇게까지 밟아야 돼?",
    "tags": [],
@@ -361,9 +362,9 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Toko perhiasan, aku mau ambil cincin buat Sinta.",
+   "id": "Kedai barang kemas, aku nak ambil cincin untuk Sofea.",
    "rd": "또꼬 쁘르히아산, 아꾸 마우 암빌 찐찐 부앗 신따.",
-   "ko": "보석 가게. Sinta 줄 반지 찾으러 가.",
+   "ko": "보석 가게. Sofea 줄 반지 찾으러 가.",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
@@ -397,7 +398,7 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Tunggu, kamu mau melamar dia malam ini?",
+   "id": "Tunggu, kau nak meminang dia malam ni?",
    "rd": "뚱구, 까무 마우 믈라마르 디아 말람 이니?",
    "ko": "잠깐, 너 오늘 밤에 청혼하려고?",
    "tags": [],
@@ -428,7 +429,7 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Iya, makanya jangan bilang siapa-siapa dulu, ya.",
+   "id": "Ya, sebab tu jangan beritahu sesiapa dulu.",
    "rd": "이야, 마까냐 장안 빌랑 시아빠-시아빠 둘루, 야.",
    "ko": "응, 그러니까 아직 아무한테도 말하지 마.",
    "tags": [],
@@ -469,7 +470,7 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Selamat, ya! Tapi calon pengantin harus sampai hidup-hidup.",
+   "id": "Tahniah! Tapi bakal pengantin kena sampai hidup-hidup.",
    "rd": "슬라맛, 야! 따삐 짤론 쁭안띤 하루스 삼빠이 히둡-히둡.",
    "ko": "축하해! 근데 예비 신랑은 살아서 도착해야지.",
    "tags": [],
@@ -505,9 +506,9 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Oke, oke, demi Sinta aku pelan-pelan.",
+   "id": "Okey, okey, demi Sofea aku perlahan.",
    "rd": "오께, 오께, 드미 신따 아꾸 쁠란-쁠란.",
-   "ko": "알았어, 알았어, Sinta 를 위해서 천천히 갈게.",
+   "ko": "알았어, 알았어, Sofea 를 위해서 천천히 갈게.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
@@ -531,7 +532,7 @@
   {
    "num": 15,
    "speaker": "A",
-   "id": "Nah, gitu dong, Pak Sopir.",
+   "id": "Nah, macam tu lah, Encik Pemandu.",
    "rd": "나흐, 기뚜 동, 빡 소삐르.",
    "ko": "그래, 그래야지, 기사 양반.",
    "tags": [],
