@@ -121,6 +121,9 @@ class Dialogue {
   String voiceGender(String sp) => genders[sp] ?? LearnerPrefs.voiceGender(sp);
 }
 
+/// 옛 40턴 이야기 편(ep1·ep2)은 회화 홈·목록·「오늘의 컷」에 올리지 않는다(uk 판단 12-09). 자료는 그대로 두고 꺼 둠.
+const bool kShowLegacyStories = false;
+
 class DialogueService {
   DialogueService._();
   static final DialogueService instance = DialogueService._();
@@ -187,7 +190,7 @@ class DialogueService {
     await sync.init();
     final next = <Dialogue>[];
     const legacy = 'dialogues/id/L1.json';
-    if (!sync.removed.contains(legacy)) {
+    if (kShowLegacyStories && !sync.removed.contains(legacy)) {
       try {
         final j = json.decode(await sync.load(legacy)) as Map<String, dynamic>;
         final chars = (j['characters'] as Map<String, dynamic>? ?? const {});

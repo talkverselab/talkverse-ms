@@ -50,7 +50,7 @@ class _AffixScreenState extends State<AffixScreen> {
 
     return Scaffold(
       backgroundColor: AppColors.gading,
-      appBar: AppBar(title: const Text('접사 · Afiks')),
+      appBar: AppBar(title: const Text('접사')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [

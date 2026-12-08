@@ -136,6 +136,10 @@ void main() {
     try {
       PaywallScreen.show(nav(t).overlay!.context); // 앱에서처럼 아래에서 올라오는 창으로 연다
       await shot(t, '28_paywall_ko');
+      try {
+        await t.drag(find.byType(Scrollable).last, const Offset(0, -900));
+        await shot(t, '28b_paywall_bottom_ko');
+      } catch (_) {}
       nav(t).popUntil((r) => r.isFirst);
       await wait(t, 600);
     } catch (e) {

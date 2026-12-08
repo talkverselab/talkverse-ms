@@ -59,7 +59,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             letterSpacing: 2,
                           )),
                       SizedBox(height: 4),
-                      Text('Hari 1 · 입문',
+                      Text('말레이어',
                           style: TextStyle(
                             color: AppColors.emasBright,
                             fontSize: 13,

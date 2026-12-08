@@ -45,7 +45,7 @@ class _RootsScreenState extends State<RootsScreen> {
     final list = _phase == null ? _roots : _roots.where((r) => r.phase == _phase).toList();
     return Scaffold(
       backgroundColor: AppColors.gading,
-      appBar: AppBar(title: Text('어근 · Kata Dasar (${_known.length}/${_roots.length})')),
+      appBar: AppBar(title: Text('${UiLang.tr('어근')} (${_known.length}/${_roots.length})')),
       body: Column(
         children: [
           SizedBox(

@@ -226,12 +226,12 @@ class _MenuGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final items = <_MenuItem>[
-      _MenuItem(icon: Icons.chat_bubble_rounded, label: '회화', sub: 'Percakapan', seal: 'L1', color: AppColors.merah, builder: (_) => const DialogueHomeScreen()),
-      _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: 'Afiks meN-/ber-/-kan', seal: 'AFX', color: AppColors.affixMe, builder: (_) => const AffixScreen()),
-      _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: 'Kata dasar', seal: '√', color: AppColors.sogan, builder: (_) => const RootsScreen()),
-      _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: 'Frekuensi', seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
+      _MenuItem(icon: Icons.chat_bubble_rounded, label: '회화', sub: '대화 스크립트', seal: 'L1', color: AppColors.merah, builder: (_) => const DialogueHomeScreen()),
+      _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: 'meN- / ber- / -kan', seal: 'AFX', color: AppColors.affixMe, builder: (_) => const AffixScreen()),
+      _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: '파생어 가족', seal: '√', color: AppColors.sogan, builder: (_) => const RootsScreen()),
+      _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: '절벽 단어 L0~L3', seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
       _MenuItem(icon: Icons.compare_arrows_rounded, label: 'MS ↔ ID', sub: '말레이어·인니어 차이', seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
-      _MenuItem(icon: Icons.style_rounded, label: '복습', sub: 'Flashcard', seal: 'ULG', color: AppColors.emasDeep, builder: (_) => const FlashcardScreen()),
+      _MenuItem(icon: Icons.style_rounded, label: '복습', sub: '복습 플래시카드', seal: 'ULG', color: AppColors.emasDeep, builder: (_) => const FlashcardScreen()),
       // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(kCustomScriptLive=false, 일본어앱과 같게 2026-11-22)
       if (kCustomScriptLive) _MenuItem(icon: Icons.auto_awesome, label: 'AI 회화', sub: '맞춤 회화 만들기', seal: 'AI', color: AppColors.kinDeep, builder: (_) => const CustomScriptScreen()),
     ];
