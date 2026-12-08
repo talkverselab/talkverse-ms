@@ -1,6 +1,11 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
 ## 지금 상태(12-08 오후) — 다음 세션은 여기부터
+- **12-08 저녁 — 첫 빌드 뒤에 고친 것(빌드 0.1.0+1 에는 없음, 다음 빌드에 들어감)**: ① 올림 도구 `tools/script_publish.py`·`scene_upload.py`·`tts/pack.py` 가 인도네시아어 서버 경로를 가리키던 것을 ms 로(uk 경고). ② 영어 등 화면에서 낱말 뜻 72개가 화면 문구 번역에 덮이던 것(「저」= Low, 「금」= Fri) — 번역 묶음 "c" 칸 + `UiLang.trWord()`(절벽 단어·낱말 카드·어근·낱말 분석). ③ 앞에 그림 글자가 붙은 문장도 옮김(`UiLang.tr`). ④ 한국어 원문에 남은 인도네시아어 철자 5줄(karena·kabar·berbeda·halo·gimana)과 그 줄의 번역 97줄 철자.
+- **남음 — 서버 원고 기준표**: `assets/data/script_rev.json` 이 아직 인도네시아어 것(rev 13, 인도네시아어 파일 지문)이다. `script_publish.py --init`(기준표를 지우고 rev 1 로 새로 찍어 `script/ms/index.json` 올림)을 돌리려다 자동 권한 검사에서 거부됨 — **사용자 허락 뒤에** 돌린다. 그 전 빌드는 서버 원고를 받지 않고 묶음 자료로만 돈다. 올린 뒤 ms index 200 · 인도네시아어 index rev(12-08 기준 15) 그대로인지 확인해 uk 에 알림.
+- **남음 — 번역 모양 검사(고치지 않음, 사용자 「번역작업은 하지 말것」)**: 「낱말 = 뜻」 줄이 문장으로 바뀐 의심 약 50줄·짝 수 다른 의심 약 148줄(대부분 띄어쓰기 차이로 보이는 오탐, 확실한 것 예: en 「balik kampung = 귀성」). 12-14 번역 때 본다.
+- 공통 지적 확인: 이용권 시트 네 가지(해지 경로·복원·결제 안내·약관 링크) 있음 · 첫 실행 순서(내려받기 → 언어 → 홈) 맞음 · 내려받기 화면 「그림 준비 중」→「그림을 내려받는 중」은 새 문구 번역이 필요해 12-14 로.
+- 화면 찍기: `~/talkverse/READY/shots/wait_turn.sh ms` 로 줄 서 있음(앞에 21개 언어).
 - **12-08 17:2x 사용자 「빌드 재개」 — 첫 빌드 올림.** 단독 APK 0.1.0+1(71.8MB), Zealot 앱 이름 **「Malay Universe」**(고정) https://apps.talkverse.uk/osLT2/1049 , PC 백업 `D:\OneDrive\app project\Malay Universe\`(latest + 판별). 서명 = 언어앱 공용 키(인도네시아어앱과 같은 `android/key.properties`·`android/app/signing-key.jks` 를 복사, 저장소에는 안 올라감 — Doppler `SIGNKEY_TALKVERSE_TR_ANDROID_APP_SIGNING_KEY_JKS`·`SIGNKEY_TALKVERSE_VI_ANDROID_KEY_PROPERTIES`). 빌드는 M6 에서 `flutter build apk --release` → `~/bin/zealot-upload <apk> "Malay Universe" -c "…"` → PC scp. **빌드할 때마다 `pubspec.yaml` 빌드 번호를 올린다.** GitHub Actions 「Release APK」 는 꺼 둔 그대로(저장소에 서명 시크릿이 없음 — 켜려면 시크릿부터). `flutter test` 80개 통과.
 - **사용자 12-08 「번역작업은 하지 말것」** — 번역은 새로 시작하지 않는다(뜻풀이 20/20 은 끝나 있음).
 - **12-08 uk 전달(사용자 지시)**: 보류 다섯 언어(kk·ms·lo·fil·km)의 번역 작업은 12-14(월)에 — 그 전에는 번역을 새로 시작하지 않는다(뜻풀이 20/20 은 끝나 있어 그대로). 12-14 에 uk 가 알린다. 빌드는 「아직빌드마」 그대로.
