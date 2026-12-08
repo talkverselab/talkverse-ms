@@ -5,7 +5,7 @@
 import json, sys, html, datetime, urllib.request
 from pathlib import Path
 out = Path(sys.argv[1]); eps = [json.load(open(p, encoding='utf-8')) for p in sys.argv[2:]]
-_m = json.load(urllib.request.urlopen(urllib.request.Request(f'https://auth.talkverse.uk/art/id/scene/manifest?t={datetime.datetime.now():%s}', headers={'User-Agent': 'talkverse-id/0.1'}), timeout=30))
+_m = json.load(urllib.request.urlopen(urllib.request.Request(f'https://auth.talkverse.uk/art/ms/scene/manifest?t={datetime.datetime.now():%s}', headers={'User-Agent': 'talkverse-id/0.1'}), timeout=30))
 CUT = {(i['episode'], int(i['cut'])): (_m['base'] + i['key_584'], _m['base'] + i['key_1168']) for i in _m['items']}
 # 회화 음성(2026-11-07): data/tts/audio_id.json 에 있는 편은 턴마다 재생 버튼 + 전체 듣기(일본어앱과 같음)
 _af = Path(__file__).resolve().parent.parent / 'data/tts/audio_id.json'

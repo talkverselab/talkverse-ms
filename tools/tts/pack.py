@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""문장 조각 wav → 턴별 mp4(AAC) → R2 `audio/id/<편>/<턴>_<m|f>.mp4` + D1 `audio_lines`(그 편의 줄을 지우고 다시 넣는다).
+"""문장 조각 wav → 턴별 mp4(AAC) → R2 `audio/ms/<편>/<턴>_<m|f>.mp4` + D1 `audio_lines`(그 편의 줄을 지우고 다시 넣는다).
 모든 턴에 남성판·여성판 두 파일·두 줄(본문 text(인도네시아어)·reading(빈 값)·rd(한글 독음)·ko(한국어 뜻) 포함). 두 판의 소리가 같아도 따로 올린다 — 구조를 단순하게.
 조각마다 앞뒤 무음을 자르고 0.45초 넘는 쉼을 줄인 뒤 0.22초 간격으로 잇고 소리 크기를 맞춘다(-18 LUFS).
   python3 tools/tts/pack.py <wav폴더> <편id>... [--upload] [--no-db] [--post [N]] [--keep-id]   --post N = 음질 후처리 N단계(POSTS), 주소·목록은 <편>_pp(1)·_pp2·_pp3   --no-db = R2 에만 올린다(시험 비교판은 사용자가 고른 판만 D1 에 넣는다)
@@ -75,7 +75,7 @@ def main():
                     print('뺌(군말)', ep, t['num'], g, flush=True); continue
                 f = f"{tmp}/{oe}_{t['num']:02d}_{g}.mp4"
                 d = build(wav, ep, t['num'], tag, len(x['segs']), f, tmp, PP)
-                rows.append(dict(turn=t['num'], voice=g, speaker=x['voice'], emotion='+'.join(s[0] for s in x['segs']), key=f"audio/id/{oe}/{t['num']:02d}_{g}.mp4",
+                rows.append(dict(turn=t['num'], voice=g, speaker=x['voice'], emotion='+'.join(s[0] for s in x['segs']), key=f"audio/ms/{oe}/{t['num']:02d}_{g}.mp4",
                                  sha1=hashlib.sha1(open(f, 'rb').read()).hexdigest(), ms=int(d * 1000), text=x['text'], reading=x['reading'], rd=x['rd'], ko=x['ko'], f=f))
         if UP:
             with ThreadPoolExecutor(8) as ex:
@@ -84,9 +84,9 @@ def main():
                 sys.exit('R2 실패 ' + ' | '.join(err[:3]))
             if DB:
                 now = datetime.datetime.now(datetime.UTC).strftime('%Y-%m-%d %H:%M:%S')
-                sql = [f"DELETE FROM audio_lines WHERE lang='id' AND episode='{oe}';"] + [
+                sql = [f"DELETE FROM audio_lines WHERE lang='ms' AND episode='{oe}';"] + [
                     "INSERT INTO audio_lines (lang,episode,turn,voice,speaker,emotion,key,ms,sha1,text,reading,rd,ko,created_at) VALUES "
-                    f"('id','{oe}',{r['turn']},'{r['voice']}','{r['speaker']}','{r['emotion']}','{r['key']}',{r['ms']},'{r['sha1']}',{q(r['text'])},{q(r['reading'])},{q(r['rd'])},{q(r['ko'])},'{now}');" for r in rows]
+                    f"('ms','{oe}',{r['turn']},'{r['voice']}','{r['speaker']}','{r['emotion']}','{r['key']}',{r['ms']},'{r['sha1']}',{q(r['text'])},{q(r['reading'])},{q(r['rd'])},{q(r['ko'])},'{now}');" for r in rows]
                 sf = f'{tmp}/{ep}.sql'; open(sf, 'w', encoding='utf-8').write('\n'.join(sql) + '\n')
                 x = subprocess.run(W + ['d1', 'execute', 'talkverse-db', '--remote', '--file', sf, '-y'], cwd=R, capture_output=True, text=True)
                 if x.returncode:

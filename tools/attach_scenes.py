@@ -2,7 +2,7 @@
 """받은 장면 컷(data/review/scenes/<편id>_<n>.jpg)을 앱 에셋으로 줄여 넣고 턴의 art 에 연결한다(2026-11-03).
 컷 n = 대화 한 쌍(턴 2n-1, 2n). 앱 에셋 = assets/images/scenes/<편id>_<n>.jpg(가로 900px, 품질 82).
   ~/.venvs/img/bin/python tools/attach_scenes.py <편.json> [...]
-나중에 talkverse.uk 세션의 장면 그림 저장소(/art/id/scene)가 생기면 art 를 그 주소로 바꾸고 에셋은 뺀다.
+나중에 talkverse.uk 세션의 장면 그림 저장소(/art/ms/scene)가 생기면 art 를 그 주소로 바꾸고 에셋은 뺀다.
 """
 import json
 import os
