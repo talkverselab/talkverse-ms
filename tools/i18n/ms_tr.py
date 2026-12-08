@@ -22,11 +22,12 @@ N = 400
 SHARED = Path.home() / 'talkverse/_shared/menu/shared'
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 PH = re.compile(r'\{[^{}]*\}')
+K = lambda x: '|' + x.rsplit('|', 1)[1] if '|' in x else x  # {낱말|번호} 는 번호만 맞춘다
 rj = lambda p: json.loads(Path(p).read_text(encoding='utf-8'))
 def wj(p, o, indent=0):
     p = Path(p); p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(o, ensure_ascii=False, indent=indent) + '\n', encoding='utf-8')
-ok = lambda ko, v: isinstance(v, str) and v and not HAN.search(v) and sorted(PH.findall(ko)) == sorted(PH.findall(v))
+ok = lambda ko, v: isinstance(v, str) and v and not HAN.search(v) and sorted(map(K, PH.findall(ko))) == sorted(map(K, PH.findall(v)))
 
 
 def memory():

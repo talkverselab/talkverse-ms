@@ -5,6 +5,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parents[2] / 'data/i18n'
 c = sys.argv[1]
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]'); PH = re.compile(r'\{[^{}]*\}')
+K = lambda x: '|' + x.rsplit('|', 1)[1] if '|' in x else x  # {낱말|번호} 는 번호만 맞춘다
 bad, done, left = [], 0, []
 for t in sorted((R / 'todo' / c).glob('*.json')):
     f = R / 'fill' / c / t.name
@@ -19,6 +20,6 @@ for t in sorted((R / 'todo' / c).glob('*.json')):
     for a, b in zip(src, out):
         if not isinstance(b, str): bad.append(f'{t.stem}[{a["i"]}] 문자열 아님')
         elif HAN.search(b): bad.append(f'{t.stem}[{a["i"]}] 한글 남음: {b[:40]}')
-        elif b and sorted(PH.findall(a['ko'])) != sorted(PH.findall(b)): bad.append(f'{t.stem}[{a["i"]}] 자리표 다름')
+        elif b and sorted(map(K, PH.findall(a['ko']))) != sorted(map(K, PH.findall(b))): bad.append(f'{t.stem}[{a["i"]}] 자리표 다름')
     done += 1
 print('\n'.join(bad[:30]) or '통과', f'(끝난 묶음 {done}, 남은 묶음 {len(left)}: {" ".join(left)})')
