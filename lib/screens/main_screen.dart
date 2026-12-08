@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../core/ui_lang.dart';
 import '../core/tr_text.dart';
 
 import '../core/constants.dart';
@@ -51,7 +52,7 @@ class _MainScreenState extends State<MainScreen> {
     if (!isWide(context)) {
       return Scaffold(
         body: stack,
-        bottomNavigationBar: NavigationBar(selectedIndex: _index, onDestinationSelected: (i) => setState(() => _index = i), destinations: _tabs),
+        bottomNavigationBar: NavigationBar(selectedIndex: _index, onDestinationSelected: (i) => setState(() => _index = i), destinations: [for (final t in _tabs) NavigationDestination(icon: t.icon, selectedIcon: t.selectedIcon, label: UiLang.tr(t.label))]),
       );
     }
     // 넓은 화면(아이패드·태블릿·폴드 펼침): 레일 + 왼쪽 칸(탭 화면) | 오른쪽 칸(연 화면) — 일본어앱 main_screen 과 같은 구조(2026-11-02).

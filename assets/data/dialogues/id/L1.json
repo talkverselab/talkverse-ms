@@ -558,7 +558,7 @@
           "id": "Sampai jumpa, Mark! Selamat malam.",
           "ko": "또 봐요, 마크! 좋은 밤 되세요.",
           "gloss": "selamat=축복·안녕 malam=밤",
-          "note": "selamat + 시간대 = 인사 (selamat pagi/siang/sore/malam).",
+          "note": "selamat + 시간대 = 인사 (selamat pagi/tengah hari/petang/malam).",
           "tags": [
             "farewell",
             "greeting:selamat"

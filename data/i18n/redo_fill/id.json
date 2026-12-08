@@ -1,0 +1,18 @@
+{
+ "rows": [
+  "meng-ajar=mengajar Inggeris=Inggris/bahasa Inggris sekolah=sekolah",
+  "free = kata lisan dari bahasa Inggris, ‘punya waktu luang’. Jawaban satu kata Ada terdengar wajar. kosong berarti ‘kosong’.",
+  "betul = ‘benar’, sama dengan benar. Lafal tahu [ta-u] — hati-hati, h tidak dibunyikan (tahu ‘makanan dari kedelai’ dilafalkan [ta-hu]).",
+  "selamat + waktu = salam (selamat pagi / tengah hari / petang / malam).",
+  "maaf = permintaan maaf. sikit di akhir kalimat berarti ‘sedikit’.",
+  "Kata benda + kata penjelas: rumah baru (rumah + baru = rumah baru), kopi sejuk (kopi + sejuk = kopi dingin).",
+  "“Milik siapa” juga di belakang: kucing saya (kucing + saya = kucingku), rumah awak (rumahmu).",
+  "Encik = Bapak (pria) · Puan = Ibu (wanita menikah atau lebih tua) · Cik = Nona (wanita muda/belum menikah) — dalam situasi resmi. Orang tua, tetangga, dan sopir: Pak Cik (pria) · Mak Cik (wanita) dipakai langsung sebagai kata ganti orang kedua “Anda” (Pak Cik nak ke mana? = Bapak mau ke mana?).",
+  "ID lucu berarti “menggelikan” sekaligus “imut”. MS “imut” = comel."
+ ],
+ "ui": {
+  "그림을 내려받는 중": "Mengunduh gambar",
+  "매월 자동 갱신 · 언제든 해지": "Diperpanjang otomatis setiap bulan · Batalkan kapan saja",
+  "매년 자동 갱신 · 언제든 해지": "Diperpanjang otomatis setiap tahun · Batalkan kapan saja"
+ }
+}

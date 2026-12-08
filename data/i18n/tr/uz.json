@@ -855,7 +855,10 @@
 "이 말을 말레이어로 해 보세요": "Buni Malay tilida aytib ko‘ring",
 "절벽 단어 — L0→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어 중 절벽 단어표 밖의 말이 「회화」 구간으로 뒤에 붙습니다.": "Qoya so‘zlari — L0→L3 tartibida 20 tadan bir bo‘lim. „Suhbat so‘zlarini qo‘shish“ni bossangiz, ilovadagi suhbatlarda uchraydigan, lekin qoya so‘zlari jadvalidan tashqaridagi so‘zlar „Suhbatlar“ bosqichi sifatida oxiriga qo‘shiladi.",
 "회화 빈도 1,922위 · 20어 단원 · 탭하면 발음": "Suhbatlar chastotasi 1 922-o‘rin · 20 so‘zli bo‘lim · bosilsa talaffuz eshitiladi",
-"📍 모음 위치 — 말레이어 vs 한국어": "📍 Unli tovush o‘rni — Malay tili va Koreys tili"
+"📍 모음 위치 — 말레이어 vs 한국어": "📍 Unli tovush o‘rni — Malay tili va Koreys tili",
+"그림을 내려받는 중": "Rasmlar yuklab olinmoqda",
+"매월 자동 갱신 · 언제든 해지": "Har oy avtomatik yangilanadi · Istalgan payt bekor qilish mumkin",
+"매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · Istalgan payt bekor qilish mumkin"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",
