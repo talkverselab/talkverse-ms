@@ -4,8 +4,8 @@
 # 순서: main 푸시 → CI 끝날 때까지 기다림(gh run watch) → 이 스크립트. 빌드 번호를 CI 하나로 잇는 규칙(CLAUDE.md §2).
 set -euo pipefail
 
-APP_NAME="인도네시아어유니버스"
-REPO="talkverselab/talkverse-id"
+APP_NAME="Malay Universe"
+REPO="talkverselab/talkverse-ms"
 EXPECTED_SHA1="9cc4bc932638be43a3982df20b71c4750288476b"
 
 cd "$(dirname "$0")/.."

@@ -1,6 +1,8 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
 ## 지금 상태(12-08 오후) — 다음 세션은 여기부터
+- **12-08 17:2x 사용자 「빌드 재개」 — 첫 빌드 올림.** 단독 APK 0.1.0+1(71.8MB), Zealot 앱 이름 **「Malay Universe」**(고정) https://apps.talkverse.uk/osLT2/1049 , PC 백업 `D:\OneDrive\app project\Malay Universe\`(latest + 판별). 서명 = 언어앱 공용 키(인도네시아어앱과 같은 `android/key.properties`·`android/app/signing-key.jks` 를 복사, 저장소에는 안 올라감 — Doppler `SIGNKEY_TALKVERSE_TR_ANDROID_APP_SIGNING_KEY_JKS`·`SIGNKEY_TALKVERSE_VI_ANDROID_KEY_PROPERTIES`). 빌드는 M6 에서 `flutter build apk --release` → `~/bin/zealot-upload <apk> "Malay Universe" -c "…"` → PC scp. **빌드할 때마다 `pubspec.yaml` 빌드 번호를 올린다.** GitHub Actions 「Release APK」 는 꺼 둔 그대로(저장소에 서명 시크릿이 없음 — 켜려면 시크릿부터). `flutter test` 80개 통과.
+- **사용자 12-08 「번역작업은 하지 말것」** — 번역은 새로 시작하지 않는다(뜻풀이 20/20 은 끝나 있음).
 - **12-08 uk 전달(사용자 지시)**: 보류 다섯 언어(kk·ms·lo·fil·km)의 번역 작업은 12-14(월)에 — 그 전에는 번역을 새로 시작하지 않는다(뜻풀이 20/20 은 끝나 있어 그대로). 12-14 에 uk 가 알린다. 빌드는 「아직빌드마」 그대로.
 - **말레이어로 바꾸기 끝난 것**: 회화 201편(2,135턴) · 옛 이야기 L1 80턴 · L0 문장 200 · 언어감각 100문장 · 어근 core 178·회화 어근 193 · 접사 · 외래어 규칙(퀴즈 틀린 보기 -ti·-syen·z 추가) · 화면 글자 · 기본 목소리 ms-MY · 상품 ID lang_ms_*. 독음(rd)·낱말 칩(lemmas) 다시 만듦. 검사기 결과는 인도네시아어 원본과 같음(126편 — 원본의 반전 표시 누락).
 - **검토 페이지** https://claude.ai/artifact/CqRuV6JSiAciUPtvxpmBqY (slug 5fd7930c-9db8-49cb-b462-9962fedc1b57) — 고친 곳 4,093 · 확인할 것 148. 다시 만들기 `python3 tools/review/ms_convert_review.py <폴더>` → 그 폴더 index.html(스크래치에 있던 틀 — 없으면 새로) + data.json 을 publish_files.
