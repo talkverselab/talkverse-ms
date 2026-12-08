@@ -154,9 +154,9 @@ void main() {
     // 확인 컷 1번: 낱말 목록 첫 묶음(saya·aku = 「저」「나」), 요일 낱말(jumaat)
     await open(t, '35_words_en', () => const WordFreqScreen(), then: () async {
       try {
-        await t.tap(find.text('L3').first, warnIfMissed: false);
+        await t.tap(find.textContaining('L3 ·').first, warnIfMissed: false);
         await wait(t, 1200);
-        await t.scrollUntilVisible(find.text('jumaat'), 1500, scrollable: find.byType(Scrollable).last, maxScrolls: 80);
+        await t.scrollUntilVisible(find.text('jumaat'), 1500, scrollable: find.descendant(of: find.byType(ListView).last, matching: find.byType(Scrollable)).first, maxScrolls: 120);
         await shot(t, '35b_words_weekday_en');
       } catch (e) {
         print('NOTE:35b 실패 $e');
