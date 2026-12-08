@@ -375,7 +375,7 @@ class _WordSheet extends StatelessWidget {
                 if (root.msForm != null)
                   Padding(
                     padding: const EdgeInsets.only(top: 2),
-                    child: Text('MS: ${root.msForm}',
+                    child: Text('≈ ${root.msForm}',
                         style: const TextStyle(fontSize: 12, color: AppColors.biruMs)),
                   ),
                 if (family.isNotEmpty) ...[

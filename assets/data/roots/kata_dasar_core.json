@@ -181,7 +181,7 @@
    "pos": "v",
    "phase": 1,
    "ko": "말하다",
-   "ms": "cakap",
+   "ms": "cakap (더 흔함)",
    "family": [
     {
      "word": "berbicara",
@@ -298,7 +298,7 @@
    "pos": "aux",
    "phase": 1,
    "ko": "원하다·~할 것이다",
-   "ms": "nak / hendak",
+   "ms": "nak (입말) · hendak",
    "family": [
     {
      "word": "kemahuan",
@@ -323,7 +323,6 @@
    "pos": "aux",
    "phase": 1,
    "ko": "할 수 있다·~해도 된다",
-   "ms": "boleh",
    "family": [
     {
      "word": "membolehkan",
@@ -759,7 +758,6 @@
    "pos": "v",
    "phase": 1,
    "ko": "생각하다",
-   "ms": "fikir",
    "family": [
     {
      "word": "berfikir",
@@ -950,7 +948,7 @@
    "pos": "v",
    "phase": 1,
    "ko": "입다·사용하다",
-   "ms": "guna (사용)",
+   "ms": "guna (사용하다)",
    "family": [
     {
      "word": "memakai",
@@ -1164,7 +1162,7 @@
    "pos": "v",
    "phase": 1,
    "ko": "만나다(어근)",
-   "ms": "jumpa",
+   "ms": "jumpa (더 흔함)",
    "family": [
     {
      "word": "bertemu",
@@ -1733,7 +1731,6 @@
    "pos": "adj",
    "phase": 1,
    "ko": "기쁜",
-   "ms": "MS 에선 '쉽다' 뜻 주의",
    "family": [
     {
      "word": "kegembiraan",
@@ -1854,7 +1851,6 @@
    "pos": "adj",
    "phase": 1,
    "ko": "건강한",
-   "ms": "sihat",
    "family": [
     {
      "word": "kesihatan",
@@ -2018,7 +2014,7 @@
    "pos": "adj",
    "phase": 1,
    "ko": "쉬운",
-   "ms": "senang (MS)",
+   "ms": "senang (같은 뜻)",
    "family": [
     {
      "word": "kemudahan",
@@ -2038,7 +2034,7 @@
    "pos": "adj",
    "phase": 1,
    "ko": "어려운",
-   "ms": "susah/payah",
+   "ms": "susah · payah (더 흔함)",
    "family": [
     {
      "word": "kesukaran",
@@ -2135,7 +2131,7 @@
    "pos": "adj",
    "phase": 1,
    "ko": "추운·차가운",
-   "ms": "sejuk",
+   "ms": "sejuk (더 흔함)",
    "family": [
     {
      "word": "kedinginan",
