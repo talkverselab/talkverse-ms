@@ -14,7 +14,7 @@ import 'custom_script_screen.dart' show kCustomScriptLive;
 import '../core/embed_env.dart' show embedded;
 
 /// 스토어에 보이는 앱 이름 — 통합 앱이면 Talkverse(출시 심사 점검 11-23).
-String get _storeName => embedded ? 'Talkverse' : '말레이어유니버스';
+String get _storeName => embedded ? 'Talkverse' : tr('말레이어유니버스');
 
 /// 이용권 시트 — 상품 고르기 + 인앱 결제(일본어앱 출시 점검판을 옮김, 가격 = ~/talkverse/PRICING.md 2026-11-09).
 /// 스토어 규정: 가격·기간·자동 갱신·해지 방법을 구매 버튼 가까이, 평생은 「서비스 운영 기간 동안」, 구매 복원, 미리 선택된 상품 없음,

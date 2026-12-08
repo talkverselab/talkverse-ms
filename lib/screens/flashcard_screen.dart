@@ -115,7 +115,7 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      Text('${t.level} · ${t.episodeId ?? ''} · #${t.num}',
+                      Text('${t.level} · #${t.num}',
                           style: const TextStyle(fontSize: 11, color: AppColors.kayuLight, letterSpacing: 1)),
                       const SizedBox(height: 16),
                       Text(UiLang.trWord(t.ko ?? ''),

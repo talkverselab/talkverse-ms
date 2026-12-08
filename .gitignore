@@ -87,3 +87,5 @@ RELAY_*.md
 __pycache__/
 data/review/gemini_prompts/
 .wrangler/
+ios/Podfile.lock
+data/i18n/redo/

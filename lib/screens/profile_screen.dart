@@ -45,7 +45,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
             child: const Row(
               children: [
-                BadgeStamp(text: 'ID', size: 60),
+                BadgeStamp(text: 'MS', size: 60),
                 SizedBox(width: 14),
                 Expanded(
                   child: Column(

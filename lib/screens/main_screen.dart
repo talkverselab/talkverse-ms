@@ -153,7 +153,7 @@ class HomeScreen extends StatelessWidget {
                           const Row(
                             children: [
                               Text(
-                                'Halo!',
+                                'Helo!',
                                 style: TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: AppColors.kayu, letterSpacing: -1),
                               ),
                               SizedBox(width: 6),
@@ -162,7 +162,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 2),
                           const Text(
-                            '한국 학습자, 오늘도 시작해요',
+                            '오늘도 시작해요',
                             style: TextStyle(fontSize: 13, color: AppColors.kayuLight, fontWeight: FontWeight.w500),
                           ),
                         ],
@@ -194,7 +194,7 @@ class HomeScreen extends StatelessWidget {
                 const SizedBox(height: 22),
                 const Row(
                   children: [
-                    BadgeStamp(text: 'ID', size: 22),
+                    BadgeStamp(text: 'MS', size: 22),
                     SizedBox(width: 8),
                     Text(
                       '메인 메뉴',
