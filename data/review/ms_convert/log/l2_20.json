@@ -1,0 +1,149 @@
+{
+ "ep": "l2_20",
+ "file": "assets/data/dialogues/R2/love/l2_20.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 가 우리 무슨 사이냐고 묻는 채팅",
+   "after": "Hafiz 가 우리 무슨 사이냐고 묻는 채팅",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "얼굴 보고는 못 묻던 Dimas, 친구 이상이라는 말 한마디에 바로 \"내 애인\"이라고 부른다.",
+   "after": "얼굴 보고는 못 묻던 Hafiz, 친구 이상이라는 말 한마디에 바로 \"내 애인\"이라고 부른다.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "jangan ketawa ya",
+    "Kamu lagi bercanda ya",
+    "Nggak peduli",
+    "lebih dari teman",
+    "Jangan-jangan"
+   ],
+   "after": [
+    "jangan gelak ya",
+    "Awak tengah bergurau ke",
+    "Tak kisah",
+    "lebih daripada kawan",
+    "Entah-entah"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "jangan ketawa ya / 웃지 마 — 진지한 말을 꺼내기 전에",
+   "after": "jangan gelak ya / 웃지 마 — 진지한 말을 꺼내기 전에",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kamu lagi bercanda ya / 지금 장난치는 거지 — 믿기 어려운 말을 들었을 때",
+   "after": "Awak tengah bergurau ke / 지금 장난치는 거지 — 믿기 어려운 말을 들었을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Nggak peduli / 상관없어 — 결과를 개의치 않는다고 할 때",
+   "after": "Tak kisah / 상관없어 — 결과를 개의치 않는다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "lebih dari teman / 친구 이상 — 사이가 깊어졌다고 말할 때",
+   "after": "lebih daripada kawan / 친구 이상 — 사이가 깊어졌다고 말할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan-jangan / 설마 ~하는 거 아니야 — 짐작을 놀리듯 말할 때",
+   "after": "Entah-entah / 설마 ~하는 거 아니야 — 짐작을 놀리듯 말할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, aku mau tanya, tapi jangan ketawa ya.",
+   "after": "{name}, aku nak tanya, tapi jangan gelak ya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Tanya apa? Kok serius banget sih?",
+   "after": "Tanya apa? Kenapa serius sangat?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kita ini sebenarnya apa sih? Teman doang?",
+   "after": "Kita ni sebenarnya apa? Kawan je?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Lho, kok tiba-tiba? Kamu lagi bercanda ya?",
+   "after": "Eh, kenapa tiba-tiba? Awak tengah bergurau ke?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak bercanda. Aku sampai nggak lapar mikirin ini.",
+   "after": "Tak bergurau. Aku sampai tak lapar fikir pasal ni.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kenapa nggak tanya langsung waktu ketemu kemarin?",
+   "after": "Kenapa tak tanya terus masa jumpa semalam?",
+   "why": "kemarin → semalam"
+  },
+  {
+   "where": "turn 7",
+   "before": "Di hadapan kamu, aku nggak berani. Makanya lewat chat.",
+   "after": "Depan awak, aku tak berani. Sebab tu lewat chat.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Terus, kalau jawabannya jelek gimana?",
+   "after": "Lepas tu, kalau jawapannya tak elok macam mana?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Nggak peduli. Yang penting aku udah tanya.",
+   "after": "Tak kisah. Yang penting aku dah tanya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Hmm... menurutku, kita udah lebih dari teman.",
+   "after": "Hmm... pada pendapat aku, kita dah lebih daripada kawan.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Sepakat! Berarti urusan ini beres ya, pacarku?",
+   "after": "Setuju! Maknanya hal ni selesai ya, pasangan aku?",
+   "why": "pacarku → pasangan aku(성별 불명)"
+  },
+  {
+   "where": "turn 12",
+   "before": "Cepat banget! Jangan-jangan besok kamu ngajak kawin.",
+   "after": "Laju betul! Entah-entah esok awak ajak kahwin.",
+   "why": "jangan-jangan → entah-entah, kawin → kahwin"
+  }
+ ],
+ "doubt": [
+  "표현 'Jangan-jangan' → 'Entah-entah': 말레이에서는 entah-entah 가 더 자연스러움"
+ ]
+}

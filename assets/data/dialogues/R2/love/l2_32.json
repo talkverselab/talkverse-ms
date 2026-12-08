@@ -1,22 +1,23 @@
 {
+ "lang": "ms",
  "id": "l2_32",
  "free": false,
  "island": "love",
  "kind": "short",
  "title": "온 마을에 퍼진 소식",
  "emoji": "💘",
- "scene": "Dimas 의 고향 마을에 처음 같이 가는 길의 대화",
+ "scene": "Hafiz 의 고향 마을에 처음 같이 가는 길의 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
  "kick": "엄마한테만 말했다는 「그 소식」 때문에 온 마을이 A 를 구경하러 나왔다.",
  "expressions": [
   "belok kanan",
   "jauh juga ya",
-  "Ketika kecil",
-  "Emangnya kamu bilang apa",
+  "Masa kecil",
+  "Apa yang awak cakap sebenarnya",
   "Jawab dulu"
  ],
  "expression_notes": [
@@ -29,11 +30,11 @@
    "ko": "꽤 멀구나 — 생각보다 멀다고 느낄 때"
   },
   {
-   "id": "Ketika kecil",
+   "id": "Masa kecil",
    "ko": "어릴 때 — 어린 시절 얘기를 꺼낼 때"
   },
   {
-   "id": "Emangnya kamu bilang apa",
+   "id": "Apa yang awak cakap sebenarnya",
    "ko": "도대체 뭐라고 했는데 — 상대가 한 말이 수상할 때 따지는 말"
   },
   {
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Dari sini kita belok kanan, kemudian lewat hutan kecil.",
+   "id": "Dari sini kita belok kanan, kemudian lalu hutan kecil.",
    "rd": "다리 시니 끼따 블록 까난, 끄무디안 르왓 후딴 끄찔.",
    "ko": "여기서 오른쪽으로 꺾고, 그다음에 작은 숲을 지나.",
    "tags": [],
@@ -83,7 +84,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Desa kamu jauh juga ya. Di sana ada hotel?",
+   "id": "Kampung awak jauh juga ya. Kat sana ada hotel?",
    "rd": "데사 까무 자우흐 주가 야. 디 사나 아다 호뜰?",
    "ko": "너희 마을 꽤 멀구나. 거기 호텔은 있어?",
    "tags": [],
@@ -114,7 +115,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Hotel? Nggak ada. Kamu tidur di rumah nenekku.",
+   "id": "Hotel? Tak ada. Awak tidur kat rumah nenek aku.",
    "rd": "호뜰? 응각 아다. 까무 띠두르 디 루마흐 느늑꾸.",
    "ko": "호텔? 없어. 넌 우리 할머니 댁에서 자.",
    "tags": [],
@@ -155,7 +156,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Waduh. Tapi alamnya indah banget, kayak di pulau lain.",
+   "id": "Alamak. Tapi alam semula jadi cantik sangat, macam kat pulau lain.",
    "rd": "와두흐. 따삐 알람냐 인다흐 방읏, 까약 디 뿔라우 라인.",
    "ko": "헉. 그래도 자연이 진짜 예쁘다, 다른 섬에 온 것 같아.",
    "tags": [],
@@ -196,7 +197,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Tanahnya subur. Ketika kecil, aku main di sawah itu.",
+   "id": "Tanahnya subur. Masa kecil, aku main kat sawah tu.",
    "rd": "따나흐냐 수부르. 끄띠까 끄찔, 아꾸 마인 디 사와흐 이뚜.",
    "ko": "땅이 기름져. 어릴 때 난 저 논에서 놀았어.",
    "tags": [],
@@ -232,7 +233,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Lihat, ada burung putih terbang di atas sawah!",
+   "id": "Tengok, ada burung putih terbang atas sawah!",
    "rd": "리핫, 아다 부룽 뿌띠흐 뜨르방 디 아따스 사와흐!",
    "ko": "봐, 하얀 새가 논 위로 날아가!",
    "tags": [],
@@ -278,7 +279,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Itu burung kuntul. Kawan-kawanku dulu suka kejar mereka.",
+   "id": "Tu burung bangau. Kawan-kawan aku dulu suka kejar dia orang.",
    "rd": "이뚜 부룽 꾼뚤. 까완-까완꾸 둘루 수까 끄자르 므르까.",
    "ko": "저건 백로야. 내 친구들이 옛날에 쫓아다니곤 했지.",
    "tags": [],
@@ -314,7 +315,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Eh, kenapa banyak orang berdiri di depan gapura?",
+   "id": "Eh, kenapa ramai orang berdiri kat depan pintu masuk kampung?",
    "rd": "에, 끄나빠 바냑 오랑 브르디리 디 드빤 가뿌라?",
    "ko": "어, 왜 마을 입구에 사람들이 저렇게 많이 서 있어?",
    "tags": [],
@@ -355,7 +356,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Itu warga desa. Mereka mau lihat kamu.",
+   "id": "Tu penduduk kampung. Dia orang nak tengok awak.",
    "rd": "이뚜 와르가 데사. 므르까 마우 리핫 까무.",
    "ko": "마을 주민들이야. 널 보러 나온 거야.",
    "tags": [],
@@ -386,7 +387,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Lihat aku? Emangnya kamu bilang apa ke mereka?",
+   "id": "Tengok aku? Apa yang awak cakap sebenarnya kat dia orang?",
    "rd": "리핫 아꾸? 으망냐 까무 빌랑 아빠 끄 므르까?",
    "ko": "나를? 도대체 사람들한테 뭐라고 했는데?",
    "tags": [],
@@ -412,7 +413,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Cuma ke Ibu. Tapi kabarnya segera sampai ke seluruh desa.",
+   "id": "Cuma kat Mak. Tapi berita tu cepat sampai ke seluruh kampung.",
    "rd": "쭈마 끄 이부. 따삐 까바르냐 스그라 삼빠이 끄 슬루루흐 데사.",
    "ko": "엄마한테만 말했어. 근데 소식이 금세 온 마을에 퍼졌어.",
    "tags": [],
@@ -443,9 +444,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Kabar apa, Dimas? Jawab dulu!",
+   "id": "Berita apa, Hafiz? Jawab dulu!",
    "rd": "까바르 아빠, 디마스? 자왑 둘루!",
-   "ko": "무슨 소식인데, Dimas? 대답부터 해!",
+   "ko": "무슨 소식인데, Hafiz? 대답부터 해!",
    "tags": [],
    "emotion": "tsukkomi",
    "lemmas": [

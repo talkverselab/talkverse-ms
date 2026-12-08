@@ -1,0 +1,155 @@
+{
+ "ep": "l2_18",
+ "file": "assets/data/dialogues/R2/love/l2_18.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 가 할 말이 있다며 뜸을 들이는 통화",
+   "after": "Amir 가 할 말이 있다며 뜸을 들이는 통화",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Ngomong aja",
+    "Iya sih",
+    "Jadi gini",
+    "aku cabut ya",
+    "Aku suka sama kamu"
+   ],
+   "after": [
+    "Cakap je",
+    "Betul juga",
+    "Jadi macam ni",
+    "aku blah dulu ya",
+    "Aku suka kat awak"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Ngomong aja / 그냥 말해 — 머뭇거리는 사람을 편하게 해 줄 때",
+   "after": "Cakap je / 그냥 말해 — 머뭇거리는 사람을 편하게 해 줄 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Iya sih / 그렇긴 해 — 상대 말을 마지못해 인정할 때",
+   "after": "Betul juga / 그렇긴 해 — 상대 말을 마지못해 인정할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jadi gini / 그러니까 말이야 — 어려운 말을 꺼내기 직전에",
+   "after": "Jadi macam ni / 그러니까 말이야 — 어려운 말을 꺼내기 직전에",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "aku cabut ya / 나 간다 — 자리를 뜨겠다는 구어",
+   "after": "aku blah dulu ya / 나 간다 — 자리를 뜨겠다는 구어",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku suka sama kamu / 나 너 좋아해 — 마음을 고백할 때",
+   "after": "Aku suka kat awak / 나 너 좋아해 — 마음을 고백할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, aku mau ngomong sesuatu, tapi sulit.",
+   "after": "{name}, aku nak cakap sesuatu, tapi susah.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ngomong aja. Aku dengerin kok.",
+   "after": "Cakap je. Aku dengar ni.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Eh, kamu udah makan? Tadi aku masak ikan.",
+   "after": "Eh, awak dah makan? Tadi aku masak ikan.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "Raka, 하려던 말이 그건 아니잖아?",
+   "after": "Amir, 하려던 말이 그건 아니잖아?",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Raka, itu bukan hal yang mau kamu omongin kan?",
+   "after": "Amir, bukan tu kan yang awak nak cakap?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Iya sih. Bentar, aku ambil napas dulu.",
+   "after": "Betul juga. Kejap, aku tarik nafas dulu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Semangat! Aku nggak akan paksa kamu kok.",
+   "after": "Semangat! Aku tak akan paksa awak pun.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Oke. Jadi gini... eh, nasinya tadi juga enak, lho.",
+   "after": "Okey. Jadi macam ni... eh, nasi tadi pun sedap, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8 ko",
+   "before": "Raka! 그럼 나 그만 끊는다, 졸려.",
+   "after": "Amir! 그럼 나 그만 끊는다, 졸려.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 8",
+   "before": "Raka! Kalau gitu aku cabut ya, ngantuk nih.",
+   "after": "Amir! Kalau macam tu aku blah dulu ya, mengantuk ni.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Jangan! Oke, oke. Aku kangen kamu, tiap hari.",
+   "after": "Jangan! Okey, okey. Aku rindu awak, tiap-tiap hari.",
+   "why": "kangen → rindu"
+  },
+  {
+   "where": "turn 10",
+   "before": "Cuma itu? Dari tadi muter-muter cuma buat itu?",
+   "after": "Tu je? Dari tadi berpusing-pusing sebab tu je?",
+   "why": "muter-muter → berpusing-pusing(말레이에서도 「빙빙 돌다」 뜻 통함)"
+  },
+  {
+   "where": "turn 11",
+   "before": "Belum selesai. Aku suka sama kamu, {name}.",
+   "after": "Belum habis. Aku suka kat awak, {name}.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Akhirnya... Aku menang taruhan sama diriku sendiri.",
+   "after": "Akhirnya... Aku menang pertaruhan dengan diri aku sendiri.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": [
+  "턴 8: aku blah dulu ya — blah 는 속어에 가까움(친구 사이 입말이라 유지)"
+ ]
+}

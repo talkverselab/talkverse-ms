@@ -1,0 +1,129 @@
+{
+ "ep": "l2_32",
+ "file": "assets/data/dialogues/R2/love/l2_32.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 의 고향 마을에 처음 같이 가는 길의 대화",
+   "after": "Hafiz 의 고향 마을에 처음 같이 가는 길의 대화",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "belok kanan",
+    "jauh juga ya",
+    "Ketika kecil",
+    "Emangnya kamu bilang apa",
+    "Jawab dulu"
+   ],
+   "after": [
+    "belok kanan",
+    "jauh juga ya",
+    "Masa kecil",
+    "Apa yang awak cakap sebenarnya",
+    "Jawab dulu"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Ketika kecil / 어릴 때 — 어린 시절 얘기를 꺼낼 때",
+   "after": "Masa kecil / 어릴 때 — 어린 시절 얘기를 꺼낼 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Emangnya kamu bilang apa / 도대체 뭐라고 했는데 — 상대가 한 말이 수상할 때 따지는 말",
+   "after": "Apa yang awak cakap sebenarnya / 도대체 뭐라고 했는데 — 상대가 한 말이 수상할 때 따지는 말",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dari sini kita belok kanan, kemudian lewat hutan kecil.",
+   "after": "Dari sini kita belok kanan, kemudian lalu hutan kecil.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Desa kamu jauh juga ya. Di sana ada hotel?",
+   "after": "Kampung awak jauh juga ya. Kat sana ada hotel?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Hotel? Nggak ada. Kamu tidur di rumah nenekku.",
+   "after": "Hotel? Tak ada. Awak tidur kat rumah nenek aku.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Waduh. Tapi alamnya indah banget, kayak di pulau lain.",
+   "after": "Alamak. Tapi alam semula jadi cantik sangat, macam kat pulau lain.",
+   "why": "Waduh → Alamak"
+  },
+  {
+   "where": "turn 5",
+   "before": "Tanahnya subur. Ketika kecil, aku main di sawah itu.",
+   "after": "Tanahnya subur. Masa kecil, aku main kat sawah tu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Lihat, ada burung putih terbang di atas sawah!",
+   "after": "Tengok, ada burung putih terbang atas sawah!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Itu burung kuntul. Kawan-kawanku dulu suka kejar mereka.",
+   "after": "Tu burung bangau. Kawan-kawan aku dulu suka kejar dia orang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Eh, kenapa banyak orang berdiri di depan gapura?",
+   "after": "Eh, kenapa ramai orang berdiri kat depan pintu masuk kampung?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Itu warga desa. Mereka mau lihat kamu.",
+   "after": "Tu penduduk kampung. Dia orang nak tengok awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Lihat aku? Emangnya kamu bilang apa ke mereka?",
+   "after": "Tengok aku? Apa yang awak cakap sebenarnya kat dia orang?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Cuma ke Ibu. Tapi kabarnya segera sampai ke seluruh desa.",
+   "after": "Cuma kat Mak. Tapi berita tu cepat sampai ke seluruh kampung.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12 ko",
+   "before": "무슨 소식인데, Dimas? 대답부터 해!",
+   "after": "무슨 소식인데, Hafiz? 대답부터 해!",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kabar apa, Dimas? Jawab dulu!",
+   "after": "Berita apa, Hafiz? Jawab dulu!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

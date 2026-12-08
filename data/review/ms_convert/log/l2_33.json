@@ -1,0 +1,117 @@
+{
+ "ep": "l2_33",
+ "file": "assets/data/dialogues/R2/love/l2_33.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "ada gosip",
+    "Yang jelas",
+    "elu pasti diterima",
+    "Aduh, ketahuan",
+    "Aku pasti datang"
+   ],
+   "after": [
+    "ada gosip",
+    "Yang pasti",
+    "kau pasti diterima",
+    "Aduh, kantoi",
+    "Aku pasti datang"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Yang jelas / 확실한 건 — 다는 못 밝혀도 한 가지는 분명히 할 때",
+   "after": "Yang pasti / 확실한 건 — 다는 못 밝혀도 한 가지는 분명히 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "elu pasti diterima / 넌 무조건 받아 줄 거야 — 고백을 앞둔 친구를 북돋울 때(자카르타 구어)",
+   "after": "kau pasti diterima / 넌 무조건 받아 줄 거야 — 고백을 앞둔 친구를 북돋울 때(구어 kau)",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aduh, ketahuan / 아, 들켰다 — 숨기던 게 드러났을 때",
+   "after": "Aduh, kantoi / 아, 들켰다 — 숨기던 게 드러났을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Eh, ada gosip! Temanku mau nembak orang di pesta nanti.",
+   "after": "Eh, ada gosip! Kawan aku nak luahkan perasaan kat seseorang kat parti nanti.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Serius? Temanmu itu cewek atau cowok?",
+   "after": "Serius? Kawan awak tu perempuan ke lelaki?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Cewek. Dulu gadis pemalu, sekarang nekat banget.",
+   "after": "Perempuan. Dulu gadis pemalu, sekarang nekad sangat.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Biasanya kan wanita yang ditembak pria. Dia suka siapa?",
+   "after": "Biasanya lelaki yang luah perasaan kat perempuan, kan. Dia suka siapa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Rahasia. Yang jelas bukan cowok ganteng di kantornya.",
+   "after": "Rahsia. Yang pasti bukan lelaki kacak kat pejabat dia.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Terus kenapa kalian bahas ini sampai malam?",
+   "after": "Habis kenapa korang bincang pasal ni sampai malam?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Soalnya dia takut. Kata temannya, tenang, Bro, elu pasti diterima!",
+   "after": "Sebab dia takut. Kawan dia kata, rilek, Bro, kau pasti diterima!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Dia udah undang orang itu ke pestanya?",
+   "after": "Dia dah jemput orang tu ke majlisnya?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Udah. Mereka juga saling kirim pesan tiap malam.",
+   "after": "Dah. Dia orang pun berbalas mesej tiap-tiap malam.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Tunggu. Kamu juga undang aku dan kirim pesan tiap malam.",
+   "after": "Tunggu. Awak pun jemput aku dan hantar mesej tiap-tiap malam.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Aduh, ketahuan. Padahal aku udah habis duit buat baju baru.",
+   "after": "Aduh, kantoi. Padahal aku dah habis duit beli baju baru.",
+   "why": "ketahuan → kantoi"
+  },
+  {
+   "where": "turn 12",
+   "before": "Pakai aja bajunya. Aku pasti datang.",
+   "after": "Pakai je baju tu. Aku pasti datang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

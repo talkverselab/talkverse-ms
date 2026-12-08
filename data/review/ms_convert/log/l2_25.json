@@ -1,0 +1,123 @@
+{
+ "ep": "l2_25",
+ "file": "assets/data/dialogues/R2/love/l2_25.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kamu sendiri yang bilang",
+    "Itu bercanda",
+    "Aku salah",
+    "Aku bisa sendiri",
+    "aku pikir-pikir lagi"
+   ],
+   "after": [
+    "Awak sendiri yang cakap",
+    "Tu gurauan je",
+    "Aku salah",
+    "Aku boleh buat sendiri",
+    "aku fikir-fikir semula"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kamu sendiri yang bilang / 네가 그렇게 말했잖아 — 상대가 한 말을 되짚을 때",
+   "after": "Awak sendiri yang cakap / 네가 그렇게 말했잖아 — 상대가 한 말을 되짚을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Itu bercanda / 그건 농담이었어 — 말실수를 수습할 때",
+   "after": "Tu gurauan je / 그건 농담이었어 — 말실수를 수습할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku bisa sendiri / 나 혼자 할 수 있어 — 토라져서 도움을 밀어낼 때",
+   "after": "Aku boleh buat sendiri / 나 혼자 할 수 있어 — 토라져서 도움을 밀어낼 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "aku pikir-pikir lagi / 다시 생각해 볼게 — 바로 답하지 않고 여지를 줄 때",
+   "after": "aku fikir-fikir semula / 다시 생각해 볼게 — 바로 답하지 않고 여지를 줄 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ayu, tunggu! Jangan jalan cepat-cepat dong.",
+   "after": "Ayu, tunggu! Jangan jalan laju-laju lah.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kamu sendiri yang bilang aku lambat tadi.",
+   "after": "Awak sendiri yang cakap aku lambat tadi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Itu bercanda! Otakku emang suka telat mikir.",
+   "after": "Tu gurauan je! Otak aku memang suka lambat berfikir.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Bercandanya buruk. Aku lagi lelah, tahu.",
+   "after": "Gurauan awak teruk. Aku tengah penat, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Maaf. Kamu habis rapat delapan jam ya tadi?",
+   "after": "Maaf. Awak baru lepas mesyuarat lapan jam tadi ya?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Iya. Terus pacarku bilang aku lambat. Lengkap deh.",
+   "after": "Ya. Lepas tu pasangan aku kata aku lambat. Lengkaplah hari ni.",
+   "why": "pacarku → pasangan aku(성별 불명)"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aku salah. Sini, tasnya aku yang bawa.",
+   "after": "Aku salah. Mari, beg tu aku yang bawa.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Nggak usah kejar-kejar aku. Aku bisa sendiri.",
+   "after": "Tak payah kejar aku. Aku boleh buat sendiri.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Aku bakal kejar terus, sampai kamu senyum.",
+   "after": "Aku akan kejar terus, sampai awak senyum.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Gombal. Usahamu gagal, aku masih kesal.",
+   "after": "Jiwang karat. Usaha awak gagal, aku masih geram.",
+   "why": "gombal → jiwang karat(말레이 「느끼한 말」)"
+  },
+  {
+   "where": "turn 11",
+   "before": "Kalau es krim cokelat, masih gagal juga?",
+   "after": "Kalau aiskrim coklat, masih gagal juga?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Dua mangkuk ya. Baru aku pikir-pikir lagi.",
+   "after": "Dua mangkuk ya. Baru aku fikir-fikir semula.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

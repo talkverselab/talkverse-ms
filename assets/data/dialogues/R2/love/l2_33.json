@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l2_33",
  "free": false,
  "island": "love",
@@ -14,9 +15,9 @@
  "kick": "「친구 얘기」라던 고백 소문의 주인공이 Nadia 자신, 상대는 바로 A.",
  "expressions": [
   "ada gosip",
-  "Yang jelas",
-  "elu pasti diterima",
-  "Aduh, ketahuan",
+  "Yang pasti",
+  "kau pasti diterima",
+  "Aduh, kantoi",
   "Aku pasti datang"
  ],
  "expression_notes": [
@@ -25,15 +26,15 @@
    "ko": "소문 하나 있어 — 남 얘기를 꺼낼 때 첫마디"
   },
   {
-   "id": "Yang jelas",
+   "id": "Yang pasti",
    "ko": "확실한 건 — 다는 못 밝혀도 한 가지는 분명히 할 때"
   },
   {
-   "id": "elu pasti diterima",
-   "ko": "넌 무조건 받아 줄 거야 — 고백을 앞둔 친구를 북돋울 때(자카르타 구어)"
+   "id": "kau pasti diterima",
+   "ko": "넌 무조건 받아 줄 거야 — 고백을 앞둔 친구를 북돋울 때(구어 kau)"
   },
   {
-   "id": "Aduh, ketahuan",
+   "id": "Aduh, kantoi",
    "ko": "아, 들켰다 — 숨기던 게 드러났을 때"
   },
   {
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Eh, ada gosip! Temanku mau nembak orang di pesta nanti.",
+   "id": "Eh, ada gosip! Kawan aku nak luahkan perasaan kat seseorang kat parti nanti.",
    "rd": "에, 아다 고십! 뜨만꾸 마우 늠박 오랑 디 뻬스따 난띠.",
    "ko": "야, 소문 하나 있어! 내 친구가 이따 파티에서 누구한테 고백한대.",
    "tags": [],
@@ -93,7 +94,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Serius? Temanmu itu cewek atau cowok?",
+   "id": "Serius? Kawan awak tu perempuan ke lelaki?",
    "rd": "스리우스? 뜨만무 이뚜 쩨웩 아따우 쪼옥?",
    "ko": "진짜? 그 친구 여자애야 남자애야?",
    "tags": [],
@@ -119,7 +120,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Cewek. Dulu gadis pemalu, sekarang nekat banget.",
+   "id": "Perempuan. Dulu gadis pemalu, sekarang nekad sangat.",
    "rd": "쩨웩. 둘루 가디스 쁘말루, 스까랑 느깟 방읏.",
    "ko": "여자애. 옛날엔 수줍은 소녀였는데 지금은 완전 겁이 없어.",
    "tags": [],
@@ -165,7 +166,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Biasanya kan wanita yang ditembak pria. Dia suka siapa?",
+   "id": "Biasanya lelaki yang luah perasaan kat perempuan, kan. Dia suka siapa?",
    "rd": "비아사냐 깐 와니따 양 디뜸박 쁘리아. 디아 수까 시아빠?",
    "ko": "보통은 남자가 여자한테 고백하잖아. 누굴 좋아하는데?",
    "tags": [],
@@ -206,7 +207,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Rahasia. Yang jelas bukan cowok ganteng di kantornya.",
+   "id": "Rahsia. Yang pasti bukan lelaki kacak kat pejabat dia.",
    "rd": "라하시아. 양 즐라스 부깐 쪼옥 간뜽 디 깐또르냐.",
    "ko": "비밀. 확실한 건 회사의 그 잘생긴 남자는 아니야.",
    "tags": [],
@@ -247,7 +248,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Terus kenapa kalian bahas ini sampai malam?",
+   "id": "Habis kenapa korang bincang pasal ni sampai malam?",
    "rd": "뜨루스 끄나빠 깔리안 바하스 이니 삼빠이 말람?",
    "ko": "근데 왜 너희는 그 얘기를 밤까지 해?",
    "tags": [],
@@ -273,7 +274,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Soalnya dia takut. Kata temannya, tenang, Bro, elu pasti diterima!",
+   "id": "Sebab dia takut. Kawan dia kata, rilek, Bro, kau pasti diterima!",
    "rd": "소알냐 디아 따꿋. 까따 뜨만냐, 뜨낭, 브로, 을루 빠스띠 디뜨리마!",
    "ko": "걔가 겁내서 그래. 친구가 그랬대, 진정해, 야, 넌 무조건 받아 줄 거야!",
    "tags": [],
@@ -329,7 +330,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Dia udah undang orang itu ke pestanya?",
+   "id": "Dia dah jemput orang tu ke majlisnya?",
    "rd": "디아 우다흐 운당 오랑 이뚜 끄 쁘스따냐?",
    "ko": "걔는 그 사람을 파티에 초대했대?",
    "tags": [],
@@ -360,7 +361,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Udah. Mereka juga saling kirim pesan tiap malam.",
+   "id": "Dah. Dia orang pun berbalas mesej tiap-tiap malam.",
    "rd": "우다흐. 므르까 주가 살링 끼림 쁘산 띠압 말람.",
    "ko": "응. 둘이 밤마다 서로 문자도 주고받아.",
    "tags": [],
@@ -401,7 +402,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Tunggu. Kamu juga undang aku dan kirim pesan tiap malam.",
+   "id": "Tunggu. Awak pun jemput aku dan hantar mesej tiap-tiap malam.",
    "rd": "뚱구. 까무 주가 운당 아꾸 단 끼림 쁘산 띠압 말람.",
    "ko": "잠깐. 너도 나를 초대했고 밤마다 문자 보내잖아.",
    "tags": [],
@@ -442,7 +443,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Aduh, ketahuan. Padahal aku udah habis duit buat baju baru.",
+   "id": "Aduh, kantoi. Padahal aku dah habis duit beli baju baru.",
    "rd": "아두흐, 끄따후안. 빠다할 아꾸 우다흐 하비스 두잇 부앗 바주 바루.",
    "ko": "아, 들켰다. 새 옷 사느라 돈도 다 썼는데.",
    "tags": [],
@@ -483,7 +484,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Pakai aja bajunya. Aku pasti datang.",
+   "id": "Pakai je baju tu. Aku pasti datang.",
    "rd": "빠까이 아자 바주냐. 아꾸 빠스띠 다땅.",
    "ko": "그 옷 그냥 입고 와. 나 꼭 갈게.",
    "tags": [],

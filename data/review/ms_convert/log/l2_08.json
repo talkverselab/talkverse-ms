@@ -1,0 +1,153 @@
+{
+ "ep": "l2_08",
+ "file": "assets/data/dialogues/R2/love/l2_08.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 와 처음 만나 야시장을 같이 걷는 대화",
+   "after": "Hafiz 와 처음 만나 야시장을 같이 걷는 대화",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "\"떨어질까 봐 겁난다\"는 말을 핑계 삼아 손을 잡은 Dimas, 그리고 놓지 말라는 A.",
+   "after": "\"떨어질까 봐 겁난다\"는 말을 핑계 삼아 손을 잡은 Hafiz, 그리고 놓지 말라는 A.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Gimana",
+    "hampir kena",
+    "salah tingkah",
+    "Padahal aku pengin coba",
+    "jangan dilepas ya"
+   ],
+   "after": [
+    "Macam mana",
+    "hampir kena",
+    "salah tingkah",
+    "Padahal aku nak cuba",
+    "jangan lepaskan tau"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Gimana / 어때 — 상대의 느낌을 물으며 말을 걸 때",
+   "after": "Macam mana / 어때 — 상대의 느낌을 물으며 말을 걸 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Padahal aku pengin coba / 먹어 보고 싶었는데 — 기대가 어긋나 아쉬울 때",
+   "after": "Padahal aku nak cuba / 먹어 보고 싶었는데 — 기대가 어긋나 아쉬울 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "jangan dilepas ya / 놓지 마 — 잡은 손이나 물건을 그대로 두라고 할 때",
+   "after": "jangan lepaskan tau / 놓지 마 — 잡은 손이나 물건을 그대로 두라고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Gimana, pasar malamnya keren kan?",
+   "after": "Macam mana, pasar malam ni best kan?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Keren banget! Tapi ramai, aku takut kita kepisah.",
+   "after": "Best sangat! Tapi ramai, aku takut kita terpisah.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Makanya jalan dekat aku. Eh, bentar, awas motor!",
+   "after": "Sebab tu jalan dekat dengan aku. Eh, kejap, hati-hati motosikal!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "아이고, 부딪힐 뻔했네. 고마워, Dimas.",
+   "after": "아이고, 부딪힐 뻔했네. 고마워, Hafiz.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aduh, hampir kena. Makasih ya, Dimas.",
+   "after": "Aduh, hampir kena. Terima kasih, Hafiz.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sama-sama. Kamu capek nggak? Mau duduk dulu?",
+   "after": "Sama-sama. Awak penat tak? Nak duduk dulu?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Belum capek kok. Jalan sama kamu nyaman.",
+   "after": "Belum penat pun. Jalan dengan awak selesa.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nyaman? Wah, aku jadi salah tingkah nih.",
+   "after": "Selesa? Wah, aku jadi salah tingkah ni.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8 ko",
+   "before": "어, 사테 다 팔렸어? 먹어 보고 싶었는데.",
+   "after": "어, 사테 다 팔렸어? 먹어 보고 싶었는데.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 8",
+   "before": "Eh, satenya abis ya? Padahal aku pengin coba.",
+   "after": "Eh, satay dah habis ke? Padahal aku nak cuba.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Di arah sana masih ada, yuk ke sana.",
+   "after": "Kat sana masih ada, jom pergi sana.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10 ko",
+   "before": "Dimas, 지금 네가 잡은 거 내 손이야.",
+   "after": "Hafiz, 지금 네가 잡은 거 내 손이야.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 10",
+   "before": "Dimas, yang kamu pegang itu tanganku, lho.",
+   "after": "Hafiz, yang awak pegang tu tangan aku, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Katanya takut kepisah. Ya udah, aku pegang aja.",
+   "after": "Awak kata takut terpisah. Ya lah, aku pegang je.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Ya udah... jangan dilepas ya.",
+   "after": "Ya lah... jangan lepaskan tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

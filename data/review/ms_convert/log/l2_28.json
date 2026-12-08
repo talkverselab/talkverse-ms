@@ -1,0 +1,147 @@
+{
+ "ep": "l2_28",
+ "file": "assets/data/dialogues/R2/love/l2_28.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "시차 때문에 엇갈리는 Dimas 와의 채팅",
+   "after": "시차 때문에 엇갈리는 Hafiz 와의 채팅",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "엇갈리는 시차 속에서 Dimas 의 폰에는 A 의 시간을 가리키는 시계가 하나 더 있다.",
+   "after": "엇갈리는 시차 속에서 Hafiz 의 폰에는 A 의 시간을 가리키는 시계가 하나 더 있다.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "tengah malam",
+    "Sumpah",
+    "Iya sih",
+    "Coba bayangin",
+    "Terus kita ngapain"
+   ],
+   "after": [
+    "tengah malam",
+    "Betul ke",
+    "Betul juga",
+    "Cuba bayangkan",
+    "Lepas tu kita buat apa"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Sumpah / 진짜야? — 믿기지 않아 되물을 때",
+   "after": "Betul ke / 진짜야? — 믿기지 않아 되물을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Iya sih / 그렇긴 해 — 상대 말을 수긍할 때",
+   "after": "Betul juga / 그렇긴 해 — 상대 말을 수긍할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Coba bayangin / 상상해 봐 — 가정해 보자고 할 때",
+   "after": "Cuba bayangkan / 상상해 봐 — 가정해 보자고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Terus kita ngapain / 그럼 우리 뭐 해 — 다음 얘기를 재촉할 때",
+   "after": "Lepas tu kita buat apa / 그럼 우리 뭐 해 — 다음 얘기를 재촉할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Dimas, 아직 안 잤어? 거긴 한밤중이잖아.",
+   "after": "Hafiz, 아직 안 잤어? 거긴 한밤중이잖아.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dimas, kamu belum tidur? Di sana kan tengah malam.",
+   "after": "Hafiz, awak belum tidur ke? Kat sana kan tengah malam.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Belum. Aku sengaja nungguin kamu bangun.",
+   "after": "Belum. Aku sengaja tunggu awak bangun.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Sumpah? Besok kamu kerja pagi, lho.",
+   "after": "Betul ke? Esok awak kerja pagi, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Nggak apa-apa. Kalau nggak gini, kita selisih terus.",
+   "after": "Tak apa. Kalau tak macam ni, kita asyik tersilap masa.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Iya sih. Kemarin aku balas, kamu udah tidur.",
+   "after": "Betul juga. Semalam aku balas, awak dah tidur.",
+   "why": "kemarin → semalam"
+  },
+  {
+   "where": "turn 6",
+   "before": "Aku kecewa sama jam, bukan sama kamu.",
+   "after": "Aku kecewa dengan jam, bukan dengan awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aku juga sedih. Rasanya kita dipisah laut dan waktu.",
+   "after": "Aku pun sedih. Rasa macam kita dipisahkan laut dan masa.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Coba bayangin, misalnya sekarang aku di sebelah kamu.",
+   "after": "Cuba bayangkan, katakan sekarang aku kat sebelah awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Terus kita ngapain kalau gitu?",
+   "after": "Lepas tu kita buat apa kalau macam tu?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Sarapan bareng. Eh, buat aku sih makan tengah malam.",
+   "after": "Sarapan sama-sama. Eh, bagi aku tu makan tengah malam.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Aneh ya, pagiku itu malam kamu.",
+   "after": "Peliknya, pagi aku tu malam awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Makanya di ponselku ada dua jam. Satunya jam kamu.",
+   "after": "Sebab tu dalam telefon aku ada dua jam. Satu jam awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

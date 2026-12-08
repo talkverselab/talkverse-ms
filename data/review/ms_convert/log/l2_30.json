@@ -1,0 +1,147 @@
+{
+ "ep": "l2_30",
+ "file": "assets/data/dialogues/R2/love/l2_30.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "다시 만날 날짜를 정하는 Raka 와의 채팅",
+   "after": "다시 만날 날짜를 정하는 Amir 와의 채팅",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "다시 만나면 할 일을 공책에 적어 둔 Raka, 일 번은 공항에서 천천히 안아 주기.",
+   "after": "다시 만나면 할 일을 공책에 적어 둔 Amir, 일 번은 공항에서 천천히 안아 주기.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Kamu cocok nggak",
+    "Hampir aja",
+    "juga nggak apa-apa",
+    "Coba bacain",
+    "Foto bareng"
+   ],
+   "after": [
+    "Awak sesuai tak",
+    "Nyaris je",
+    "pun tak apa",
+    "Cuba bacakan",
+    "Bergambar sama-sama"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kamu cocok nggak / 너는 괜찮아? — 날짜나 조건이 맞는지 물을 때",
+   "after": "Awak sesuai tak / 너는 괜찮아? — 날짜나 조건이 맞는지 물을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Hampir aja / 하마터면 — 아슬아슬하게 비껴간 일을 말할 때",
+   "after": "Nyaris je / 하마터면 — 아슬아슬하게 비껴간 일을 말할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "juga nggak apa-apa / ~해도 괜찮아 — 상대 부담을 덜어 줄 때",
+   "after": "pun tak apa / ~해도 괜찮아 — 상대 부담을 덜어 줄 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Coba bacain / 좀 읽어 줘 봐 — 가볍게 부탁할 때",
+   "after": "Cuba bacakan / 좀 읽어 줘 봐 — 가볍게 부탁할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Foto bareng / 같이 사진 찍기 — bareng 으로 \"함께\"를 말할 때",
+   "after": "Bergambar sama-sama / 같이 사진 찍기 — sama-sama 로 \"함께\"를 말할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, jadi kita ketemu tanggal berapa?",
+   "after": "{name}, jadi kita jumpa tarikh berapa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aku bisa akhir bulan depan. Kamu cocok nggak?",
+   "after": "Aku boleh hujung bulan depan. Awak sesuai tak?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Cocok! Hampir aja aku ada tugas ke luar kota.",
+   "after": "Sesuai! Nyaris je aku ada tugasan ke luar bandar.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kalau repot, diundur juga nggak apa-apa.",
+   "after": "Kalau susah, ditangguhkan pun tak apa.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Jangan! Aku sengaja kerja keras biar dapat cuti seminggu.",
+   "after": "Jangan! Aku sengaja kerja keras supaya dapat cuti seminggu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Seminggu? Emang kita mau ngapain aja?",
+   "after": "Seminggu? Kita nak buat apa je?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Banyak. Aku udah tulis di buku catatan.",
+   "after": "Banyak. Aku dah tulis dalam buku nota.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Sampai ditulis? Coba bacain satu aja.",
+   "after": "Sampai tulis? Cuba bacakan satu je.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Nomor satu, peluk kamu pelan-pelan di bandara.",
+   "after": "Nombor satu, peluk awak perlahan-lahan kat lapangan terbang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Aduh... Terus nomor dua apa?",
+   "after": "Aduh... Lepas tu nombor dua apa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Foto bareng. Kameranya udah aku beli kemarin.",
+   "after": "Bergambar sama-sama. Kamera dah aku beli semalam.",
+   "why": "kemarin → semalam"
+  },
+  {
+   "where": "turn 12",
+   "before": "Sisanya rahasia aja, biar aku kaget nanti.",
+   "after": "Yang lain rahsia je, supaya aku terkejut nanti.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

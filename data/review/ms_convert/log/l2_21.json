@@ -1,0 +1,123 @@
+{
+ "ep": "l2_21",
+ "file": "assets/data/dialogues/R2/love/l2_21.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kok kaku banget sih",
+    "nggak jadi",
+    "Tuh kan",
+    "nggak bisa tidur",
+    "baru kali ini"
+   ],
+   "after": [
+    "Kenapa kaku sangat",
+    "tak jadi",
+    "Tu kan",
+    "tak boleh tidur",
+    "baru kali ini"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kok kaku banget sih / 왜 이렇게 딱딱해 — 어색하게 구는 사람에게",
+   "after": "Kenapa kaku sangat / 왜 이렇게 딱딱해 — 어색하게 구는 사람에게",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "nggak jadi / 아니야, 됐어 — 하려던 말이나 일을 거둘 때",
+   "after": "tak jadi / 아니야, 됐어 — 하려던 말이나 일을 거둘 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Tuh kan / 거봐 — 그럴 줄 알았다고 할 때",
+   "after": "Tu kan / 거봐 — 그럴 줄 알았다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "nggak bisa tidur / 잠을 못 자다 — 설레거나 걱정돼 밤을 새웠을 때",
+   "after": "tak boleh tidur / 잠을 못 자다 — 설레거나 걱정돼 밤을 새웠을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Selamat pagi, Ayu. Eh... tidurnya nyenyak?",
+   "after": "Selamat pagi, Ayu. Eh... tidur nyenyak?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Pagi. Kok kaku banget sih, kayak ngomong sama nenek.",
+   "after": "Pagi. Kenapa kaku sangat, macam cakap dengan nenek.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Habisnya aku bingung, sekarang manggil kamu apa.",
+   "after": "Sebab aku keliru, sekarang nak panggil awak apa.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ya Ayu aja. Selain itu mau manggil apa?",
+   "after": "Ayu je lah. Selain tu nak panggil apa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sayang? Aduh, nggak jadi, aku malu.",
+   "after": "Sayang? Aduh, tak jadi, aku malu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tuh kan, aku jadi ikut malu. Kamu sehat kan?",
+   "after": "Tu kan, aku pun jadi malu. Awak sihat kan?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sehat. Cuma semalam nggak bisa tidur.",
+   "after": "Sihat. Cuma malam tadi tak boleh tidur.",
+   "why": "semalam(말레이 = 어제) → malam tadi"
+  },
+  {
+   "where": "turn 8",
+   "before": "Sama. Aku guling-guling kayak bayi sampai subuh.",
+   "after": "Sama. Aku golek-golek macam bayi sampai Subuh.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Seumur hidup, baru kali ini aku kalah sama deg-degan.",
+   "after": "Seumur hidup, baru kali ini aku kalah dengan debaran.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Eh, tadi aku lewat toko bunga, ingat kamu.",
+   "after": "Eh, tadi aku lalu kedai bunga, teringat awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Kok ingat aku? Aku kan bukan bunga.",
+   "after": "Kenapa teringat aku? Aku kan bukan bunga.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Soalnya sejak kemarin, semua yang indah ngingetin kamu.",
+   "after": "Sebab sejak semalam, semua yang indah mengingatkan awak.",
+   "why": "kemarin → semalam"
+  }
+ ],
+ "doubt": []
+}

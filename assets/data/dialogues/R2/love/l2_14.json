@@ -1,43 +1,44 @@
 {
+ "lang": "ms",
  "id": "l2_14",
  "free": false,
  "island": "love",
  "kind": "short",
  "title": "그때 같은 학교였다면",
  "emoji": "💘",
- "scene": "Raka 와 서로 어릴 때 얘기를 하는 긴 통화",
+ "scene": "Amir 와 서로 어릴 때 얘기를 하는 긴 통화",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "kick": "어릴 때 지켜 줬을 거라는 말에 \"지금도 돼\"가 튀어나와 버린 A.",
  "expressions": [
-  "Cerita lagi dong",
-  "Pernah jatuh nggak",
-  "Dasar nakal",
-  "kira-kira gimana ya",
-  "lupain aja"
+  "Cerita lagi lah",
+  "Pernah jatuh tak",
+  "Nakal betul",
+  "agak-agak macam mana ya",
+  "lupakan je"
  ],
  "expression_notes": [
   {
-   "id": "Cerita lagi dong",
+   "id": "Cerita lagi lah",
    "ko": "더 얘기해 줘 — 이야기를 조를 때"
   },
   {
-   "id": "Pernah jatuh nggak",
+   "id": "Pernah jatuh tak",
    "ko": "떨어진 적 없어 — pernah 로 겪어 본 일을 물을 때"
   },
   {
-   "id": "Dasar nakal",
+   "id": "Nakal betul",
    "ko": "이 말썽꾸러기 — 애정 섞어 놀릴 때"
   },
   {
-   "id": "kira-kira gimana ya",
+   "id": "agak-agak macam mana ya",
    "ko": "어땠을까 — 상상하며 물을 때"
   },
   {
-   "id": "lupain aja",
+   "id": "lupakan je",
    "ko": "잊어 줘 — 말실수를 얼른 거둘 때"
   }
  ],
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Udah dua jam kita ngobrol, kamu nggak ngantuk?",
+   "id": "Dah dua jam kita berbual, awak tak mengantuk?",
    "rd": "우다흐 두아 잠 끼따 은곱롤, 까무 응각 은간뚝?",
    "ko": "우리 벌써 두 시간째 통화 중인데, 안 졸려?",
    "tags": [],
@@ -88,7 +89,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Belum. Cerita lagi dong, waktu kamu kecil gimana?",
+   "id": "Belum lagi. Cerita lagi lah, masa awak kecil macam mana?",
    "rd": "블룸. 쯔리따 라기 동, 왁뚜 까무 끄찔 기마나?",
    "ko": "아직. 더 얘기해 줘, 너 어릴 땐 어땠어?",
    "tags": [],
@@ -124,7 +125,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Badanku kecil, tapi jago manjat pohon, lho.",
+   "id": "Badan aku kecil, tapi pandai panjat pokok, tau.",
    "rd": "바단꾸 끄찔, 따삐 자고 만잣 뽀혼, 로.",
    "ko": "몸집은 작았는데 나무 타기는 선수였어.",
    "tags": [],
@@ -160,7 +161,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Serius? Pernah jatuh nggak?",
+   "id": "Serius? Pernah jatuh tak?",
    "rd": "스리우스? 쁘르나흐 자뚜흐 응각?",
    "ko": "진짜? 떨어진 적은 없어?",
    "tags": [],
@@ -186,7 +187,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Pernah. Suatu hari aku jatuh, lukanya masih ada.",
+   "id": "Pernah. Suatu hari aku jatuh, parutnya masih ada.",
    "rd": "쁘르나흐. 수아뚜 하리 아꾸 자뚜흐, 루까냐 마시흐 아다.",
    "ko": "있지. 어느 날 떨어졌는데 흉터가 아직도 있어.",
    "tags": [],
@@ -227,7 +228,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Aduh, kasihan. Aku dulu malah jago kabur dari les.",
+   "id": "Aduh, kasihan. Aku dulu pandai ponteng tuisyen pula.",
    "rd": "아두흐, 까시한. 아꾸 둘루 말라흐 자고 까부르 다리 르스.",
    "ko": "아이고, 아팠겠다. 난 오히려 학원 땡땡이 선수였어.",
    "tags": [],
@@ -268,7 +269,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Dasar nakal! Terus ketahuan nggak?",
+   "id": "Nakal betul! Lepas tu kantoi tak?",
    "rd": "다사르 나깔! 뜨루스 끄따후안 응각?",
    "ko": "이 말썽꾸러기! 그래서 들켰어?",
    "tags": [],
@@ -299,7 +300,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Ketahuan. Aku sembunyi di restoran paman, eh ketiduran.",
+   "id": "Kantoi. Aku menyorok kat restoran bapa saudara aku, eh tertidur.",
    "rd": "끄따후안. 아꾸 슴부니 디 르스또란 빠만, 에 끄띠두란.",
    "ko": "들켰지. 삼촌 식당에 숨었다가 그만 잠들어 버렸거든.",
    "tags": [],
@@ -335,7 +336,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Lumayan lucu juga ya, kamu waktu kecil.",
+   "id": "Comel jugak awak masa kecil ya.",
    "rd": "루마얀 루쭈 주가 야, 까무 왁뚜 끄찔.",
    "ko": "너 어릴 때 꽤 귀여웠네.",
    "tags": [],
@@ -366,7 +367,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Kalau dulu kita satu sekolah, kira-kira gimana ya?",
+   "id": "Kalau dulu kita satu sekolah, agak-agak macam mana ya?",
    "rd": "깔라우 둘루 끼따 사뚜 스꼴라흐, 끼라-끼라 기마나 야?",
    "ko": "그때 우리가 같은 학교였으면 어땠을까?",
    "tags": [],
@@ -402,7 +403,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Pasti aku yang tanggung jawab jagain kamu.",
+   "id": "Mesti aku yang bertanggungjawab jaga awak.",
    "rd": "빠스띠 아꾸 양 땅궁 자왑 자가인 까무.",
    "ko": "분명 내가 책임지고 널 챙겼겠지.",
    "tags": [],
@@ -433,7 +434,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Sekarang juga boleh kok... eh, lupain aja!",
+   "id": "Sekarang pun boleh... eh, lupakan je!",
    "rd": "스까랑 주가 볼레흐 꼭... 에, 루빠인 아자!",
    "ko": "지금도 그래 줘도 되는데... 아, 못 들은 걸로 해!",
    "tags": [],

@@ -1,0 +1,117 @@
+{
+ "ep": "l2_23",
+ "file": "assets/data/dialogues/R2/love/l2_23.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "maaf banget",
+    "Aku bukan marah",
+    "pegang omonganku",
+    "Kali ini beda",
+    "jangan lupa lagi"
+   ],
+   "after": [
+    "maaf sangat",
+    "Aku bukan marah",
+    "pegang kata-kata aku",
+    "Kali ni lain",
+    "jangan lupa lagi"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "maaf banget / 정말 미안해 — 크게 잘못했을 때",
+   "after": "maaf sangat / 정말 미안해 — 크게 잘못했을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "pegang omonganku / 내 말 믿어도 돼 — 약속을 꼭 지키겠다고 다짐할 때",
+   "after": "pegang kata-kata aku / 내 말 믿어도 돼 — 약속을 꼭 지키겠다고 다짐할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kali ini beda / 이번엔 달라 — 같은 실수를 안 하겠다고 할 때",
+   "after": "Kali ni lain / 이번엔 달라 — 같은 실수를 안 하겠다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia, maaf banget. Aku beneran lupa tadi.",
+   "after": "Nadia, maaf sangat. Aku betul-betul terlupa tadi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aku nunggu sejam, sampai langit gelap.",
+   "after": "Aku tunggu sejam, sampai langit gelap.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aku salah. Rencananya aku tulis, tapi lupa lihat.",
+   "after": "Aku salah. Janji tu aku dah tulis, tapi terlupa nak tengok.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aku bukan marah. Aku khawatir, kamu nggak bisa dihubungi.",
+   "after": "Aku bukan marah. Aku risau, awak tak dapat dihubungi.",
+   "why": "khawatir → risau, bisa → dapat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Ponselku mati. Isi pesanmu baru kubaca barusan.",
+   "after": "Telefon aku mati. Mesej awak baru je aku baca tadi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Terus sekarang gimana? Mau alasan apa lagi?",
+   "after": "Habis sekarang macam mana? Nak bagi alasan apa lagi?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak ada alasan lagi. Kamu boleh pegang omonganku.",
+   "after": "Tak ada alasan lagi. Awak boleh pegang kata-kata aku.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kemarin juga gitu, dan sukses bikin aku nunggu.",
+   "after": "Hari tu pun macam tu, dan berjaya buat aku menunggu.",
+   "why": "kemarin(저번) → hari tu"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kali ini beda. Kamu itu yang utama buat aku.",
+   "after": "Kali ni lain. Awak yang paling utama bagi aku.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Hmm... Sementara ini aku belum maafin ya.",
+   "after": "Hmm... Buat masa ni aku belum maafkan lagi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Terus aku harus gimana biar dimaafin?",
+   "after": "Habis aku kena buat apa supaya dimaafkan?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Telepon aku tiap malam. Seminggu, jangan lupa lagi.",
+   "after": "Telefon aku tiap-tiap malam. Seminggu, jangan lupa lagi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

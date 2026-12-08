@@ -1,0 +1,147 @@
+{
+ "ep": "l2_10",
+ "file": "assets/data/dialogues/R2/love/l2_10.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "비가 와서 Raka 와 한 우산을 쓰고 걷는 대화",
+   "after": "비가 와서 Amir 와 한 우산을 쓰고 걷는 대화",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "\"우산 하나면 인연\"이라는 말의 출처는 방금 지어낸 Raka 자신.",
+   "after": "\"우산 하나면 인연\"이라는 말의 출처는 방금 지어낸 Amir 자신.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "aku mah udah biasa",
+    "Nggak adil dong",
+    "jangan malu-malu",
+    "kok kamu lari duluan",
+    "Kata siapa"
+   ],
+   "after": [
+    "aku dah biasa lah",
+    "Tak adil lah",
+    "jangan malu-malu",
+    "kenapa awak lari dulu",
+    "Siapa kata"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "aku mah udah biasa / 난 원래 익숙해 — mah 로 \"나야 뭐\"라는 느낌을 줄 때",
+   "after": "aku dah biasa lah / 난 원래 익숙해 — 나야 뭐 하고 대수롭지 않게 말할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Nggak adil dong / 불공평하잖아 — 한쪽만 손해 볼 때 따지는 말",
+   "after": "Tak adil lah / 불공평하잖아 — 한쪽만 손해 볼 때 따지는 말",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kok kamu lari duluan / 왜 네가 먼저 뛰어 — 약속을 어기고 앞서갈 때",
+   "after": "kenapa awak lari dulu / 왜 네가 먼저 뛰어 — 약속을 어기고 앞서갈 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kata siapa / 누가 그래 — 못 믿을 말을 들었을 때",
+   "after": "Siapa kata / 누가 그래 — 못 믿을 말을 들었을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Raka, 우산이 너무 작아. 네 어깨 다 젖잖아.",
+   "after": "Amir, 우산이 너무 작아. 네 어깨 다 젖잖아.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Raka, payungnya kecil banget, bahu kamu basah tuh.",
+   "after": "Amir, payung ni kecil sangat, bahu awak basah tu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Nggak apa-apa, aku mah udah biasa kehujanan.",
+   "after": "Tak apa, aku dah biasa lah kena hujan.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nggak adil dong, masa aku doang yang kering.",
+   "after": "Tak adil lah, takkan aku je yang kering.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ya udah, sini lebih dekat, jangan malu-malu.",
+   "after": "Kalau macam tu, mari dekat sikit, jangan malu-malu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Aduh, anginnya kencang, pohon aja sampai goyang!",
+   "after": "Aduh, angin kuat, pokok pun sampai bergoyang!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Pegang payungnya! Kita neduh dulu di pintu toko itu.",
+   "after": "Pegang payung tu! Kita berteduh dulu kat depan pintu kedai tu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Hitung sampai tiga ya, terus kita lari.",
+   "after": "Kira sampai tiga, lepas tu kita lari.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Satu, dua... eh, kok kamu lari duluan? Jahat!",
+   "after": "Satu, dua... eh, kenapa awak lari dulu? Jahat!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Habisnya kamu lambat! Aduh, kita basah semua.",
+   "after": "Sebab awak lambat! Aduh, kita basah semua.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Hujan gini, satu payung... kata orang ini jodoh, lho.",
+   "after": "Hujan macam ni, satu payung... orang kata ni jodoh, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Kata siapa? Kamu ngarang ya?",
+   "after": "Siapa kata? Awak reka-reka ke?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kata aku sendiri, barusan aja.",
+   "after": "Aku sendiri yang kata, baru je tadi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

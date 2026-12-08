@@ -1,0 +1,147 @@
+{
+ "ep": "l2_24",
+ "file": "assets/data/dialogues/R2/love/l2_24.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 의 SNS 에 뜬 낯선 사람 사진 때문에 묻는 채팅",
+   "after": "Hafiz 의 SNS 에 뜬 낯선 사람 사진 때문에 묻는 채팅",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "질투의 대상은 사촌이었고, 변명하다가 깜짝 선물까지 스스로 불어 버린 Dimas.",
+   "after": "질투의 대상은 사촌이었고, 변명하다가 깜짝 선물까지 스스로 불어 버린 Hafiz.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Foto yang mana",
+    "daripada penasaran",
+    "Jangan buru-buru",
+    "Siapa yang cemburu",
+    "keceplosan"
+   ],
+   "after": [
+    "Gambar yang mana",
+    "daripada tertanya-tanya",
+    "Jangan terburu-buru",
+    "Siapa yang cemburu",
+    "terlepas cakap"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Foto yang mana / 어떤 사진 — 여러 개 가운데 어느 것인지 물을 때",
+   "after": "Gambar yang mana / 어떤 사진 — 여러 개 가운데 어느 것인지 물을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "daripada penasaran / 궁금해하느니 — 차라리 묻겠다고 할 때",
+   "after": "daripada tertanya-tanya / 궁금해하느니 — 차라리 묻겠다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan buru-buru / 서두르지 마 — 성급한 판단을 말릴 때",
+   "after": "Jangan terburu-buru / 서두르지 마 — 성급한 판단을 말릴 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "keceplosan / 말이 새어 나왔다 — 비밀을 얼결에 말해 버렸을 때",
+   "after": "terlepas cakap / 말이 새어 나왔다 — 비밀을 얼결에 말해 버렸을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Dimas, 아까 올린 사진 속 그 사람 누구야?",
+   "after": "Hafiz, 아까 올린 사진 속 그 사람 누구야?",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dimas, foto yang kamu pasang tadi itu siapa?",
+   "after": "Hafiz, gambar yang awak pos tadi tu siapa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Foto yang mana? Yang di pantai?",
+   "after": "Gambar yang mana? Yang kat pantai?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Iya. Yang senyum lebar di sebelah kamu itu.",
+   "after": "Ya. Yang senyum lebar kat sebelah awak tu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Oh, itu. Kenapa, kamu panas ya lihatnya?",
+   "after": "Oh, tu. Kenapa, awak panas hati ke tengok?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak panas. Cuma nanya, daripada penasaran.",
+   "after": "Tak panas pun. Cuma tanya, daripada tertanya-tanya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Jangan buru-buru cemburu dulu dong.",
+   "after": "Jangan terburu-buru cemburu dulu lah.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Siapa yang cemburu? Aku cuma nggak fokus kerja.",
+   "after": "Siapa yang cemburu? Aku cuma tak fokus kerja.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Itu sepupuku. Baru potong rambut, makanya kelihatan beda.",
+   "after": "Tu sepupu aku. Baru potong rambut, sebab tu nampak lain.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Sepupu? Beneran? Kok nggak pernah cerita?",
+   "after": "Sepupu? Betul ke? Kenapa tak pernah cerita?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Pernah. Dia yang bantu aku pilih sepatu buat kamu.",
+   "after": "Pernah. Dia yang tolong aku pilih kasut untuk awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Sepatu buat aku? Sepatu apa?",
+   "after": "Kasut untuk aku? Kasut apa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Aduh, keceplosan! Awas, pura-pura kaget ya nanti.",
+   "after": "Aduh, terlepas cakap! Jangan lupa pura-pura terkejut ya nanti.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

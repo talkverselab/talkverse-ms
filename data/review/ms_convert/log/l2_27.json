@@ -1,0 +1,117 @@
+{
+ "ep": "l2_27",
+ "file": "assets/data/dialogues/R2/love/l2_27.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Aku antar ya",
+    "jangan ditolak",
+    "Jangan gitu",
+    "aku mau titip sesuatu",
+    "Moga-moga"
+   ],
+   "after": [
+    "Aku hantar ya",
+    "jangan ditolak",
+    "Jangan macam tu",
+    "aku nak bagi sesuatu",
+    "Moga-moga"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku antar ya / 내가 데려다줄게 — 배웅하겠다고 나설 때",
+   "after": "Aku hantar ya / 내가 데려다줄게 — 배웅하겠다고 나설 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan gitu / 그러지 마 — 마음 약해지게 하는 말을 말릴 때",
+   "after": "Jangan macam tu / 그러지 마 — 마음 약해지게 하는 말을 말릴 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "aku mau titip sesuatu / 맡길 게 있어 — 물건을 전하거나 부탁할 때",
+   "after": "aku nak bagi sesuatu / 맡길 게 있어 — 물건을 전하거나 부탁할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Besok pesawatnya berangkat jam berapa?",
+   "after": "Esok penerbangan awak pukul berapa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Dini hari. Sekitar jam empat aku harus ke bandara.",
+   "after": "Awal pagi. Lebih kurang pukul empat aku kena ke lapangan terbang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pagi banget. Aku antar ya, jangan ditolak.",
+   "after": "Awalnya. Aku hantar ya, jangan ditolak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Nggak usah, kamu kan ada acara di rumah oma besok.",
+   "after": "Tak payah, awak kan ada majlis kat rumah nenek esok.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Acara bisa ditunda. Kota ini bakal sepi tanpa kamu.",
+   "after": "Majlis boleh ditangguhkan. Bandar ni akan sunyi tanpa awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Nadia... Jangan gitu, nanti aku berat perginya.",
+   "after": "Nadia... Jangan macam tu, nanti berat hati aku nak pergi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Oh iya, aku mau titip sesuatu buat kamu.",
+   "after": "Oh ya, aku nak bagi sesuatu untuk awak bawa.",
+   "why": "titip → bagi ... untuk awak bawa"
+  },
+  {
+   "where": "turn 8",
+   "before": "Titip apa? Koperku udah penuh, lho.",
+   "after": "Bagi apa? Beg aku dah penuh, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kecil kok. Surat. Bukanya nanti di pesawat ya.",
+   "after": "Kecil je. Surat. Bukalah nanti dalam kapal terbang ya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Kalau aku buka sekarang, gimana?",
+   "after": "Kalau aku buka sekarang, apa jadi?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Stop! Nanti aku nangis di depan kamu.",
+   "after": "Stop! Nanti aku menangis depan awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Moga-moga isinya nyuruh aku cepat balik.",
+   "after": "Moga-moga isinya suruh aku balik cepat.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,129 @@
+{
+ "ep": "l2_17",
+ "file": "assets/data/dialogues/R2/love/l2_17.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kok tiba-tiba",
+    "Cuma penasaran aja",
+    "Serius dong",
+    "Buat siapa sih",
+    "Kebetulan aja"
+   ],
+   "after": [
+    "Kenapa tiba-tiba",
+    "Cuma ingin tahu je",
+    "Serius lah",
+    "Untuk siapa ni",
+    "Kebetulan je"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kok tiba-tiba / 왜 갑자기 — 뜬금없는 질문을 받았을 때",
+   "after": "Kenapa tiba-tiba / 왜 갑자기 — 뜬금없는 질문을 받았을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Cuma penasaran aja / 그냥 궁금해서 — 속셈을 감추며 둘러댈 때",
+   "after": "Cuma ingin tahu je / 그냥 궁금해서 — 속셈을 감추며 둘러댈 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Serius dong / 진지하게 좀 해 — 장난으로 받는 상대에게",
+   "after": "Serius lah / 진지하게 좀 해 — 장난으로 받는 상대에게",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Buat siapa sih / 누구 줄 건데 — 받는 사람을 캐물을 때",
+   "after": "Untuk siapa ni / 누구 줄 건데 — 받는 사람을 캐물을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kebetulan aja / 그냥 우연이야 — 들킬 것 같을 때 하는 변명",
+   "after": "Kebetulan je / 그냥 우연이야 — 들킬 것 같을 때 하는 변명",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ayu, kalau dikasih hadiah, kamu sukanya apa?",
+   "after": "Ayu, kalau dapat hadiah, awak suka apa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kok tiba-tiba? Ada apa nih?",
+   "after": "Kenapa tiba-tiba? Ada apa ni?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nggak ada apa-apa. Cuma penasaran aja.",
+   "after": "Tak ada apa-apa. Cuma ingin tahu je.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Hmm, ayam goreng sih nggak pernah aku tolak.",
+   "after": "Hmm, ayam goreng memang tak pernah aku tolak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Serius dong! Masa hadiahnya ayam goreng?",
+   "after": "Serius lah! Takkan hadiahnya ayam goreng?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kadang hadiah kecil pun aku udah senang.",
+   "after": "Kadang-kadang hadiah kecil pun aku dah gembira.",
+   "why": "senang(말레이 = 쉽다) → gembira"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kalau gelang gimana? Atau tas? Atau bunga?",
+   "after": "Kalau gelang macam mana? Atau beg? Atau bunga?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Wah, idenya banyak banget. Buat siapa sih?",
+   "after": "Wah, banyak betul idea. Untuk siapa ni?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Buat... temanku. Ulang tahunnya dua puluh Mei.",
+   "after": "Untuk... kawan aku. Hari jadi dia dua puluh Mei.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Lho, kok sama kayak ulang tahunku?",
+   "after": "Eh, kenapa sama macam hari jadi aku?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Kebetulan aja! Demi teman, aku harus serius.",
+   "after": "Kebetulan je! Demi kawan, aku kena serius.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Bilang temanmu, hadiahnya kamu aja. Tambah ayam goreng.",
+   "after": "Cakap kat kawan awak, hadiahnya awak je. Tambah ayam goreng.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

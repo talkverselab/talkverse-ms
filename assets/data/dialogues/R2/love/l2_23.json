@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l2_23",
  "free": false,
  "island": "love",
@@ -13,15 +14,15 @@
  "register": "casual",
  "kick": "용서의 조건이 일주일 동안 매일 밤 전화하기 — 벌인지 상인지 모르겠다.",
  "expressions": [
-  "maaf banget",
+  "maaf sangat",
   "Aku bukan marah",
-  "pegang omonganku",
-  "Kali ini beda",
+  "pegang kata-kata aku",
+  "Kali ni lain",
   "jangan lupa lagi"
  ],
  "expression_notes": [
   {
-   "id": "maaf banget",
+   "id": "maaf sangat",
    "ko": "정말 미안해 — 크게 잘못했을 때"
   },
   {
@@ -29,11 +30,11 @@
    "ko": "화난 게 아니야 — 진짜 마음은 다르다고 말할 때"
   },
   {
-   "id": "pegang omonganku",
+   "id": "pegang kata-kata aku",
    "ko": "내 말 믿어도 돼 — 약속을 꼭 지키겠다고 다짐할 때"
   },
   {
-   "id": "Kali ini beda",
+   "id": "Kali ni lain",
    "ko": "이번엔 달라 — 같은 실수를 안 하겠다고 할 때"
   },
   {
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Nadia, maaf banget. Aku beneran lupa tadi.",
+   "id": "Nadia, maaf sangat. Aku betul-betul terlupa tadi.",
    "rd": "나디아, 마아프 방읏. 아꾸 브느란 루빠 따디.",
    "ko": "Nadia, 정말 미안해. 나 진짜 깜빡했어.",
    "tags": [],
@@ -83,7 +84,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Aku nunggu sejam, sampai langit gelap.",
+   "id": "Aku tunggu sejam, sampai langit gelap.",
    "rd": "아꾸 눙구 스잠, 삼빠이 랑잇 글랍.",
    "ko": "한 시간을 기다렸어, 하늘이 어두워질 때까지.",
    "tags": [],
@@ -114,7 +115,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Aku salah. Rencananya aku tulis, tapi lupa lihat.",
+   "id": "Aku salah. Janji tu aku dah tulis, tapi terlupa nak tengok.",
    "rd": "아꾸 살라흐. 른짜나냐 아꾸 뚤리스, 따삐 루빠 리핫.",
    "ko": "내 잘못이야. 약속을 적어 놓고도 보는 걸 잊었어.",
    "tags": [],
@@ -145,7 +146,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Aku bukan marah. Aku khawatir, kamu nggak bisa dihubungi.",
+   "id": "Aku bukan marah. Aku risau, awak tak dapat dihubungi.",
    "rd": "아꾸 부깐 마라흐. 아꾸 하와띠르, 까무 응각 비사 디후붕이.",
    "ko": "화난 게 아니야. 연락이 안 되니까 걱정했단 말이야.",
    "tags": [],
@@ -186,7 +187,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Ponselku mati. Isi pesanmu baru kubaca barusan.",
+   "id": "Telefon aku mati. Mesej awak baru je aku baca tadi.",
    "rd": "뽄슬꾸 마띠. 이시 쁘산무 바루 꾸바짜 바루산.",
    "ko": "폰이 꺼져 있었어. 네 메시지도 방금에야 읽었어.",
    "tags": [],
@@ -232,7 +233,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Terus sekarang gimana? Mau alasan apa lagi?",
+   "id": "Habis sekarang macam mana? Nak bagi alasan apa lagi?",
    "rd": "뜨루스 스까랑 기마나? 마우 알라산 아빠 라기?",
    "ko": "그래서 이제 어쩔 건데? 또 무슨 핑계 댈 거야?",
    "tags": [],
@@ -273,7 +274,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Nggak ada alasan lagi. Kamu boleh pegang omonganku.",
+   "id": "Tak ada alasan lagi. Awak boleh pegang kata-kata aku.",
    "rd": "응각 아다 알라산 라기. 까무 볼레흐 쁘강 오몽안꾸.",
    "ko": "핑계는 더 없어. 내 말 믿어도 돼.",
    "tags": [],
@@ -319,7 +320,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Kemarin juga gitu, dan sukses bikin aku nunggu.",
+   "id": "Hari tu pun macam tu, dan berjaya buat aku menunggu.",
    "rd": "끄마린 주가 기뚜, 단 숙스스 비낀 아꾸 눙구.",
    "ko": "저번에도 그러더니, 보기 좋게 날 기다리게 했잖아.",
    "tags": [],
@@ -355,7 +356,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Kali ini beda. Kamu itu yang utama buat aku.",
+   "id": "Kali ni lain. Awak yang paling utama bagi aku.",
    "rd": "깔리 이니 브다. 까무 이뚜 양 우따마 부앗 아꾸.",
    "ko": "이번엔 달라. 나한테는 네가 제일 먼저야.",
    "tags": [],
@@ -381,7 +382,7 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Hmm... Sementara ini aku belum maafin ya.",
+   "id": "Hmm... Buat masa ni aku belum maafkan lagi.",
    "rd": "흐므므... 스믄따라 이니 아꾸 블룸 마아핀 야.",
    "ko": "흠... 일단 아직은 용서 안 한 거야.",
    "tags": [],
@@ -407,7 +408,7 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Terus aku harus gimana biar dimaafin?",
+   "id": "Habis aku kena buat apa supaya dimaafkan?",
    "rd": "뜨루스 아꾸 하루스 기마나 비아르 디마아핀?",
    "ko": "그럼 어떻게 해야 용서해 줄 건데?",
    "tags": [],
@@ -433,7 +434,7 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Telepon aku tiap malam. Seminggu, jangan lupa lagi.",
+   "id": "Telefon aku tiap-tiap malam. Seminggu, jangan lupa lagi.",
    "rd": "뗄레뽄 아꾸 띠압 말람. 스밍구, 장안 루빠 라기.",
    "ko": "매일 밤 나한테 전화해. 일주일 동안, 또 잊지 말고.",
    "tags": [],

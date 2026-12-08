@@ -1,0 +1,119 @@
+{
+ "ep": "l2_19",
+ "file": "assets/data/dialogues/R2/love/l2_19.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "minta izin",
+    "Kok pakai izin segala",
+    "Pelan-pelan aja",
+    "tetap salah",
+    "cuma perasaanku aja"
+   ],
+   "after": [
+    "minta izin",
+    "Kenapa minta izin segala",
+    "Perlahan-lahan je",
+    "tetap salah",
+    "cuma perasaan aku je"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kok pakai izin segala / 뭘 허락까지 받아 — pakai … segala 로 \"뭘 그런 것까지\"라고 할 때",
+   "after": "Kenapa minta izin segala / 뭘 허락까지 받아 — … segala 로 \"뭘 그런 것까지\"라고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Pelan-pelan aja / 천천히 해 — 서두르는 사람을 다독일 때",
+   "after": "Perlahan-lahan je / 천천히 해 — 서두르는 사람을 다독일 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "cuma perasaanku aja / 나만의 착각 — 내 느낌일 뿐이라고 여겼을 때",
+   "after": "cuma perasaan aku je / 나만의 착각 — 내 느낌일 뿐이라고 여겼을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia, aku... minta izin ngomong sesuatu, boleh?",
+   "after": "Nadia, aku... nak minta izin cakap sesuatu, boleh?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kok pakai izin segala? Ngomong aja.",
+   "after": "Kenapa minta izin segala? Cakap je.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Jadi, udah seminggu ini aku pusing terus.",
+   "after": "Jadi, dah seminggu ni aku asyik pening.",
+   "why": "pusing(말레이 = 돌다) → pening"
+  },
+  {
+   "where": "turn 4",
+   "before": "Pusing? Kamu sakit? Udah minum obat?",
+   "after": "Pening? Awak sakit? Dah makan ubat?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Bukan sakit. Pusingnya gara-gara mikirin satu orang.",
+   "after": "Bukan sakit. Peningnya sebab asyik fikir pasal seorang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Oh... Siapa orangnya? Aku kenal nggak?",
+   "after": "Oh... Siapa orangnya? Aku kenal tak?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kenal banget. Aku suka... kamus. Eh, bukan kamus!",
+   "after": "Kenal sangat. Aku suka... kamus. Eh, bukan kamus!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Kamus? Kamu mau pinjam kamus aku?",
+   "after": "Kamus? Awak nak pinjam kamus aku?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Bukan! Aduh, sejuta kali latihan, tetap salah.",
+   "after": "Bukan! Aduh, sejuta kali berlatih, tetap salah.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Pelan-pelan aja. Mau aku rekam biar nggak lupa?",
+   "after": "Perlahan-lahan je. Nak aku rakam supaya tak lupa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Jangan direkam! Aku suka kamu, Nadia. Kamu.",
+   "after": "Jangan rakam! Aku suka kamu, Nadia. Kamu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Syukurlah... Aku kira tanda-tandanya cuma perasaanku aja.",
+   "after": "Syukurlah... Aku sangka tanda-tanda tu cuma perasaan aku je.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": [
+  "턴 7·11: kamu/kamus 말장난을 살리려고 이 두 줄에서만 kamu 를 씀(말레이에서 kamu 는 격식·문어 느낌이라 약간 부자연스러울 수 있음) — 다른 줄은 awak"
+ ]
+}

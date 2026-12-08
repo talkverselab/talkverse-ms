@@ -1,27 +1,28 @@
 {
+ "lang": "ms",
  "id": "l2_08",
  "free": false,
  "island": "love",
  "kind": "short",
  "title": "놓치지 않게",
  "emoji": "💘",
- "scene": "Dimas 와 처음 만나 야시장을 같이 걷는 대화",
+ "scene": "Hafiz 와 처음 만나 야시장을 같이 걷는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
- "kick": "\"떨어질까 봐 겁난다\"는 말을 핑계 삼아 손을 잡은 Dimas, 그리고 놓지 말라는 A.",
+ "kick": "\"떨어질까 봐 겁난다\"는 말을 핑계 삼아 손을 잡은 Hafiz, 그리고 놓지 말라는 A.",
  "expressions": [
-  "Gimana",
+  "Macam mana",
   "hampir kena",
   "salah tingkah",
-  "Padahal aku pengin coba",
-  "jangan dilepas ya"
+  "Padahal aku nak cuba",
+  "jangan lepaskan tau"
  ],
  "expression_notes": [
   {
-   "id": "Gimana",
+   "id": "Macam mana",
    "ko": "어때 — 상대의 느낌을 물으며 말을 걸 때"
   },
   {
@@ -33,11 +34,11 @@
    "ko": "어쩔 줄 모르다 — 설레거나 쑥스러워 허둥댈 때"
   },
   {
-   "id": "Padahal aku pengin coba",
+   "id": "Padahal aku nak cuba",
    "ko": "먹어 보고 싶었는데 — 기대가 어긋나 아쉬울 때"
   },
   {
-   "id": "jangan dilepas ya",
+   "id": "jangan lepaskan tau",
    "ko": "놓지 마 — 잡은 손이나 물건을 그대로 두라고 할 때"
   }
  ],
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Gimana, pasar malamnya keren kan?",
+   "id": "Macam mana, pasar malam ni best kan?",
    "rd": "기마나, 빠사르 말람냐 께렌 깐?",
    "ko": "어때, 야시장 멋지지?",
    "tags": [],
@@ -78,7 +79,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Keren banget! Tapi ramai, aku takut kita kepisah.",
+   "id": "Best sangat! Tapi ramai, aku takut kita terpisah.",
    "rd": "께렌 방읏! 따삐 라마이, 아꾸 따꿋 끼따 끄삐사흐.",
    "ko": "진짜 멋지다! 근데 사람이 많아서 우리 떨어질까 봐 겁나.",
    "tags": [],
@@ -114,7 +115,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Makanya jalan dekat aku. Eh, bentar, awas motor!",
+   "id": "Sebab tu jalan dekat dengan aku. Eh, kejap, hati-hati motosikal!",
    "rd": "마까냐 잘란 드깟 아꾸. 에, 븐따르, 아와스 모또르!",
    "ko": "그러니까 내 옆에 붙어서 걸어. 어, 잠깐, 오토바이 조심!",
    "tags": [],
@@ -155,9 +156,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Aduh, hampir kena. Makasih ya, Dimas.",
+   "id": "Aduh, hampir kena. Terima kasih, Hafiz.",
    "rd": "아두흐, 함삐르 끄나. 마까시흐 야, 디마스.",
-   "ko": "아이고, 부딪힐 뻔했네. 고마워, Dimas.",
+   "ko": "아이고, 부딪힐 뻔했네. 고마워, Hafiz.",
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
@@ -181,7 +182,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Sama-sama. Kamu capek nggak? Mau duduk dulu?",
+   "id": "Sama-sama. Awak penat tak? Nak duduk dulu?",
    "rd": "사마-사마. 까무 짜쁙 응각? 마우 두둑 둘루?",
    "ko": "뭘. 안 피곤해? 좀 앉았다 갈까?",
    "tags": [],
@@ -217,7 +218,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Belum capek kok. Jalan sama kamu nyaman.",
+   "id": "Belum penat pun. Jalan dengan awak selesa.",
    "rd": "블룸 짜쁙 꼭. 잘란 사마 까무 냐만.",
    "ko": "아직 괜찮아. 너랑 걸으니까 편해.",
    "tags": [],
@@ -248,7 +249,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Nyaman? Wah, aku jadi salah tingkah nih.",
+   "id": "Selesa? Wah, aku jadi salah tingkah ni.",
    "rd": "냐만? 와, 아꾸 자디 살라흐 띵까흐 니흐.",
    "ko": "편하다고? 와, 나 어쩔 줄 모르겠네.",
    "tags": [],
@@ -279,7 +280,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Eh, satenya abis ya? Padahal aku pengin coba.",
+   "id": "Eh, satay dah habis ke? Padahal aku nak cuba.",
    "rd": "에, 사뜨냐 아비스 야? 빠다할 아꾸 쁭인 쪼바.",
    "ko": "어, 사테 다 팔렸어? 먹어 보고 싶었는데.",
    "tags": [],
@@ -310,7 +311,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Di arah sana masih ada, yuk ke sana.",
+   "id": "Kat sana masih ada, jom pergi sana.",
    "rd": "디 아라흐 사나 마시흐 아다, 육 끄 사나.",
    "ko": "저쪽에 아직 있어. 저기로 가자.",
    "tags": [],
@@ -336,9 +337,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Dimas, yang kamu pegang itu tanganku, lho.",
+   "id": "Hafiz, yang awak pegang tu tangan aku, tau.",
    "rd": "디마스, 양 까무 쁘강 이뚜 땅안꾸, 로.",
-   "ko": "Dimas, 지금 네가 잡은 거 내 손이야.",
+   "ko": "Hafiz, 지금 네가 잡은 거 내 손이야.",
    "tags": [],
    "emotion": "flustered",
    "lemmas": [
@@ -357,7 +358,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Katanya takut kepisah. Ya udah, aku pegang aja.",
+   "id": "Awak kata takut terpisah. Ya lah, aku pegang je.",
    "rd": "까따냐 따꿋 끄삐사흐. 야 우다흐, 아꾸 쁘강 아자.",
    "ko": "떨어질까 봐 겁난다며. 그래서 그냥 잡았지.",
    "tags": [],
@@ -393,7 +394,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Ya udah... jangan dilepas ya.",
+   "id": "Ya lah... jangan lepaskan tau.",
    "rd": "야 우다흐... 장안 딜르빠스 야.",
    "ko": "그럼... 놓지 마.",
    "tags": [],

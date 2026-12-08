@@ -1,0 +1,147 @@
+{
+ "ep": "l2_22",
+ "file": "assets/data/dialogues/R2/love/l2_22.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "답장이 늦었다고 Raka 가 서운해하는 채팅",
+   "after": "답장이 늦었다고 Amir 가 서운해하는 채팅",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "안 기다렸다더니 몇 분마다 폰을 본 Raka, 그 삐짐은 밥 한 끼에 무너진다.",
+   "after": "안 기다렸다더니 몇 분마다 폰을 본 Amir, 그 삐짐은 밥 한 끼에 무너진다.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Akhirnya dibalas juga",
+    "santai aja",
+    "Jujur ya",
+    "telat balas",
+    "Siapa bilang"
+   ],
+   "after": [
+    "Akhirnya dibalas juga",
+    "tak apa",
+    "Jujur cakap",
+    "lambat balas",
+    "Siapa kata"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "santai aja / 괜찮아, 신경 쓰지 마 — 아무렇지 않은 척할 때도 쓰는 말",
+   "after": "tak apa / 괜찮아, 신경 쓰지 마 — 아무렇지 않은 척할 때도 쓰는 말",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jujur ya / 솔직히 말하면 — 속마음을 털어놓기 전에",
+   "after": "Jujur cakap / 솔직히 말하면 — 속마음을 털어놓기 전에",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "telat balas / 답장이 늦다 — 연락이 늦은 걸 사과할 때",
+   "after": "lambat balas / 답장이 늦다 — 연락이 늦은 걸 사과할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Siapa bilang / 누가 그래 — 상대 짐작을 뒤집을 때",
+   "after": "Siapa kata / 누가 그래 — 상대 짐작을 뒤집을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Akhirnya dibalas juga. Enam jam, lho.",
+   "after": "Akhirnya dibalas juga. Enam jam, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "미안해, Raka. 수업 듣고 와서 그대로 잠들어 버렸어.",
+   "after": "미안해, Amir. 수업 듣고 와서 그대로 잠들어 버렸어.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Maaf, Raka. Tadi aku kuliah, terus ketiduran.",
+   "after": "Maaf, Amir. Tadi aku ada kuliah, lepas tu tertidur.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Oh, santai aja. Aku nggak nunggu kok.",
+   "after": "Oh, tak apa. Aku bukan tunggu pun.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Beneran? Kok nadanya agak beda ya?",
+   "after": "Betul ke? Kenapa nada awak lain sikit?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Jujur ya, aku cek ponsel beberapa menit sekali.",
+   "after": "Jujur cakap, aku tengok telefon setiap beberapa minit.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tuh kan, kamu ngambek. Maaf ya telat balas.",
+   "after": "Tu kan, awak merajuk. Maaf ya lambat balas.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Nggak ngambek. Cuma hari tanpa kamu agak sepi.",
+   "after": "Tak merajuk. Cuma hari tanpa awak agak sunyi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Besok kita makan bareng deh, aku traktir.",
+   "after": "Esok kita makan sama-sama, aku belanja.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Nggak usah nyogok. Apalagi pakai makanan.",
+   "after": "Tak payah nak pujuk aku. Lagi-lagi dengan makanan.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Ya udah, kalau gitu nggak jadi?",
+   "after": "Okey lah, kalau macam tu tak jadi?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Jadi! Siapa bilang aku menolak makanan?",
+   "after": "Jadi! Siapa kata aku tolak makanan?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Ngambek kamu ternyata kalah sama makanan ya.",
+   "after": "Rajuk awak rupanya kalah dengan makanan ya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

@@ -1,23 +1,24 @@
 {
+ "lang": "ms",
  "id": "l2_22",
  "free": false,
  "island": "love",
  "kind": "short",
  "title": "여섯 시간 만의 답장",
  "emoji": "💘",
- "scene": "답장이 늦었다고 Raka 가 서운해하는 채팅",
+ "scene": "답장이 늦었다고 Amir 가 서운해하는 채팅",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
- "kick": "안 기다렸다더니 몇 분마다 폰을 본 Raka, 그 삐짐은 밥 한 끼에 무너진다.",
+ "kick": "안 기다렸다더니 몇 분마다 폰을 본 Amir, 그 삐짐은 밥 한 끼에 무너진다.",
  "expressions": [
   "Akhirnya dibalas juga",
-  "santai aja",
-  "Jujur ya",
-  "telat balas",
-  "Siapa bilang"
+  "tak apa",
+  "Jujur cakap",
+  "lambat balas",
+  "Siapa kata"
  ],
  "expression_notes": [
   {
@@ -25,19 +26,19 @@
    "ko": "드디어 답장이 왔네 — 오래 기다린 끝에 하는 말"
   },
   {
-   "id": "santai aja",
+   "id": "tak apa",
    "ko": "괜찮아, 신경 쓰지 마 — 아무렇지 않은 척할 때도 쓰는 말"
   },
   {
-   "id": "Jujur ya",
+   "id": "Jujur cakap",
    "ko": "솔직히 말하면 — 속마음을 털어놓기 전에"
   },
   {
-   "id": "telat balas",
+   "id": "lambat balas",
    "ko": "답장이 늦다 — 연락이 늦은 걸 사과할 때"
   },
   {
-   "id": "Siapa bilang",
+   "id": "Siapa kata",
    "ko": "누가 그래 — 상대 짐작을 뒤집을 때"
   }
  ],
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Akhirnya dibalas juga. Enam jam, lho.",
+   "id": "Akhirnya dibalas juga. Enam jam, tau.",
    "rd": "악히르냐 디발라스 주가. 에남 잠, 로.",
    "ko": "드디어 답장이 왔네. 여섯 시간 만이야.",
    "tags": [],
@@ -73,9 +74,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Maaf, Raka. Tadi aku kuliah, terus ketiduran.",
+   "id": "Maaf, Amir. Tadi aku ada kuliah, lepas tu tertidur.",
    "rd": "마아프, 라까. 따디 아꾸 꿀리아흐, 뜨루스 끄띠두란.",
-   "ko": "미안해, Raka. 수업 듣고 와서 그대로 잠들어 버렸어.",
+   "ko": "미안해, Amir. 수업 듣고 와서 그대로 잠들어 버렸어.",
    "tags": [],
    "emotion": "flustered",
    "lemmas": [
@@ -104,7 +105,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Oh, santai aja. Aku nggak nunggu kok.",
+   "id": "Oh, tak apa. Aku bukan tunggu pun.",
    "rd": "오, 산따이 아자. 아꾸 응각 눙구 꼭.",
    "ko": "아, 괜찮아. 기다린 것도 아닌데 뭐.",
    "tags": [],
@@ -130,7 +131,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Beneran? Kok nadanya agak beda ya?",
+   "id": "Betul ke? Kenapa nada awak lain sikit?",
    "rd": "브느란? 꼭 나다냐 아각 브다 야?",
    "ko": "진짜? 근데 말투가 좀 다른데?",
    "tags": [],
@@ -161,7 +162,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Jujur ya, aku cek ponsel beberapa menit sekali.",
+   "id": "Jujur cakap, aku tengok telefon setiap beberapa minit.",
    "rd": "주주르 야, 아꾸 쩩 뽄슬 브브라빠 므닛 스깔리.",
    "ko": "솔직히 말하면, 몇 분에 한 번씩 폰을 확인했어.",
    "tags": [],
@@ -202,7 +203,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Tuh kan, kamu ngambek. Maaf ya telat balas.",
+   "id": "Tu kan, awak merajuk. Maaf ya lambat balas.",
    "rd": "뚜흐 깐, 까무 은감븍. 마아프 야 뜰랏 발라스.",
    "ko": "거봐, 삐졌네. 답장 늦어서 미안해.",
    "tags": [],
@@ -233,7 +234,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Nggak ngambek. Cuma hari tanpa kamu agak sepi.",
+   "id": "Tak merajuk. Cuma hari tanpa awak agak sunyi.",
    "rd": "응각 은감븍. 쭈마 하리 딴빠 까무 아각 스삐.",
    "ko": "삐진 거 아니야. 그냥 네가 없는 하루가 좀 허전했을 뿐이야.",
    "tags": [],
@@ -274,7 +275,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Besok kita makan bareng deh, aku traktir.",
+   "id": "Esok kita makan sama-sama, aku belanja.",
    "rd": "베속 끼따 마깐 바릉 데흐, 아꾸 뜨락띠르.",
    "ko": "내일 같이 밥 먹자, 내가 살게.",
    "tags": [],
@@ -305,7 +306,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Nggak usah nyogok. Apalagi pakai makanan.",
+   "id": "Tak payah nak pujuk aku. Lagi-lagi dengan makanan.",
    "rd": "응각 우사흐 뇨곡. 아빨라기 빠까이 마까난.",
    "ko": "뇌물은 필요 없어. 그것도 먹을 걸로는 더더욱.",
    "tags": [],
@@ -341,7 +342,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Ya udah, kalau gitu nggak jadi?",
+   "id": "Okey lah, kalau macam tu tak jadi?",
    "rd": "야 우다흐, 깔라우 기뚜 응각 자디?",
    "ko": "그래, 그럼 없던 걸로 할까?",
    "tags": [],
@@ -372,7 +373,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Jadi! Siapa bilang aku menolak makanan?",
+   "id": "Jadi! Siapa kata aku tolak makanan?",
    "rd": "자디! 시아빠 빌랑 아꾸 므놀락 마까난?",
    "ko": "가야지! 내가 언제 밥을 거절한댔어?",
    "tags": [],
@@ -408,7 +409,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Ngambek kamu ternyata kalah sama makanan ya.",
+   "id": "Rajuk awak rupanya kalah dengan makanan ya.",
    "rd": "은감븍 까무 뜨르냐따 깔라흐 사마 마까난 야.",
    "ko": "네 삐짐은 결국 밥한테 지는구나.",
    "tags": [],

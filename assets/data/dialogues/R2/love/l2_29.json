@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l2_29",
  "free": false,
  "island": "love",
@@ -13,31 +14,31 @@
  "register": "casual",
  "kick": "석 달 만에 처음 나온 \"보고 싶어\", 한 번 더 해 달라니 얼굴이 화끈거려 못 한단다.",
  "expressions": [
-  "kok diam aja",
-  "Ya iyalah",
-  "Baru sadar",
-  "kangen banget sama kamu",
-  "Bilang sekali lagi dong"
+  "kenapa diam je",
+  "Memanglah",
+  "Baru perasan",
+  "rindu sangat kat awak",
+  "Cakap sekali lagi lah"
  ],
  "expression_notes": [
   {
-   "id": "kok diam aja",
+   "id": "kenapa diam je",
    "ko": "왜 말이 없어 — 조용한 상대에게 말을 걸 때"
   },
   {
-   "id": "Ya iyalah",
+   "id": "Memanglah",
    "ko": "당연하지 — 뻔한 말에 맞장구칠 때"
   },
   {
-   "id": "Baru sadar",
+   "id": "Baru perasan",
    "ko": "이제야 알았어 — 뒤늦게 깨달았을 때"
   },
   {
-   "id": "kangen banget sama kamu",
+   "id": "rindu sangat kat awak",
    "ko": "네가 너무 보고 싶어 — 그리운 마음을 전할 때"
   },
   {
-   "id": "Bilang sekali lagi dong",
+   "id": "Cakap sekali lagi lah",
    "ko": "한 번만 더 말해 줘 — 듣기 좋은 말을 다시 조를 때"
   }
  ],
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Ayu, kok diam aja? Flunya belum sembuh?",
+   "id": "Ayu, kenapa diam je? Selesema belum sembuh?",
    "rd": "아유, 꼭 디암 아자? 프루냐 블룸 슴부흐?",
    "ko": "Ayu, 왜 말이 없어? 감기 아직 안 나았어?",
    "tags": [],
@@ -73,7 +74,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Bukan. Aku lagi perhatiin muka kamu.",
+   "id": "Bukan. Aku tengah perhatikan muka awak.",
    "rd": "부깐. 아꾸 라기 쁘르하띠인 무까 까무.",
    "ko": "아니. 네 얼굴 보고 있는 중이야.",
    "tags": [],
@@ -104,7 +105,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Kenapa? Ada yang aneh di mukaku?",
+   "id": "Kenapa? Ada benda pelik kat muka aku?",
    "rd": "끄나빠? 아다 양 아느흐 디 무까꾸?",
    "ko": "왜? 내 얼굴에 뭐 이상한 거 있어?",
    "tags": [],
@@ -135,7 +136,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Nggak. Lewat layar beda ya sama aslinya.",
+   "id": "Tak. Tengok lewat skrin lain dengan yang sebenar ya.",
    "rd": "응각. 르왓 라야르 브다 야 사마 아스리냐.",
    "ko": "아니. 화면으로 보니까 실물이랑은 다르네.",
    "tags": [],
@@ -166,7 +167,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Ya iyalah. Udah tiga bulan kita nggak ketemu.",
+   "id": "Memanglah. Dah tiga bulan kita tak jumpa.",
    "rd": "야 이얄라흐. 우다흐 띠가 불란 끼따 응각 끄뜨무.",
    "ko": "당연하지. 우리 못 본 지 벌써 석 달인데.",
    "tags": [],
@@ -207,7 +208,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Tadi aku dengar musik yang biasa kita putar.",
+   "id": "Tadi aku dengar muzik yang biasa kita pasang.",
    "rd": "따디 아꾸 등아르 무식 양 비아사 끼따 뿌따르.",
    "ko": "아까 우리가 자주 틀던 음악을 들었어.",
    "tags": [],
@@ -243,7 +244,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Terus? Kamu jadi ingat aku?",
+   "id": "Lepas tu? Awak teringat aku?",
    "rd": "뜨루스? 까무 자디 잉앗 아꾸?",
    "ko": "그래서? 내 생각이 났어?",
    "tags": [],
@@ -264,7 +265,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Baru sadar, aku... kangen banget sama kamu.",
+   "id": "Baru perasan, aku... rindu sangat kat awak.",
    "rd": "바루 사다르, 아꾸... 깡은 방읏 사마 까무.",
    "ko": "그제야 알았어, 나... 네가 너무 보고 싶어.",
    "tags": [],
@@ -295,7 +296,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Wah, aku kaget. Kamu nggak pernah bilang gitu.",
+   "id": "Wah, aku terkejut. Awak tak pernah cakap macam tu.",
    "rd": "와, 아꾸 까긋. 까무 응각 쁘르나흐 빌랑 기뚜.",
    "ko": "와, 깜짝이야. 너 그런 말 한 번도 안 했잖아.",
    "tags": [],
@@ -331,7 +332,7 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Nggak kusangka aku bisa ngomong gini.",
+   "id": "Tak sangka aku boleh cakap macam ni.",
    "rd": "응각 꾸상까 아꾸 비사 은고몽 기니.",
    "ko": "내가 이런 말을 하게 될 줄은 나도 몰랐어.",
    "tags": [],
@@ -367,7 +368,7 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Bilang sekali lagi dong, mau aku rekam.",
+   "id": "Cakap sekali lagi lah, aku nak rakam.",
    "rd": "빌랑 스깔리 라기 동, 마우 아꾸 르깜.",
    "ko": "한 번만 더 말해 줘, 녹음하게.",
    "tags": [],
@@ -403,7 +404,7 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Nggak mau! Sekali aja udah bikin mukaku panas.",
+   "id": "Tak nak! Sekali je dah buat muka aku panas.",
    "rd": "응각 마우! 스깔리 아자 우다흐 비낀 무까꾸 빠나스.",
    "ko": "싫어! 한 번만으로도 얼굴이 화끈거려.",
    "tags": [],

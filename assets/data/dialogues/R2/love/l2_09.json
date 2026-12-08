@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l2_09",
  "free": false,
  "island": "love",
@@ -13,31 +14,31 @@
  "register": "casual",
  "kick": "영화 내용을 모르는 까닭은 옆자리만 봤기 때문, 팝콘 빚은 다음 데이트로 갚기로 한다.",
  "expressions": [
-  "Aku sampai nangis",
-  "Emang ada apa",
-  "jadi nggak fokus",
-  "kamu punya utang sama aku",
-  "ntar aku traktir"
+  "Aku sampai menangis",
+  "Ada apa pula",
+  "jadi tak fokus",
+  "awak berhutang dengan aku",
+  "nanti aku belanja"
  ],
  "expression_notes": [
   {
-   "id": "Aku sampai nangis",
+   "id": "Aku sampai menangis",
    "ko": "울기까지 했어 — sampai 로 \"그 정도까지\"를 말할 때"
   },
   {
-   "id": "Emang ada apa",
+   "id": "Ada apa pula",
    "ko": "뭐가 있길래 — 까닭이 궁금해 되물을 때"
   },
   {
-   "id": "jadi nggak fokus",
+   "id": "jadi tak fokus",
    "ko": "집중이 안 됐다 — 무언가에 정신이 팔렸을 때"
   },
   {
-   "id": "kamu punya utang sama aku",
+   "id": "awak berhutang dengan aku",
    "ko": "너 나한테 빚 있어 — 신세 진 걸 장난스럽게 짚을 때"
   },
   {
-   "id": "ntar aku traktir",
+   "id": "nanti aku belanja",
    "ko": "이따 내가 살게 — 한턱내겠다고 할 때"
   }
  ],
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Filmnya hebat ya! Aku sampai nangis tadi.",
+   "id": "Filem tu hebat kan! Aku sampai menangis tadi.",
    "rd": "필므냐 헤밧 야! 아꾸 삼빠이 낭이스 따디.",
    "ko": "영화 대단하지! 나 아까 울기까지 했어.",
    "tags": [],
@@ -78,7 +79,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Jujur, aku bingung sama ceritanya dari awal.",
+   "id": "Jujur cakap, aku keliru dengan jalan cerita dari awal.",
    "rd": "주주르, 아꾸 빙웅 사마 쯔리따냐 다리 아왈.",
    "ko": "솔직히 난 처음부터 내용이 헷갈렸어.",
    "tags": [],
@@ -109,7 +110,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Bingung? Kamu nggak ngerti bahasanya ya?",
+   "id": "Keliru? Awak tak faham bahasanya ke?",
    "rd": "빙웅? 까무 응각 은그르띠 바하사냐 야?",
    "ko": "헷갈렸어? 말을 못 알아들은 거야?",
    "tags": [],
@@ -140,7 +141,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Bukan. Aku lebih sering lihat sebelah daripada layar.",
+   "id": "Bukan. Aku lebih kerap tengok sebelah daripada skrin.",
    "rd": "부깐. 아꾸 르비흐 스링 리핫 스블라흐 다리빠다 라야르.",
    "ko": "아니. 화면보다 옆자리를 더 많이 봤거든.",
    "tags": [],
@@ -186,7 +187,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Sebelah kamu kan aku. Emang ada apa?",
+   "id": "Sebelah awak kan aku. Ada apa pula?",
    "rd": "스블라흐 까무 깐 아꾸. 으망 아다 아빠?",
    "ko": "네 옆자리는 나잖아. 뭐가 있었는데?",
    "tags": [],
@@ -212,7 +213,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Kamu nangisnya manis, aku jadi nggak fokus.",
+   "id": "Cara awak menangis comel, aku jadi tak fokus.",
    "rd": "까무 낭이스냐 마니스, 아꾸 자디 응각 포꾸스.",
    "ko": "네가 우는 게 예뻐서 집중이 안 됐어.",
    "tags": [],
@@ -248,7 +249,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Ih, bodoh! Aku benci mukaku kalau nangis.",
+   "id": "Ish, bodoh! Aku benci muka aku bila menangis.",
    "rd": "이흐, 보도흐! 아꾸 븐찌 무까꾸 깔라우 낭이스.",
    "ko": "어휴, 바보! 난 우는 내 얼굴 진짜 싫단 말이야.",
    "tags": [],
@@ -284,7 +285,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Nggak kok. Eh, popcorn tadi kamu yang bayar ya?",
+   "id": "Tak adalah. Eh, popcorn tadi awak yang bayar kan?",
    "rd": "응각 꼭. 에, 뽑쪼르느 따디 까무 양 바야르 야?",
    "ko": "아니거든. 어, 아까 팝콘 네가 냈지?",
    "tags": [],
@@ -315,7 +316,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Iya, jadi kamu punya utang sama aku.",
+   "id": "Ya, jadi awak berhutang dengan aku.",
    "rd": "이야, 자디 까무 뿌냐 우땅 사마 아꾸.",
    "ko": "응, 그러니까 너 나한테 빚 있어.",
    "tags": [],
@@ -346,7 +347,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Oke, ntar aku traktir makan. Mau di mana?",
+   "id": "Okey, nanti aku belanja makan. Nak makan kat mana?",
    "rd": "오께, 은따르 아꾸 뜨락띠르 마깐. 마우 디 마나?",
    "ko": "좋아, 이따 밥 살게. 어디 갈래?",
    "tags": [],
@@ -387,7 +388,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Nggak usah. Bayarnya mesti nonton lagi minggu depan.",
+   "id": "Tak payah. Bayarnya kena tengok wayang lagi minggu depan.",
    "rd": "응각 우사흐. 바야르냐 므스띠 논똔 라기 밍구 드빤.",
    "ko": "됐어. 갚는 건 다음 주에 영화 한 번 더 보는 걸로 해.",
    "tags": [],
@@ -433,7 +434,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Wah, utang kayak gini aku suka.",
+   "id": "Wah, hutang macam ni aku suka.",
    "rd": "와, 우땅 까약 기니 아꾸 수까.",
    "ko": "와, 이런 빚은 나도 좋아.",
    "tags": [],

@@ -1,0 +1,123 @@
+{
+ "ep": "l2_13",
+ "file": "assets/data/dialogues/R2/love/l2_13.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Santai aja",
+    "Tuh buktinya",
+    "Biarin",
+    "Benar kan",
+    "aku agak kecewa"
+   ],
+   "after": [
+    "Rilek je",
+    "Tu buktinya",
+    "Biarkan je",
+    "Betul kan",
+    "aku agak kecewa"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Santai aja / 편하게 있어 — 긴장한 사람을 풀어 줄 때",
+   "after": "Rilek je / 편하게 있어 — 긴장한 사람을 풀어 줄 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Tuh buktinya / 저 봐, 저게 증거야 — 눈앞의 일을 가리키며 내 말이 맞다고 할 때",
+   "after": "Tu buktinya / 저 봐, 저게 증거야 — 눈앞의 일을 가리키며 내 말이 맞다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Biarin / 내버려 둬 — 신경 쓰지 말라고 할 때",
+   "after": "Biarkan je / 내버려 둬 — 신경 쓰지 말라고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Benar kan / 맞잖아 — 내 말에 동의를 구할 때",
+   "after": "Betul kan / 맞잖아 — 내 말에 동의를 구할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, sini! Teman-teman kampungku udah nunggu dari tadi.",
+   "after": "{name}, mari sini! Kawan-kawan kampung aku dah tunggu dari tadi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aduh, aku gugup. Mereka banyak banget, lho.",
+   "after": "Aduh, aku gementar. Ramai betul diorang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Santai aja. Mereka cuma penasaran sama kamu.",
+   "after": "Rilek je. Diorang cuma nak tahu pasal awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Emang kamu cerita apa aja ke mereka?",
+   "after": "Awak cerita apa je kat diorang?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Cuma bilang kamu tinggi, baik, terus lucu.",
+   "after": "Cakap awak tinggi, baik, lepas tu kelakar.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tuh buktinya, pandangan mereka ke aku semua.",
+   "after": "Tu buktinya, semua orang pandang aku.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Biarin. Kalau mereka usil, aku lindungi kamu.",
+   "after": "Biarkan je. Kalau diorang mengusik, aku lindungi awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Tadi temanmu tanya, di antara kita ada apa.",
+   "after": "Tadi kawan awak tanya, antara kita ada apa-apa ke.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Terus? Kamu jawab apa ke dia?",
+   "after": "Lepas tu? Awak jawab apa kat dia?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Aku bilang teman. Benar kan?",
+   "after": "Aku cakap kawan. Betul kan?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Itu hak kamu sih... tapi aku agak kecewa.",
+   "after": "Itu hak awak lah... tapi aku agak kecewa.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kecewa? Ayu, maksudnya apa, jelasin dong!",
+   "after": "Kecewa? Ayu, maksudnya apa, jelaskan lah!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

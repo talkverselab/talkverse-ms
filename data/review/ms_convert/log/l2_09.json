@@ -1,0 +1,129 @@
+{
+ "ep": "l2_09",
+ "file": "assets/data/dialogues/R2/love/l2_09.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Aku sampai nangis",
+    "Emang ada apa",
+    "jadi nggak fokus",
+    "kamu punya utang sama aku",
+    "ntar aku traktir"
+   ],
+   "after": [
+    "Aku sampai menangis",
+    "Ada apa pula",
+    "jadi tak fokus",
+    "awak berhutang dengan aku",
+    "nanti aku belanja"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku sampai nangis / 울기까지 했어 — sampai 로 \"그 정도까지\"를 말할 때",
+   "after": "Aku sampai menangis / 울기까지 했어 — sampai 로 \"그 정도까지\"를 말할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Emang ada apa / 뭐가 있길래 — 까닭이 궁금해 되물을 때",
+   "after": "Ada apa pula / 뭐가 있길래 — 까닭이 궁금해 되물을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "jadi nggak fokus / 집중이 안 됐다 — 무언가에 정신이 팔렸을 때",
+   "after": "jadi tak fokus / 집중이 안 됐다 — 무언가에 정신이 팔렸을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kamu punya utang sama aku / 너 나한테 빚 있어 — 신세 진 걸 장난스럽게 짚을 때",
+   "after": "awak berhutang dengan aku / 너 나한테 빚 있어 — 신세 진 걸 장난스럽게 짚을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "ntar aku traktir / 이따 내가 살게 — 한턱내겠다고 할 때",
+   "after": "nanti aku belanja / 이따 내가 살게 — 한턱내겠다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Filmnya hebat ya! Aku sampai nangis tadi.",
+   "after": "Filem tu hebat kan! Aku sampai menangis tadi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Jujur, aku bingung sama ceritanya dari awal.",
+   "after": "Jujur cakap, aku keliru dengan jalan cerita dari awal.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Bingung? Kamu nggak ngerti bahasanya ya?",
+   "after": "Keliru? Awak tak faham bahasanya ke?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Bukan. Aku lebih sering lihat sebelah daripada layar.",
+   "after": "Bukan. Aku lebih kerap tengok sebelah daripada skrin.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sebelah kamu kan aku. Emang ada apa?",
+   "after": "Sebelah awak kan aku. Ada apa pula?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kamu nangisnya manis, aku jadi nggak fokus.",
+   "after": "Cara awak menangis comel, aku jadi tak fokus.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Ih, bodoh! Aku benci mukaku kalau nangis.",
+   "after": "Ish, bodoh! Aku benci muka aku bila menangis.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Nggak kok. Eh, popcorn tadi kamu yang bayar ya?",
+   "after": "Tak adalah. Eh, popcorn tadi awak yang bayar kan?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Iya, jadi kamu punya utang sama aku.",
+   "after": "Ya, jadi awak berhutang dengan aku.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Oke, ntar aku traktir makan. Mau di mana?",
+   "after": "Okey, nanti aku belanja makan. Nak makan kat mana?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Nggak usah. Bayarnya mesti nonton lagi minggu depan.",
+   "after": "Tak payah. Bayarnya kena tengok wayang lagi minggu depan.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Wah, utang kayak gini aku suka.",
+   "after": "Wah, hutang macam ni aku suka.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

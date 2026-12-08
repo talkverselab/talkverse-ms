@@ -1,0 +1,147 @@
+{
+ "ep": "l2_12",
+ "file": "assets/data/dialogues/R2/love/l2_12.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 가 아프다는 말에 죽을 사 들고 찾아간 대화",
+   "after": "Hafiz 가 아프다는 말에 죽을 사 들고 찾아간 대화",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "머리가 가벼워진 게 죽 덕분이라 하자, 아직 한 숟갈도 안 먹었다는 Dimas.",
+   "after": "머리가 가벼워진 게 죽 덕분이라 하자, 아직 한 숟갈도 안 먹었다는 Hafiz.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Katanya kamu sakit",
+    "repot-repot",
+    "Jangan sok kuat",
+    "pantas sakit",
+    "aku temani"
+   ],
+   "after": [
+    "Dengar kata awak tak sihat",
+    "susah-susah",
+    "Jangan berlagak kuat",
+    "patutlah sakit",
+    "aku temankan"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Katanya kamu sakit / 아프다며 — 전해 들은 소식을 꺼낼 때",
+   "after": "Dengar kata awak tak sihat / 아프다며 — 전해 들은 소식을 꺼낼 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "repot-repot / 뭘 이런 걸 다 — 상대가 수고했을 때 미안해하며",
+   "after": "susah-susah / 뭘 이런 걸 다 — 상대가 수고했을 때 미안해하며",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan sok kuat / 센 척하지 마 — 괜찮은 척하는 사람에게",
+   "after": "Jangan berlagak kuat / 센 척하지 마 — 괜찮은 척하는 사람에게",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "pantas sakit / 그러니 아프지 — 까닭을 알겠다고 할 때",
+   "after": "patutlah sakit / 그러니 아프지 — 까닭을 알겠다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "aku temani / 내가 같이 있어 줄게 — 곁을 지켜 주겠다고 할 때",
+   "after": "aku temankan / 내가 같이 있어 줄게 — 곁을 지켜 주겠다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Lho, {name}? Kok kamu bisa sampai kemari?",
+   "after": "Eh, {name}? Macam mana awak boleh sampai sini?",
+   "why": "bisa → boleh, Lho/kok 정리"
+  },
+  {
+   "where": "turn 2",
+   "before": "Katanya kamu sakit. Ini aku bawain bubur ayam.",
+   "after": "Dengar kata awak tak sihat. Ni aku bawa bubur ayam.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aduh, repot-repot. Padahal aku nggak apa-apa kok.",
+   "after": "Aduh, susah-susah je. Padahal aku okey je.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Jangan sok kuat. Demam dibiarin itu bahaya, lho.",
+   "after": "Jangan berlagak kuat. Demam dibiarkan tu bahaya, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Cuma demam dikit. Masuk dulu, ruang tamunya berantakan.",
+   "after": "Demam sikit je. Masuklah dulu, ruang tamu bersepah.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Biarin. Kamu pakai baju tipis gitu, pantas sakit.",
+   "after": "Tak apa. Awak pakai baju nipis macam tu, patutlah sakit.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Kamu beli bubur di mana? Wangi banget.",
+   "after": "Awak beli bubur kat mana? Wangi sangat.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Di pasar dekat sini. Antrenya panjang, lho.",
+   "after": "Kat pasar dekat sini. Barisnya panjang, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Kamu antre demi aku? Kepalaku yang berat langsung enteng.",
+   "after": "Awak beratur sebab aku? Kepala aku yang berat terus ringan.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Itu efek bubur, bukan efek aku.",
+   "after": "Tu kesan bubur, bukan kesan aku.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Justru efek kamu. Buburnya aja belum aku makan.",
+   "after": "Kesan awaklah. Bubur tu pun aku belum makan lagi.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Ya udah, makan dulu... aku temani.",
+   "after": "Yalah, makan dulu... aku temankan.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

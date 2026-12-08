@@ -1,0 +1,129 @@
+{
+ "ep": "l2_29",
+ "file": "assets/data/dialogues/R2/love/l2_29.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "kok diam aja",
+    "Ya iyalah",
+    "Baru sadar",
+    "kangen banget sama kamu",
+    "Bilang sekali lagi dong"
+   ],
+   "after": [
+    "kenapa diam je",
+    "Memanglah",
+    "Baru perasan",
+    "rindu sangat kat awak",
+    "Cakap sekali lagi lah"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kok diam aja / 왜 말이 없어 — 조용한 상대에게 말을 걸 때",
+   "after": "kenapa diam je / 왜 말이 없어 — 조용한 상대에게 말을 걸 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Ya iyalah / 당연하지 — 뻔한 말에 맞장구칠 때",
+   "after": "Memanglah / 당연하지 — 뻔한 말에 맞장구칠 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Baru sadar / 이제야 알았어 — 뒤늦게 깨달았을 때",
+   "after": "Baru perasan / 이제야 알았어 — 뒤늦게 깨달았을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kangen banget sama kamu / 네가 너무 보고 싶어 — 그리운 마음을 전할 때",
+   "after": "rindu sangat kat awak / 네가 너무 보고 싶어 — 그리운 마음을 전할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Bilang sekali lagi dong / 한 번만 더 말해 줘 — 듣기 좋은 말을 다시 조를 때",
+   "after": "Cakap sekali lagi lah / 한 번만 더 말해 줘 — 듣기 좋은 말을 다시 조를 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Ayu, kok diam aja? Flunya belum sembuh?",
+   "after": "Ayu, kenapa diam je? Selesema belum sembuh?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Bukan. Aku lagi perhatiin muka kamu.",
+   "after": "Bukan. Aku tengah perhatikan muka awak.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kenapa? Ada yang aneh di mukaku?",
+   "after": "Kenapa? Ada benda pelik kat muka aku?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Nggak. Lewat layar beda ya sama aslinya.",
+   "after": "Tak. Tengok lewat skrin lain dengan yang sebenar ya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Ya iyalah. Udah tiga bulan kita nggak ketemu.",
+   "after": "Memanglah. Dah tiga bulan kita tak jumpa.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Tadi aku dengar musik yang biasa kita putar.",
+   "after": "Tadi aku dengar muzik yang biasa kita pasang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Terus? Kamu jadi ingat aku?",
+   "after": "Lepas tu? Awak teringat aku?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Baru sadar, aku... kangen banget sama kamu.",
+   "after": "Baru perasan, aku... rindu sangat kat awak.",
+   "why": "kangen → rindu"
+  },
+  {
+   "where": "turn 9",
+   "before": "Wah, aku kaget. Kamu nggak pernah bilang gitu.",
+   "after": "Wah, aku terkejut. Awak tak pernah cakap macam tu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Nggak kusangka aku bisa ngomong gini.",
+   "after": "Tak sangka aku boleh cakap macam ni.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Bilang sekali lagi dong, mau aku rekam.",
+   "after": "Cakap sekali lagi lah, aku nak rakam.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Nggak mau! Sekali aja udah bikin mukaku panas.",
+   "after": "Tak nak! Sekali je dah buat muka aku panas.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

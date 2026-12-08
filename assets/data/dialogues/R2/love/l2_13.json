@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l2_13",
  "free": false,
  "island": "love",
@@ -13,27 +14,27 @@
  "register": "casual",
  "kick": "친구라고 대답했다는 말에 \"좀 서운하다\"는 Ayu — 그럼 뭐라고 하길 바랐던 걸까.",
  "expressions": [
-  "Santai aja",
-  "Tuh buktinya",
-  "Biarin",
-  "Benar kan",
+  "Rilek je",
+  "Tu buktinya",
+  "Biarkan je",
+  "Betul kan",
   "aku agak kecewa"
  ],
  "expression_notes": [
   {
-   "id": "Santai aja",
+   "id": "Rilek je",
    "ko": "편하게 있어 — 긴장한 사람을 풀어 줄 때"
   },
   {
-   "id": "Tuh buktinya",
+   "id": "Tu buktinya",
    "ko": "저 봐, 저게 증거야 — 눈앞의 일을 가리키며 내 말이 맞다고 할 때"
   },
   {
-   "id": "Biarin",
+   "id": "Biarkan je",
    "ko": "내버려 둬 — 신경 쓰지 말라고 할 때"
   },
   {
-   "id": "Benar kan",
+   "id": "Betul kan",
    "ko": "맞잖아 — 내 말에 동의를 구할 때"
   },
   {
@@ -47,7 +48,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "{name}, sini! Teman-teman kampungku udah nunggu dari tadi.",
+   "id": "{name}, mari sini! Kawan-kawan kampung aku dah tunggu dari tadi.",
    "rd": "{name}, 시니! 뜨만-뜨만 깜뿡꾸 우다흐 눙구 다리 따디.",
    "ko": "{name}, 이리 와! 고향 친구들이 아까부터 기다리고 있어.",
    "tags": [],
@@ -78,7 +79,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Aduh, aku gugup. Mereka banyak banget, lho.",
+   "id": "Aduh, aku gementar. Ramai betul diorang.",
    "rd": "아두흐, 아꾸 구굽. 므르까 바냑 방읏, 로.",
    "ko": "아, 나 긴장돼. 사람이 엄청 많잖아.",
    "tags": [],
@@ -104,7 +105,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Santai aja. Mereka cuma penasaran sama kamu.",
+   "id": "Rilek je. Diorang cuma nak tahu pasal awak.",
    "rd": "산따이 아자. 므르까 쭈마 쁘나사란 사마 까무.",
    "ko": "편하게 있어. 다들 네가 궁금해서 그래.",
    "tags": [],
@@ -125,7 +126,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Emang kamu cerita apa aja ke mereka?",
+   "id": "Awak cerita apa je kat diorang?",
    "rd": "으망 까무 쯔리따 아빠 아자 끄 므르까?",
    "ko": "걔네한테 내 얘기 뭐라고 했는데?",
    "tags": [],
@@ -151,7 +152,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Cuma bilang kamu tinggi, baik, terus lucu.",
+   "id": "Cakap awak tinggi, baik, lepas tu kelakar.",
    "rd": "쭈마 빌랑 까무 띵기, 바익, 뜨루스 루쭈.",
    "ko": "키 크고, 착하고, 웃기다고만 했어.",
    "tags": [],
@@ -182,7 +183,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Tuh buktinya, pandangan mereka ke aku semua.",
+   "id": "Tu buktinya, semua orang pandang aku.",
    "rd": "뚜흐 북띠냐, 빤당안 므르까 끄 아꾸 스무아.",
    "ko": "저 봐, 다들 나만 쳐다보잖아.",
    "tags": [],
@@ -208,7 +209,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Biarin. Kalau mereka usil, aku lindungi kamu.",
+   "id": "Biarkan je. Kalau diorang mengusik, aku lindungi awak.",
    "rd": "비아린. 깔라우 므르까 우실, 아꾸 린둥이 까무.",
    "ko": "내버려 둬. 장난치면 내가 지켜 줄게.",
    "tags": [],
@@ -234,7 +235,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Tadi temanmu tanya, di antara kita ada apa.",
+   "id": "Tadi kawan awak tanya, antara kita ada apa-apa ke.",
    "rd": "따디 뜨만무 따냐, 디 안따라 끼따 아다 아빠.",
    "ko": "아까 네 친구가 물어보더라, 우리 둘이 무슨 사이냐고.",
    "tags": [],
@@ -270,7 +271,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Terus? Kamu jawab apa ke dia?",
+   "id": "Lepas tu? Awak jawab apa kat dia?",
    "rd": "뜨루스? 까무 자왑 아빠 끄 디아?",
    "ko": "그래서? 뭐라고 대답했어?",
    "tags": [],
@@ -291,7 +292,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Aku bilang teman. Benar kan?",
+   "id": "Aku cakap kawan. Betul kan?",
    "rd": "아꾸 빌랑 뜨만. 브나르 깐?",
    "ko": "친구라고 했지. 맞잖아?",
    "tags": [],
@@ -317,7 +318,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Itu hak kamu sih... tapi aku agak kecewa.",
+   "id": "Itu hak awak lah... tapi aku agak kecewa.",
    "rd": "이뚜 학 까무 시흐... 따삐 아꾸 아각 끄쯔와.",
    "ko": "그건 네 마음이긴 한데... 나 좀 서운하다.",
    "tags": [],
@@ -343,7 +344,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Kecewa? Ayu, maksudnya apa, jelasin dong!",
+   "id": "Kecewa? Ayu, maksudnya apa, jelaskan lah!",
    "rd": "끄쯔와? 아유, 막숫냐 아빠, 즐라신 동!",
    "ko": "서운해? Ayu, 그게 무슨 뜻이야, 말해 봐!",
    "tags": [],

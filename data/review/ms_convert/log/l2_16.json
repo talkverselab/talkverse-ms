@@ -1,0 +1,147 @@
+{
+ "ep": "l2_16",
+ "file": "assets/data/dialogues/R2/love/l2_16.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 의 오토바이 뒤에 처음 타는 날의 대화",
+   "after": "Hafiz 의 오토바이 뒤에 처음 타는 날의 대화",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "춥다는 핑계로 꽉 잡으라던 Dimas 의 뛰는 심장이 등 뒤까지 전해진다.",
+   "after": "춥다는 핑계로 꽉 잡으라던 Hafiz 의 뛰는 심장이 등 뒤까지 전해진다.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Udah siap",
+    "Gampang kok",
+    "biar aman",
+    "Jangan ngebut",
+    "Ketahuan ya"
+   ],
+   "after": [
+    "Dah siap",
+    "Senang je",
+    "supaya selamat",
+    "Jangan bawa laju-laju",
+    "Kantoi ya"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Udah siap / 준비됐어 — 출발하기 전에 묻는 말",
+   "after": "Dah siap / 준비됐어 — 출발하기 전에 묻는 말",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Gampang kok / 쉬워 — 겁내는 사람을 안심시킬 때",
+   "after": "Senang je / 쉬워 — 겁내는 사람을 안심시킬 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "biar aman / 안전하게 — biar 로 \"~하도록\"을 말할 때",
+   "after": "supaya selamat / 안전하게 — supaya 로 '~하도록'을 말할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan ngebut / 과속하지 마 — 오토바이나 차에 탈 때 하는 당부",
+   "after": "Jangan bawa laju-laju / 과속하지 마 — 오토바이나 차에 탈 때 하는 당부",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Ketahuan ya / 들켰어? — 속셈이 드러났을 때 웃으며",
+   "after": "Kantoi ya / 들켰어? — 속셈이 드러났을 때 웃으며",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Udah siap? Helmnya aku cek dulu ya.",
+   "after": "Dah siap? Topi keledar tu aku periksa dulu ya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Jujur, aku belum pernah naik motor. Takut jatuh.",
+   "after": "Jujur cakap, aku tak pernah naik motosikal. Takut jatuh.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Gampang kok. Duduk aja, terus pegangan.",
+   "after": "Senang je. Duduk je, lepas tu berpegang.",
+   "why": "gampang → senang(말레이에서는 「쉽다」가 맞음)"
+  },
+  {
+   "where": "turn 4",
+   "before": "Pegangan di mana? Di belakang sini?",
+   "after": "Pegang kat mana? Kat belakang ni?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Di pinggang aku aja, biar aman.",
+   "after": "Kat pinggang aku je, supaya selamat.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Aduh, malu... Jangan ngebut, jangan lawan arah ya.",
+   "after": "Aduh, malu... Jangan bawa laju-laju, jangan lawan arus ya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tenang, ini motor, bukan pesawat. Untung jalannya sepi.",
+   "after": "Rilek, ni motosikal, bukan kapal terbang. Nasib baik jalan lengang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Wah, anginnya dingin banget di belakang sini!",
+   "after": "Wah, angin sejuk gila kat belakang ni!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Makanya pegangan yang erat, biar hangat.",
+   "after": "Sebab tu pegang kuat-kuat, supaya hangat.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Itu alasan kamu aja kan?",
+   "after": "Tu alasan awak je kan?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Ketahuan ya? Tapi jantungku deg-degannya parah, lho.",
+   "after": "Kantoi ya? Tapi jantung aku berdebar-debar teruk, tau.",
+   "why": "ketahuan → kantoi"
+  },
+  {
+   "where": "turn 12",
+   "before": "Kerasa kok... dari belakang sini.",
+   "after": "Terasa... dari belakang ni.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,149 @@
+{
+ "ep": "l2_31",
+ "file": "assets/data/dialogues/R2/love/l2_31.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "kumpul di rumah Eyang",
+    "Kukira",
+    "Sini, Dik",
+    "kenalan dulu",
+    "terus kamu jawab apa"
+   ],
+   "after": [
+    "berkumpul di rumah Nenek",
+    "Ingatkan",
+    "Mari sini, Dik",
+    "berkenalan dulu",
+    "lepas tu awak jawab apa"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kumpul di rumah Eyang / 할머니(할아버지) 댁에 모이다 — 명절에 온 가족이 모인다고 할 때",
+   "after": "berkumpul di rumah Nenek / 할머니(할아버지) 댁에 모이다 — 명절에 온 가족이 모인다고 할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kukira / ~인 줄 알았는데 — 내 짐작과 달랐을 때",
+   "after": "Ingatkan / ~인 줄 알았는데 — 내 짐작과 달랐을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Sini, Dik / 이리 와, 얘 — 어린 동생뻘을 부를 때",
+   "after": "Mari sini, Dik / 이리 와, 얘 — 어린 동생뻘을 부를 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kenalan dulu / 인사부터 하자 — 처음 보는 사람끼리 소개시킬 때",
+   "after": "berkenalan dulu / 인사부터 하자 — 처음 보는 사람끼리 소개시킬 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "terus kamu jawab apa / 그래서 넌 뭐라고 했어 — 뒷얘기가 궁금해 캐물을 때",
+   "after": "lepas tu awak jawab apa / 그래서 넌 뭐라고 했어 — 뒷얘기가 궁금해 캐물을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Tiap hari raya, semua saudaraku kumpul di rumah Eyang.",
+   "after": "Setiap Hari Raya, semua saudara aku berkumpul kat rumah Nenek.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ramai banget! Yang duduk di kursi itu kakek kamu?",
+   "after": "Ramainya! Yang duduk kat kerusi tu atuk awak?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Iya, itu Kakek. Cucunya dua puluh orang, lho.",
+   "after": "Ya, tu Atuk. Cucu dia dua puluh orang, tau.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Dua puluh? Terus yang pakai baju hijau siapa?",
+   "after": "Dua puluh? Lepas tu yang pakai baju hijau siapa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "저분은 Rina 이모, 솔로에서 태어난 엄마 동생이야.",
+   "after": "저분은 Rina 이모, 쿠칭에서 태어난 엄마 동생이야.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 5",
+   "before": "Itu Bibi Rina, adik Mami yang lahir di Solo.",
+   "after": "Tu Mak Cik Rina, adik Mama yang lahir di Kuching.",
+   "why": "Solo → Kuching, Bibi → Mak Cik, Mami → Mama"
+  },
+  {
+   "where": "turn 6 ko",
+   "before": "너 엄마를 마미라고 불러? 막이나 이부일 줄 알았는데.",
+   "after": "너 엄마를 마마라고 불러? 막이나 이부일 줄 알았는데.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kamu panggil ibumu Mami? Kukira Mak atau Ibu.",
+   "after": "Awak panggil ibu awak Mama? Ingatkan Mak atau Ibu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7 ko",
+   "before": "마미랑 파피야. Mak Ijah 는 오포르 끓여 주시는 분이고.",
+   "after": "마마랑 파파야. Mak Ijah 는 렌당 끓여 주시는 분이고.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 7",
+   "before": "Mami sama Papi. Kalau Mak Ijah itu yang masak opor.",
+   "after": "Mama dengan Papa. Kalau Mak Ijah tu yang masak rendang.",
+   "why": "Mami/Papi → Mama/Papa, opor → rendang"
+  },
+  {
+   "where": "turn 8",
+   "before": "Terus anak kecil yang dari tadi lihat aku?",
+   "after": "Lepas tu budak kecil yang dari tadi tengok aku?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9",
+   "before": "Itu putri bungsu Bibi. Sini, Dik, kenalan dulu!",
+   "after": "Tu anak bongsu Mak Cik. Mari sini, Dik, berkenalan dulu!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Halo, Dik. Aku {name}, sahabatnya Kak Ayu.",
+   "after": "Helo, Dik. Aku {name}, kawan baik Kak Ayu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Sahabat? Tadi Eyang tanya, itu calon cucu baru ya?",
+   "after": "Kawan baik? Tadi Nenek tanya, tu calon cucu baru ke?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Aduh, terus kamu jawab apa?",
+   "after": "Aduh, lepas tu awak jawab apa?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": [
+  "Eyang/Kakek → Nenek/Atuk, Mami/Papi → Mama/Papa 로 바꿈(말레이 가족 호칭) — 한국어 칸 마미/파피 → 마마/파파"
+ ]
+}

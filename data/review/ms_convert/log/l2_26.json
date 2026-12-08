@@ -1,0 +1,171 @@
+{
+ "ep": "l2_26",
+ "file": "assets/data/dialogues/R2/love/l2_26.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "다툰 뒤 Raka 가 먼저 화해하자고 보내는 채팅",
+   "after": "다툰 뒤 Amir 가 먼저 화해하자고 보내는 채팅",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "kick",
+   "before": "얼굴 보기 싫다는 답장을 문 앞에서 읽은 Raka — 손에는 마르타박과 A 의 열쇠가 들려 있다.",
+   "after": "얼굴 보기 싫다는 답장을 문 앞에서 읽은 Amir — 손에는 마르타박과 A 의 열쇠가 들려 있다.",
+   "why": "인물 이름 표(말레이 이름)"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "title",
+   "before": "문 앞의 마르타박",
+   "after": "문 앞의 무르타박",
+   "why": "martabak → murtabak(ko 무르타박)"
+  },
+  {
+   "where": "kick",
+   "before": "얼굴 보기 싫다는 답장을 문 앞에서 읽은 Amir — 손에는 마르타박과 A 의 열쇠가 들려 있다.",
+   "after": "얼굴 보기 싫다는 답장을 문 앞에서 읽은 Amir — 손에는 무르타박과 A 의 열쇠가 들려 있다.",
+   "why": "martabak → murtabak(ko 무르타박), 인물 이름"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "kamu masih marah sama aku",
+    "Aku tahu aku salah",
+    "tega banget",
+    "Jangan bercanda",
+    "Bukain dong"
+   ],
+   "after": [
+    "awak masih marah kat aku",
+    "Aku tahu aku salah",
+    "sampai hati",
+    "Jangan main-main",
+    "Bukakan lah"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kamu masih marah sama aku / 아직 나한테 화났어 — 다툰 뒤 조심스럽게 말을 걸 때",
+   "after": "awak masih marah kat aku / 아직 나한테 화났어 — 다툰 뒤 조심스럽게 말을 걸 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "tega banget / 어떻게 그럴 수가 있어 — 모진 말이나 행동에 서운할 때",
+   "after": "sampai hati / 어떻게 그럴 수가 있어 — 모진 말이나 행동에 서운할 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Jangan bercanda / 장난치지 마 — 믿기지 않는 말을 들었을 때",
+   "after": "Jangan main-main / 장난치지 마 — 믿기지 않는 말을 들었을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Bukain dong / 좀 열어 줘 — 문이나 뚜껑을 열어 달라고 조를 때",
+   "after": "Bukakan lah / 좀 열어 줘 — 문이나 뚜껑을 열어 달라고 조를 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, kamu masih marah sama aku?",
+   "after": "{name}, awak masih marah kat aku?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "네가 보기엔 어떨 것 같아, Raka?",
+   "after": "네가 보기엔 어떨 것 같아, Amir?",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Menurut kamu sendiri gimana, Raka?",
+   "after": "Pada pendapat awak sendiri macam mana, Amir?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aku tahu aku salah. Aku emang nggak sempurna.",
+   "after": "Aku tahu aku salah. Aku memang tak sempurna.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kemarin kamu tega banget ngomong gitu.",
+   "after": "Semalam awak sampai hati cakap macam tu.",
+   "why": "kemarin → semalam, tega banget → sampai hati"
+  },
+  {
+   "where": "turn 5",
+   "before": "Maaf. Semalam aku kayak hantu, mondar-mandir nggak tidur.",
+   "after": "Maaf. Malam tadi aku macam hantu, mundar-mandir tak tidur.",
+   "why": "semalam(말레이 = 어제) → malam tadi"
+  },
+  {
+   "where": "turn 6",
+   "before": "Aku juga. Tapi aku malas lihat muka kamu dulu.",
+   "after": "Aku pun. Tapi aku malas nak tengok muka awak dulu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Yah, berarti aku harus pindah dari depan pintumu?",
+   "after": "Alamak, maknanya aku kena alih dari depan pintu awak?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Hah? Jangan bercanda! Coba aku periksa dulu.",
+   "after": "Hah? Jangan main-main! Biar aku periksa dulu.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 9 ko",
+   "before": "마르타박 사 왔어. 네가 두고 간 열쇠도.",
+   "after": "무르타박 사 왔어. 네가 두고 간 열쇠도.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 9",
+   "before": "Aku bawa martabak. Sama kunci kamu yang ketinggalan.",
+   "after": "Aku bawa murtabak. Dengan kunci awak yang tertinggal.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Kunciku? Pantas dari tadi aku cari-cari!",
+   "after": "Kunci aku? Patutlah dari tadi aku cari!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Bukain dong. Di luar ada anjing galak, nih.",
+   "after": "Bukakan lah. Kat luar ada anjing garang ni.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12 ko",
+   "before": "빨리 들어와! 근데 마르타박이 먼저 들어오는 거야.",
+   "after": "빨리 들어와! 근데 무르타박이 먼저 들어오는 거야.",
+   "why": "이름/뜻 맞춤"
+  },
+  {
+   "where": "turn 12",
+   "before": "Masuk cepat! Tapi martabaknya masuk duluan ya.",
+   "after": "Masuk cepat! Tapi murtabak masuk dulu ya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}

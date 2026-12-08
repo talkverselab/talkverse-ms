@@ -1,0 +1,129 @@
+{
+ "ep": "l2_11",
+ "file": "assets/data/dialogues/R2/love/l2_11.json",
+ "turns": 12,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "udah sampai rumah belum",
+    "Kamu sendiri gimana",
+    "Iya deh, percaya",
+    "Aku mandi duluan ya",
+    "senyum-senyum sendiri"
+   ],
+   "after": [
+    "dah sampai rumah belum",
+    "Awak pula macam mana",
+    "Yalah, percaya",
+    "Aku mandi dulu ya",
+    "senyum sorang-sorang"
+   ],
+   "why": "표현을 말레이 입말로 교체"
+  },
+  {
+   "where": "expression_notes",
+   "before": "udah sampai rumah belum / 집에 도착했어 — 헤어진 뒤 안부를 물을 때",
+   "after": "dah sampai rumah belum / 집에 도착했어 — 헤어진 뒤 안부를 물을 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kamu sendiri gimana / 너는 어때 — 같은 질문을 되돌려 줄 때",
+   "after": "Awak pula macam mana / 너는 어때 — 같은 질문을 되돌려 줄 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Iya deh, percaya / 그래, 믿어 줄게 — 안 믿으면서 넘어가 주는 말",
+   "after": "Yalah, percaya / 그래, 믿어 줄게 — 안 믿으면서 넘어가 주는 말",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku mandi duluan ya / 나 먼저 씻을게 — 잠깐 자리를 비울 때",
+   "after": "Aku mandi dulu ya / 나 먼저 씻을게 — 잠깐 자리를 비울 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": "senyum-senyum sendiri / 혼자 실실 웃다 — 좋아서 저절로 웃음이 날 때",
+   "after": "senyum sorang-sorang / 혼자 실실 웃다 — 좋아서 저절로 웃음이 날 때",
+   "why": "표현 교체에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, udah sampai rumah belum?",
+   "after": "{name}, dah sampai rumah belum?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 2",
+   "before": "Udah, baru aja. Kamu sendiri gimana?",
+   "after": "Dah, baru je. Awak pula macam mana?",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aku juga udah. Baru mau mandi nih.",
+   "after": "Aku pun dah. Baru nak mandi ni.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 4",
+   "before": "Eh, makasih ya bonekanya. Lucu banget.",
+   "after": "Eh, terima kasih ya anak patung tu. Comel sangat.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sama-sama. Tadi wajah kamu merah banget waktu nerima.",
+   "after": "Sama-sama. Tadi muka awak merah sangat masa terima.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 6",
+   "before": "Itu gara-gara panas, seribu persen bukan gara-gara kamu!",
+   "after": "Tu sebab panas, seribu peratus bukan sebab awak!",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 7",
+   "before": "Iya deh, percaya. Aku mandi duluan ya.",
+   "after": "Yalah, percaya. Aku mandi dulu ya.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 8",
+   "before": "Oke. Eh, Nadia, tadi itu... aku senang banget.",
+   "after": "Okey. Eh, Nadia, tadi tu... aku seronok sangat.",
+   "why": "senang(말레이 = 쉽다) → seronok"
+  },
+  {
+   "where": "turn 9",
+   "before": "Aku juga. Pantas dari tadi aku senyum-senyum sendiri.",
+   "after": "Aku pun. Patutlah dari tadi aku senyum sorang-sorang.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 10",
+   "before": "Aku doain malam ini kamu mimpi indah.",
+   "after": "Aku doakan malam ni awak mimpi indah.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 11",
+   "before": "Kalau kamu ada di mimpinya, pasti indah.",
+   "after": "Kalau awak ada dalam mimpi tu, mesti indah.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 12",
+   "before": "Aduh, sekarang wajahku merah beneran.",
+   "after": "Aduh, sekarang muka aku merah betul-betul.",
+   "why": "인니 입말·낱말 → 말레이 입말"
+  }
+ ],
+ "doubt": []
+}
