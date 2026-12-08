@@ -1,0 +1,494 @@
+[
+{
+"i": 0,
+"ko": "kopi hitam = 커피+검은. tanpa X = X 빼고 (주문 필수 표현).",
+"id": "Kopi hitam je. Tanpa gula."
+},
+{
+"i": 1,
+"ko": "알겠어요. 먼저 주문할게요.",
+"id": "Okey. Aku pesan dulu, ya."
+},
+{
+"i": 2,
+"ko": "pesan=주문하다 dulu=먼저",
+"id": "Okey. Aku pesan dulu, ya."
+},
+{
+"i": 3,
+"ko": "동사 + dulu = 먼저 ~하다. pesan 은 '주문하다·메시지' 겸용.",
+"id": "Okey. Aku pesan dulu, ya."
+},
+{
+"i": 4,
+"ko": "고마워요. 계산은 제가 해야죠.",
+"id": "Terima kasih. Aku yang bayar, lah."
+},
+{
+"i": 5,
+"ko": "yang=~하는 쪽 bayar=내다 lah=(당연·응석)",
+"id": "Terima kasih. Aku yang bayar, lah."
+},
+{
+"i": 6,
+"ko": "aku yang bayar = '내가 (바로 그) 내는 사람' — yang 강조 구문. 소사 lah = '당연히 ~해야지'.",
+"id": "Terima kasih. Aku yang bayar, lah."
+},
+{
+"i": 7,
+"ko": "그럴 필요 없어요! 손님이잖아요.",
+"id": "Tak payah! Awak kan tetamu."
+},
+{
+"i": 8,
+"ko": "tak payah=~할 필요 없다 tetamu=손님",
+"id": "Tak payah! Awak kan tetamu."
+},
+{
+"i": 9,
+"ko": "tak payah = 부드러운 거절 '안 그래도 돼'. tetamu = 손님 (tamu 도 씀).",
+"id": "Tak payah! Awak kan tetamu."
+},
+{
+"i": 10,
+"ko": "알겠어요. 다음엔 제가 살게요.",
+"id": "Baiklah. Lain kali aku yang belanja."
+},
+{
+"i": 11,
+"ko": "lain kali=다음번 belanja=한턱내다",
+"id": "Baiklah. Lain kali aku yang belanja."
+},
+{
+"i": 12,
+"ko": "belanja = 한턱내다 (말레이어). 인도네시아어 belanja 는 '쇼핑'이라 뜻이 달라요.",
+"id": "Baiklah. Lain kali aku yang belanja."
+},
+{
+"i": 13,
+"ko": "그래요, 그래야 공평하죠.",
+"id": "Nah, itu baru adil."
+},
+{
+"i": 14,
+"ko": "nah=자·그래 adil=공평한",
+"id": "Nah, itu baru adil."
+},
+{
+"i": 15,
+"ko": "nah = 동의·주의 환기. itu baru X = '그게 바로 X지'.",
+"id": "Nah, itu baru adil."
+},
+{
+"i": 16,
+"ko": "말이 너무 빨라요. 아직 다 못 알아들어요.",
+"id": "Awak cakap laju sangat. Aku belum faham semua."
+},
+{
+"i": 17,
+"ko": "cakap=말하다 laju=빠른 faham=이해하다 semua=전부",
+"id": "Awak cakap laju sangat. Aku belum faham semua."
+},
+{
+"i": 18,
+"ko": "faham = 이해하다. belum = '아직 안' (나중엔 할 것 암시).",
+"id": "Awak cakap laju sangat. Aku belum faham semua."
+},
+{
+"i": 19,
+"ko": "미안해요! 천천히 말할게요.",
+"id": "Maaf! Aku cakap perlahan-lahan, ya."
+},
+{
+"i": 20,
+"ko": "cakap=말하다 perlahan-lahan=천천히",
+"id": "Maaf! Aku cakap perlahan-lahan, ya."
+},
+{
+"i": 21,
+"ko": "중첩 부사 perlahan-lahan.",
+"id": "Maaf! Aku cakap perlahan-lahan, ya."
+},
+{
+"i": 22,
+"ko": "고마워요. 천천히면 알아들을 수 있어요.",
+"id": "Terima kasih. Perlahan-lahan aku boleh faham."
+},
+{
+"i": 23,
+"ko": "부사구를 문두로 이동 가능 (어순 유연).",
+"id": "Terima kasih. Perlahan-lahan aku boleh faham."
+},
+{
+"i": 24,
+"ko": "누가 당신 언어가 형편없대요? 이미 잘하는걸요!",
+"id": "Siapa kata bahasa awak teruk? Dah bagus, tau!"
+},
+{
+"i": 25,
+"ko": "siapa kata=누가 그래",
+"id": "Siapa kata bahasa awak teruk? Dah bagus, tau!"
+},
+{
+"i": 26,
+"ko": "siapa kata = '누가 그래?' 반박 관용구. dah bagus = 이미 좋다. tau = '~거든' 말맛.",
+"id": "Siapa kata bahasa awak teruk? Dah bagus, tau!"
+},
+{
+"i": 27,
+"ko": "너무 친절하시네요.",
+"id": "Awak terlalu baik."
+},
+{
+"i": 28,
+"ko": "terlalu=너무(과도)",
+"id": "Awak terlalu baik."
+},
+{
+"i": 29,
+"ko": "terlalu + 형용사 = 지나치게 ~한. ter- 접두사와 다른 독립 부사.",
+"id": "Awak terlalu baik."
+},
+{
+"i": 30,
+"ko": "하하. 아 맞다, 여기 커피요.",
+"id": "Hahaha. Oh ya, ini kopinya."
+},
+{
+"i": 31,
+"ko": "kopi-nya=그 커피",
+"id": "Hahaha. Oh ya, ini kopinya."
+},
+{
+"i": 32,
+"ko": "-nya 한정 용법: kopinya = '(주문한 바로 그) 커피'. 영어 the 에 가까움.",
+"id": "Hahaha. Oh ya, ini kopinya."
+},
+{
+"i": 33,
+"ko": "와, 향이 진짜 좋네요. 이거 무슨 커피예요?",
+"id": "Wah, wangi sangat. Ini kopi apa?"
+},
+{
+"i": 34,
+"ko": "wangi=향기로운",
+"id": "Wah, wangi sangat. Ini kopi apa?"
+},
+{
+"i": 35,
+"ko": "kopi apa = 커피+무엇 (종류 묻기).",
+"id": "Wah, wangi sangat. Ini kopi apa?"
+},
+{
+"i": 36,
+"ko": "테놈 커피예요, 사바산이요.",
+"id": "Kopi Tenom, dari Sabah."
+},
+{
+"i": 37,
+"ko": "dari=~에서·~산",
+"id": "Kopi Tenom, dari Sabah."
+},
+{
+"i": 38,
+"ko": "dari = 출신·유래 (사람·물건 모두).",
+"id": "Kopi Tenom, dari Sabah."
+},
+{
+"i": 39,
+"ko": "맛있어요! 쓴맛이 딱 좋아요.",
+"id": "Sedap! Pahitnya cukup elok."
+},
+{
+"i": 40,
+"ko": "pahit-nya=쓴맛이 cukup elok=딱 알맞다",
+"id": "Sedap! Pahitnya cukup elok."
+},
+{
+"i": 41,
+"ko": "형용사+-nya = 명사화 (pahitnya = 그 쓴 정도). cukup elok = 알맞게 좋다.",
+"id": "Sedap! Pahitnya cukup elok."
+},
+{
+"i": 42,
+"ko": "그렇죠? 말레이시아 커피가 세계 최고예요.",
+"id": "Kan? Kopi Malaysia terbaik di dunia."
+},
+{
+"i": 43,
+"ko": "ter-baik=가장 좋은 dunia=세계",
+"id": "Kan? Kopi Malaysia terbaik di dunia."
+},
+{
+"i": 44,
+"ko": "ter-+형용사 = 최상급 (terbaik = 최고). kan 단독 = '그렇지?'.",
+"id": "Kan? Kopi Malaysia terbaik di dunia."
+},
+{
+"i": 45,
+"ko": "한국에선 이런 커피 엄청 비싸요.",
+"id": "Di Korea, kopi macam ini mahal sangat."
+},
+{
+"i": 46,
+"ko": "macam=~같은 mahal=비싼",
+"id": "Di Korea, kopi macam ini mahal sangat."
+},
+{
+"i": 47,
+"ko": "macam ini = 이것 같은 → '이런'.",
+"id": "Di Korea, kopi macam ini mahal sangat."
+},
+{
+"i": 48,
+"ko": "여긴 싸요. 그러니까 한국 돌아가지 마요.",
+"id": "Kat sini murah. Sebab tu, jangan balik Korea."
+},
+{
+"i": 49,
+"ko": "murah=싼 sebab tu=그러니까 balik=돌아가다",
+"id": "Kat sini murah. Sebab tu, jangan balik Korea."
+},
+{
+"i": 50,
+"ko": "sebab tu = 그러니까. balik = '(자기 자리로) 돌아가다' 전용 동사.",
+"id": "Kat sini murah. Sebab tu, jangan balik Korea."
+},
+{
+"i": 51,
+"ko": "하하. 당신이 있으면 돌아가고 싶지 않아요.",
+"id": "Hahaha. Kalau ada awak, aku tak nak balik."
+},
+{
+"i": 52,
+"ko": "kalau=만약 ada=있다",
+"id": "Hahaha. Kalau ada awak, aku tak nak balik."
+},
+{
+"i": 53,
+"ko": "kalau ada awak = 네가 있다면. 플러팅 라인!",
+"id": "Hahaha. Kalau ada awak, aku tak nak balik."
+},
+{
+"i": 54,
+"ko": "어머, 느끼해!",
+"id": "Aduh, jiwang!"
+},
+{
+"i": 55,
+"ko": "aduh=어이쿠 jiwang=낯간지러운",
+"id": "Aduh, jiwang!"
+},
+{
+"i": 56,
+"ko": "aduh = 감탄사. jiwang = 느끼하고 낯간지러운 말·작업 멘트 (입말 필수 단어).",
+"id": "Aduh, jiwang!"
+},
+{
+"i": 57,
+"ko": "지왕이 뭐예요?",
+"id": "Jiwang tu apa?"
+},
+{
+"i": 58,
+"ko": "X tu apa? = X가 뭐예요? (뜻 묻기 만능 패턴).",
+"id": "Jiwang tu apa?"
+},
+{
+"i": 59,
+"ko": "뜻은... 거짓인 달콤한 말이요.",
+"id": "Maksudnya... kata-kata manis yang bohong."
+},
+{
+"i": 60,
+"ko": "maksud-nya=그 뜻은 kata-kata=말들 manis=달콤한 bohong=거짓",
+"id": "Maksudnya... kata-kata manis yang bohong."
+},
+{
+"i": 61,
+"ko": "kata-kata = 중첩 복수. yang = 관계절 연결 (달콤한 말+yang+거짓).",
+"id": "Maksudnya... kata-kata manis yang bohong."
+},
+{
+"i": 62,
+"ko": "거짓말 아니에요! 진심이에요.",
+"id": "Bukan bohong! Aku serius."
+},
+{
+"i": 63,
+"ko": "bukan=~이 아니다(명사 부정)",
+"id": "Bukan bohong! Aku serius."
+},
+{
+"i": 64,
+"ko": "bukan = 명사 부정 / tidak = 동사·형용사 부정. 구별 필수!",
+"id": "Bukan bohong! Aku serius."
+},
+{
+"i": 65,
+"ko": "네네. 믿어 줄게요.",
+"id": "Ya lah, ya lah. Aku percaya, lah."
+},
+{
+"i": 66,
+"ko": "percaya=믿다",
+"id": "Ya lah, ya lah. Aku percaya, lah."
+},
+{
+"i": 67,
+"ko": "ya lah, ya lah 반복 = '알았어 알았어'. lah = 양보 '~할게 뭐'.",
+"id": "Ya lah, ya lah. Aku percaya, lah."
+},
+{
+"i": 68,
+"ko": "다음 주에 렌당 만들어 주는 거 맞죠?",
+"id": "Minggu depan awak masak rendang untuk aku, kan?"
+},
+{
+"i": 69,
+"ko": "minggu depan=다음 주 untuk=~를 위해",
+"id": "Minggu depan awak masak rendang untuk aku, kan?"
+},
+{
+"i": 70,
+"ko": "minggu depan = 주+앞(다음 주) / minggu lalu = 지난주. untuk = ~를 위해.",
+"id": "Minggu depan awak masak rendang untuk aku, kan?"
+},
+{
+"i": 71,
+"ko": "네! 12시에 우리 집으로 와요.",
+"id": "Ya! Datang ke rumah aku pukul dua belas."
+},
+{
+"i": 72,
+"ko": "rumah aku=내 집 dua belas=12",
+"id": "Ya! Datang ke rumah aku pukul dua belas."
+},
+{
+"i": 73,
+"ko": "rumah aku = 내 집 (-ku 로도 씀). belas = 11~19 의 단위.",
+"id": "Ya! Datang ke rumah aku pukul dua belas."
+},
+{
+"i": 74,
+"ko": "뭐 가져갈까요? 과일? 케이크?",
+"id": "Aku bawa apa? Buah? Kek?"
+},
+{
+"i": 75,
+"ko": "bawa=가져가다 buah=과일 kek=케이크",
+"id": "Aku bawa apa? Buah? Kek?"
+},
+{
+"i": 76,
+"ko": "손님 문화: 방문 시 선물 제안이 예의.",
+"id": "Aku bawa apa? Buah? Kek?"
+},
+{
+"i": 77,
+"ko": "아무것도 안 가져와도 돼요. 그냥 와요.",
+"id": "Tak payah bawa apa-apa. Datang saja."
+},
+{
+"i": 78,
+"ko": "apa-apa=아무것도",
+"id": "Tak payah bawa apa-apa. Datang saja."
+},
+{
+"i": 79,
+"ko": "부정문 + apa-apa = 아무것도 (~않다). 동사 + saja = 그냥 ~해.",
+"id": "Tak payah bawa apa-apa. Datang saja."
+},
+{
+"i": 80,
+"ko": "알겠어요. 기대돼요!",
+"id": "Baik. Aku tak sabar!"
+},
+{
+"i": 81,
+"ko": "sabar=참을성 있는",
+"id": "Baik. Aku tak sabar!"
+},
+{
+"i": 82,
+"ko": "tidak sabar = 직역 '못 참겠다' → 기대된다 (영어 can't wait).",
+"id": "Baik. Aku tak sabar!"
+},
+{
+"i": 83,
+"ko": "저도요. 조심히 가요.",
+"id": "Aku pun. Hati-hati di jalan, ya."
+},
+{
+"i": 84,
+"ko": "juga=~도 hati-hati=조심히",
+"id": "Aku pun. Hati-hati di jalan, ya."
+},
+{
+"i": 85,
+"ko": "hati(마음) 중첩 = 조심히. 헤어질 때 관용구.",
+"id": "Aku pun. Hati-hati di jalan, ya."
+},
+{
+"i": 86,
+"ko": "또 봐요, 시티!",
+"id": "Sampai jumpa, Siti!"
+},
+{
+"i": 87,
+"ko": "sampai jumpa — 말레이어 작별 인사.",
+"id": "Sampai jumpa, Siti!"
+},
+{
+"i": 88,
+"ko": "인도네시아어 표준어 (Bahasa Indonesia baku) / 자카르타 구어 참고"
+},
+{
+"i": 89,
+"ko": "ep1·ep2 완성 (80/200턴)"
+},
+{
+"i": 90,
+"ko": "미작성"
+},
+{
+"i": 91,
+"ko": "미결정"
+},
+{
+"i": 92,
+"ko": "인도네시아 여성(여)"
+},
+{
+"i": 93,
+"ko": "인도네시아어 원문"
+},
+{
+"i": 94,
+"ko": "말레이어 대응문 (선택 — 차이가 있을 때만)"
+},
+{
+"i": 95,
+"ko": "한국어 뜻"
+},
+{
+"i": 96,
+"ko": "단어별 뜻 (선택)"
+},
+{
+"i": 97,
+"ko": "학습 포인트 (접사·소사·어순·대명사)"
+},
+{
+"i": 98,
+"ko": "말레이시아 표준 말레이어 (Bahasa Melayu Malaysia)"
+},
+{
+"i": 99,
+"ko": "별도 L*.json 을 만들지 않고 id/L*.json 각 턴의 `ms` 필드로 차이만 기록. 차이가 없는 턴은 ms 생략."
+},
+{
+"i": 100,
+"ko": "id/L1.json 의 ms 필드 참조"
+}
+]

@@ -39,6 +39,10 @@
 "id": "sepeda"
 },
 {
+"ko": "가게",
+"id": "toko"
+},
+{
 "ko": "ID 에서도 kedai 는 '작은 식당·노점' 의미로 씀.",
 "id": "toko"
 },
@@ -53,6 +57,10 @@
 {
 "ko": "ID 의 cakap 은 '유능한·잘생긴'.",
 "id": "bicara"
+},
+{
+"ko": "휴대폰",
+"id": "handphone (HP)"
 },
 {
 "ko": "ID 구어 'HP(하뻬)'.",
@@ -99,10 +107,6 @@
 "id": "Agustus"
 },
 {
-"ko": "일요일",
-"id": "Minggu"
-},
-{
 "ko": "MS 는 아랍어 Ahad. ID 의 minggu 는 '주(週)'로도 씀.",
 "id": "Minggu"
 },
@@ -123,12 +127,12 @@
 "id": "sudah"
 },
 {
-"ko": "ID 자카르타 구어. 표준 mengobrol.",
+"ko": "수다 떨다",
 "id": "ngobrol"
 },
 {
-"ko": "어지럽다·머리 아프다",
-"id": "pusing"
+"ko": "ID 자카르타 구어. 표준 mengobrol.",
+"id": "ngobrol"
 },
 {
 "ko": "MS 의 pusing 은 '돌다·회전하다'.",
@@ -151,6 +155,10 @@
 "id": "mudah"
 },
 {
+"ko": "언제",
+"id": "kapan"
+},
+{
 "ko": "ID 에서 bila 는 문어체 '만약~할 때'.",
 "id": "kapan"
 },
@@ -169,6 +177,10 @@
 {
 "ko": "ID 의 belanja 는 '쇼핑하다'.",
 "id": "traktir"
+},
+{
+"ko": "제안",
+"id": "saran"
 },
 {
 "ko": "ID 의 cadangan 은 '예비·비축분'.",
@@ -199,16 +211,8 @@
 "id": "kamar kecil / toilet"
 },
 {
-"ko": "얼음",
-"id": "es"
-},
-{
 "ko": "네덜란드어 ijs vs 영어 ice 차용. es teh / teh ais (어순도 반대!).",
 "id": "es"
-},
-{
-"ko": "병원",
-"id": "rumah sakit"
 },
 {
 "ko": "ID 는 직역 '아픈 집'. MS 는 영어 차용.",

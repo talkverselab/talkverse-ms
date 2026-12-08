@@ -1,0 +1,652 @@
+[
+{
+"i": 0,
+"ko": "소중한",
+"id": "berharga"
+},
+{
+"i": 1,
+"ko": "상",
+"id": "penghargaan"
+},
+{
+"i": 2,
+"ko": "존중하다",
+"id": "menghargai"
+},
+{
+"i": 3,
+"ko": "부족",
+"id": "kekurangan"
+},
+{
+"i": 4,
+"ko": "줄이다",
+"id": "mengurangi"
+},
+{
+"i": 5,
+"ko": "형성하다",
+"id": "membentuk"
+},
+{
+"i": 6,
+"ko": "~모양의",
+"id": "berbentuk"
+},
+{
+"i": 7,
+"ko": "일반의",
+"id": "umum"
+},
+{
+"i": 8,
+"ko": "공지",
+"id": "pengumuman"
+},
+{
+"i": 9,
+"ko": "발표하다",
+"id": "mengumumkan"
+},
+{
+"i": 10,
+"ko": "설명하다",
+"id": "menjelaskan"
+},
+{
+"i": 11,
+"ko": "설명",
+"id": "penjelasan"
+},
+{
+"i": 12,
+"ko": "승리",
+"id": "kemenangan"
+},
+{
+"i": 13,
+"ko": "승자",
+"id": "pemenang"
+},
+{
+"i": 14,
+"ko": "수준",
+"id": "tingkat"
+},
+{
+"i": 15,
+"ko": "늘다",
+"id": "meningkat"
+},
+{
+"i": 16,
+"ko": "증가",
+"id": "peningkatan"
+},
+{
+"i": 17,
+"ko": "평가하다",
+"id": "menilai"
+},
+{
+"i": 18,
+"ko": "평가되다",
+"id": "dinilai"
+},
+{
+"i": 19,
+"ko": "자연",
+"id": "alam"
+},
+{
+"i": 20,
+"ko": "자연의",
+"id": "alami"
+},
+{
+"i": 21,
+"ko": "경험",
+"id": "pengalaman"
+},
+{
+"i": 22,
+"ko": "내버려 두다",
+"id": "biarkan"
+},
+{
+"i": 23,
+"ko": "내버려두다",
+"id": "membiarkan"
+},
+{
+"i": 24,
+"ko": "기업·사업(체)",
+"id": "perusahaan"
+},
+{
+"i": 25,
+"ko": "노력하다",
+"id": "berusaha"
+},
+{
+"i": 26,
+"ko": "사업가",
+"id": "pengusaha"
+},
+{
+"i": 27,
+"ko": "잃다",
+"id": "kehilangan"
+},
+{
+"i": 28,
+"ko": "소유",
+"id": "milik"
+},
+{
+"i": 29,
+"ko": "가지고 있다",
+"id": "memiliki"
+},
+{
+"i": 30,
+"ko": "가지다",
+"id": "miliki"
+},
+{
+"i": 31,
+"ko": "소유되다",
+"id": "dimiliki"
+},
+{
+"i": 32,
+"ko": "주인",
+"id": "pemilik"
+},
+{
+"i": 33,
+"ko": "패배",
+"id": "kekalahan"
+},
+{
+"i": 34,
+"ko": "일으키다",
+"id": "menyebabkan"
+},
+{
+"i": 35,
+"ko": "원인",
+"id": "penyebab"
+},
+{
+"i": 36,
+"ko": "~때문이다",
+"id": "disebabkan"
+},
+{
+"i": 37,
+"ko": "입증되다",
+"id": "terbukti"
+},
+{
+"i": 38,
+"ko": "증명하다",
+"id": "membuktikan"
+},
+{
+"i": 39,
+"ko": "~당",
+"id": "per"
+},
+{
+"i": 40,
+"ko": "역할",
+"id": "peranan"
+},
+{
+"i": 41,
+"ko": "역할을 하다",
+"id": "berperanan"
+},
+{
+"i": 42,
+"ko": "출산하다",
+"id": "melahirkan"
+},
+{
+"i": 43,
+"ko": "출생",
+"id": "kelahiran"
+},
+{
+"i": 44,
+"ko": "외모",
+"id": "penampilan"
+},
+{
+"i": 45,
+"ko": "보여주다",
+"id": "menampilkan"
+},
+{
+"i": 46,
+"ko": "도움",
+"id": "bantuan"
+},
+{
+"i": 47,
+"ko": "도움받다",
+"id": "dibantu"
+},
+{
+"i": 48,
+"ko": "대표",
+"id": "perwakilan"
+},
+{
+"i": 49,
+"ko": "대표하다",
+"id": "mewakili"
+},
+{
+"i": 50,
+"ko": "알고 보니",
+"id": "ternyata"
+},
+{
+"i": 51,
+"ko": "말하다/선언하다",
+"id": "menyatakan"
+},
+{
+"i": 52,
+"ko": "진술",
+"id": "pernyataan"
+},
+{
+"i": 53,
+"ko": "선언되다",
+"id": "dinyatakan"
+},
+{
+"i": 54,
+"ko": "~를 만나다·발견하다",
+"id": "menjumpai"
+},
+{
+"i": 55,
+"ko": "발견되다",
+"id": "dijumpai"
+},
+{
+"i": 56,
+"ko": "내용",
+"id": "isi"
+},
+{
+"i": 57,
+"ko": "담겨 있다",
+"id": "berisi"
+},
+{
+"i": 58,
+"ko": "채우다",
+"id": "mengisi"
+},
+{
+"i": 59,
+"ko": "버티다",
+"id": "bertahan"
+},
+{
+"i": 60,
+"ko": "방어",
+"id": "pertahanan"
+},
+{
+"i": 61,
+"ko": "구금되다",
+"id": "ditahan"
+},
+{
+"i": 62,
+"ko": "수감자",
+"id": "tahanan"
+},
+{
+"i": 63,
+"ko": "지키다",
+"id": "jaga"
+},
+{
+"i": 64,
+"ko": "경비",
+"id": "penjaga"
+},
+{
+"i": 65,
+"ko": "성장",
+"id": "pertumbuhan"
+},
+{
+"i": 66,
+"ko": "식물",
+"id": "tumbuhan"
+},
+{
+"i": 67,
+"ko": "고장 난",
+"id": "rusak"
+},
+{
+"i": 68,
+"ko": "손상",
+"id": "kerusakan"
+},
+{
+"i": 69,
+"ko": "망가뜨리다",
+"id": "merusak"
+},
+{
+"i": 70,
+"ko": "제한되다",
+"id": "terbatas"
+},
+{
+"i": 71,
+"ko": "국경",
+"id": "perbatasan"
+},
+{
+"i": 72,
+"ko": "다르다",
+"id": "berbeza"
+},
+{
+"i": 73,
+"ko": "차이",
+"id": "perbezaan"
+},
+{
+"i": 74,
+"ko": "약속하다",
+"id": "berjanji"
+},
+{
+"i": 75,
+"ko": "수천",
+"id": "ribuan"
+},
+{
+"i": 76,
+"ko": "화재",
+"id": "kebakaran"
+},
+{
+"i": 77,
+"ko": "불타다",
+"id": "terbakar"
+},
+{
+"i": 78,
+"ko": "그~",
+"id": "tersebut"
+},
+{
+"i": 79,
+"ko": "불리다",
+"id": "disebut"
+},
+{
+"i": 80,
+"ko": "언급하다",
+"id": "menyebut"
+},
+{
+"i": 81,
+"ko": "명칭",
+"id": "sebutan"
+},
+{
+"i": 82,
+"ko": "결정하다",
+"id": "memutuskan"
+},
+{
+"i": 83,
+"ko": "결정",
+"id": "keputusan"
+},
+{
+"i": 84,
+"ko": "희망",
+"id": "harapan"
+},
+{
+"i": 85,
+"ko": "기대되다",
+"id": "diharapkan"
+},
+{
+"i": 86,
+"ko": "기대하다",
+"id": "mengharapkan"
+},
+{
+"i": 87,
+"ko": "재판하다",
+"id": "mengadili"
+},
+{
+"i": 88,
+"ko": "정의",
+"id": "keadilan"
+},
+{
+"i": 89,
+"ko": "설치하다",
+"id": "pasang"
+},
+{
+"i": 90,
+"ko": "커플/짝",
+"id": "pasangan"
+},
+{
+"i": 91,
+"ko": "들어 올리다",
+"id": "mengangkat"
+},
+{
+"i": 92,
+"ko": "군(대)·세력",
+"id": "angkatan"
+},
+{
+"i": 93,
+"ko": "임명되다",
+"id": "diangkat"
+},
+{
+"i": 94,
+"ko": "살인",
+"id": "pembunuhan"
+},
+{
+"i": 95,
+"ko": "살해당하다",
+"id": "dibunuh"
+},
+{
+"i": 96,
+"ko": "맞다",
+"id": "kena"
+},
+{
+"i": 97,
+"ko": "~에 관해",
+"id": "mengenai"
+},
+{
+"i": 98,
+"ko": "입다",
+"id": "mengenakan"
+},
+{
+"i": 99,
+"ko": "열",
+"id": "sepuluh"
+},
+{
+"i": 100,
+"ko": "수십",
+"id": "puluhan"
+},
+{
+"i": 101,
+"ko": "추가",
+"id": "tambahan"
+},
+{
+"i": 102,
+"ko": "늘어나다",
+"id": "bertambah"
+},
+{
+"i": 103,
+"ko": "더해지다",
+"id": "ditambah"
+},
+{
+"i": 104,
+"ko": "여겨지다",
+"id": "dianggap"
+},
+{
+"i": 105,
+"ko": "쓸모",
+"id": "guna"
+},
+{
+"i": 106,
+"ko": "사용하다",
+"id": "menggunakan"
+},
+{
+"i": 107,
+"ko": "사용하세요",
+"id": "gunakan"
+},
+{
+"i": 108,
+"ko": "사용자",
+"id": "pengguna"
+},
+{
+"i": 109,
+"ko": "유용한",
+"id": "berguna"
+},
+{
+"i": 110,
+"ko": "거짓말",
+"id": "kebohongan"
+},
+{
+"i": 111,
+"ko": "흥미롭다",
+"id": "menarik"
+},
+{
+"i": 112,
+"ko": "관심 있는",
+"id": "tertarik"
+},
+{
+"i": 113,
+"ko": "호출",
+"id": "panggilan"
+},
+{
+"i": 114,
+"ko": "불려지다",
+"id": "dipanggil"
+},
+{
+"i": 115,
+"ko": "유용하다",
+"id": "bermanfaat"
+},
+{
+"i": 116,
+"ko": "활용하다",
+"id": "memanfaatkan"
+},
+{
+"i": 117,
+"ko": "시각",
+"id": "pandangan"
+},
+{
+"i": 118,
+"ko": "경치",
+"id": "pemandangan"
+},
+{
+"i": 119,
+"ko": "바라보다",
+"id": "memandang"
+},
+{
+"i": 120,
+"ko": "보다(영상)",
+"id": "tonton"
+},
+{
+"i": 121,
+"ko": "관객",
+"id": "penonton"
+},
+{
+"i": 122,
+"ko": "볼거리·시청물",
+"id": "tontonan"
+},
+{
+"i": 123,
+"ko": "모습",
+"id": "rupa"
+},
+{
+"i": 124,
+"ko": "~의 형태로",
+"id": "berupa"
+},
+{
+"i": 125,
+"ko": "비슷한",
+"id": "serupa"
+},
+{
+"i": 126,
+"ko": "즐거운·은혜로운",
+"id": "nikmat"
+},
+{
+"i": 127,
+"ko": "운 좋은",
+"id": "beruntung"
+},
+{
+"i": 128,
+"ko": "공격",
+"id": "serangan"
+},
+{
+"i": 129,
+"ko": "움직이다",
+"id": "bergerak"
+}
+]

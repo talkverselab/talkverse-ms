@@ -115,7 +115,7 @@ class SeedLoader {
   Future<void> _seedWords() async {
     final String raw;
     try {
-      raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_id_cliff2000.csv'));
+      raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_ms_cliff2000.csv'));
     } catch (_) {
       return;
     }

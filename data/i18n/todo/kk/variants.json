@@ -1,0 +1,291 @@
+[
+{
+"i": 0,
+"ko": "인도네시아어(id) ↔ 말레이어(ms) 차이 샘플. category: vocab|spelling|pronoun|idiom."
+},
+{
+"i": 1,
+"ko": "MS 에서 bisa 는 '독(毒)'. ID 의 boleh 는 '해도 된다(허가)'.",
+"id": "bisa"
+},
+{
+"i": 2,
+"ko": "너 / 당신",
+"id": "kamu / Anda"
+},
+{
+"i": 3,
+"ko": "MS 구어 awak 이 매우 흔함. ID 자카르타 구어 lu/gue.",
+"id": "kamu / Anda"
+},
+{
+"i": 4,
+"ko": "나 (친근 / 정중)",
+"id": "aku / saya"
+},
+{
+"i": 5,
+"ko": "양쪽 동일. MS 구어에서 saya 사용 빈도가 더 높음.",
+"id": "aku / saya"
+},
+{
+"i": 6,
+"ko": "ID 의 kereta 는 '기차'(kereta api). 혼동 주의.",
+"id": "mobil"
+},
+{
+"i": 7,
+"ko": "ID 의 pejabat 은 '공무원·관리'.",
+"id": "kantor"
+},
+{
+"i": 8,
+"ko": "MS 의 polisi 는 '보험 증권'.",
+"id": "polisi"
+},
+{
+"i": 9,
+"ko": "MS 는 영어 bicycle 차용.",
+"id": "sepeda"
+},
+{
+"i": 10,
+"ko": "가게",
+"id": "toko"
+},
+{
+"i": 11,
+"ko": "ID 에서도 kedai 는 '작은 식당·노점' 의미로 씀.",
+"id": "toko"
+},
+{
+"i": 12,
+"ko": "duit 는 양쪽 구어 공통.",
+"id": "uang"
+},
+{
+"i": 13,
+"ko": "kh 철자 (아랍어 차용어 표기 차이).",
+"id": "apa kabar"
+},
+{
+"i": 14,
+"ko": "ID 의 cakap 은 '유능한·잘생긴'.",
+"id": "bicara"
+},
+{
+"i": 15,
+"ko": "휴대폰",
+"id": "handphone (HP)"
+},
+{
+"i": 16,
+"ko": "ID 구어 'HP(하뻬)'.",
+"id": "handphone (HP)"
+},
+{
+"i": 17,
+"ko": "왜냐하면",
+"id": "karena"
+},
+{
+"i": 18,
+"ko": "모음 표기 차이.",
+"id": "karena"
+},
+{
+"i": 19,
+"ko": "ID 의 percuma 는 '헛된·소용없는'. 완전 반대 뉘앙스.",
+"id": "gratis"
+},
+{
+"i": 20,
+"ko": "ID 의 bilik 은 '작은 칸막이 방'.",
+"id": "kamar"
+},
+{
+"i": 21,
+"ko": "MS 는 영어식 -syen, ID 는 네덜란드식 -si.",
+"id": "televisi"
+},
+{
+"i": 22,
+"ko": "네덜란드어 station vs 영어 station 차용.",
+"id": "stasiun"
+},
+{
+"i": 23,
+"ko": "약국",
+"id": "apotek"
+},
+{
+"i": 24,
+"ko": "ID 는 네덜란드어 apotheek.",
+"id": "apotek"
+},
+{
+"i": 25,
+"ko": "8월",
+"id": "Agustus"
+},
+{
+"i": 26,
+"ko": "월 이름: ID 는 네덜란드/라틴식, MS 는 영어식 (Januari 공통, Mac/Maret, Ogos/Agustus).",
+"id": "Agustus"
+},
+{
+"i": 27,
+"ko": "MS 는 아랍어 Ahad. ID 의 minggu 는 '주(週)'로도 씀.",
+"id": "Minggu"
+},
+{
+"i": 28,
+"ko": "괜찮아요",
+"id": "tidak apa-apa"
+},
+{
+"i": 29,
+"ko": "MS 구어 tak = tidak.",
+"id": "tidak apa-apa"
+},
+{
+"i": 30,
+"ko": "이미·벌써",
+"id": "sudah"
+},
+{
+"i": 31,
+"ko": "MS 구어 축약 dah.",
+"id": "sudah"
+},
+{
+"i": 32,
+"ko": "수다 떨다",
+"id": "ngobrol"
+},
+{
+"i": 33,
+"ko": "ID 자카르타 구어. 표준 mengobrol.",
+"id": "ngobrol"
+},
+{
+"i": 34,
+"ko": "MS 의 pusing 은 '돌다·회전하다'.",
+"id": "pusing"
+},
+{
+"i": 35,
+"ko": "MS 에서 butuh 는 비속어. 절대 주의!",
+"id": "butuh"
+},
+{
+"i": 36,
+"ko": "귀여운",
+"id": "lucu"
+},
+{
+"i": 37,
+"ko": "ID lucu 는 '웃긴'+'귀여운' 겸용. MS 귀엽다 = comel.",
+"id": "lucu"
+},
+{
+"i": 38,
+"ko": "MS 의 senang 은 '쉽다'. ID 의 senang 은 '기쁘다'. 완전 뜻 충돌!",
+"id": "mudah"
+},
+{
+"i": 39,
+"ko": "언제",
+"id": "kapan"
+},
+{
+"i": 40,
+"ko": "ID 에서 bila 는 문어체 '만약~할 때'.",
+"id": "kapan"
+},
+{
+"i": 41,
+"ko": "MS 구어 camne 로 축약되기도.",
+"id": "bagaimana"
+},
+{
+"i": 42,
+"ko": "ID 의 budak 은 '노예'! MS 에서 아이를 budak 이라 부름. 최대 주의.",
+"id": "anak"
+},
+{
+"i": 43,
+"ko": "ID 의 jemput 은 '마중 나가다'. MS 는 초대에 jemput 사용.",
+"id": "mengundang"
+},
+{
+"i": 44,
+"ko": "ID 의 belanja 는 '쇼핑하다'.",
+"id": "traktir"
+},
+{
+"i": 45,
+"ko": "제안",
+"id": "saran"
+},
+{
+"i": 46,
+"ko": "ID 의 cadangan 은 '예비·비축분'.",
+"id": "saran"
+},
+{
+"i": 47,
+"ko": "오후 (15~18시)",
+"id": "sore"
+},
+{
+"i": 48,
+"ko": "MS 는 sore 를 거의 안 씀.",
+"id": "sore"
+},
+{
+"i": 49,
+"ko": "MS semalam=어제, ID semalam=하룻밤. kelmarin 은 지역따라 그저께.",
+"id": "kemarin"
+},
+{
+"i": 50,
+"ko": "즐거운",
+"id": "menyenangkan"
+},
+{
+"i": 51,
+"ko": "ID 에서 seronok 은 '야한·선정적' 뉘앙스로 오해될 수 있음. 주의.",
+"id": "menyenangkan"
+},
+{
+"i": 52,
+"ko": "ID 구어 kamar mandi / WC [웨세].",
+"id": "kamar kecil / toilet"
+},
+{
+"i": 53,
+"ko": "네덜란드어 ijs vs 영어 ice 차용. es teh / teh ais (어순도 반대!).",
+"id": "es"
+},
+{
+"i": 54,
+"ko": "ID 는 직역 '아픈 집'. MS 는 영어 차용.",
+"id": "rumah sakit"
+},
+{
+"i": 55,
+"ko": "싫어요·안 할래",
+"id": "tidak mau"
+},
+{
+"i": 56,
+"ko": "MS 구어 축약: tidak→tak, hendak→nak.",
+"id": "tidak mau"
+},
+{
+"i": 57,
+"ko": "dapat 은 양쪽 공통 문어. 구어는 ID bisa / MS boleh.",
+"id": "bisa / dapat"
+}
+]

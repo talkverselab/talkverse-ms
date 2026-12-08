@@ -1,0 +1,100 @@
+{
+"_meta": "회화 레마 중 절벽 단어표(2,000위) 밖이면서 어근 사전에 있는 것 · tools/freq/build_conv_words_ms.py",
+"words": [
+{
+"word": "menangis",
+"ko": "울다",
+"n": 10
+},
+{
+"word": "payung",
+"ko": "우산",
+"n": 8
+},
+{
+"word": "kelapa",
+"ko": "코코넛",
+"n": 7
+},
+{
+"word": "foto",
+"ko": "사진",
+"n": 7
+},
+{
+"word": "tren",
+"ko": "기차",
+"n": 6
+},
+{
+"word": "pasport",
+"ko": "여권",
+"n": 5
+},
+{
+"word": "satay",
+"ko": "사떼(꼬치구이)",
+"n": 4
+},
+{
+"word": "kenyang",
+"ko": "배부르다",
+"n": 2
+},
+{
+"word": "lebar",
+"ko": "넓다",
+"n": 2
+},
+{
+"word": "pisang",
+"ko": "바나나",
+"n": 2
+},
+{
+"word": "terminal",
+"ko": "터미널",
+"n": 2
+},
+{
+"word": "kampus",
+"ko": "대학 캠퍼스",
+"n": 2
+},
+{
+"word": "resit",
+"ko": "영수증",
+"n": 2
+},
+{
+"word": "grup",
+"ko": "그룹",
+"n": 2
+},
+{
+"word": "pensyarah",
+"ko": "대학 교수",
+"n": 1
+},
+{
+"word": "tempe",
+"ko": "뗌뻬",
+"n": 1
+},
+{
+"word": "promosi",
+"ko": "프로모션",
+"n": 1
+},
+{
+"word": "duet",
+"ko": "듀엣",
+"n": 1
+},
+{
+"word": "itik",
+"ko": "오리",
+"n": 1
+}
+]
+}

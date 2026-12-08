@@ -4,7 +4,7 @@
 "id": "r0_culture_a1"
 },
 {
-"ko": "와룽. Bu Sri 가 삼발을 듬뿍 얹어 준다",
+"ko": "와룽. Mak Cik Rosnah 가 삼발을 듬뿍 얹어 준다",
 "id": "r0_culture_a1"
 },
 {
@@ -17,19 +17,19 @@
 },
 {
 "ko": "조금만 주세요, 아주머니.",
-"id": "Sedikit saja, Bu."
+"id": "Sedikit saja, Mak Cik."
 },
 {
 "ko": "「Sedikit saja = 조금만」",
-"id": "Sedikit saja, Bu."
+"id": "Sedikit saja, Mak Cik."
 },
 {
 "ko": "맛있어요, 드세요.",
-"id": "Enak, coba."
+"id": "Sedap, cuba."
 },
 {
-"ko": "「Enak = 맛있다」",
-"id": "Enak, coba."
+"ko": "「Sedap = 맛있다」",
+"id": "Sedap, cuba."
 },
 {
 "ko": "엄청 많아요!",
@@ -49,99 +49,99 @@
 },
 {
 "ko": "물요, 아주머니!",
-"id": "Air, Bu!"
+"id": "Air, Mak Cik!"
 },
 {
 "ko": "「air = 물」",
-"id": "Air, Bu!"
+"id": "Air, Mak Cik!"
 },
 {
 "ko": "금요일 바틱 데이",
 "id": "r0_culture_a2"
 },
 {
-"ko": "금요일 아침 사무실 입구. Dimas가 바틱 셔츠를 입고 있다",
+"ko": "금요일 아침 사무실 입구. Hafiz가 바틱 셔츠를 입고 있다",
 "id": "r0_culture_a2"
 },
 {
 "ko": "완전 예쁘다! 어디서 샀어?",
-"id": "Bagus banget! Beli di mana?"
+"id": "Bagus sangat! Beli di mana?"
 },
 {
 "ko": "bagus = 좋다",
-"id": "Bagus banget! Beli di mana?"
+"id": "Bagus sangat! Beli di mana?"
 },
 {
 "ko": "이거 바틱이야, 금요일에",
-"id": "Ini batik, Hari Jumat"
+"id": "Ini batik, Hari Jumaat"
 },
 {
 "ko": "batik = 바틱",
-"id": "Ini batik, Hari Jumat"
+"id": "Ini batik, Hari Jumaat"
 },
 {
 "ko": "왜 하필 금요일?",
-"id": "Kenapa Hari Jumat?"
+"id": "Kenapa Hari Jumaat?"
 },
 {
 "ko": "kenapa = 왜",
-"id": "Kenapa Hari Jumat?"
+"id": "Kenapa Hari Jumaat?"
 },
 {
 "ko": "금요일엔 다 바틱 입어",
-"id": "Semua pakai batik hari Jumat"
+"id": "Semua pakai batik hari Jumaat"
 },
 {
 "ko": "semua = 모두",
-"id": "Semua pakai batik hari Jumat"
+"id": "Semua pakai batik hari Jumaat"
 },
 {
 "ko": "나 바틱 없는데",
-"id": "Aku nggak punya batik"
+"id": "Aku tak ada batik"
 },
 {
-"ko": "nggak = 없다",
-"id": "Aku nggak punya batik"
+"ko": "tak ada = 없다",
+"id": "Aku tak ada batik"
 },
 {
 "ko": "이거 너 거, 그냥 가져",
-"id": "Ini buat kamu, ambil deh"
+"id": "Ini untuk kau, ambil lah"
 },
 {
-"ko": "buat = 위한",
-"id": "Ini buat kamu, ambil deh"
+"ko": "untuk = 위한",
+"id": "Ini untuk kau, ambil lah"
 },
 {
 "ko": "오른손 주의",
 "id": "r0_culture_a3"
 },
 {
-"ko": "이웃집 방문. Pak Darto가 차를 내준다",
+"ko": "이웃집 방문. Pak Cik Hamid가 차를 내준다",
 "id": "r0_culture_a3"
 },
 {
 "ko": "차 드세요",
-"id": "Silakan minum teh"
+"id": "Jemput minum teh"
 },
 {
-"ko": "silakan = 하세요",
-"id": "Silakan minum teh"
+"ko": "jemput = 하세요",
+"id": "Jemput minum teh"
 },
 {
 "ko": "감사합니다, 아저씨",
-"id": "Terima kasih, Pak"
+"id": "Terima kasih, Pak Cik"
 },
 {
 "ko": "terima kasih = 감사합니다",
-"id": "Terima kasih, Pak"
+"id": "Terima kasih, Pak Cik"
 },
 {
 "ko": "오른손으로요",
-"id": "Pakai tangan kanan ya"
+"id": "Guna tangan kanan, ya"
 },
 {
 "ko": "tangan kanan = 오른손",
-"id": "Pakai tangan kanan ya"
+"id": "Guna tangan kanan, ya"
 },
 {
 "ko": "죄송, 또 왼손이에요",
@@ -161,11 +161,11 @@
 },
 {
 "ko": "저 왼손잡이에요, 아저씨",
-"id": "Saya kidal, Pak"
+"id": "Saya kidal, Pak Cik"
 },
 {
 "ko": "kidal = 왼손잡이",
-"id": "Saya kidal, Pak"
+"id": "Saya kidal, Pak Cik"
 },
 {
 "ko": "어디 가?",
@@ -176,8 +176,8 @@
 "id": "r0_friends_a1"
 },
 {
-"ko": "「Mau ke mana? = 어디 가?」",
-"id": "Mau ke mana?"
+"ko": "「Nak ke mana? = 어디 가?」",
+"id": "Nak ke mana?"
 },
 {
 "ko": "시장에.",
@@ -189,51 +189,51 @@
 },
 {
 "ko": "나도. 타, 어서.",
-"id": "Aku juga. Ikut, dong."
+"id": "Aku pun. Ikut lah."
 },
 {
-"ko": "「Ikut, dong = 타, 어서」",
-"id": "Aku juga. Ikut, dong."
+"ko": "「Ikut lah = 타, 어서」",
+"id": "Aku pun. Ikut lah."
 },
 {
 "ko": "헬멧 있어?",
-"id": "Ada helm?"
+"id": "Ada topi keledar?"
 },
 {
-"ko": "「helm = 헬멧」",
-"id": "Ada helm?"
+"ko": "「topi keledar = 헬멧」",
+"id": "Ada topi keledar?"
 },
 {
 "ko": "헬멧 깜빡했어.",
-"id": "Lupa helm."
+"id": "Lupa topi keledar."
 },
 {
 "ko": "「lupa = 잊다」",
-"id": "Lupa helm."
+"id": "Lupa topi keledar."
 },
 {
 "ko": "그냥 걸어가자.",
-"id": "Ayo jalan aja."
+"id": "Jom jalan kaki je."
 },
 {
-"ko": "「ayo = 가자」",
-"id": "Ayo jalan aja."
+"ko": "「jom = 가자」",
+"id": "Jom jalan kaki je."
 },
 {
 "ko": "내 라면이었어",
 "id": "r0_friends_a2"
 },
 {
-"ko": "저녁 기숙사. Raka가 라면을 들고 문을 두드린다",
+"ko": "저녁 기숙사. Amir가 라면을 들고 문을 두드린다",
 "id": "r0_friends_a2"
 },
 {
 "ko": "나 완전 배고파",
-"id": "Aku lapar banget"
+"id": "Aku lapar sangat"
 },
 {
 "ko": "lapar = 배고프다",
-"id": "Aku lapar banget"
+"id": "Aku lapar sangat"
 },
 {
 "ko": "먹을 거 있어?",
@@ -245,35 +245,35 @@
 },
 {
 "ko": "라면 딱 하나야",
-"id": "Mie instan cuma satu"
+"id": "Mi segera cuma satu"
 },
 {
 "ko": "cuma = 단지",
-"id": "Mie instan cuma satu"
+"id": "Mi segera cuma satu"
 },
 {
 "ko": "우리 반씩 나누자",
-"id": "Kita bagi dua aja"
+"id": "Kita kongsi je"
 },
 {
-"ko": "bagi = 나누다",
-"id": "Kita bagi dua aja"
+"ko": "kongsi = 나누다",
+"id": "Kita kongsi je"
 },
 {
 "ko": "너 진짜 착하다",
-"id": "Kamu baik banget"
+"id": "Kau baik sangat"
 },
 {
 "ko": "baik = 착하다",
-"id": "Kamu baik banget"
+"id": "Kau baik sangat"
 },
 {
 "ko": "그거 내 라면이야! 완전 맛있어 보이네",
-"id": "Itu mie aku! Enak banget"
+"id": "Itu mi aku! Sedap sangat"
 },
 {
-"ko": "enak = 맛있다",
-"id": "Itu mie aku! Enak banget"
+"ko": "sedap = 맛있다",
+"id": "Itu mi aku! Sedap sangat"
 },
 {
 "ko": "스무 장 더",
@@ -285,11 +285,11 @@
 },
 {
 "ko": "사진 찍어 줘",
-"id": "Tolong fotokan aku dong"
+"id": "Tolong ambil gambar aku"
 },
 {
 "ko": "tolong = 부탁",
-"id": "Tolong fotokan aku dong"
+"id": "Tolong ambil gambar aku"
 },
 {
 "ko": "하나, 둘, 셋!",
@@ -301,19 +301,19 @@
 },
 {
 "ko": "다시, 표정 별로야",
-"id": "Lagi, ekspresi jelek"
+"id": "Lagi, muka tak best"
 },
 {
 "ko": "lagi = 다시",
-"id": "Lagi, ekspresi jelek"
+"id": "Lagi, muka tak best"
 },
 {
 "ko": "벌써 피곤해",
-"id": "Udah capek nih"
+"id": "Dah penat ni"
 },
 {
-"ko": "capek = 피곤하다",
-"id": "Udah capek nih"
+"ko": "penat = 피곤하다",
+"id": "Dah penat ni"
 },
 {
 "ko": "더! 스무 장 더!",
@@ -336,24 +336,24 @@
 "id": "r0_life_a1"
 },
 {
-"ko": "시장 과일 가게. Bu Sri가 망고를 권한다",
+"ko": "시장 과일 가게. Mak Cik Rosnah가 망고를 권한다",
 "id": "r0_life_a1"
 },
 {
 "ko": "얼마예요, 아줌마?",
-"id": "Berapa harganya, Bu?"
+"id": "Berapa harganya, Mak Cik?"
 },
 {
 "ko": "berapa = 얼마",
-"id": "Berapa harganya, Bu?"
+"id": "Berapa harganya, Mak Cik?"
 },
 {
-"ko": "이만 루피아예요",
-"id": "Dua puluh ribu"
+"ko": "이십 링깃이에요",
+"id": "Dua puluh ringgit"
 },
 {
 "ko": "dua puluh = 이십",
-"id": "Dua puluh ribu"
+"id": "Dua puluh ringgit"
 },
 {
 "ko": "비싸요, 깎아 주세요?",
@@ -364,52 +364,52 @@
 "id": "Mahal, boleh kurang?"
 },
 {
-"ko": "만오천이요",
-"id": "Lima belas ribu ya"
+"ko": "십오 링깃이요",
+"id": "Lima belas ringgit ya"
 },
 {
 "ko": "lima belas = 십오",
-"id": "Lima belas ribu ya"
+"id": "Lima belas ringgit ya"
 },
 {
-"ko": "만 원만요, 아줌마",
-"id": "Sepuluh ribu, Bu"
+"ko": "십 링깃만요, 아줌마",
+"id": "Sepuluh ringgit, Mak Cik"
 },
 {
 "ko": "sepuluh = 십",
-"id": "Sepuluh ribu, Bu"
+"id": "Sepuluh ringgit, Mak Cik"
 },
 {
 "ko": "그럼 망고 반 개만요",
-"id": "Setengah mangga aja"
+"id": "Separuh mangga je"
 },
 {
-"ko": "setengah = 반",
-"id": "Setengah mangga aja"
+"ko": "separuh = 반",
+"id": "Separuh mangga je"
 },
 {
 "ko": "따라오세요",
 "id": "r0_life_a2"
 },
 {
-"ko": "쇼핑몰. 급한데 직원 Dimas가 너무 천천히 설명한다",
+"ko": "쇼핑몰. 급한데 직원 Hafiz가 너무 천천히 설명한다",
 "id": "r0_life_a2"
 },
 {
 "ko": "화장실 어디예요?",
-"id": "Di mana toilet, Pak?"
+"id": "Di mana tandas, Encik?"
 },
 {
 "ko": "di mana = 어디",
-"id": "Di mana toilet, Pak?"
+"id": "Di mana tandas, Encik?"
 },
 {
 "ko": "왼쪽으로 돌고 오른쪽",
-"id": "Belok kiri, lalu kanan"
+"id": "Belok kiri, kemudian kanan"
 },
 {
 "ko": "kiri = 왼쪽",
-"id": "Belok kiri, lalu kanan"
+"id": "Belok kiri, kemudian kanan"
 },
 {
 "ko": "감사합니다",
@@ -433,27 +433,27 @@
 },
 {
 "ko": "그냥 저 따라오세요",
-"id": "Ikut saya aja"
+"id": "Ikut saya je"
 },
 {
 "ko": "ikut = 따라오다",
-"id": "Ikut saya aja"
+"id": "Ikut saya je"
 },
 {
 "ko": "손주들 초",
 "id": "r0_life_a3"
 },
 {
-"ko": "이웃집 생일 잔치. Bu Sri가 케이크 초를 꽂고 있다",
+"ko": "이웃집 생일 잔치. Mak Cik Rosnah가 케이크 초를 꽂고 있다",
 "id": "r0_life_a3"
 },
 {
 "ko": "생일 축하해요, 아줌마",
-"id": "Selamat ulang tahun, Bu"
+"id": "Selamat hari jadi, Mak Cik"
 },
 {
 "ko": "selamat = 축하",
-"id": "Selamat ulang tahun, Bu"
+"id": "Selamat hari jadi, Mak Cik"
 },
 {
 "ko": "고마워요, 아가",
@@ -461,27 +461,27 @@
 },
 {
 "ko": "몇 살이에요, 아줌마?",
-"id": "Umur berapa, Bu?"
+"id": "Umur berapa, Mak Cik?"
 },
 {
 "ko": "umur = 나이",
-"id": "Umur berapa, Bu?"
+"id": "Umur berapa, Mak Cik?"
 },
 {
 "ko": "비밀이에요, 헤헤",
-"id": "Rahasia, hehe"
+"id": "Rahsia, hehe"
 },
 {
-"ko": "rahasia = 비밀",
-"id": "Rahasia, hehe"
+"ko": "rahsia = 비밀",
+"id": "Rahsia, hehe"
 },
 {
 "ko": "초가 엄청 많네요",
-"id": "Lilinnya banyak sekali"
+"id": "Lilin banyak sangat"
 },
 {
 "ko": "lilin = 초",
-"id": "Lilinnya banyak sekali"
+"id": "Lilin banyak sangat"
 },
 {
 "ko": "그건 손주들 초예요",
@@ -496,16 +496,16 @@
 "id": "r0_love_a1"
 },
 {
-"ko": "동네 카페. 옆자리 Raka가 자꾸 쳐다보다 말을 건다",
+"ko": "동네 카페. 옆자리 Amir가 자꾸 쳐다보다 말을 건다",
 "id": "r0_love_a1"
 },
 {
 "ko": "이름이 뭐야?",
-"id": "Siapa nama kamu?"
+"id": "Siapa nama awak?"
 },
 {
 "ko": "siapa = 누구",
-"id": "Siapa nama kamu?"
+"id": "Siapa nama awak?"
 },
 {
 "ko": "내 이름은 {name}야",
@@ -517,35 +517,35 @@
 },
 {
 "ko": "이름 완전 예쁘다",
-"id": "Nama kamu cantik banget"
+"id": "Nama awak cantik sangat"
 },
 {
 "ko": "cantik = 예쁘다",
-"id": "Nama kamu cantik banget"
+"id": "Nama awak cantik sangat"
 },
 {
 "ko": "반가워. 너는 누구야?",
-"id": "Senang kenalan. Kamu siapa?"
+"id": "Seronok kenal awak. Awak siapa?"
 },
 {
-"ko": "senang = 기쁘다",
-"id": "Senang kenalan. Kamu siapa?"
+"ko": "seronok = 기쁘다",
+"id": "Seronok kenal awak. Awak siapa?"
 },
 {
-"ko": "라카, 바로 옆집이야",
-"id": "Raka, tetangga sebelah"
+"ko": "아미르, 바로 옆집이야",
+"id": "Amir, jiran sebelah"
 },
 {
-"ko": "tetangga = 이웃",
-"id": "Raka, tetangga sebelah"
+"ko": "jiran = 이웃",
+"id": "Amir, jiran sebelah"
 },
 {
 "ko": "매일 밤 노래하는 그 사람?",
-"id": "Yang nyanyi tiap malam?"
+"id": "Yang menyanyi setiap malam?"
 },
 {
-"ko": "nyanyi = 노래하다",
-"id": "Yang nyanyi tiap malam?"
+"ko": "menyanyi = 노래하다",
+"id": "Yang menyanyi setiap malam?"
 },
 {
 "ko": "너 좋아해?",
@@ -557,19 +557,19 @@
 },
 {
 "ko": "커피 좋아해?",
-"id": "Kamu suka kopi?"
+"id": "Awak suka kopi?"
 },
 {
 "ko": "suka = 좋아하다",
-"id": "Kamu suka kopi?"
+"id": "Awak suka kopi?"
 },
 {
 "ko": "나 완전 좋아해",
-"id": "Aku suka banget"
+"id": "Aku suka sangat"
 },
 {
 "ko": "aku = 나",
-"id": "Aku suka banget"
+"id": "Aku suka sangat"
 },
 {
 "ko": "나 단 차 좋아해",
@@ -581,11 +581,11 @@
 },
 {
 "ko": "나도 너 좋아해",
-"id": "Aku juga suka kamu"
+"id": "Aku pun suka awak"
 },
 {
-"ko": "juga = 도",
-"id": "Aku juga suka kamu"
+"ko": "pun = 도",
+"id": "Aku pun suka awak"
 },
 {
 "ko": "나 좋아해?",
@@ -593,99 +593,99 @@
 },
 {
 "ko": "차 말한 거야! 마실래?",
-"id": "Maksudnya teh! Mau?"
+"id": "Maksudnya teh! Nak?"
 },
 {
 "ko": "maksudnya = 라는 뜻",
-"id": "Maksudnya teh! Mau?"
+"id": "Maksudnya teh! Nak?"
 },
 {
 "ko": "새벽 다섯 시",
 "id": "r0_love_a3"
 },
 {
-"ko": "퇴근길 정류장. Dimas가 휴대폰 달력을 보며 묻는다",
+"ko": "퇴근길 정류장. Hafiz가 휴대폰 달력을 보며 묻는다",
 "id": "r0_love_a3"
 },
 {
 "ko": "내일 시간 있어?",
-"id": "Besok ada waktu?"
+"id": "Esok ada masa?"
 },
 {
-"ko": "besok = 내일",
-"id": "Besok ada waktu?"
+"ko": "esok = 내일",
+"id": "Esok ada masa?"
 },
 {
 "ko": "왜 물어?",
-"id": "Kenapa sih?"
+"id": "Kenapa, ada apa?"
 },
 {
 "ko": "같이 영화 보자",
-"id": "Nonton film bareng"
+"id": "Jom tengok filem sama-sama"
 },
 {
-"ko": "nonton = 보다",
-"id": "Nonton film bareng"
+"ko": "tengok = 보다",
+"id": "Jom tengok filem sama-sama"
 },
 {
 "ko": "몇 시야? 좋아",
-"id": "Jam berapa? Boleh"
+"id": "Pukul berapa? Boleh"
 },
 {
-"ko": "jam = 시간",
-"id": "Jam berapa? Boleh"
+"ko": "pukul = ~시",
+"id": "Pukul berapa? Boleh"
 },
 {
 "ko": "lima = 다섯",
-"id": "Jam lima pagi"
+"id": "Pukul lima pagi"
 },
 {
 "ko": "새벽 다섯 시 영화?",
-"id": "Film jam lima pagi?"
+"id": "Filem pukul lima pagi?"
 },
 {
-"ko": "film = 영화",
-"id": "Film jam lima pagi?"
+"ko": "filem = 영화",
+"id": "Filem pukul lima pagi?"
 },
 {
 "ko": "손님은 공짜",
 "id": "r0_travel_a1"
 },
 {
-"ko": "정류장. Pak Darto가 오토바이를 세우고 말을 건다",
+"ko": "정류장. Pak Cik Hamid가 오토바이를 세우고 말을 건다",
 "id": "r0_travel_a1"
 },
 {
 "ko": "이 버스 어디 가요?",
-"id": "Bus ini ke mana?"
+"id": "Bas ini ke mana?"
 },
 {
-"ko": "bus = 버스",
-"id": "Bus ini ke mana?"
+"ko": "bas = 버스",
+"id": "Bas ini ke mana?"
 },
 {
-"ko": "오젝 타세요",
-"id": "Naik ojek saja"
+"ko": "오토바이 타세요",
+"id": "Naik motosikal je"
 },
 {
 "ko": "naik = 타다",
-"id": "Naik ojek saja"
+"id": "Naik motosikal je"
 },
 {
 "ko": "저 버스 탈게요",
-"id": "Saya naik bus"
+"id": "Saya naik bas"
 },
 {
 "ko": "saya = 저",
-"id": "Saya naik bus"
+"id": "Saya naik bas"
 },
 {
-"ko": "오젝이 더 빨라요",
-"id": "Ojek lebih cepat"
+"ko": "오토바이가 더 빨라요",
+"id": "Motosikal lebih laju"
 },
 {
-"ko": "cepat = 빠르다",
-"id": "Ojek lebih cepat"
+"ko": "laju = 빠르다",
+"id": "Motosikal lebih laju"
 },
 {
 "ko": "얼마예요?",
@@ -693,11 +693,11 @@
 },
 {
 "ko": "손님은 공짜예요",
-"id": "Gratis untuk tamu"
+"id": "Percuma untuk tetamu"
 },
 {
-"ko": "gratis = 공짜",
-"id": "Gratis untuk tamu"
+"ko": "percuma = 공짜",
+"id": "Percuma untuk tetamu"
 },
 {
 "ko": "옆집 호텔",
@@ -709,11 +709,11 @@
 },
 {
 "ko": "체크인하고 싶어요",
-"id": "Saya mau check-in"
+"id": "Saya nak check-in"
 },
 {
 "ko": "check-in = 체크인",
-"id": "Saya mau check-in"
+"id": "Saya nak check-in"
 },
 {
 "ko": "예약 이름이 뭐예요?",
@@ -729,11 +729,11 @@
 },
 {
 "ko": "없어요. 방 번호는?",
-"id": "Tidak ada. Kamar nomor?"
+"id": "Tiada. Bilik nombor?"
 },
 {
-"ko": "kamar = 방",
-"id": "Tidak ada. Kamar nomor?"
+"ko": "bilik = 방",
+"id": "Tiada. Bilik nombor?"
 },
 {
 "ko": "여기 마와르 호텔 맞아요?",
@@ -752,863 +752,851 @@
 "id": "Hotel Mawar di sebelah"
 },
 {
-"ko": "셀카 한 장",
-"id": "r1_friends_a1"
+"ko": "슬픈 노래 취향",
+"id": "l1_20"
 },
 {
-"ko": "Raka 와 공원에서 셀카를 찍는데 사람이 자꾸 늘어난다",
-"id": "r1_friends_a1"
+"ko": "Nadia 와 좋아하는 음악을 서로 묻는 채팅",
+"id": "l1_20"
 },
 {
-"ko": "자, 사진 찍자! 크게 웃어 봐!",
-"id": "Yuk foto! Senyum lebar dong!"
+"ko": "슬픈 노래만 듣길래 실연했나 했더니 애인도 없이 그냥 취향이다",
+"id": "l1_20"
 },
 {
-"ko": "ayo = 자·하자(권유)",
-"id": "Yuk foto! Senyum lebar dong!"
+"ko": "어떤 (종류의) — 취향을 물을 때",
+"id": "yang macam mana"
 },
 {
-"ko": "오케이, 하나 둘 셋.",
-"id": "Oke, satu dua tiga."
+"ko": "막 헤어진 — 「baru + 동사」로 '막 ~했다'",
+"id": "baru putus"
 },
 {
-"ko": "어, 뒤에 아저씨가 끼었어.",
-"id": "Eh, bapak di belakang ikutan."
+"ko": "나도 해 보고 싶어졌어 — 상대 말에 끌릴 때",
+"id": "Aku pun nak cuba"
 },
 {
-"ko": "ikut = 따라·같이",
-"id": "Eh, bapak di belakang ikutan."
+"ko": "취미",
+"id": "l1_20"
 },
 {
-"ko": "그 사람 누구야?",
-"id": "Siapa sih orang itu?"
+"ko": "Nadia 는 어떤 노래 좋아해?",
+"id": "Nadia suka lagu yang macam mana?"
 },
 {
-"ko": "몰라! 강아지에 백 명까지!",
-"id": "Nggak tau! Anjing sama seratus orang!"
+"ko": "난 우울한 노래, 슬픈 게 좋아.",
+"id": "Aku suka lagu jiwang, yang sedih-sedih."
 },
 {
-"ko": "anjing = 개",
-"id": "Nggak tau! Anjing sama seratus orang!"
+"ko": "어, 너 애인이랑 헤어졌어?",
+"id": "Eh, kau baru putus dengan teman lelaki?"
 },
 {
-"ko": "왜 다들 오는 거야?",
-"id": "Kok semua orang datang?"
+"ko": "애인 자체가 없는데 뭐.",
+"id": "Teman lelaki pun aku tak ada."
 },
 {
-"ko": "우리 갑자기 셀럽 됐어!",
-"id": "Kita jadi seleb deh!"
+"ko": "그럼 왜 슬픈 노래를 들어?",
+"id": "Habis tu kenapa dengar lagu sedih?"
 },
 {
-"ko": "minta = 달라고 하다",
-"id": "Kita jadi seleb deh!"
+"ko": "따뜻한 차 마시면서 들으면 좋거든.",
+"id": "Best dengar sambil minum teh panas."
 },
 {
-"ko": "한 곡 더",
-"id": "r1_friends_a2"
+"ko": "나도 한번 들어 보고 싶네.",
+"id": "Aku pun nak cuba."
 },
 {
-"ko": "Raka 네 원룸에서 둘이 노래방 앱을 켰다. 벽이 얇다",
-"id": "r1_friends_a2"
+"ko": "휴지부터 준비해.",
+"id": "Sediakan tisu dulu ya."
 },
 {
-"ko": "자, 나랑 듀엣 노래하자!",
-"id": "Yuk nyanyi duet sama gue dong!"
+"ko": "엄마 손 꼭 잡고",
+"id": "l1_21"
 },
 {
-"ko": "ayo = 자·하자 · dan = 그리고",
-"id": "Yuk nyanyi duet sama gue dong!"
+"ko": "Hafiz 와 요즘 보는 드라마·영화 얘기를 하는 채팅",
+"id": "l1_21"
 },
 {
-"ko": "오케이. 너 목소리 좋긴 해?",
-"id": "Oke. Suara lo bagus nggak?"
+"ko": "살인 사건 드라마를 본다던 Hafiz, 무서운 장면에서는 눈 감고 엄마 손을 잡는다",
+"id": "l1_21"
 },
 {
-"ko": "가수보다 낫지, 하하하!",
-"id": "Lebih bagus dari penyanyi, hahaha!"
+"ko": "무섭겠다! — 「형용사 + lah」로 '~하겠다' 하고 맞장구칠 때",
+"id": "Seram lah!"
 },
 {
-"ko": "lebih = 더",
-"id": "Lebih bagus dari penyanyi, hahaha!"
+"ko": "이런, 이렇게 — 눈앞의 것을 가리키며",
+"id": "macam ni"
 },
 {
-"ko": "아이고 내 귀! 일단 멈춰!",
-"id": "Aduh, telinga gue! Stop dulu!"
+"ko": "훨씬 더 용감해 — 「jauh lebih + 형용사」로 '훨씬 더'",
+"id": "jauh lebih berani"
 },
 {
-"ko": "dulu = 먼저·일단",
-"id": "Aduh, telinga gue! Stop dulu!"
+"ko": "Hafiz 는 요즘 무슨 드라마 봐?",
+"id": "Hafiz tengah tengok drama apa sekarang?"
 },
 {
-"ko": "왜 이웃이 계속 두드려?",
-"id": "Kenapa sih tetangga ketok terus?"
+"ko": "탐정 드라마, 살인 사건 얘기야.",
+"id": "Drama detektif, pasal kes pembunuhan."
 },
 {
-"ko": "우리 조용히 하래.",
-"id": "Mereka bilang kami harus diam."
+"ko": "무섭겠다! 혼자 볼 수 있어?",
+"id": "Seram lah! Kau berani tengok sendiri?"
 },
 {
-"ko": "mereka = 그들 · kami = 우리(상대 제외) · harus = ~해야 한다",
-"id": "Mereka bilang kami harus diam."
+"ko": "아니. 엄마랑 같이 봐.",
+"id": "Tak. Aku tengok dengan mak."
 },
 {
-"ko": "안 돼! 더 크게!",
-"id": "Nggak bisa! Lebih kenceng lagi!"
+"ko": "어머니가 이런 드라마 좋아하셔?",
+"id": "Mak kau suka drama macam ni?"
 },
 {
-"ko": "bisa = 할 수 있다 · untuk = ~위해",
-"id": "Nggak bisa! Lebih kenceng lagi!"
+"ko": "엄청 좋아하셔. 나보다 훨씬 겁이 없어.",
+"id": "Suka sangat. Dia jauh lebih berani."
 },
 {
-"ko": "사테 열 개",
-"id": "r1_friends_a3"
+"ko": "그럼 넌 무서운 장면에서 뭐 해?",
+"id": "Habis tu kau buat apa masa adegan seram?"
 },
 {
-"ko": "저녁 캠퍼스. Nadia 가 먼저 「너희 어디 가?」 하고 끼어든다",
-"id": "r1_friends_a3"
+"ko": "눈 감고, 엄마 손 잡아.",
+"id": "Tutup mata, pegang tangan mak."
 },
 {
-"ko": "너희 오늘 밤 어디 가?",
-"id": "Kalian mau ke mana sih malem ini?"
+"ko": "매운 건 못 먹어요",
+"id": "l1_22"
 },
 {
-"ko": "kalian = 너희",
-"id": "Kalian mau ke mana sih malem ini?"
+"ko": "Ayu 가 좋아하는 음식과 못 먹는 음식을 묻는 채팅",
+"id": "l1_22"
 },
 {
-"ko": "야시장. 같이 가자?",
-"id": "Ke pasar malam. Mau ikut yuk?"
+"ko": "매운 걸 연습하자는 말에 「넌 우유나 준비해」",
+"id": "l1_22"
 },
 {
-"ko": "ikut = 따라가다",
-"id": "Ke pasar malam. Mau ikut yuk?"
+"ko": "난 못 버텨 — 맵거나 힘든 걸 감당 못 할 때",
+"id": "Aku tak tahan"
 },
 {
-"ko": "완전 갈래! 근데 나 돈 없어.",
-"id": "Mau banget! Tapi aku gak punya duit."
+"ko": "설마? — 믿기 어려운 말을 들었을 때",
+"id": "Biar betul?"
 },
 {
-"ko": "gak = 안(구어)",
-"id": "Mau banget! Tapi aku gak punya duit."
+"ko": "지금부터 — 바로 시작하자고 할 때",
+"id": "dari sekarang"
 },
 {
-"ko": "괜찮아. 내가 쏠게.",
-"id": "Enggak apa-apa. Aku traktir deh."
+"ko": "{name} 는 무슨 음식이 제일 좋아?",
+"id": "{name} paling suka makanan apa?"
 },
 {
-"ko": "enggak = 안(구어)",
-"id": "Enggak apa-apa. Aku traktir deh."
+"ko": "닭꼬치. 진짜 사랑해!",
+"id": "Satay ayam. Aku suka gila!"
 },
 {
-"ko": "진짜? 나 사테 열 개에 아이스티 두 잔!",
-"id": "Benar? Aku makan sate sepuluh, es teh dua!"
+"ko": "그럼 못 먹는 건?",
+"id": "Kalau yang tak boleh makan?"
 },
 {
-"ko": "benar = 정말",
-"id": "Benar? Aku makan sate sepuluh, es teh dua!"
+"ko": "매운 거. 난 못 버텨.",
+"id": "Yang pedas. Aku tak tahan."
 },
 {
-"ko": "열 개? 너 혼자?",
-"id": "Sepuluh? Untuk kamu sendiri?"
+"ko": "설마? 보통 삼발도 안 돼?",
+"id": "Biar betul? Sambal biasa pun tak boleh?"
 },
 {
-"ko": "untuk = ~을 위해",
-"id": "Sepuluh? Untuk kamu sendiri?"
+"ko": "안 돼. 입에 바로 불이 나.",
+"id": "Tak boleh. Mulut aku terus terbakar."
 },
 {
-"ko": "나 혼자. 넌 밥만 먹어.",
-"id": "Untuk aku sendiri. Kamu makan nasi saja."
+"ko": "지금부터 연습 시작하자.",
+"id": "Mula latihan dari sekarang, jom."
 },
 {
-"ko": "saja = ~만",
-"id": "Untuk aku sendiri. Kamu makan nasi saja."
+"ko": "좋아, 대신 넌 우유 준비해.",
+"id": "Boleh, tapi kau sediakan susu ya."
 },
 {
-"ko": "카페 구석 자리. Nadia 가 「비밀 하나 말해 줄게」 하고 끌어당긴다",
-"id": "r1_friends_a4"
+"ko": "다섯 번 달리는 이유",
+"id": "l1_23"
 },
 {
-"ko": "이리 와. 비밀 하나 말할게.",
-"id": "Sini dong. Aku mau bilang rahasia."
+"ko": "Amir 와 운동을 하는지, 얼마나 자주 하는지 묻는 채팅",
+"id": "l1_23"
 },
 {
-"ko": "비밀? 내가 알면 안 되는 거면?",
-"id": "Rahasia? Kalau aku tak boleh tahu?"
+"ko": "일주일에 다섯 번 달린다더니 앞 가게에서 멈춰 튀김을 산다",
+"id": "l1_23"
 },
 {
-"ko": "kalau = 만약",
-"id": "Rahasia? Kalau aku tak boleh tahu?"
+"ko": "일주일에 다섯 번 — 「횟수 + kali + 기간」으로 얼마나 자주인지",
+"id": "lima kali seminggu"
 },
 {
-"ko": "siapa-siapa = 아무도(중첩)",
-"id": "Jangan bilang siapa-siapa ya."
+"ko": "사실은 — 속사정을 털어놓을 때",
+"id": "Sebenarnya"
 },
 {
-"ko": "알았어. 입 꽉 다물게.",
-"id": "Baik. Aku tutup mulut rapat."
+"ko": "아 그렇구나 — 가볍게 받는 맞장구",
+"id": "Oh macam tu"
 },
 {
-"ko": "baik = 알겠다 · tutup mulut = 입을 다물다",
-"id": "Baik. Aku tutup mulut rapat."
+"ko": "Amir 는 운동 좋아해?",
+"id": "Amir suka sukan tak?"
 },
 {
-"ko": "Raka 랑 Dimas 는 벌써 먼저 알고 있었어!",
-"id": "Raka dan Dimas sudah tahu duluan!"
+"ko": "좋아해. 일주일에 다섯 번 달려.",
+"id": "Suka. Aku lari lima kali seminggu."
 },
 {
-"ko": "dan = 그리고",
-"id": "Raka dan Dimas sudah tahu duluan!"
+"ko": "진짜? 너 엄청 부지런하다!",
+"id": "Betul ke? Rajin betul kau!"
 },
 {
-"ko": "걔들이 알아? 진짜?",
-"id": "Mereka tahu? Benar?"
+"ko": "사실은 의사가 시켜서 하는 거야.",
+"id": "Sebenarnya doktor yang suruh."
 },
 {
-"ko": "mereka = 그들",
-"id": "Mereka tahu? Benar?"
+"ko": "아 그래. 멀리 달려?",
+"id": "Oh macam tu. Jauh ke larinya?"
 },
 {
-"ko": "우리 다 알아. 너만 아직 몰라.",
-"id": "Kami semua tahu. Cuma kamu belum."
+"ko": "앞 가게까지 가서 멈춰.",
+"id": "Sampai kedai depan, lepas tu berhenti."
 },
 {
-"ko": "kami = 우리(듣는 사람 제외)",
-"id": "Kami semua tahu. Cuma kamu belum."
+"ko": "어, 뭐 하려고 멈춰?",
+"id": "Eh, berhenti nak buat apa?"
 },
 {
-"ko": "그럼 이 비밀이… 나 얘기야?!",
-"id": "Jadi rahasia ini tentang aku?!"
+"ko": "튀김 사려고. 내 다리도 상은 받아야지.",
+"id": "Beli pisang goreng. Kaki aku perlu hadiah."
 },
 {
-"ko": "tentang = ~에 대한",
-"id": "Jadi rahasia ini tentang aku?!"
+"ko": "내일의 외출",
+"id": "l1_24"
 },
 {
-"ko": "음성 메시지",
-"id": "r1_friends_c1"
+"ko": "Nadia 와 쉬는 날 보통 뭐 하는지 주고받는 채팅",
+"id": "l1_24"
 },
 {
-"ko": "Raka 와의 채팅. 음성 메시지를 보냈는데 엉뚱한 방으로 갔다",
-"id": "r1_friends_c1"
+"ko": "드디어 외출한다던 Nadia 의 목적지는 문 앞 택배",
+"id": "l1_24"
 },
 {
-"ko": "야, 오늘 밤 되는 거지?",
-"id": "Bro, nanti malem jadi dong?"
+"ko": "보통 뭐 해 — 평소 습관을 물을 때",
+"id": "selalunya buat apa"
 },
 {
-"ko": "jadi = (약속이) 그대로 하다",
-"id": "Bro, nanti malem jadi dong?"
+"ko": "전혀, 아예 — 부정을 강하게 할 때 뒤에 붙여",
+"id": "langsung"
 },
 {
-"ko": "되지! 음성 메시지 보낼게.",
-"id": "Jadi! Gue kirim pesan suara ya."
+"ko": "와, 웬일이야! — 평소와 다른 모습을 봤을 때",
+"id": "Wah, jarang betul!"
 },
 {
-"ko": "pesan suara = 음성 메시지",
-"id": "Jadi! Gue kirim pesan suara ya."
+"ko": "Nadia, 쉬는 날엔 보통 뭐 해?",
+"id": "Nadia, kalau cuti selalunya buat apa?"
 },
 {
-"ko": "🎤 (음성 메시지 0:42)",
-"id": "🎤 (pesan suara 0:42)"
+"ko": "그냥 누워 있어, 손에 리모컨 들고.",
+"id": "Baring je, remote di tangan."
 },
 {
-"ko": "미쳤다, 그거 회사 단톡에 갔어!! 다들 들었어 ㅋㅋ 😂",
-"id": "Gila, itu masuk grup kantor!! Semua denger wkwk 😂"
+"ko": "집 밖엔 아예 안 나가?",
+"id": "Tak keluar rumah langsung?"
 },
 {
-"ko": "grup = 단톡방",
-"id": "Gila, itu masuk grup kantor!! Semua denger wkwk 😂"
+"ko": "거의 안 나가. 이번 달엔 딱 한 번.",
+"id": "Jarang. Bulan ni baru sekali."
 },
 {
-"ko": "뭐?! 내가 너한테 노래한 건데!",
-"id": "HAH?! Gue nyanyi buat lo!"
+"ko": "작년부터 쭉 이랬어?",
+"id": "Dah dari tahun lepas macam ni?"
 },
 {
-"ko": "isinya = 그 내용",
-"id": "HAH?! Gue nyanyi buat lo!"
+"ko": "응. 근데 내일은 나갈 거야.",
+"id": "Ya. Tapi esok aku nak keluar."
 },
 {
-"ko": "너네 사장님이 벌써 \"목소리 좋네\" 답했어 ㅋㅋ",
-"id": "Bos lo udah balas \"Suaranya bagus\" wkwk"
+"ko": "와, 웬일이야! 어디 가는데?",
+"id": "Wah, jarang betul! Nak ke mana?"
 },
 {
-"ko": "udah = 벌써(sudah 구어)",
-"id": "Bos lo udah balas \"Suaranya bagus\" wkwk"
+"ko": "문 앞에, 택배 가지러.",
+"id": "Ke depan pintu, ambil parcel."
 },
 {
-"ko": "나 나라 옮기고 싶다.",
-"id": "Gue mau pindah negara deh."
+"ko": "바다에 가려면",
+"id": "l1_25"
 },
 {
-"ko": "pindah = 옮기다·이사하다",
-"id": "Gue mau pindah negara deh."
+"ko": "Hafiz 와 가 보고 싶은 곳을 얘기하는 채팅",
+"id": "l1_25"
 },
 {
-"ko": "네, 네, 네",
-"id": "r1_life_a1"
+"ko": "같이 바다에 가자던 Hafiz 의 저금은 코코넛 주스 한 잔 값",
+"id": "l1_25"
 },
 {
-"ko": "편의점 계산대. 물 한 병 사러 왔는데 점원이 묻는 말에 다 「네」라고 했다",
-"id": "r1_life_a1"
+"ko": "마음이 편해져 — 「buat + 형용사」로 '~하게 만든다'",
+"id": "buat hati tenang"
 },
 {
-"ko": "봉투 필요하세요?",
-"id": "Mau kantong nggak, Kak?"
+"ko": "그럼, 그렇다면 — 상대 말을 받아 제안할 때",
+"id": "Kalau macam tu"
 },
 {
-"ko": "pakai = 쓰다·사용하다",
-"id": "Mau kantong nggak, Kak?"
+"ko": "같이 가다 — 함께 가자고 할 때",
+"id": "pergi sama-sama"
 },
 {
-"ko": "네.",
-"id": "Iya, Kak."
+"ko": "Hafiz 는 어디로 제일 놀러 가고 싶어?",
+"id": "Hafiz paling nak bercuti ke mana?"
 },
 {
-"ko": "iya = 네(ya 보다 부드러움)",
-"id": "Iya, Kak."
+"ko": "한적한 바닷가, 마음이 편해지거든.",
+"id": "Ke pantai yang sunyi, buat hati tenang."
 },
 {
-"ko": "영수증도 드릴까요?",
-"id": "Struknya mau diambil?"
+"ko": "바다에 자주 가?",
+"id": "Kau selalu ke pantai, ya?"
 },
 {
-"ko": "struk = 영수증",
-"id": "Struknya mau diambil?"
+"ko": "거의 못 가. 휴가도 필요하고 돈도 필요해서.",
+"id": "Jarang. Perlu cuti, perlu duit juga."
 },
 {
-"ko": "프로모 있어요, 하나 사면 하나 공짜. 하실래요?",
-"id": "Ada promo, beli satu gratis satu. Mau?"
+"ko": "나도. 나도 바다 보고 싶다.",
+"id": "Sama. Aku pun nak tengok laut."
 },
 {
-"ko": "gratis = 무료",
-"id": "Ada promo, beli satu gratis satu. Mau?"
+"ko": "그럼 우리 같이 가자.",
+"id": "Kalau macam tu, kita pergi sama-sama."
 },
 {
-"ko": "네! 공짜 완전 많이요! 어?",
-"id": "Iya! Gratis banyak banget! Eh?"
+"ko": "좋아! 모아 둔 돈은 충분해?",
+"id": "Boleh! Simpanan kau dah cukup?"
 },
 {
-"ko": "총 20만 루피아예요.",
-"id": "Totalnya dua ratus ribu, Kak."
+"ko": "코코넛 주스 살 만큼은 돼.",
+"id": "Cukup untuk beli air kelapa."
 },
 {
-"ko": "dua ratus ribu = 이십만",
-"id": "Totalnya dua ratus ribu, Kak."
+"ko": "이름 뜻이 예쁘다",
+"id": "l1_01"
 },
 {
-"ko": "왜 비싸요? 생수만 샀어요!",
-"id": "Kok mahal? Air doang, Kak!"
+"ko": "언어교류 앱에서 처음 연결된 Ayu 와 첫 인사를 주고받는 채팅",
+"id": "l1_01"
 },
 {
-"ko": "air mineral = 생수",
-"id": "Kok mahal? Air doang, Kak!"
+"ko": "이름 뜻을 사전에서 찾아 온 학습자의 「사전이 거짓말은 안 했네요」 한마디에 Ayu 가 부끄러워한다",
+"id": "l1_01"
 },
 {
-"ko": "아무거나",
-"id": "r1_life_a2"
+"ko": "처음 뵙겠습니다, 반가워요 — 처음 인사할 때 쓰는 굳은 말",
+"id": "salam perkenalan"
 },
 {
-"ko": "Bu Sri 의 와룽. 메뉴가 너무 많아 「아무거나요」라고 했더니",
-"id": "r1_life_a2"
+"ko": "괜찮아요 — 상대가 미안해하거나 걱정할 때",
+"id": "Tak apa"
 },
 {
-"ko": "오늘은 뭐 먹을래요?",
-"id": "Hari ini mau makan apa, Kak?"
+"ko": "천천히 해요 — 서두르지 말라고 다독일 때",
+"id": "perlahan-lahan je"
 },
 {
-"ko": "hari ini = 오늘",
-"id": "Hari ini mau makan apa, Kak?"
+"ko": "첫 인사",
+"id": "l1_01"
 },
 {
-"ko": "아무거나요, 아주머니. 다 맛있어요.",
-"id": "Apa aja, Bu. Semuanya enak kok."
+"ko": "안녕하세요 {name} 님, 반가워요!",
+"id": "Hai {name}, salam perkenalan!"
 },
 {
-"ko": "apa saja = 아무거나",
-"id": "Apa aja, Bu. Semuanya enak kok."
+"ko": "안녕하세요 Ayu 님, 저도 알게 돼서 반가워요.",
+"id": "Helo Ayu, gembira berkenalan dengan awak juga."
 },
 {
-"ko": "알겠어요, 아무거나요.",
-"id": "Oke deh, apa aja ya."
+"ko": "말레이어 벌써 엄청 잘하시네요!",
+"id": "Bahasa Melayu awak dah bagus sangat!"
 },
 {
-"ko": "여기요! 닭 생선 두부 템페 채소 달걀 다요!",
-"id": "Nih! Ayam ikan tahu tempe sayur telur semua!"
+"ko": "고마워요, 근데 아직 모르는 게 많아요.",
+"id": "Terima kasih, tapi banyak lagi saya tak faham."
 },
 {
-"ko": "(접시가 계속 나온다)",
-"id": "Nih! Ayam ikan tahu tempe sayur telur semua!"
+"ko": "괜찮아요, 천천히 배우면 돼요.",
+"id": "Tak apa, belajar perlahan-lahan je."
 },
 {
-"ko": "아주머니! 이거 열 명분이에요!",
-"id": "Bu! Ini buat sepuluh orang!"
+"ko": "아 맞다, Ayu 는 예쁘다는 뜻이죠?",
+"id": "Eh ya, Ayu tu maksudnya cantik, kan?"
 },
 {
-"ko": "orang = 사람",
-"id": "Bu! Ini buat sepuluh orang!"
+"ko": "어떻게 바로 알았어요? 더 부끄러워지네요.",
+"id": "Macam mana awak tahu? Saya makin malu."
 },
 {
-"ko": "아무거나라며. 다 먹어요!",
-"id": "Kamu bilang apa aja. Habisin dong!"
+"ko": "사전에 나온 게 맞았네요.",
+"id": "Rupa-rupanya isi kamus tu betul."
 },
 {
-"ko": "habiskan = 다 먹다",
-"id": "Kamu bilang apa aja. Habisin dong!"
+"ko": "볶음밥 때문에 배워요",
+"id": "l1_02"
 },
 {
-"ko": "저 보기만 해도 배불러요.",
-"id": "Saya udah kenyang liat doang."
+"ko": "언어교류 앱에서 Amir 가 왜 말레이어를 배우는지 물어보는 채팅",
+"id": "l1_02"
 },
 {
-"ko": "kenyang = 배부르다",
-"id": "Saya udah kenyang liat doang."
+"ko": "또래 남자인 Amir 를 「Mak Cik」라고 불렀다가, 사과하면서 이번엔 「Pak Cik」이라고 부른다",
+"id": "l1_02"
 },
 {
-"ko": "공짜 아니었어",
-"id": "r1_life_a3"
+"ko": "진짜요? — 믿기지 않는 말을 들었을 때 되묻는 말",
+"id": "Serius?"
 },
 {
-"ko": "Bu Sri 의 와룽. 아주머니가 오늘은 돈 내지 말라고 한다",
-"id": "r1_life_a3"
+"ko": "그렇긴 하네요 — 상대 말에 일부 수긍할 때",
+"id": "Betul juga"
 },
 {
-"ko": "얘야, 오늘은 뭐 먹을래?",
-"id": "Nak, mau makan apa hari ini?"
+"ko": "앗, 죄송해요 — 실수를 깨닫고 바로 사과할 때",
+"id": "Aduh, maaf ya"
 },
 {
-"ko": "Nak = (아이·젊은이를 부를 때) 얘야",
-"id": "Nak, mau makan apa hari ini?"
+"ko": "{name} 님, 말레이어를 배우는 이유가 뭐예요?",
+"id": "{name}, apa sebab belajar bahasa Melayu?"
 },
 {
-"ko": "나시고렝 매운 거 하나요, 아주머니.",
-"id": "Nasi goreng pedas satu, Bu."
+"ko": "나시고렝을 정말 좋아하거든요.",
+"id": "Sebab saya sangat suka nasi goreng."
 },
 {
-"ko": "yang = ~한 것",
-"id": "Nasi goreng pedas satu, Bu."
+"ko": "진짜요? 목표가 그게 다예요?",
+"id": "Serius? Itu je tujuannya?"
 },
 {
-"ko": "여기, 많이 먹어.",
-"id": "Nih, makan banyak-banyak ya."
+"ko": "맞아요, 나중에 여행 가면 직접 주문해 보고 싶어서요.",
+"id": "Betul, nak cuba pesan sendiri masa bercuti nanti."
 },
 {
-"ko": "고마워요, 아주머니. 얼마예요?",
-"id": "Makasih, Bu. Berapa harganya?"
+"ko": "진짜 빨리 배우시네요, 벌써 이렇게 술술 하시고.",
+"id": "Cepat betul awak belajar, dah lancar macam ni."
 },
 {
-"ko": "terima kasih = 고맙습니다",
-"id": "Makasih, Bu. Berapa harganya?"
+"ko": "아니에요, 오히려 아직 자주 틀려요.",
+"id": "Taklah, saya masih selalu salah."
 },
 {
-"ko": "돈 안 내도 돼. 내 자식 같아서.",
-"id": "Nggak usah bayar. Kayak anak sendiri."
+"ko": "그렇긴 해요, 아까 저를 「아주머니」라고 부르셨거든요.",
+"id": "Betul juga, tadi awak panggil saya Mak Cik."
 },
 {
-"ko": "seperti = ~같이 · anak = 아이·자식",
-"id": "Nggak usah bayar. Kayak anak sendiri."
+"ko": "앗, 죄송해요, Amir 아저씨!",
+"id": "Aduh, maaf ya, Pak Cik Amir!"
 },
 {
-"ko": "와, 아주머니 정말 좋으시네요!",
-"id": "Wah, Bu baik banget sih!"
+"ko": "지금 몇 시예요",
+"id": "l1_03"
 },
 {
-"ko": "baik = 좋다·착하다 · sekali = 매우",
-"id": "Wah, Bu baik banget sih!"
+"ko": "언어교류 앱에서 Nadia 와 서로 사는 곳·지금 시간을 묻는 채팅",
+"id": "l1_03"
 },
 {
-"ko": "어, 근데 어제 거는 아직 안 냈잖아!",
-"id": "Eh, tapi kemarin belum bayar lho!"
+"ko": "채팅에 빠져 있던 Nadia 가 내릴 정류장을 지나쳐 버린다",
+"id": "l1_03"
 },
 {
-"ko": "di- = ~되다(수동)",
-"id": "Eh, tapi kemarin belum bayar lho!"
+"ko": "가는 길이에요, 이동 중이에요 — 지금 밖에서 움직이고 있다고 할 때",
+"id": "tengah dalam perjalanan"
 },
 {
-"ko": "양파 열 개",
-"id": "r1_life_a4"
+"ko": "조심해서 가요 — 헤어지거나 길 가는 사람에게 하는 인사",
+"id": "Hati-hati ya"
 },
 {
-"ko": "Bu Sri 의 와룽 부엌. 아주머니가 「쉬워요」 하며 칼을 건넨다",
-"id": "r1_life_a4"
+"ko": "잠깐만요 — 말을 끊고 잠시 기다려 달라고 할 때",
+"id": "tunggu sebentar"
 },
 {
-"ko": "자, 아줌마 요리 좀 도와줘요!",
-"id": "Ayo, bantu Ibu masak dong!"
+"ko": "Nadia 님은 지금 어디 살아요?",
+"id": "Nadia sekarang tinggal di mana?"
 },
 {
-"ko": "ayo = 자·하자",
-"id": "Ayo, bantu Ibu masak dong!"
+"ko": "쿠알라룸푸르요. 지금 가는 길이에요.",
+"id": "Di Kuala Lumpur. Tengah dalam perjalanan ni."
 },
 {
-"ko": "저 요리 못 해요, 아주머니.",
-"id": "Saya tak bisa masak, Bu."
+"ko": "거기는 지금 몇 시예요?",
+"id": "Sekarang kat sana pukul berapa?"
 },
 {
-"ko": "tak = 안·못(tidak 줄임)",
-"id": "Saya tak bisa masak, Bu."
+"ko": "저녁 일곱 시요, 이제 막 회사에서 돌아가는 길이에요.",
+"id": "Pukul tujuh malam, baru balik dari pejabat."
 },
 {
-"ko": "쉽잖아요? 양파만 썰어요.",
-"id": "Gampang kan? Potong bawang saja."
+"ko": "혼자 가는 거예요? 조심해서 가요.",
+"id": "Balik seorang? Hati-hati ya."
 },
 {
-"ko": "kan = ~잖아",
-"id": "Gampang kan? Potong bawang saja."
+"ko": "네, 고마워요. 어, 잠깐만요!",
+"id": "Ya, terima kasih. Eh, tunggu sebentar!"
 },
 {
-"ko": "아주머니… 눈이 너무 울어요!",
-"id": "Bu... mata saya menangis banget!"
+"ko": "어머, 내릴 정류장을 지나쳤어요!",
+"id": "Alamak, saya terlepas perhentian bas!"
 },
 {
-"ko": "meN-tangis = 울다",
-"id": "Bu... mata saya menangis banget!"
+"ko": "자, 일단 내려요, 그러고 나서 다시 얘기해요.",
+"id": "Jom, turun dulu je, nanti sembang lagi."
 },
 {
-"ko": "우는 거 아니에요. 양파 때문이지!",
-"id": "Itu bukan menangis. Itu bawang kok!"
+"ko": "결혼사진 예약",
+"id": "l1_04"
 },
 {
-"ko": "아주머니, 양파 다 썰었어요.",
-"id": "Bu, bawangnya sudah habis."
+"ko": "언어교류 앱에서 Hafiz 와 하는 일·공부를 서로 소개하는 채팅",
+"id": "l1_04"
 },
 {
-"ko": "habis = 다 떨어지다",
-"id": "Bu, bawangnya sudah habis."
+"ko": "결혼사진부터 예약해 놓고 정작 결혼할 사람은 「나중에 알아서」 구하겠다고 한다",
+"id": "l1_04"
 },
 {
-"ko": "좋아요! 눈이 울어요? 스무 개 더 썰어요!",
-"id": "Bagus! Mata menangis? Potong dua puluh lagi, ya!"
+"ko": "와, 멋있다! — 상대의 일이나 물건에 감탄할 때",
+"id": "Wah, hebat!"
 },
 {
-"ko": "아저씨 아니에요",
-"id": "r1_life_a5"
+"ko": "일은 어때요? — 상대의 일이 할 만한지 물을 때",
+"id": "Kerja tu macam mana?"
 },
 {
-"ko": "동네 시장. 처음 보는 가게 주인에게 호칭을 잘못 불렀는데 주인이 못 들은 척한다",
-"id": "r1_life_a5"
+"ko": "그건 제가 나중에 알아서 할게요 — 당장은 미뤄 두겠다고 할 때",
+"id": "nanti saya uruskan"
 },
 {
-"ko": "아저씨, 이거 얼마예요?",
-"id": "Pak, ini berapa ya?"
+"ko": "안녕하세요, {name} 님. 무슨 일 하세요?",
+"id": "Selamat malam, {name}. Kerja apa?"
 },
 {
-"ko": "응? 안 들리는데요.",
-"id": "Hah? Saya tidak dengar kok."
+"ko": "저는 아직 대학생이에요. Hafiz 님은요?",
+"id": "Saya masih pelajar universiti. Hafiz pula?"
 },
 {
-"ko": "dengar = 듣다",
-"id": "Hah? Saya tidak dengar kok."
+"ko": "사진작가예요, 주로 결혼식 사진을 찍어요.",
+"id": "Saya jurugambar, selalunya ambil gambar kahwin."
 },
 {
-"ko": "죄송해요, 아주머니! 이거 얼마예요?",
-"id": "Maaf, Bu! Ini berapa, Bu?"
+"ko": "와, 멋있다! 일은 어때요?",
+"id": "Wah, hebat! Kerja tu macam mana?"
 },
 {
-"ko": "maaf = 죄송·실례 · Bu = 아주머니",
-"id": "Maaf, Bu! Ini berapa, Bu?"
+"ko": "결과물을 보면 피곤이 싹 사라져요.",
+"id": "Penat hilang kalau dah tengok hasilnya."
 },
 {
-"ko": "자, 이제 들리네요. 오천!",
-"id": "Nah, sekarang saya dengar. Lima ribu!"
+"ko": "나중에 제 결혼식 사진도 찍어 주세요!",
+"id": "Nanti tolong ambil gambar kahwin saya ya!"
 },
 {
-"ko": "nah = 자·거봐",
-"id": "Nah, sekarang saya dengar. Lima ribu!"
+"ko": "당연히 되죠. 결혼할 분은 있어요?",
+"id": "Boleh sangat. Dah ada bakal pasangan?"
 },
 {
-"ko": "어떻게 내야 돼요, 아주머니?",
-"id": "Bagaimana saya harus bayar, Bu?"
+"ko": "아직 없어요, 그건 제가 나중에 알아서 할게요.",
+"id": "Belum ada, itu nanti saya uruskan."
 },
 {
-"ko": "bagaimana = 어떻게 · harus = ~해야 한다",
-"id": "Bagaimana saya harus bayar, Bu?"
+"ko": "머리 위의 고양이",
+"id": "l1_05"
 },
 {
-"ko": "먼저 웃는 얼굴로 내요.",
-"id": "Bayar dengan senyum dulu deh."
+"ko": "Ayu 가 프로필 사진 속 고양이를 보고 말을 거는 채팅",
+"id": "l1_05"
 },
 {
-"ko": "dengan = ~로",
-"id": "Bayar dengan senyum dulu deh."
+"ko": "프로필 사진만 그런 줄 알았는데, 채팅하는 지금도 고양이가 머리 위에 있다",
+"id": "l1_05"
 },
 {
-"ko": "네, 이렇게요?",
-"id": "Baik, Bu, begini ya?"
+"ko": "귀엽죠? — 상대의 맞장구를 바라며 물을 때",
+"id": "Comel, kan?"
 },
 {
-"ko": "begini = 이렇게",
-"id": "Baik, Bu, begini ya?"
+"ko": "너무 귀여워요! — 귀여운 것을 보고 바로 나오는 말",
+"id": "Comel sangat!"
 },
 {
-"ko": "오천 더 얹어야 딱 좋네.",
-"id": "Ditambahi lima ribu lagi. Baru bagus."
+"ko": "그제야 내려와요 — 「baru + 동사」로 '그때서야 ~한다'",
+"id": "baru turun"
 },
 {
-"ko": "di-tambah-i = 더해지다(접사)",
-"id": "Ditambahi lima ribu lagi. Baru bagus."
+"ko": "프로필 사진에 있는 거, 키우시는 고양이예요?",
+"id": "Itu kucing awak dalam gambar profil?"
 },
 {
-"ko": "토요일마다 온 이유",
-"id": "r1_love_a1"
+"ko": "맞아요, 이름은 모찌예요. 귀엽죠?",
+"id": "Betul, namanya Mochi. Comel, kan?"
 },
 {
-"ko": "단골 카페, Ayu 가 먼저 옆자리에 앉으며 말을 건다",
-"id": "r1_love_a1"
+"ko": "너무 귀여워요! 어떻게 머리 위에 있어요?",
+"id": "Comel sangat! Macam mana boleh atas kepala?"
 },
 {
-"ko": "이 자리 비었어요?",
-"id": "Kursinya kosong nggak, Kak?"
+"ko": "거기서 도무지 안 내려오려고 해요.",
+"id": "Dia tak nak turun-turun dari situ."
 },
 {
-"ko": "kosong = 비어 있다",
-"id": "Kursinya kosong nggak, Kak?"
+"ko": "그럼 언제 내려와요?",
+"id": "Habis tu, bila dia nak turun?"
 },
 {
-"ko": "네, 비었어요. 앉으세요.",
-"id": "Iya, kosong. Silakan Kak."
+"ko": "밥을 주고 나야 내려와요.",
+"id": "Kalau dah bagi makan, baru turun."
 },
 {
-"ko": "silakan = 어서 ~하세요(권유)",
-"id": "Iya, kosong. Silakan Kak."
+"ko": "지금 고양이는 어디 있는데요?",
+"id": "Sekarang kucing tu kat mana?"
 },
 {
-"ko": "고마워요. 여기 자주 와요?",
-"id": "Makasih Kak. Sering ke sini?"
+"ko": "아직도 제 머리 위에 있어요.",
+"id": "Masih atas kepala saya ni."
 },
 {
-"ko": "makasih = 고마워(terima kasih 줄임)",
-"id": "Makasih Kak. Sering ke sini?"
+"ko": "사흘 만의 답장",
+"id": "l1_06"
 },
 {
-"ko": "꽤요. 커피가 정말 맛있어요.",
-"id": "Lumayan. Kopinya enak banget."
+"ko": "Amir 에게 답장이 늦어서 미안하다고 다시 말을 거는 채팅",
+"id": "l1_06"
 },
 {
-"ko": "lumayan = 꽤·그럭저럭",
-"id": "Lumayan. Kopinya enak banget."
+"ko": "「조금 기대했다」던 Amir 의 조금은 오 분마다 채팅을 확인하는 것이었다",
+"id": "l1_06"
 },
 {
-"ko": "매주 토요일 저 여기 오는데... 커피 때문은 아니에요.",
-"id": "Tiap Sabtu saya ke sini... bukan karena kopi."
+"ko": "이제야 답장해 — 답이 늦었을 때 사과하며 붙이는 말",
+"id": "baru balas sekarang"
 },
 {
-"ko": "bukan karena = ~ 때문이 아니라",
-"id": "Tiap Sabtu saya ke sini... bukan karena kopi."
+"ko": "난 ~인 줄 알았어 — 내 짐작이 틀렸을 때",
+"id": "Aku sangka"
 },
 {
-"ko": "어, 그럼 뭐 때문에요?",
-"id": "Lho, terus karena apa dong?"
+"ko": "꼭 그런 건 아닌데 — 살짝 부정하며 얼버무릴 때",
+"id": "Tak juga lah"
 },
 {
-"ko": "terus = 그러면·그래서",
-"id": "Lho, terus karena apa dong?"
+"ko": "Amir, 미안, 이제야 답장하네.",
+"id": "Amir, maaf ya, baru balas sekarang."
 },
 {
-"ko": "헤헤, 커피도 맛있긴 해요.",
-"id": "Hehe, kopinya enak juga kok."
+"ko": "와, 드디어! 너 사흘 동안 조용했잖아.",
+"id": "Wah, akhirnya! Tiga hari kau senyap."
 },
 {
-"ko": "kok = (말끝) ~인걸·~거든",
-"id": "Hehe, kopinya enak juga kok."
+"ko": "미안, 요 며칠 시간이 없었어.",
+"id": "Maaf, beberapa hari ni aku tak ada masa."
 },
 {
-"ko": "커피 기다려",
-"id": "r1_love_a2"
+"ko": "진짜? 난 네가 화난 줄 알았어.",
+"id": "Serius? Aku sangka kau marah."
 },
 {
-"ko": "단골 카페. Ayu 가 먼저 「애인 있어?」 하고 묻더니 말이 꼬인다",
-"id": "r1_love_a2"
+"ko": "아니야! 너 나 기다렸어?",
+"id": "Taklah! Kau tunggu aku ke?"
 },
 {
-"ko": "너 애인 있어?",
-"id": "Kamu punya pacar nggak?"
+"ko": "꼭 그런 건 아닌데, 조금 기대는 했지.",
+"id": "Tak juga lah, cuma berharap sikit."
 },
 {
-"ko": "punya = 가지다",
-"id": "Kamu punya pacar nggak?"
+"ko": "조금이 어느 정도인데?",
+"id": "Sikit tu berapa banyak?"
 },
 {
-"ko": "없어. 왜?",
-"id": "Nggak punya. Kenapa sih?"
+"ko": "오 분마다 채팅 확인하는 정도.",
+"id": "Tengok chat setiap lima minit."
 },
 {
-"ko": "tidak = 아니다(동사·형용사 부정)",
-"id": "Nggak punya. Kenapa sih?"
+"ko": "아홉 시 회의",
+"id": "l1_07"
 },
 {
-"ko": "아니야. 그냥 물어본 거야.",
-"id": "Nggak apa-apa. Tanya aja."
+"ko": "아침에 Nadia 와 잘 잤는지, 오늘 뭐 하는지 묻는 문자",
+"id": "l1_07"
 },
 {
-"ko": "saja = 그냥·~만",
-"id": "Nggak apa-apa. Tanya aja."
+"ko": "푹 잤다고 자랑하던 Nadia, 회의 시간인 아홉 시에 아직 침대 위였다",
+"id": "l1_07"
 },
 {
-"ko": "너는 있어?",
-"id": "Kamu sendiri punya?"
+"ko": "세상에, 맙소사 — 놀라거나 큰일 났을 때 터져 나오는 말",
+"id": "Alamak"
 },
 {
-"ko": "sendiri = 자신",
-"id": "Kamu sendiri punya?"
+"ko": "거봐 — 예상대로 됐을 때 핀잔 주며",
+"id": "Tengok tu"
 },
 {
-"ko": "아직. 너 엄청 기다리고 있어... 아, 내 커피!",
-"id": "Belum. Aku nungguin kamu banget... eh, kopiku!"
+"ko": "아기처럼 — 「kayak + 명사」로 '~처럼'",
+"id": "macam bayi"
 },
 {
-"ko": "-ku = 나의",
-"id": "Belum. Aku nungguin kamu banget... eh, kopiku!"
+"ko": "근황",
+"id": "l1_07"
 },
 {
-"ko": "네 커피 아까부터 와 있었어.",
-"id": "Kopimu udah datang dari tadi."
+"ko": "좋은 아침, Nadia! 어젯밤에 푹 잤어?",
+"id": "Pagi, Nadia! Tidur nyenyak malam tadi?"
 },
 {
-"ko": "-mu = 너의 · tadi = 아까",
-"id": "Kopimu udah datang dari tadi."
+"ko": "좋은 아침! 아기처럼 완전 푹 잤어.",
+"id": "Pagi! Nyenyak sangat, macam bayi."
 },
 {
-"ko": "됐어. 그렇게 쳐다보지 마!",
-"id": "Ya udah deh. Jangan lihat aku gitu!"
+"ko": "오늘은 무슨 일정 있어?",
+"id": "Hari ni ada program apa?"
 },
 {
-"ko": "jangan = ~하지 마",
-"id": "Ya udah deh. Jangan lihat aku gitu!"
+"ko": "아홉 시에 큰 회의가 있어.",
+"id": "Ada mesyuarat besar pukul sembilan."
 },
 {
-"ko": "나 네 커피만 보는 거야.",
-"id": "Aku lihat kopimu aja kok."
+"ko": "어, 거기 지금 벌써 아홉 시잖아.",
+"id": "Eh, kat sana kan dah pukul sembilan."
 },
 {
-"ko": "넌 내 거야",
-"id": "r1_love_a3"
+"ko": "세상에, 나 아직 침대야!",
+"id": "Alamak, aku masih atas katil!"
 },
 {
-"ko": "Ayu 네 거실에서 드라마를 보는데 Ayu 가 대사를 따라 해 보라고 한다",
-"id": "r1_love_a3"
+"ko": "거봐, 넌 맨날 이래.",
+"id": "Tengok tu, kau memang selalu macam ni."
 },
 {
-"ko": "어, 저 사람 「넌 내 거야!」라고 해.",
-"id": "Eh, dia bilang \"Kau milikku!\""
+"ko": "됐고, 나 일단 뛴다!",
+"id": "Dahlah, aku lari dulu ya!"
 },
 {
-"ko": "kau = 너(드라마·노랫말 말투) · -ku = 나의",
-"id": "Eh, dia bilang \"Kau milikku!\""
+"ko": "비 오는 날 깜빡한 것",
+"id": "l1_08"
 },
 {
-"ko": "드라마에서나 하는 말이네, 그냥.",
-"id": "Seperti drama saja sih."
+"ko": "비가 많이 오는 날 Ayu 와 날씨 얘기를 하는 채팅",
+"id": "l1_08"
 },
 {
-"ko": "seperti = ~같이",
-"id": "Seperti drama saja sih."
+"ko": "천둥소리에 투덜대다가 밖에 널어 둔 빨래가 생각난다",
+"id": "l1_08"
 },
 {
-"ko": "너도 그렇게 말해 봐.",
-"id": "Coba kamu bilang gitu dong."
+"ko": "좋겠다 — 상대 상황이 부러울 때 가볍게",
+"id": "Best lah"
 },
 {
-"ko": "coba = 한번 ~해 봐",
-"id": "Coba kamu bilang gitu dong."
+"ko": "좋긴 뭐가 좋아 — 「형용사 + apa」로 상대 말을 받아칠 때",
+"id": "Best apa"
 },
 {
-"ko": "넌… 내 거야… 이렇게?",
-"id": "Kau milikku... gitu?"
+"ko": "끝났다, 망했다 — 이미 벌어진 일을 받아들일 때",
+"id": "Habislah"
 },
 {
-"ko": "아이고, 내 심장 터질 것 같아!",
-"id": "Aduh, jantungku meledak banget!"
+"ko": "{name}, 여기 비가 엄청 쏟아져.",
+"id": "{name}, kat sini hujan lebat sangat."
 },
 {
-"ko": "jantung = 심장",
-"id": "Aduh, jantungku meledak banget!"
+"ko": "좋겠다, 낮잠 자기 딱이네.",
+"id": "Best lah, boleh tidur tengah hari."
 },
 {
-"ko": "터져? 병원 갈까?",
-"id": "Meledak? Mau ke dokter?"
+"ko": "좋긴 뭐가 좋아, 천둥소리가 얼마나 큰데.",
+"id": "Best apa, bunyi guruh kuat gila."
 },
 {
-"ko": "아픈 거 아니야, 바보야. 조용히 보기나 해!",
-"id": "Bukan sakit, bodoh. Diamlah, nonton saja!"
+"ko": "창문은 당분간 열지 마.",
+"id": "Jangan buka tingkap dulu, tau."
 },
 {
-"ko": "-lah = (권유·강조)",
-"id": "Bukan sakit, bodoh. Diamlah, nonton saja!"
+"ko": "어, 잠깐. 나 뭐 잊어버린 거 있어.",
+"id": "Eh, tunggu. Aku lupa sesuatu."
 },
 {
-"ko": "누구랑 왔어?",
-"id": "r1_love_a4"
+"ko": "뭘 잊어? 우산?",
+"id": "Lupa apa? Payung kau?"
 },
 {
-"ko": "영화관 매표소 앞. Ayu 가 먼저 「누구랑 왔어?」 하고 묻는데, 대답할 때마다 사람이 늘어난다",
-"id": "r1_love_a4"
+"ko": "빨래를 아직 밖에 널어 놨어!",
+"id": "Kain jemuran aku masih kat luar!"
 },
 {
-"ko": "너 누구랑 보러 온 거야?",
-"id": "Kamu nonton dengan siapa sih?"
+"ko": "끝났네, 보나 마나 다 젖었지.",
+"id": "Habislah, mesti basah semua."
 },
 {
-"ko": "dengan siapa = 누구와",
-"id": "Kamu nonton dengan siapa sih?"
+"ko": "무르타박 두 개",
+"id": "l1_09"
 },
 {
-"ko": "그냥 혼자. 너는?",
-"id": "Sendiri saja. Kamu?"
+"ko": "퇴근길 Hafiz 와 오늘 하루가 어땠는지 주고받는 문자",
+"id": "l1_09"
 },
 {
-"ko": "sendiri = 혼자",
-"id": "Sendiri saja. Kamu?"
+"ko": "누구 주려고 두 개 샀나 했더니 둘 다 자기 거다",
+"id": "l1_09"
 },
 {
-"ko": "나도. 같이 보자.",
-"id": "Aku juga. Ayo nonton bareng dong."
+"ko": "퇴근했어? — 「dah … ke belum」으로 했는지 안 했는지 물을 때",
+"id": "dah balik kerja ke belum"
 },
 {
-"ko": "ayo = ~하자 · bersama = 함께",
-"id": "Aku juga. Ayo nonton bareng dong."
+"ko": "~할 틈이 없었어 — 바빠서 못 했다고 할 때",
+"id": "tak sempat"
 },
 {
-"ko": "어, 너희! Raka, Nadia, Dimas?",
-"id": "Hai, kalian! Raka, Nadia, Dimas?"
+"ko": "조금 있으면, 곧 — 금방 일어날 일을 말할 때",
+"id": "Sekejap lagi"
 },
 {
-"ko": "왜 얘네가 다 여기 있는 거야? 완전 미쳤어!",
-"id": "Kenapa mereka semua di sini sih? Gila banget!"
+"ko": "Hafiz, 퇴근했어?",
+"id": "Hafiz, dah balik kerja ke belum?"
 },
 {
-"ko": "우연치고 엄청나네.",
-"id": "Kebetulan sekali, ya."
+"ko": "이제 전철 탔어. 오늘 진짜 피곤하다.",
+"id": "Baru naik LRT. Penat gila hari ini."
 },
 {
-"ko": "sekali = 아주·몹시",
-"id": "Kebetulan sekali, ya."
+"ko": "왜? 낮에 바빴어?",
+"id": "Kenapa? Tadi tengah hari sibuk ke?"
 },
 {
-"ko": "난 다섯 명이랑 보기 싫어.",
-"id": "Aku tak mau nonton dengan lima orang."
+"ko": "응, 점심 먹을 틈도 없었어.",
+"id": "Ya, makan tengah hari pun tak sempat."
 },
 {
-"ko": "tak = 안(tidak 줄임)",
-"id": "Aku tak mau nonton dengan lima orang."
+"ko": "너 맛있는 거 좀 먹어야겠다.",
+"id": "Kau perlu makan sedap-sedap tu."
 },
 {
-"ko": "그럼 나랑 너만?",
-"id": "Jadi aku dan kamu saja?"
+"ko": "그래서 아까 마르타박 두 개 샀지.",
+"id": "Sebab tu tadi aku beli murtabak dua."
 },
 {
-"ko": "ber-dua = 둘이서",
-"id": "Jadi aku dan kamu saja?"
-},
-{
-"ko": "하트 세 개",
-"id": "r1_love_c1"
-},
-{
-"ko": "Ayu 와의 채팅. 「잘 자」에 하트를 보내려다 엉뚱한 방에 하트 세 개를 보냈다",
-"id": "r1_love_c1"
-},
-{
-"ko": "벌써 잤어?",
-"id": "Udah bobok belum?"
+"ko": "어, 두 개? 하나는 누구 건데?",
+"id": "Eh, dua? Satu lagi untuk siapa?"
 }
 ]

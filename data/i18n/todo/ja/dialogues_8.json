@@ -1,0 +1,237 @@
+[
+{
+"i": 30,
+"ko": "애인이 생긴 Hafiz 를 놀리는 대화",
+"id": "l3_11"
+},
+{
+"i": 38,
+"ko": "Hafiz, 하늘 보면서 혼자 실실 웃네. 사랑에 빠졌구나?",
+"id": "Hafiz, senyum sorang-sorang tengok langit. Tengah jatuh cinta ke?"
+},
+{
+"i": 68,
+"ko": "오십 링깃만. 내일 바로 갚을게.",
+"id": "Lima puluh ringgit je, esok terus aku bayar balik."
+},
+{
+"i": 75,
+"ko": "내 지갑에 왜 십 링깃밖에 없지?",
+"id": "Eh, tunggu. Kenapa dompet aku ada sepuluh ringgit je?"
+},
+{
+"i": 78,
+"ko": "됐다, 십 링깃이면 닭고기 국수 한 그릇은 먹겠네.",
+"id": "Tak apalah, sepuluh ringgit cukup untuk semangkuk mi ayam."
+},
+{
+"i": 81,
+"ko": "Amir 의 이사를 도와주며 나누는 대화",
+"id": "l3_13"
+},
+{
+"i": 85,
+"ko": "달랑 아이스티뿐이야? — 겨우 그것뿐이냐고 투덜댈 때(~ je)",
+"id": "Teh ais je"
+},
+{
+"i": 88,
+"ko": "이 배신자 — 친구를 장난스럽게 나무랄 때(~ betul)",
+"id": "Pengkhianat betul"
+},
+{
+"i": 90,
+"ko": "Amir, 이 상자 엄청 무거워. 뭐가 든 거야?",
+"id": "Amir, kotak ni berat gila. Isinya apa?"
+},
+{
+"i": 94,
+"ko": "달랑 아이스티? 적어도 미 버볼라는 같이 사야지.",
+"id": "Teh ais je? Sekurang-kurangnya dengan mi bebola lah."
+},
+{
+"i": 95,
+"ko": "알았어, 미 버볼라도. 도망만 가지 마.",
+"id": "Okey, mi bebola pun. Yang penting kau jangan lari."
+},
+{
+"i": 102,
+"ko": "삼 년이야, Amir. 이 배신자.",
+"id": "Tiga tahun, Amir. Pengkhianat betul."
+},
+{
+"i": 103,
+"ko": "미안, 미안. 미 버볼라 두 그릇으로 올려 줄게.",
+"id": "Maaf, maaf. Aku tambah mi bebola jadi dua mangkuk, lah."
+},
+{
+"i": 133,
+"ko": "Hafiz 의 이슬람 가정 집에 초대받아 가족을 만나는 대화",
+"id": "l3_43"
+},
+{
+"i": 134,
+"ko": "처음 인사 온 날, Hafiz 의 동생은 벌써 A 를 한 식구로 부르며 손을 흔든다.",
+"id": "l3_43"
+},
+{
+"i": 143,
+"ko": "아비랑 움미. 난 네가 바팍, 마크라고 하는 줄 알았어.",
+"id": "Abi dan Ummi. Ingatkan kau cakap bapak dengan mak."
+},
+{
+"i": 159,
+"ko": "Jujur je = 솔직히",
+"id": "Jujur je, semalam dalam grup tu pasal aku kan?"
+},
+{
+"i": 161,
+"ko": "tak perasan = 알아채지 못하다",
+"id": "Yang mana? Aku tak perasan."
+},
+{
+"i": 165,
+"ko": "Salah faham = 오해",
+"id": "Salah faham betul. Bukan pasal kau."
+},
+{
+"i": 174,
+"ko": "merayau = 돌아다니다",
+"id": "Habis yang merayau sampai subuh?"
+},
+{
+"i": 176,
+"ko": "merayau = 어슬렁거리다",
+"id": "Ya, dia merayau di luar sampai pagi."
+},
+{
+"i": 184,
+"ko": "오랜 친구 Amir가 같이 카페를 차리자며 사업계획서를 내민다",
+"id": "r3_friends_a2"
+},
+{
+"i": 190,
+"ko": "proposal perniagaan = 사업계획서",
+"id": "Kali ini lain, aku bawa proposal perniagaan."
+},
+{
+"i": 198,
+"ko": "percuma = 무료",
+"id": "Modalnya tak banyak, sewa pun percuma."
+},
+{
+"i": 201,
+"ko": "garaj = 차고",
+"id": "Di garaj rumah kau."
+},
+{
+"i": 205,
+"ko": "mak = 엄마",
+"id": "Kau tanya mak dulu sebelum aku?"
+},
+{
+"i": 207,
+"ko": "Fikir-fikir dulu = 일단 생각해 봐",
+"id": "Ya lah, fikir-fikir dulu ya."
+},
+{
+"i": 231,
+"ko": "아니요, 다음 주 월요일에 이백 링깃 내려가요.",
+"id": "Bukan, Isnin depan harganya turun dua ratus ringgit."
+},
+{
+"i": 239,
+"ko": "스트레스 받게 한다 — buat + 상태로 '~하게 만든다'",
+"id": "buat stres"
+},
+{
+"i": 247,
+"ko": "근데 가격이 스트레스야, 백 링깃.",
+"id": "Tapi harganya buat stres, seratus ringgit."
+},
+{
+"i": 265,
+"ko": "너무 작은지 너무 큰지 — terlalu + 형용사로 '지나치게 ~하다'",
+"id": "terlalu kecil ke terlalu besar"
+},
+{
+"i": 269,
+"ko": "잘못 들어오다 — tersalah + 동사로 '잘못 ~하다'",
+"id": "tersalah masuk"
+},
+{
+"i": 289,
+"ko": "사십오 링깃을 불렀는데 사십 링깃에 주더니, 기분 좋아진 내가 두 장을 사게 만드는 게 상인의 진짜 수",
+"id": "l3_32"
+},
+{
+"i": 298,
+"ko": "큰 건 칠십오 링깃이에요.",
+"id": "Yang besar tu tujuh puluh lima ringgit, Kak."
+},
+{
+"i": 301,
+"ko": "사십오 링깃에 해 주세요. 저 아직 학생이에요.",
+"id": "Empat puluh lima ringgit, ya, Mak Cik? Saya masih pelajar."
+},
+{
+"i": 303,
+"ko": "그럼 오십 링깃요, 더는 안 깎을게요.",
+"id": "Lima puluh ringgit lah, Mak Cik, saya tak tawar lagi."
+},
+{
+"i": 306,
+"ko": "오히려 그래서, 마수걸이로 사십 링깃에 줄게요.",
+"id": "Sebab itulah, buat penglaris Mak Cik bagi empat puluh ringgit."
+},
+{
+"i": 327,
+"ko": "팔십 링깃, 그게 단골 가격이에요.",
+"id": "Lapan puluh ringgit, tu dah harga pelanggan tetap."
+},
+{
+"i": 339,
+"ko": "Mak Cik Rosnah 에게 동네 맛집을 추천받는 대화",
+"id": "l3_34"
+},
+{
+"i": 340,
+"ko": "삼십 년 된 간판 없는 공짜 맛집은 로스나 아주머니네 부엌이었다",
+"id": "l3_34"
+},
+{
+"i": 347,
+"ko": "Rosnah 아주머니, 이 근처에 맛있는 밥집 있어요?",
+"id": "Mak Cik Rosnah, di sekitar sini ada tempat makan sedap tak?"
+},
+{
+"i": 361,
+"ko": "Rosnah 아주머니, 저 지금 당장 그릇 챙겨 올게요!",
+"id": "Mak Cik Rosnah, saya ambil pinggan sekarang juga!"
+},
+{
+"i": 369,
+"ko": "또 나시 참푸르라고? — takkan 으로 '설마, 또?' 하고 따질 때",
+"id": "takkan nasi campur lagi"
+},
+{
+"i": 375,
+"ko": "그럼 길 끝에 있는 미 버볼라 어때?",
+"id": "Okey, mi bebola kat hujung jalan macam mana?"
+},
+{
+"i": 379,
+"ko": "나시 참푸르는? 싸고 빠르고 든든하잖아.",
+"id": "Nasi campur? Murah, cepat, kenyang."
+},
+{
+"i": 380,
+"ko": "어제 먹었잖아, 또 나시 참푸르야?",
+"id": "Semalam dah makan, takkan nasi campur lagi?"
+},
+{
+"i": 393,
+"ko": "매운 걸 잘 먹는다 — kuat 로 '~을 잘 견딘다'",
+"id": "kuat makan pedas"
+}
+]

@@ -1,6 +1,6 @@
 [
 {
-"ko": "영어·네덜란드어 단어가 인도네시아어 철자로 바뀌는 규칙이에요. 규칙 몇 개면 수천 단어가 읽혀요."
+"ko": "영어 단어가 말레이어 철자로 바뀌는 규칙이에요. 규칙 몇 개면 수천 단어가 읽혀요."
 },
 {
 "ko": "c · q (ㅋ 소리)"
@@ -9,10 +9,13 @@
 "ko": "-ic (명사)"
 },
 {
+"ko": "music → muzik (s 가 아니라 z 로 써요)"
+},
+{
 "ko": "-ic · -ical (형용사)"
 },
 {
-"ko": "네덜란드어"
+"ko": "포르투갈어 등"
 },
 {
 "ko": "따로 외우기"
@@ -30,20 +33,20 @@
 "id": "komunikasi"
 },
 {
-"ko": "토론",
-"id": "diskusi"
+"ko": "-sion 은 -syen 으로 써요 — 말레이 철자",
+"id": "televisyen"
 },
 {
-"ko": "전통",
-"id": "tradisi"
+"ko": "토론",
+"id": "diskusi"
 },
 {
 "ko": "동기",
 "id": "motivasi"
 },
 {
-"ko": "예약",
-"id": "reservasi"
+"ko": "목적지",
+"id": "destinasi"
 },
 {
 "ko": "수집품",
@@ -54,76 +57,56 @@
 "id": "versi"
 },
 {
-"ko": "행정",
-"id": "administrasi"
+"ko": "혁신",
+"id": "inovasi"
 },
 {
 "ko": "수술·작전",
 "id": "operasi"
 },
 {
-"ko": "네덜란드어 politie 에서 — 영어처럼 보이지만 -si 로 끝나요",
-"id": "polisi"
+"ko": "장소·위치",
+"id": "lokasi"
 },
 {
-"ko": "-tion 인데 -siun — 네덜란드어 station 소리에서 온 예외",
-"id": "stasiun"
+"ko": "-tion 인데 -si 가 아니라 -sen — 말레이 예외",
+"id": "stesen"
 },
 {
-"ko": "영어 -ty 는 -tas 로 끝나요 (네덜란드어 -teit 를 거쳐 왔어요).",
+"ko": "영어 -ty 는 -ti 로 끝나요. 이 철자는 -tas 로 끝나는 인도네시아어와 달라요.",
 "id": "tas"
 },
 {
-"ko": "대학교",
-"id": "universitas"
-},
-{
-"ko": "품질",
-"id": "kualitas"
-},
-{
-"ko": "활동",
-"id": "aktivitas"
-},
-{
 "ko": "시설",
-"id": "fasilitas"
-},
-{
-"ko": "공동체",
-"id": "komunitas"
+"id": "fasiliti"
 },
 {
 "ko": "신원",
-"id": "identitas"
+"id": "identiti"
 },
 {
 "ko": "우선순위",
-"id": "prioritas"
+"id": "prioriti"
 },
 {
 "ko": "용량",
-"id": "kapasitas"
+"id": "kapasiti"
 },
 {
 "ko": "창의성",
-"id": "kreativitas"
+"id": "kreativiti"
 },
 {
 "ko": "인기",
-"id": "popularitas"
+"id": "populariti"
 },
 {
 "ko": "사고방식",
-"id": "mentalitas"
+"id": "mentaliti"
 },
 {
-"ko": "인도네시아어 철자에는 c(ㅋ 소리)·q 가 없어요. ㅋ 소리는 모두 k 로 써요. c 는 「ㅉ」 소리예요.",
+"ko": "말레이 철자에는 c(ㅋ 소리)·q 를 쓰지 않아요. ㅋ 소리는 k 로 써요. c 는 「ㅊ」 소리예요.",
 "id": "k"
-},
-{
-"ko": "컴퓨터",
-"id": "komputer"
 },
 {
 "ko": "교실·반",
@@ -134,20 +117,12 @@
 "id": "klinik"
 },
 {
-"ko": "제품",
-"id": "produk"
-},
-{
-"ko": "콘서트",
-"id": "konser"
-},
-{
 "ko": "접근",
 "id": "akses"
 },
 {
-"ko": "실습",
-"id": "praktik"
+"ko": "계산대·카운터",
+"id": "kaunter"
 },
 {
 "ko": "자격",
@@ -158,8 +133,12 @@
 "id": "kopi"
 },
 {
-"ko": "명사 -ic 는 -ik, 형용사 -ic/-ical 은 -is 로 끝나요.",
+"ko": "명사 -ic 는 -ik, 형용사 -ic 는 -ik, -ical 은 -ikal 로 끝나요. music 은 s 가 아니라 z 를 써서 muzik 이에요.",
 "id": "ik"
+},
+{
+"ko": "s 가 아니라 z",
+"id": "muzik"
 },
 {
 "ko": "플라스틱",
@@ -171,11 +150,11 @@
 },
 {
 "ko": "실용적인",
-"id": "praktis"
+"id": "praktikal"
 },
 {
 "ko": "자동",
-"id": "otomatis"
+"id": "automatik"
 },
 {
 "ko": "고전적인",
@@ -187,31 +166,35 @@
 },
 {
 "ko": "낭만적인",
-"id": "romantis"
+"id": "romantik"
 },
 {
-"ko": "논리적인",
-"id": "logis"
+"ko": "논리",
+"id": "logik"
 },
 {
-"ko": "비판적인",
-"id": "kritis"
+"ko": "비판적인·위급한",
+"id": "kritikal"
 },
 {
 "ko": "경제적인",
-"id": "ekonomis"
+"id": "ekonomik"
 },
 {
 "ko": "환상적인",
-"id": "fantastis"
+"id": "fantastik"
 },
 {
 "ko": "기술적인",
-"id": "teknis"
+"id": "teknikal"
 },
 {
 "ko": "소리 나는 대로 바꿔 써요: ph 는 f, x 는 ks, sh 는 sy.",
 "id": "fks"
+},
+{
+"ko": "택시",
+"id": "teksi"
 },
 {
 "ko": "글(텍스트)",
@@ -219,19 +202,19 @@
 },
 {
 "ko": "몸·신체적",
-"id": "fisik"
+"id": "fizik"
 },
 {
 "ko": "최대",
-"id": "maksimal"
+"id": "maksimum"
 },
 {
 "ko": "샴푸",
-"id": "syampo"
+"id": "syampu"
 },
 {
 "ko": "수출",
-"id": "ekspor"
+"id": "eksport"
 },
 {
 "ko": "복잡한·단지",
@@ -240,10 +223,6 @@
 {
 "ko": "약학",
 "id": "farmasi"
-},
-{
-"ko": "ph 인데 p — 오래전에 들어와 굳은 예외",
-"id": "telepon"
 },
 {
 "ko": "끝의 묵음 e 와 t 를 떼요.",
@@ -258,20 +237,32 @@
 "id": "dokumen"
 },
 {
+"ko": "퍼센트",
+"id": "peratus"
+},
+{
+"ko": "-ent 가 아니라 per + ratus(백) — 말레이 고유어",
+"id": "peratus"
+},
+{
 "ko": "레스토랑",
 "id": "restoran"
 },
 {
-"ko": "절차",
-"id": "prosedur"
+"ko": "질감",
+"id": "tekstur"
 },
 {
 "ko": "소비자",
 "id": "konsumen"
 },
 {
-"ko": "-er 인데 -en — 네덜란드어 consument 에서",
+"ko": "-er 인데 -en 으로 끝나요",
 "id": "konsumen"
+},
+{
+"ko": "순간",
+"id": "momen"
 },
 {
 "ko": "대리점·요원",
@@ -286,8 +277,8 @@
 "id": "relevan"
 },
 {
-"ko": "온도",
-"id": "temperatur"
+"ko": "문헌·문학",
+"id": "literatur"
 },
 {
 "ko": "영어 -ive 는 -if 로 끝나요.",
@@ -358,12 +349,8 @@
 "id": "pesimis"
 },
 {
-"ko": "기자",
-"id": "jurnalis"
-},
-{
-"ko": "관광업",
-"id": "turisme"
+"ko": "자본주의",
+"id": "kapitalisme"
 },
 {
 "ko": "민족주의",
@@ -374,71 +361,67 @@
 "id": "snd"
 },
 {
-"ko": "들리는 소리를 그대로 인도네시아 철자로 적어요.",
+"ko": "들리는 소리를 그대로 말레이 철자로 적어요.",
 "id": "snd"
 },
 {
 "ko": "동아리·클럽",
-"id": "klub"
+"id": "kelab"
 },
 {
-"ko": "쇼핑몰",
-"id": "mal"
+"ko": "메뉴",
+"id": "menu"
 },
 {
 "ko": "보너스",
 "id": "bonus"
 },
 {
-"ko": "인터넷",
-"id": "internet"
-},
-{
 "ko": "축구",
-"id": "sepak bola"
+"id": "bola sepak"
 },
 {
-"ko": "반만 소리 그대로 — sepak(차다)+bola(공)",
-"id": "sepak bola"
+"ko": "반만 소리 그대로 — bola(공)+sepak(차다)",
+"id": "bola sepak"
 },
 {
-"ko": "네덜란드에서 온 말",
+"ko": "포르투갈어 등에서 온 말",
 "id": "nl"
 },
 {
-"ko": "식민지 시대에 들어온 말이라 영어와 달라요. 따로 외워 두면 생활에서 바로 써요.",
+"ko": "오래전 무역으로 들어온 말이라 영어와 달라요. 따로 외워 두면 생활에서 바로 써요.",
 "id": "nl"
 },
 {
 "ko": "수건",
-"id": "handuk"
+"id": "tuala"
 },
 {
-"ko": "냉장고",
-"id": "kulkas"
+"ko": "탁자·책상",
+"id": "meja"
 },
 {
-"ko": "당근",
-"id": "wortel"
+"ko": "옷장·장롱",
+"id": "almari"
+},
+{
+"ko": "버터",
+"id": "mentega"
+},
+{
+"ko": "깃발",
+"id": "bendera"
+},
+{
+"ko": "파인애플",
+"id": "nanas"
+},
+{
+"ko": "비누",
+"id": "sabun"
 },
 {
 "ko": "연금·은퇴",
-"id": "pensiun"
-},
-{
-"ko": "아저씨(친척)",
-"id": "om"
-},
-{
-"ko": "껍질콩",
-"id": "buncis"
-},
-{
-"ko": "머플러(배기관)",
-"id": "knalpot"
-},
-{
-"ko": "공짜",
-"id": "gratis"
+"id": "pensyen"
 }
 ]

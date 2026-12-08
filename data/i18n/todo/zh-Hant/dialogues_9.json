@@ -1,0 +1,422 @@
+[
+{
+"i": 14,
+"ko": "Grab 오토바이 기사와 길이 막혀 나누는 대화",
+"id": "l3_37"
+},
+{
+"i": 29,
+"ko": "저기 미 버볼라 노점 있어요!",
+"id": "Bang, perlahan-lahan! Tu ada gerai mi bebola!"
+},
+{
+"i": 39,
+"ko": "하숙방 물이 안 나와 Pak Cik Hamid 에게 도움을 청하는 대화",
+"id": "l3_38"
+},
+{
+"i": 47,
+"ko": "Hamid 아저씨, 죄송한데 제 방 물이 안 나와요.",
+"id": "Pak Cik Hamid, maaf mengganggu, air kat bilik saya tak keluar."
+},
+{
+"i": 70,
+"ko": "한창 재밌을 때다 — tengah + 형용사로 '한창 ~하다'(syok = 푹 빠져 재밌다)",
+"id": "tengah syok"
+},
+{
+"i": 90,
+"ko": "밤늦게 들어오다 Mak Cik Rosnah 와 마주친 대화",
+"id": "l3_40"
+},
+{
+"i": 91,
+"ko": "늦게 들어와 혼나던 중 아주머니 손의 금지된 야식을 발견하고, 무르타박 세 조각에 평화 협정을 맺는다",
+"id": "l3_40"
+},
+{
+"i": 96,
+"ko": "둘 다 들켰다 — kantoi 로 '들키다'",
+"id": "sama-sama kantoi"
+},
+{
+"i": 108,
+"ko": "그럼 손에 든 건 달콤한 무르타박이죠?",
+"id": "Lepas tu yang dalam tangan Mak Cik tu murtabak manis, kan?"
+},
+{
+"i": 116,
+"ko": "Pak Cik Hamid 가 고향의 무당과 정령 이야기를 들려주는 저녁의 대화",
+"id": "l3_41"
+},
+{
+"i": 126,
+"ko": "옛날에 마을에 늙은 무당이 있었어요, Jamil 어르신이라고.",
+"id": "Dulu di kampung ada bomoh tua, namanya Tok Jamil."
+},
+{
+"i": 141,
+"ko": "월세 재계약. 집주인 Pak Cik Hamid가 갑자기 월세를 올리겠다고 한다",
+"id": "r3_life_a1"
+},
+{
+"i": 143,
+"ko": "Kontraknya tamat = 계약이 끝나다",
+"id": "Kontraknya tamat hujung bulan ini, Nak."
+},
+{
+"i": 145,
+"ko": "lanjutkan = 연장하다",
+"id": "Saya nak lanjutkan setahun lagi, Pak Cik."
+},
+{
+"i": 147,
+"ko": "naik dua puluh peratus = 20% 오르다",
+"id": "Sewanya naik dua puluh peratus ye."
+},
+{
+"i": 151,
+"ko": "kos = 비용",
+"id": "Kos elektrik dan air pun semua naik."
+},
+{
+"i": 153,
+"ko": "Boleh dirunding = 협상할 수 있다",
+"id": "Boleh dirunding, Pak Cik?"
+},
+{
+"i": 158,
+"ko": "balik kampung = 고향에 가다",
+"id": "Isteri saya balik kampung tiga bulan."
+},
+{
+"i": 166,
+"ko": "mi segera = 라면",
+"id": "Asalkan bukan mi segera setiap hari."
+},
+{
+"i": 170,
+"ko": "Apa simptomnya = 증상이 뭐예요",
+"id": "Apa simptomnya? Mana yang sakit?"
+},
+{
+"i": 172,
+"ko": "sakit perut = 배가 아프다",
+"id": "Sakit perut dan demam, Kak."
+},
+{
+"i": 174,
+"ko": "Sejak bila = 언제부터",
+"id": "Sejak bila mula rasa?"
+},
+{
+"i": 176,
+"ko": "makanan tepi jalan = 길거리 음식",
+"id": "Sejak makan makanan tepi jalan petang tadi."
+},
+{
+"i": 178,
+"ko": "sebut = 말하다/열거하다",
+"id": "Cuba sebut semua yang awak makan."
+},
+{
+"i": 179,
+"ko": "사타이, 미 버볼라, 무르타박, 코코넛 아이스, 시오마이요.",
+"id": "Satay, mi bebola, murtabak, ais kelapa, dan siomai."
+},
+{
+"i": 180,
+"ko": "satay = 사타이",
+"id": "Satay, mi bebola, murtabak, ais kelapa, dan siomai."
+},
+{
+"i": 182,
+"ko": "separuh hari = 반나절",
+"id": "Semua tu dimakan dalam separuh hari?"
+},
+{
+"i": 184,
+"ko": "terhad = 빠듯하다",
+"id": "Ya Kak, tengah buat jelajah makan, masa terhad."
+},
+{
+"i": 188,
+"ko": "masuk wad = 입원",
+"id": "Tak ada, Kak. Perlu dimasukkan ke wad?"
+},
+{
+"i": 190,
+"ko": "sekejap lagi = 곧",
+"id": "Mungkin tidak, doktor akan datang sekejap lagi."
+},
+{
+"i": 192,
+"ko": "air kosong = 생수",
+"id": "Boleh minta air kosong, Kak?"
+},
+{
+"i": 196,
+"ko": "1년 만에 우연히 만난 옛 연인 Amir. 카페에서 그날 이야기를 꺼낸다",
+"id": "r3_love_a1"
+},
+{
+"i": 198,
+"ko": "Dah lama = 오랜만",
+"id": "Dah lama tak jumpa. Awak nampak bahagia."
+},
+{
+"i": 201,
+"ko": "다음 달 조호르바루로 직장 옮겨.",
+"id": "Bulan depan aku pindah kerja ke Johor Bahru."
+},
+{
+"i": 205,
+"ko": "jelaskan = 설명하다",
+"id": "Sebelum pergi, aku nak jelaskan pasal hari tu."
+},
+{
+"i": 207,
+"ko": "stesen = 역",
+"id": "Hari kat stesen yang awak tak datang tu?"
+},
+{
+"i": 209,
+"ko": "Sebenarnya masa tu = 사실 그때",
+"id": "Sebenarnya masa tu aku ada kat sana."
+},
+{
+"i": 211,
+"ko": "datang dekat = 찾아오다",
+"id": "Kat mana? Kenapa tak datang dekat?"
+},
+{
+"i": 213,
+"ko": "seberang platform = 승강장 건너편",
+"id": "Aku nampak awak dari seberang platform."
+},
+{
+"i": 215,
+"ko": "diam je = 가만히 있다",
+"id": "Lepas tu kenapa diam je?"
+},
+{
+"i": 217,
+"ko": "Kalaulah = 만약 ~라면",
+"id": "Kalaulah aku datang, awak tak jadi pergi."
+},
+{
+"i": 219,
+"ko": "putuskan = 결정하다",
+"id": "Itu sepatutnya aku yang putuskan."
+},
+{
+"i": 223,
+"ko": "잊지 마, 우리 아빠는 '팍 칙(Pak Cik)'이라고 불러.",
+"id": "Jangan lupa, panggil ayah aku Pak Cik."
+},
+{
+"i": 226,
+"ko": "berhati-hati = 조심하다",
+"id": "Ada lagi yang kena berhati-hati?"
+},
+{
+"i": 234,
+"ko": "pedas gila = 엄청 맵다",
+"id": "Kalau masakannya pedas gila macam mana?"
+},
+{
+"i": 236,
+"ko": "Pendek kata = 어쨌든/무조건",
+"id": "Pendek kata habiskan semua, itu ujian pertama."
+},
+{
+"i": 238,
+"ko": "ujian = 시험",
+"id": "Ada berapa ujian?"
+},
+{
+"i": 242,
+"ko": "tak reti = 못 하다",
+"id": "Aku tak reti main catur."
+},
+{
+"i": 250,
+"ko": "지도교수 면담. Puan Rosnah 교수가 초고를 빨간 펜으로 가득 채워 돌려준다",
+"id": "r3_study_a1"
+},
+{
+"i": 252,
+"ko": "draf tesis = 논문 초고",
+"id": "Saya dah baca draf tesis sampai habis."
+},
+{
+"i": 254,
+"ko": "Menurut Puan = 교수님 생각에",
+"id": "Menurut Puan, perlu diperbaiki banyak?"
+},
+{
+"i": 256,
+"ko": "perenggan = 문단",
+"id": "Hampir setiap perenggan ada catatan merah."
+},
+{
+"i": 275,
+"ko": "ingin tahu = 궁금하다",
+"id": "Saya ingin tahu pengakhiran ceritanya."
+},
+{
+"i": 277,
+"ko": "교환학생 선발 면접. 면접관 Hafiz가 한국어로 질문을 던진다",
+"id": "r3_study_a2"
+},
+{
+"i": 279,
+"ko": "Ceritakan tentang diri anda = 자기소개하세요",
+"id": "Ceritakan tentang diri anda."
+},
+{
+"i": 281,
+"ko": "pelajar universiti = 대학생",
+"id": "Nama saya {name}, pelajar universiti tahun ketiga."
+},
+{
+"i": 283,
+"ko": "Sebabnya = 이유",
+"id": "Apa sebabnya anda memilih universiti di Korea?"
+},
+{
+"i": 287,
+"ko": "seterusnya = 다음",
+"id": "Soalan seterusnya jawab dalam bahasa Korea."
+},
+{
+"i": 289,
+"ko": "belum bersedia = 아직 준비 안 됨",
+"id": "Saya belum bersedia sama sekali, Encik."
+},
+{
+"i": 291,
+"ko": "makanan kegemaran = 좋아하는 음식",
+"id": "Mudah sahaja, apa makanan kegemaran anda?"
+},
+{
+"i": 295,
+"ko": "kata = 말하다",
+"id": "Tadi anda kata suka pejabat."
+},
+{
+"i": 297,
+"ko": "sesuai = 딱 맞다",
+"id": "Mungkin itu tanda sesuai kerja di pejabat."
+},
+{
+"i": 301,
+"ko": "markah tambah = 가산점",
+"id": "Itu markah tambah atau tolak, Encik?"
+},
+{
+"i": 303,
+"ko": "keputusan = 결과",
+"id": "Keputusannya minggu depan. Teruskan belajar ye."
+},
+{
+"i": 307,
+"ko": "Kehilangan pasport = 여권을 잃다",
+"id": "Saya kehilangan pasport, kapal terbang tinggal dua jam."
+},
+{
+"i": 309,
+"ko": "Kali terakhir = 마지막으로",
+"id": "Bertenang. Kali terakhir nampak kat mana?"
+},
+{
+"i": 311,
+"ko": "kaunter daftar masuk = 체크인 카운터",
+"id": "Atas beg, kat kaunter daftar masuk."
+},
+{
+"i": 313,
+"ko": "diserahkan = 맡기다",
+"id": "Begnya dah diserahkan?"
+},
+{
+"i": 315,
+"ko": "masuk sekali = 같이 들어가다",
+"id": "Dah, Cik. Mungkin pasport masuk sekali."
+},
+{
+"i": 317,
+"ko": "bahagian bagasi = 수하물 부서",
+"id": "Saya hubungi bahagian bagasi sekarang."
+},
+{
+"i": 319,
+"ko": "tak jumpa = 못 찾다",
+"id": "Kalau tak jumpa macam mana, Cik?"
+},
+{
+"i": 323,
+"ko": "ambil masa = 시간이 걸리다",
+"id": "Itu boleh ambil masa berapa hari?"
+},
+{
+"i": 326,
+"ko": "jumpa = 찾다",
+"id": "Pasport dah jumpa, Cik?"
+},
+{
+"i": 330,
+"ko": "nak ke = ~로 가다",
+"id": "Saya nak ke Seoul!"
+},
+{
+"i": 332,
+"ko": "믈라카 골목. 택시 기사 Pak Cik Hamid가 진짜 맛집을 알려 주겠다며 길을 돈다",
+"id": "r3_travel_a2"
+},
+{
+"i": 333,
+"ko": "진짜 아삼 페다스 드시려면 큰길 가게는 가지 마세요.",
+"id": "Kalau nak asam pedas yang asli, jangan pergi kedai besar."
+},
+{
+"i": 337,
+"ko": "pelancong = 관광객",
+"id": "Itu rasa untuk pelancong, kurang sedap."
+},
+{
+"i": 341,
+"ko": "lorong = 골목",
+"id": "Tempatnya di dalam lorong, Nak."
+},
+{
+"i": 345,
+"ko": "sikit lagi = 조금 더",
+"id": "Sikit lagi, kita lalu masjid ini lagi."
+},
+{
+"i": 347,
+"ko": "tambang = 요금",
+"id": "Tambangnya dah agak tinggi."
+},
+{
+"i": 353,
+"ko": "isteri = 아내",
+"id": "Ya, itu isteri saya."
+},
+{
+"i": 384,
+"ko": "시험이 끝나고 Hafiz 와 답을 맞춰 보는 대화",
+"id": "l3_23"
+},
+{
+"i": 385,
+"ko": "답이 척척 맞아 얼싸안았는데 하피즈는 배점 삼십 퍼센트짜리 뒷장을 통째로 못 봤다",
+"id": "l3_23"
+},
+{
+"i": 391,
+"ko": "어쩐지 내가 제일 먼저 끝났더라 — patut 로 '어쩐지' 하고 뒤늦게 깨달을 때",
+"id": "patut aku siap paling cepat"
+}
+]

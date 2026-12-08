@@ -7,14 +7,14 @@ import '../widgets/indo_decor.dart';
 import 'word_freq_screen.dart' show kCliffNames;
 
 /// 앱 소개 — 이 앱의 뼈대인 **절벽구간**을 설명한다(사용자 지시 2026-11-07: 왼쪽 레일 맨 아래 「앱 소개」, 폰은 프로필 → 정보).
-/// 인도네시아어는 글자 기준이 없어 1. 단어 기준 · 2. 산출 방식 · 3. 앱에서 쓰는 곳.
+/// 말레이어는 글자 기준이 없어 1. 단어 기준 · 2. 산출 방식 · 3. 앱에서 쓰는 곳.
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
-  // 절벽 v2(2026-11-03): 누적 55/60/70/80% 에 처음 닿는 순위. R5 는 2,000위에서 끊음(2,000위 누적 91.6%).
-  static const wordCliffs = [104, 139, 249, 523];
-  static const wordCap = 2000;
-  static const wordCapPct = 91.6;
+  // 말레이어 절벽(2026-12-08): 누적 55/60/70/80% 에 처음 닿는 순위. R5 는 표 끝(1,922위, 누적 96.7%)에서 끊음.
+  static const wordCliffs = [87, 112, 186, 345];
+  static const wordCap = 1922;
+  static const wordCapPct = 96.7;
 
   @override
   Widget build(BuildContext context) {
@@ -33,29 +33,29 @@ class AboutScreen extends StatelessWidget {
       body: ListView(
         padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
         children: [
-          const _Lead('인도네시아 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 104개가 대사의 55%를 차지하고, 523개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L3)을 나눕니다.'),
+          const _Lead('말레이어 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 87개가 대사의 55%를 차지하고, 345개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L3)을 나눕니다.'),
           const SizedBox(height: 18),
           const _H('1. 단어 기준'),
           const _CliffTable(
             cliffs: wordCliffs,
             cap: wordCap,
             capPct: wordCapPct,
-            note: '어근 1개 = 1, 접사도 각각 1(makanan = makan + -an). 그래서 meN-·-nya 같은 접사도 순위에 나옵니다. L3 은 2,000위에서 끊습니다(누적 91.6%).',
+            note: '낱말은 어근으로 모아 셉니다(makanan·dimakan → makan). 사람 이름·영어·글자 조각은 순위에서 뺐습니다. L3 은 1,922위에서 끊습니다(누적 96.7%).',
           ),
           const SizedBox(height: 18),
           const _H('2. 산출 방식'),
-          const _Para('말뭉치 — 인도네시아에서 제작한 영화·드라마의 대사 자막 686편(작품당 1판, 343만 토큰). 소리 설명·기호·숫자는 뺐습니다.'),
-          const _Para('빈도 — 각 어근·접사의 등장 횟수 ÷ 전체 등장 횟수. 가중치 없음.'),
+          const _Para('말뭉치 — 말레이어 영화·드라마 대사 자막 21,245편(8,544만 토큰). 인도네시아어로 쓴 자막은 낱말로 가려 뺐고, 소리 설명·기호·숫자도 뺐습니다.'),
+          const _Para('빈도 — 각 어근의 등장 횟수 ÷ 전체 등장 횟수. 가중치 없음.'),
           const _Para('구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.'),
           const SizedBox(height: 18),
           const _H('3. 앱에서 쓰는 곳'),
-          const _Para('절벽 단어 — L0→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어 중 2,000위 밖의 말이 「회화」 구간으로 뒤에 붙습니다.'),
+          const _Para('절벽 단어 — L0→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어 중 절벽 단어표 밖의 말이 「회화」 구간으로 뒤에 붙습니다.'),
           const _Para('회화 — 단계별로 나뉘어 있고, 쉬운 단계부터 차례로 늘어납니다.'),
           const SizedBox(height: 24),
           const SoftDivider(),
           const SizedBox(height: 10),
           const Center(
-            child: Text('절벽 v2 · 2026-11-03', style: TextStyle(color: AppColors.sumiLight, fontSize: 11, letterSpacing: 2)),
+            child: Text('말레이어 절벽 · 2026-12-08', style: TextStyle(color: AppColors.sumiLight, fontSize: 11, letterSpacing: 2)),
           ),
         ],
       ),

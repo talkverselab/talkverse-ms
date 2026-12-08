@@ -49,7 +49,7 @@ def main():
             walk(json.loads(p.read_text(encoding='utf-8')), out)
         if a == 'freq':  # 절벽 단어장은 CSV — 낱말과 뜻 칸
             import csv
-            for row in csv.DictReader(open(DATA / 'freq/lang_id_cliff2000.csv', encoding='utf-8')):
+            for row in csv.DictReader(open(DATA / 'freq/lang_ms_cliff2000.csv', encoding='utf-8')):
                 ko = next((row[k] for k in ('ko', 'meaning', '뜻') if row.get(k)), '')
                 if HAN.search(ko): out.append((ko, row.get('word') or row.get('id') or ''))
         rows = []

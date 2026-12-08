@@ -3,8 +3,220 @@
 "ko": "회화 낱말(문장 레마 칩용, 2026-11-04 uk 세션 제작) — 어근 core 목록에는 나오지 않는다(phase 없음)"
 },
 {
-"ko": "영수증",
-"id": "struknya"
+"ko": "이미 (=sudah)",
+"id": "dah"
+},
+{
+"ko": "응·네",
+"id": "ya"
+},
+{
+"ko": "좋아·오케이",
+"id": "okey"
+},
+{
+"ko": "가지다·~의 것",
+"id": "punya"
+},
+{
+"ko": "사무실",
+"id": "pejabat"
+},
+{
+"ko": "먼저·예전에",
+"id": "dulu"
+},
+{
+"ko": "얼음·아이스",
+"id": "ais"
+},
+{
+"ko": "고맙습니다",
+"id": "terima kasih"
+},
+{
+"ko": "그렇게 (=begitu)",
+"id": "macam tu"
+},
+{
+"ko": "분",
+"id": "minit"
+},
+{
+"ko": "시간·시계",
+"id": "jam"
+},
+{
+"ko": "아니다 (=tidak)",
+"id": "tak"
+},
+{
+"ko": "주문하다·전갈(메시지는 mesej)",
+"id": "pesan"
+},
+{
+"ko": "애인",
+"id": "kekasih"
+},
+{
+"ko": "매우·한 번",
+"id": "sekali"
+},
+{
+"ko": "역",
+"id": "stesen"
+},
+{
+"ko": "지름길",
+"id": "pintas"
+},
+{
+"ko": "알다 (=tahu)",
+"id": "tahu"
+},
+{
+"ko": "저녁 (오후 늦게)",
+"id": "petang"
+},
+{
+"ko": "한턱내다",
+"id": "belanja"
+},
+{
+"ko": "합계·완전히",
+"id": "total"
+},
+{
+"ko": "~뿐 (=saja)",
+"id": "je"
+},
+{
+"ko": "어떻게 (=bagaimana)",
+"id": "macam mana"
+},
+{
+"ko": "묻다 (=bertanya)",
+"id": "tanya"
+},
+{
+"ko": "만들다 (=membuat)",
+"id": "buat"
+},
+{
+"ko": "확인하다",
+"id": "semak"
+},
+{
+"ko": "번·곱하기",
+"id": "kali"
+},
+{
+"ko": "소형 버스",
+"id": "bas mini"
+},
+{
+"ko": "똑똑 두드리다",
+"id": "ketuk"
+},
+{
+"ko": "팽팽하다·세다",
+"id": "kencang"
+},
+{
+"ko": "없다 (입말, =tiada)",
+"id": "takde"
+},
+{
+"ko": "돈 (=wang)",
+"id": "duit"
+},
+{
+"ko": "결코 ~않을 것이다",
+"id": "takkan"
+},
+{
+"ko": "~해도 된다",
+"id": "boleh"
+},
+{
+"ko": "형·친구 (=bro)",
+"id": "bro"
+},
+{
+"ko": "보다 (=lihat)",
+"id": "tengok"
+},
+{
+"ko": "원하다 (=mahu)",
+"id": "nak"
+},
+{
+"ko": "어제",
+"id": "semalam"
+},
+{
+"ko": "다 떨어지다·끝나다",
+"id": "habis"
+},
+{
+"ko": "미소",
+"id": "senyum"
+},
+{
+"ko": "꽤 괜찮다",
+"id": "boleh tahan"
+},
+{
+"ko": "기다려 주다",
+"id": "tunggukan"
+},
+{
+"ko": "함께 (=bareng)",
+"id": "bersama"
+},
+{
+"ko": "자다 (입말, =tidur)",
+"id": "tido"
+},
+{
+"ko": "한산하다·조용하다",
+"id": "sepi"
+},
+{
+"ko": "도망치다",
+"id": "melarikan diri"
+},
+{
+"ko": "부서지다·망하다",
+"id": "hancur"
+},
+{
+"ko": "발표",
+"id": "pembentangan"
+},
+{
+"ko": "세차다",
+"id": "deras"
+},
+{
+"ko": "재킷·코트",
+"id": "kot"
+},
+{
+"ko": "~처럼 (=seperti)",
+"id": "macam"
+},
+{
+"ko": "양동이",
+"id": "baldi"
+},
+{
+"ko": "헬멧",
+"id": "topi keledar"
+},
+{
+"ko": "방·공간",
+"id": "ruang"
 },
 {
 "ko": "어근(kata dasar). phase 1 = 손으로 검토한 핵심 80개(회화 첫 100 어근 목표), phase 2·3 = 2,500 빈도 단어 목록에서 tools/build_roots.py 로 뽑은 어근(phase 2 = 어근이 R1·R2, 3 = R3·R4). 가족은 목록 안 단어만. ms 는 말레이어에서 다른 형태만."
@@ -31,7 +243,7 @@
 },
 {
 "ko": "여행 다니다",
-"id": "bepergian"
+"id": "berpergian"
 },
 {
 "ko": "도착",
@@ -70,6 +282,10 @@
 "id": "membicarakan"
 },
 {
+"ko": "일",
+"id": "kerja"
+},
+{
 "ko": "일하다",
 "id": "bekerja"
 },
@@ -86,12 +302,12 @@
 "id": "mengerjakan"
 },
 {
-"ko": "배우다",
-"id": "belajar"
+"ko": "가르치다·배우다(어근)",
+"id": "ajar"
 },
 {
-"ko": "가르치다",
-"id": "mengajar"
+"ko": "배우다",
+"id": "belajar"
 },
 {
 "ko": "수업·과목",
@@ -118,8 +334,32 @@
 "id": "diketahui"
 },
 {
+"ko": "원하다·~할 것이다",
+"id": "mahu"
+},
+{
 "ko": "의지·바람",
-"id": "kemauan"
+"id": "kemahuan"
+},
+{
+"ko": "원해지다",
+"id": "dimahukan"
+},
+{
+"ko": "할 수 있다·~해도 된다",
+"id": "boleh"
+},
+{
+"ko": "허락하다·가능하게 하다",
+"id": "membolehkan"
+},
+{
+"ko": "허용되다",
+"id": "dibolehkan"
+},
+{
+"ko": "능력·재능",
+"id": "kebolehan"
 },
 {
 "ko": "~를 좋아하다",
@@ -142,7 +382,7 @@
 "id": "pecinta"
 },
 {
-"ko": "성관계하다",
+"ko": "연애하다·사랑을 나누다",
 "id": "bercinta"
 },
 {
@@ -160,6 +400,10 @@
 {
 "ko": "쓰여지다",
 "id": "ditulis"
+},
+{
+"ko": "길·걷다",
+"id": "jalan"
 },
 {
 "ko": "중첩",
@@ -182,8 +426,12 @@
 "id": "menjalani"
 },
 {
-"ko": "길거리",
-"id": "jalanan"
+"ko": "ber- 중첩",
+"id": "berjalan-jalan"
+},
+{
+"ko": "산책하다·거닐다",
+"id": "berjalan-jalan"
 },
 {
 "ko": "주민·인구",
@@ -210,7 +458,7 @@
 "id": "penjual"
 },
 {
-"ko": "파는 물건·장사",
+"ko": "판매·파는 물건",
 "id": "jualan"
 },
 {
@@ -232,6 +480,10 @@
 {
 "ko": "휩쓸리다·딸려가다",
 "id": "terbawa"
+},
+{
+"ko": "가지다·취하다",
+"id": "ambil"
 },
 {
 "ko": "가져가다·집다",
@@ -287,7 +539,7 @@
 },
 {
 "ko": "생각",
-"id": "pikiran"
+"id": "fikiran"
 },
 {
 "ko": "~을 생각하다",
@@ -299,7 +551,11 @@
 },
 {
 "ko": "생각해라",
-"id": "pikirkan"
+"id": "fikirkan"
+},
+{
+"ko": "느낌·맛",
+"id": "rasa"
 },
 {
 "ko": "느끼다",
@@ -312,6 +568,10 @@
 {
 "ko": "느껴라",
 "id": "rasakan"
+},
+{
+"ko": "놀다",
+"id": "main"
 },
 {
 "ko": "장난감",
@@ -328,6 +588,10 @@
 {
 "ko": "연주되다",
 "id": "dimainkan"
+},
+{
+"ko": "살다·남다",
+"id": "tinggal"
 },
 {
 "ko": "죽다(돌아가시다)",
@@ -348,6 +612,10 @@
 {
 "ko": "떠나라",
 "id": "tinggalkan"
+},
+{
+"ko": "만들다",
+"id": "membuat"
 },
 {
 "ko": "제품·~산",
@@ -372,6 +640,10 @@
 {
 "ko": "제작자",
 "id": "pembuat"
+},
+{
+"ko": "입다·사용하다",
+"id": "pakai"
 },
 {
 "ko": "guna (사용)",
@@ -418,10 +690,6 @@
 "id": "dapatkan"
 },
 {
-"ko": "존재하다",
-"id": "terdapat"
-},
-{
 "ko": "기억하다·고려하다",
 "id": "mengingat"
 },
@@ -458,6 +726,10 @@
 "id": "lupakan"
 },
 {
+"ko": "돕다 / 부디(~해 주세요)",
+"id": "tolong"
+},
+{
 "ko": "도움·구조",
 "id": "pertolongan"
 },
@@ -478,16 +750,20 @@
 "id": "memperkenalkan"
 },
 {
-"ko": "발견하다",
-"id": "menemukan"
+"ko": "만나다(어근)",
+"id": "temu"
 },
 {
-"ko": "발견되다",
-"id": "ditemukan"
+"ko": "만나다",
+"id": "bertemu"
 },
 {
-"ko": "요리·음식",
-"id": "masakan"
+"ko": "만나다·찾아내다",
+"id": "menemui"
+},
+{
+"ko": "발견되다·만나지다",
+"id": "ditemui"
 },
 {
 "ko": "목욕시키다",
@@ -498,8 +774,16 @@
 "id": "pemandian"
 },
 {
+"ko": "일어나다·짓다",
+"id": "bangun"
+},
+{
 "ko": "건설하다",
 "id": "membangun"
+},
+{
+"ko": "건물",
+"id": "bangunan"
 },
 {
 "ko": "개발·건설",
@@ -578,16 +862,28 @@
 "id": "dibayar"
 },
 {
-"ko": "보낸 것·소포",
-"id": "kiriman"
+"ko": "보내다·배웅하다",
+"id": "menghantar"
+},
+{
+"ko": "보낸 것·배송",
+"id": "hantaran"
 },
 {
 "ko": "배송",
-"id": "pengiriman"
+"id": "penghantaran"
 },
 {
 "ko": "보내지다",
-"id": "dikirim"
+"id": "dihantar"
+},
+{
+"ko": "보내 주다",
+"id": "menghantarkan"
+},
+{
+"ko": "받다",
+"id": "terima"
 },
 {
 "ko": "받다·수락하다",
@@ -607,7 +903,7 @@
 },
 {
 "ko": "시작되다",
-"id": "dimulai"
+"id": "dimulakan"
 },
 {
 "ko": "끝내다·해결하다",
@@ -618,8 +914,16 @@
 "id": "penyelesaian"
 },
 {
-"ko": "실험·시도",
-"id": "percobaan"
+"ko": "시도하다",
+"id": "cuba"
+},
+{
+"ko": "시도·실험",
+"id": "percubaan"
+},
+{
+"ko": "시도·시험",
+"id": "cubaan"
 },
 {
 "ko": "고르다·투표하다",
@@ -702,20 +1006,24 @@
 "id": "mematikan"
 },
 {
-"ko": "죽음",
-"id": "kematian"
-},
-{
 "ko": "MS 에선 '쉽다' 뜻 주의",
-"id": "senang"
+"id": "gembira"
 },
 {
-"ko": "기쁨·취미",
-"id": "kesenangan"
+"ko": "기쁨",
+"id": "kegembiraan"
 },
 {
-"ko": "즐겁게 하는",
-"id": "menyenangkan"
+"ko": "기쁘게 하는",
+"id": "menggembirakan"
+},
+{
+"ko": "기뻐하다·즐거워하다",
+"id": "bergembira"
+},
+{
+"ko": "슬픔",
+"id": "kesedihan"
 },
 {
 "ko": "슬프게 하는",
@@ -762,8 +1070,12 @@
 "id": "menyakitkan"
 },
 {
+"ko": "건강한",
+"id": "sihat"
+},
+{
 "ko": "건강하게 하는",
-"id": "menyehatkan"
+"id": "menyihatkan"
 },
 {
 "ko": "커지다",
@@ -794,8 +1106,12 @@
 "id": "terkecil"
 },
 {
+"ko": "새로운·막",
+"id": "baru"
+},
+{
 "ko": "갱신하다",
-"id": "memperbarui"
+"id": "memperbaharui"
 },
 {
 "ko": "최신의",
@@ -803,15 +1119,11 @@
 },
 {
 "ko": "갱신·개혁",
-"id": "pembaruan"
+"id": "pembaharuan"
 },
 {
 "ko": "~동안",
 "id": "selama"
-},
-{
-"ko": "기간",
-"id": "lamanya"
 },
 {
 "ko": "~만큼 빠른",
@@ -822,8 +1134,12 @@
 "id": "mempercepat"
 },
 {
-"ko": "속도",
-"id": "kecepatan"
+"ko": "빠르게 하다",
+"id": "mencepatkan"
+},
+{
+"ko": "느린",
+"id": "lambat"
 },
 {
 "ko": "늦은·지각한",
@@ -834,11 +1150,451 @@
 "id": "memperlambat"
 },
 {
+"ko": "쉬운",
+"id": "mudah"
+},
+{
 "ko": "편의·용이함",
 "id": "kemudahan"
 },
 {
 "ko": "쉽게 하다",
 "id": "mempermudah"
+},
+{
+"ko": "어려움",
+"id": "kesukaran"
+},
+{
+"ko": "어렵게 하다",
+"id": "menyukarkan"
+},
+{
+"ko": "다가가다",
+"id": "mendekat"
+},
+{
+"ko": "~에 접근하다",
+"id": "mendekati"
+},
+{
+"ko": "접근(법)",
+"id": "pendekatan"
+},
+{
+"ko": "가장 가까운",
+"id": "terdekat"
+},
+{
+"ko": "멀어지다",
+"id": "menjauh"
+},
+{
+"ko": "먼 곳·너무 멂",
+"id": "kejauhan"
+},
+{
+"ko": "~만큼 먼",
+"id": "sejauh"
+},
+{
+"ko": "더위 먹다",
+"id": "kepanasan"
+},
+{
+"ko": "데우다",
+"id": "memanaskan"
+},
+{
+"ko": "추위에 떨다",
+"id": "kedinginan"
+},
+{
+"ko": "식히다",
+"id": "mendinginkan"
+},
+{
+"ko": "요청·수요",
+"id": "permintaan"
+},
+{
+"ko": "구걸하는 사람",
+"id": "peminta"
+},
+{
+"ko": "요청받다",
+"id": "diminta"
+},
+{
+"ko": "인정하다",
+"id": "mengaku"
+},
+{
+"ko": "인정받다",
+"id": "diakui"
+},
+{
+"ko": "~에 있다",
+"id": "berada"
+},
+{
+"ko": "개최하다",
+"id": "mengadakan"
+},
+{
+"ko": "지나친",
+"id": "berlebihan"
+},
+{
+"ko": "특히",
+"id": "terlebih"
+},
+{
+"ko": "장점",
+"id": "kelebihan"
+},
+{
+"ko": "초과하다",
+"id": "melebihi"
+},
+{
+"ko": "아무것·무엇이든",
+"id": "apa-apa"
+},
+{
+"ko": "최고의",
+"id": "terbaik"
+},
+{
+"ko": "선행",
+"id": "kebaikan"
+},
+{
+"ko": "~만큼 좋은",
+"id": "sebaik"
+},
+{
+"ko": "수리",
+"id": "perbaikan"
+},
+{
+"ko": "~이 되다",
+"id": "menjadi"
+},
+{
+"ko": "일어나다",
+"id": "terjadi"
+},
+{
+"ko": "~로 만들어지다",
+"id": "dijadikan"
+},
+{
+"ko": "~로 만들다",
+"id": "jadikan"
+},
+{
+"ko": "단결하다",
+"id": "bersatu"
+},
+{
+"ko": "단위",
+"id": "satuan"
+},
+{
+"ko": "~만큼",
+"id": "sebanyak"
+},
+{
+"ko": "대부분",
+"id": "kebanyakan"
+},
+{
+"ko": "일 년",
+"id": "setahun"
+},
+{
+"ko": "수년",
+"id": "bertahun"
+},
+{
+"ko": "연간의",
+"id": "tahunan"
+},
+{
+"ko": "하루",
+"id": "sehari"
+},
+{
+"ko": "일간의",
+"id": "harian"
+},
+{
+"ko": "함께",
+"id": "bersama"
+},
+{
+"ko": "틀리다",
+"id": "salah"
+},
+{
+"ko": "잘못",
+"id": "kesalahan"
+},
+{
+"ko": "유죄의",
+"id": "bersalah"
+},
+{
+"ko": "소망",
+"id": "keinginan"
+},
+{
+"ko": "전달하다",
+"id": "menyampaikan"
+},
+{
+"ko": "두다",
+"id": "menempatkan"
+},
+{
+"ko": "현지의",
+"id": "setempat"
+},
+{
+"ko": "가능성",
+"id": "kemungkinan"
+},
+{
+"ko": "가능하게 하다",
+"id": "memungkinkan"
+},
+{
+"ko": "그리고 나서",
+"id": "lalu"
+},
+{
+"ko": "~을 통해",
+"id": "melalui"
+},
+{
+"ko": "지나가다",
+"id": "berlalu"
+},
+{
+"ko": "서다",
+"id": "berdiri"
+},
+{
+"ko": "~로 구성되다",
+"id": "terdiri"
+},
+{
+"ko": "설립되다",
+"id": "didirikan"
+},
+{
+"ko": "확실히 하다",
+"id": "pastikan"
+},
+{
+"ko": "정해지다",
+"id": "ditetapkan"
+},
+{
+"ko": "정하다",
+"id": "menetapkan"
+},
+{
+"ko": "필요하다",
+"id": "perlu"
+},
+{
+"ko": "필요로 하다",
+"id": "memerlukan"
+},
+{
+"ko": "필요·필수품",
+"id": "keperluan"
+},
+{
+"ko": "말/단어",
+"id": "kata"
+},
+{
+"ko": "말해지다",
+"id": "dikatakan"
+},
+{
+"ko": "말하라",
+"id": "katakan"
+},
+{
+"ko": "관심",
+"id": "perhatian"
+},
+{
+"ko": "주목하라",
+"id": "perhatikan"
+},
+{
+"ko": "마음을 쓰다",
+"id": "berhati"
+},
+{
+"ko": "일부",
+"id": "sebagian"
+},
+{
+"ko": "나누다",
+"id": "berbagi"
+},
+{
+"ko": "나뉘다",
+"id": "dibagi"
+},
+{
+"ko": "안녕/축하",
+"id": "selamat"
+},
+{
+"ko": "구하다",
+"id": "menyelamatkan"
+},
+{
+"ko": "안전",
+"id": "keselamatan"
+},
+{
+"ko": "가장 높은",
+"id": "tertinggi"
+},
+{
+"ko": "높이",
+"id": "ketinggian"
+},
+{
+"ko": "평범하다",
+"id": "biasa"
+},
+{
+"ko": "습관",
+"id": "kebiasaan"
+},
+{
+"ko": "익숙한",
+"id": "terbiasa"
+},
+{
+"ko": "~와 함께",
+"id": "beserta"
+},
+{
+"ko": "동반되다",
+"id": "disertai"
+},
+{
+"ko": "준비하라",
+"id": "siapkan"
+},
+{
+"ko": "준비",
+"id": "persiapan"
+},
+{
+"ko": "준비하다",
+"id": "menyiapkan"
+},
+{
+"ko": "하세요",
+"id": "lakukan"
+},
+{
+"ko": "하다",
+"id": "melakukan"
+},
+{
+"ko": "행해지다",
+"id": "dilakukan"
+},
+{
+"ko": "가장 중요한",
+"id": "terpenting"
+},
+{
+"ko": "신뢰",
+"id": "kepercayaan"
+},
+{
+"ko": "믿어지다",
+"id": "dipercaya"
+},
+{
+"ko": "물론",
+"id": "tentu"
+},
+{
+"ko": "특정한",
+"id": "tertentu"
+},
+{
+"ko": "결정되다",
+"id": "ditentukan"
+},
+{
+"ko": "수입·생산",
+"id": "penghasilan"
+},
+{
+"ko": "만들어내다",
+"id": "menghasilkan"
+},
+{
+"ko": "생산되다",
+"id": "dihasilkan"
+},
+{
+"ko": "가운데",
+"id": "tengah"
+},
+{
+"ko": "절반",
+"id": "setengah"
+},
+{
+"ko": "중간의",
+"id": "menengah"
+},
+{
+"ko": "다음의",
+"id": "berikut"
+},
+{
+"ko": "따르다",
+"id": "mengikuti"
+},
+{
+"ko": "뒤따르다",
+"id": "diikuti"
+},
+{
+"ko": "마지막",
+"id": "terakhir"
+},
+{
+"ko": "끝내다",
+"id": "mengakhiri"
+},
+{
+"ko": "마땅히·당연히",
+"id": "semestinya"
+},
+{
+"ko": "필연·필수",
+"id": "kemestian"
+},
+{
+"ko": "반드시 ~해야 한다",
+"id": "mestilah"
 }
 ]
