@@ -74,8 +74,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Selamat petang, Pak Ngah. Lepas tu yang tu Kak Long atau Mak Ngah?",
-   "rd": "슬라맛 쁘땅, 빡 은가흐. 르빠스 뚜 양 뚜 깍 롱 아따우 막 은가흐?",
+   "id": "Selamat petang, Pak Ngah. Yang tu Kak Long atau Mak Ngah?",
+   "rd": "슬라맛 쁘땅, 빡 은가흐. 양 뚜 깍 롱 아따우 막 은가흐?",
    "ko": "안녕하세요, Pak Ngah. 그럼 저분은 Kak Long 이야, Mak Ngah 야?",
    "tags": [],
    "emotion": "flustered",
@@ -95,9 +95,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Kak Mariam, sepupu aku. Mak Ngah tu panggilan untuk mak saudara, bukan sepupu.",
-   "rd": "깍 마리암, 스뿌뿌 아꾸. 막 은가흐 뚜 빵길란 운뚝 막 사우다라, 부깐 스뿌뿌.",
-   "ko": "Mariam 언니, 내 사촌 언니야. Mak Ngah 는 이모·고모뻘 어른한테 쓰는 호칭이지 사촌한테 쓰는 말이 아니야.",
+   "id": "Kak Mariam, sepupu aku. Mak Ngah tu untuk mak saudara.",
+   "rd": "깍 마리암, 스뿌뿌 아꾸. 막 은가흐 뚜 운뚝 막 사우다라.",
+   "ko": "Mariam 언니, 내 사촌이야. Mak Ngah 는 이모·고모뻘 어른한테 쓰는 말이야.",
    "tags": [],
    "emotion": "amused",
    "lemmas": [

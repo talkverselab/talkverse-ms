@@ -119,6 +119,18 @@
    "before": "Ternyata isi kamusnya benar ya.",
    "after": "Rupa-rupanya isi kamus tu betul.",
    "why": "인니 → 말레이 입말·낱말·호칭"
+  },
+  {
+   "where": "turn 4",
+   "before": "Terima kasih, tapi saya masih kurang faham banyak perkara.",
+   "after": "Terima kasih, tapi banyak lagi saya tak faham.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
+  },
+  {
+   "where": "turn 7",
+   "before": "Macam mana boleh terus tahu? Saya makin malu pula.",
+   "after": "Macam mana awak tahu? Saya makin malu.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": [

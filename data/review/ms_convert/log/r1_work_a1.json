@@ -121,6 +121,12 @@
    "before": "temani = 함께 있어 주다",
    "after": "temankan = 함께 있어 주다",
    "why": "Nggak apa-apa→Tak apa, temani→temankan, menit→minit"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kenapa mesyuarat tu bukan sekarang, Encik Hafiz? Saya dah siap sangat!",
+   "after": "Kenapa tak mesyuarat sekarang, Encik? Saya dah siap!",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": []

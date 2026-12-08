@@ -89,6 +89,12 @@
    "before": "Film jam lima pagi?",
    "after": "Filem pukul lima pagi?",
    "why": "film → filem, jam → pukul"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kenapa?",
+   "after": "Kenapa, ada apa?",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": []

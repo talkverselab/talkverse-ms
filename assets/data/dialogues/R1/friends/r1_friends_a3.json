@@ -166,9 +166,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Betul ke? Aku nak makan satay sepuluh cucuk, teh ais dua!",
-   "rd": "브뚤 끄? 아꾸 낙 마깐 사따이 스뿔루흐 쭈쭉, 떼흐 아이스 두아!",
-   "ko": "진짜? 나 사테 열 개에 아이스티 두 잔!",
+   "id": "Betul ke? Satay sepuluh cucuk, teh ais dua!",
+   "rd": "브뚤 끄? 사따이 스뿔루흐 쭈쭉, 떼흐 아이스 두아!",
+   "ko": "진짜? 사테 열 꼬치, 아이스티 두 잔!",
    "note": "betul = 정말",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a3_3.jpg",

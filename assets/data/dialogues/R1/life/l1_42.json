@@ -141,8 +141,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Tetapi kasut merah itu bukan milik saya, Mak Cik.",
-   "rd": "뜨따삐 까숫 메라흐 이뚜 부깐 밀릭 사야, 막 찍.",
+   "id": "Tapi kasut merah tu bukan saya punya, Cik.",
+   "rd": "따삐 까숫 메라흐 뚜 부깐 사야 뿌냐, 찍.",
    "ko": "그런데 그 빨간 신발은 제 것이 아니에요, 아주머니.",
    "tags": [],
    "emotion": "flustered",
@@ -172,8 +172,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Namun kasut itu selalu ada di depan bilik kamu.",
-   "rd": "나문 까숫 이뚜 슬랄루 아다 디 드빤 빌릭 까무.",
+   "id": "Tapi kasut tu selalu ada depan bilik kamu.",
+   "rd": "따삐 까숫 뚜 슬랄루 아다 드빤 빌릭 까무.",
    "ko": "하지만 그 신발은 늘 네 방 앞에 있던걸.",
    "tags": [],
    "emotion": "stiff",

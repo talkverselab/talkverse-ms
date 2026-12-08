@@ -111,8 +111,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Terima kasih, tapi saya masih kurang faham banyak perkara.",
-   "rd": "뜨리마 까시흐, 따삐 사야 마시흐 꾸랑 파함 바냑 쁘르까라.",
+   "id": "Terima kasih, tapi banyak lagi saya tak faham.",
+   "rd": "뜨리마 까시흐, 따삐 바냑 라기 사야 딱 파함.",
    "ko": "고마워요, 근데 아직 모르는 게 많아요.",
    "tags": [],
    "emotion": "shy",
@@ -209,8 +209,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Macam mana boleh terus tahu? Saya makin malu pula.",
-   "rd": "마짬 마나 볼레흐 뜨루스 따후? 사야 마낀 말루 뿔라.",
+   "id": "Macam mana awak tahu? Saya makin malu.",
+   "rd": "마짬 마나 아왁 따후? 사야 마낀 말루.",
    "ko": "어떻게 바로 알았어요? 더 부끄러워지네요.",
    "tags": [],
    "emotion": "flustered",

@@ -83,6 +83,18 @@
    "before": "Pantas sepatunya cantik sekali, Bu!",
    "after": "Patutlah kasutnya cantik sangat, Mak Cik!",
    "why": "Pantas → Patutlah, sepatu → kasut, sekali → sangat, Bu → Mak Cik"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tetapi kasut merah itu bukan milik saya, Mak Cik.",
+   "after": "Tapi kasut merah tu bukan saya punya, Mak Cik.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
+  },
+  {
+   "where": "turn 5",
+   "before": "Namun kasut itu selalu ada di depan bilik kamu.",
+   "after": "Tapi kasut merah tu bukan saya punya, Cik.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": []

@@ -85,6 +85,18 @@
    "before": "Pak, ini satu-satunya! Nanti Bapak gimana?",
    "after": "Pak Cik, ni satu-satunya! Nanti pak cik macam mana?",
    "why": "gimana→macam mana"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ambil topi keledar kesayangan pak cik ni untuk awak.",
+   "after": "Ambil topi keledar kesayangan pak cik ni.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
+  },
+  {
+   "where": "turn 7",
+   "before": "Pak Cik, ni satu-satunya! Nanti pak cik macam mana?",
+   "after": "Ni satu je! Pak cik nanti pakai apa?",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": []

@@ -111,6 +111,12 @@
    "before": "Pakai aja bajunya. Aku pasti datang.",
    "after": "Pakai je baju tu. Aku pasti datang.",
    "why": "인니 입말·낱말 → 말레이 입말"
+  },
+  {
+   "where": "turn 1",
+   "before": "Eh, ada gosip! Kawan aku nak luahkan perasaan kat seseorang kat parti nanti.",
+   "after": "Eh, ada gosip! Kawan aku nak luah perasaan kat parti nanti.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": []

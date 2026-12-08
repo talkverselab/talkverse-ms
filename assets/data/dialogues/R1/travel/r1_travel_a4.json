@@ -184,8 +184,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Ambil topi keledar kesayangan pak cik ni untuk awak.",
-   "rd": "암빌 또삐 끌르다르 끄사양안 빡 찍 니 운뚝 아왁.",
+   "id": "Ambil topi keledar kesayangan pak cik ni.",
+   "rd": "암빌 또삐 끌르다르 끄사양안 빡 찍 니.",
    "ko": "자, 이 아끼는 헬멧 가져가.",
    "note": "kenang-kenangan = 기념품(중첩)",
    "tags": [],
@@ -212,10 +212,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Pak Cik, ni satu-satunya! Nanti pak cik macam mana?",
-   "rd": "빡 찍, 니 사뚜-사뚜냐! 난띠 빡 찍 마짬 마나?",
-   "ko": "아저씨, 이거 하나뿐인데! 아저씨는 뭐 쓰게요?",
-   "note": "satu-satunya = 유일한",
+   "id": "Ni satu je! Pak cik nanti pakai apa?",
+   "rd": "니 사뚜 제! 빡 찍 난띠 빠까이 아빠?",
+   "ko": "아저씨, 이거 하나뿐이잖아요! 아저씨는 뭐 써요?",
+   "note": "satu je = 하나뿐",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a4_4.jpg",
    "lemmas": [

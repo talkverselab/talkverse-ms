@@ -103,6 +103,12 @@
    "before": "Makan dulu deh, kereta masih ada!",
    "after": "Makan dulu lah, tren masih ada!",
    "why": "deh→lah, kereta→tren"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ya! Rumah pak cik! Singgah lah, isteri pak cik masak sebelanga!",
+   "after": "Ya! Rumah pak cik! Singgahlah, isteri masak banyak!",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": []

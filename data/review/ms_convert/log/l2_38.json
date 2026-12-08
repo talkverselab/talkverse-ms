@@ -141,6 +141,12 @@
    "before": "Ingat aku pas macet? Romantis juga kamu.",
    "after": "Teringat aku masa jem? Romantik juga awak.",
    "why": "macet→jem, pas→masa, romantis→romantik"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sebab tu tadi aku berdoa, ya Tuhan Yang Maha Mengetahui, kepada-Mu aku berserah.",
+   "after": "Sebab tu tadi aku berdoa, ya Tuhan, kepada-Mu aku berserah.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": [

@@ -161,6 +161,12 @@
     "ko": "너무해! 그래도 통했잖아?"
    },
    "why": "berhasil→berjaya"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kalau macam tu, aku cerita pasal kerja aku lah.",
+   "after": "Kalau macam tu, aku cerita pasal kerja aku.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": []

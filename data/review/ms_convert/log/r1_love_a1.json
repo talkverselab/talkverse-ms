@@ -61,6 +61,12 @@
    "before": "Hehe, kopinya enak juga kok.",
    "after": "Hehe, kopinya sedap juga lah.",
    "why": "enak → sedap, kok → lah"
+  },
+  {
+   "where": "turn 5",
+   "before": "Setiap hari Sabtu saya datang sini... bukan kerana kopi.",
+   "after": "Tiap Sabtu saya datang sini... bukan kerana kopi.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": [

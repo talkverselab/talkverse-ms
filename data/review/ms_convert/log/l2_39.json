@@ -171,6 +171,18 @@
    "before": "Iya. Biar keluargamu cepat suka sama aku.",
    "after": "Ya. Supaya keluarga awak cepat sukakan aku.",
    "why": "biar→supaya, keluargamu→keluarga awak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Selamat petang, Pak Ngah. Lepas tu yang tu Kak Long atau Mak Ngah?",
+   "after": "Selamat petang, Pak Ngah. Yang tu Kak Long atau Mak Ngah?",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kak Mariam, sepupu aku. Mak Ngah tu panggilan untuk mak saudara, bukan sepupu.",
+   "after": "Kak Mariam, sepupu aku. Mak Ngah tu untuk mak saudara.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": [

@@ -121,6 +121,12 @@
    "before": "Mereka juga salah angkot, dan saya juga.",
    "after": "Mereka pun salah naik bas mini, dan saya pun.",
    "why": "juga→pun, angkot→bas mini"
+  },
+  {
+   "where": "turn 8",
+   "before": "Mereka pun salah naik bas mini, dan saya pun.",
+   "after": "Mereka pun salah naik bas, saya pun.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": [

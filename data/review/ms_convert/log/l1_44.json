@@ -65,6 +65,18 @@
    "before": "Besok aku beli, asal kamu temani.",
    "after": "Esok aku beli, asalkan kau temankan.",
    "why": "Besok → Esok, asal → asalkan, kamu → kau, temani → temankan"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pak Su aku jual buah, sekarang dia kaya gila.",
+   "after": "Pak Su aku jual buah, sekarang kaya gila.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
+  },
+  {
+   "where": "turn 7",
+   "before": "Mari, Kak, mari! Macam tu dia menjerit setiap hari.",
+   "after": "Mari, Kak, mari! Tiap hari dia jerit.",
+   "why": "턴 길이 제한(검사기) 안으로 줄임"
   }
  ],
  "doubt": [

@@ -1,0 +1,1050 @@
+{
+ "file": "assets/data/sentences/id_l0_sentences.json",
+ "items": 200,
+ "same": 28,
+ "changes": [
+  {
+   "where": "s001",
+   "before": "Apa kabar?",
+   "after": "Apa khabar?",
+   "why": "철자 khabar"
+  },
+  {
+   "where": "s002",
+   "before": "Baik, terima kasih. Kamu bagaimana?",
+   "after": "Baik, terima kasih. Awak pula?",
+   "why": "kamu→awak, bagaimana→pula"
+  },
+  {
+   "where": "s003",
+   "before": "Selamat pagi, Pak.",
+   "after": "Selamat pagi, Encik.",
+   "why": "Pak→Encik"
+  },
+  {
+   "where": "s004",
+   "before": "Selamat malam, Bu.",
+   "after": "Selamat malam, Mak Cik.",
+   "why": "Bu→Mak Cik"
+  },
+  {
+   "where": "s005",
+   "before": "Sampai jumpa lagi, ya.",
+   "after": "Jumpa lagi, ya.",
+   "why": "말레이 인사 관용구"
+  },
+  {
+   "where": "s006",
+   "before": "Sampai nanti!",
+   "after": "Jumpa nanti!",
+   "why": "Sampai nanti→Jumpa nanti"
+  },
+  {
+   "where": "s008",
+   "before": "Sudah makan belum?",
+   "after": "Dah makan ke belum?",
+   "why": "Sudah…belum→dah…ke belum"
+  },
+  {
+   "where": "s009",
+   "before": "Sudah, tadi di rumah.",
+   "after": "Dah, tadi di rumah.",
+   "why": "sudah→dah 입말"
+  },
+  {
+   "where": "s010",
+   "before": "Belum, nanti saja.",
+   "after": "Belum, nanti je.",
+   "why": "saja→je"
+  },
+  {
+   "where": "s011",
+   "before": "Mau ke mana?",
+   "after": "Nak ke mana?",
+   "why": "mau→nak"
+  },
+  {
+   "where": "s013",
+   "before": "Lagi apa?",
+   "after": "Tengah buat apa?",
+   "why": "lagi→tengah"
+  },
+  {
+   "where": "s014",
+   "before": "Hai, lama tidak bertemu!",
+   "after": "Hai, lama tak jumpa!",
+   "why": "tidak bertemu→tak jumpa"
+  },
+  {
+   "where": "s015",
+   "before": "Ayo masuk ke dalam dulu.",
+   "after": "Jom masuk dulu.",
+   "why": "ayo→jom"
+  },
+  {
+   "where": "s016",
+   "before": "Aku pergi dulu, ya.",
+   "after": "Aku gerak dulu, ya.",
+   "why": "입말 gerak"
+  },
+  {
+   "where": "s017",
+   "before": "Saya pulang dulu, Bu.",
+   "after": "Saya balik dulu, Mak Cik.",
+   "why": "pulang→balik, Bu→Mak Cik"
+  },
+  {
+   "where": "s018",
+   "before": "Sampai besok, teman-teman!",
+   "after": "Jumpa esok, kawan-kawan!",
+   "why": "sampai besok→jumpa esok, teman→kawan"
+  },
+  {
+   "where": "s019",
+   "before": "Siapa namamu?",
+   "after": "Siapa nama awak?",
+   "why": "-mu→awak"
+  },
+  {
+   "where": "s020",
+   "before": "Ini teman saya.",
+   "after": "Ini kawan saya.",
+   "why": "teman→kawan"
+  },
+  {
+   "where": "s022",
+   "before": "Makasih, ya.",
+   "after": "Terima kasih, ya.",
+   "why": "makasih→말레이 입말 정중 형"
+  },
+  {
+   "where": "s024",
+   "before": "Maaf, saya terlambat.",
+   "after": "Maaf, saya lambat.",
+   "why": "terlambat→lambat"
+  },
+  {
+   "where": "s025",
+   "before": "Maaf, aku tidak tahu.",
+   "after": "Maaf, aku tak tahu.",
+   "why": "tidak→tak"
+  },
+  {
+   "where": "s026",
+   "before": "Maafin aku, ya.",
+   "after": "Maafkan aku, ya.",
+   "why": "maafin→maafkan"
+  },
+  {
+   "where": "s027",
+   "before": "Tidak apa-apa.",
+   "after": "Tak apa.",
+   "why": "Tidak apa-apa→Tak apa"
+  },
+  {
+   "where": "s028",
+   "before": "Nggak apa-apa, kok.",
+   "after": "Tak apa lah, betul.",
+   "why": "nggak…kok→tak apa lah"
+  },
+  {
+   "where": "s029",
+   "before": "Bukan salahmu.",
+   "after": "Bukan salah kau.",
+   "why": "-mu→kau"
+  },
+  {
+   "where": "s030",
+   "before": "Maaf, bisa bilang sekali lagi?",
+   "after": "Maaf, boleh cakap sekali lagi?",
+   "why": "bisa→boleh, bilang→cakap"
+  },
+  {
+   "where": "s031",
+   "before": "Terima kasih sudah mau datang.",
+   "after": "Terima kasih sebab sudi datang.",
+   "why": "mau datang→sudi datang"
+  },
+  {
+   "where": "s033",
+   "before": "Aku yang salah, bukan kamu.",
+   "after": "Aku yang salah, bukan kau.",
+   "why": "kamu→kau"
+  },
+  {
+   "where": "s034",
+   "before": "Jangan dipikirkan.",
+   "after": "Jangan ambil hati.",
+   "why": "관용구 (마음에 두지 마)"
+  },
+  {
+   "where": "s035",
+   "before": "Kamu baik sekali.",
+   "after": "Kau baik sangat.",
+   "why": "kamu/sekali→kau/sangat"
+  },
+  {
+   "where": "s036",
+   "before": "Maaf ya, tadi aku lagi makan.",
+   "after": "Maaf, tadi aku tengah makan.",
+   "why": "lagi→tengah"
+  },
+  {
+   "where": "s037",
+   "before": "Terima kasih untuk semuanya.",
+   "after": "Terima kasih untuk segala-galanya.",
+   "why": "semuanya→segala-galanya"
+  },
+  {
+   "where": "s038",
+   "before": "Tak apa, kita masih punya banyak waktu.",
+   "after": "Tak apa, kita masih ada banyak masa.",
+   "why": "punya→ada, waktu→masa"
+  },
+  {
+   "where": "s039",
+   "before": "Sayang sekali, ya.",
+   "after": "Sayang betul.",
+   "why": "sekali→betul"
+  },
+  {
+   "where": "s040",
+   "before": "Tidak usah, terima kasih.",
+   "after": "Tak payah, terima kasih.",
+   "why": "tidak usah→tak payah"
+  },
+  {
+   "where": "s041",
+   "before": "Iya, benar.",
+   "after": "Ya, betul.",
+   "why": "iya/benar→ya/betul"
+  },
+  {
+   "where": "s043",
+   "before": "Tidak, bukan itu.",
+   "after": "Tak, bukan itu.",
+   "why": "tidak→tak"
+  },
+  {
+   "where": "s044",
+   "before": "Enggak, ah.",
+   "after": "Tak naklah.",
+   "why": "enggak ah→tak naklah"
+  },
+  {
+   "where": "s045",
+   "before": "Gak tahu.",
+   "after": "Tak tahu.",
+   "why": "gak→tak"
+  },
+  {
+   "where": "s046",
+   "before": "Aku nggak tahu apa-apa.",
+   "after": "Aku tak tahu apa-apa.",
+   "why": "nggak→tak"
+  },
+  {
+   "where": "s047",
+   "before": "Memang benar, sih.",
+   "after": "Memang betul pun.",
+   "why": "benar sih→betul pun"
+  },
+  {
+   "where": "s048",
+   "before": "Kan sudah aku bilang.",
+   "after": "Kan aku dah cakap.",
+   "why": "sudah bilang→dah cakap"
+  },
+  {
+   "where": "s049",
+   "before": "Jadi begitu.",
+   "after": "Oh, macam tu.",
+   "why": "Jadi begitu→macam tu"
+  },
+  {
+   "where": "s050",
+   "before": "Sama saja.",
+   "after": "Sama je.",
+   "why": "saja→je"
+  },
+  {
+   "where": "s051",
+   "before": "Mungkin saja.",
+   "after": "Mungkin juga.",
+   "why": "Mungkin saja→mungkin juga"
+  },
+  {
+   "where": "s052",
+   "before": "Sudah, sudah.",
+   "after": "Dah, dah.",
+   "why": "sudah→dah"
+  },
+  {
+   "where": "s053",
+   "before": "Ya sudah, kalau begitu.",
+   "after": "Ya lah, kalau macam tu.",
+   "why": "ya sudah→ya lah"
+  },
+  {
+   "where": "s054",
+   "before": "Pasti bisa.",
+   "after": "Mesti boleh.",
+   "why": "pasti bisa→mesti boleh"
+  },
+  {
+   "where": "s055",
+   "before": "Belum tahu, nanti aku kasih tahu.",
+   "after": "Belum tahu, nanti aku beritahu.",
+   "why": "kasih tahu→beritahu"
+  },
+  {
+   "where": "s056",
+   "before": "Itu dia!",
+   "after": "Itulah dia!",
+   "why": "그대로 자연스러움(약간 조정)"
+  },
+  {
+   "where": "s057",
+   "before": "Bukan begitu maksudku.",
+   "after": "Bukan macam tu maksud aku.",
+   "why": "begitu→macam tu"
+  },
+  {
+   "where": "s058",
+   "before": "Masa, sih?",
+   "after": "Ya ke?",
+   "why": "Masa sih→Ya ke?(s190과 중복 피함)"
+  },
+  {
+   "where": "s059",
+   "before": "Oke, terserah kamu saja.",
+   "after": "Okey, ikut kau lah.",
+   "why": "oke→okey, terserah→ikut kau lah"
+  },
+  {
+   "where": "s060",
+   "before": "Aku juga.",
+   "after": "Aku pun.",
+   "why": "juga→pun"
+  },
+  {
+   "where": "s064",
+   "before": "Kenapa kamu tidak bilang dari tadi?",
+   "after": "Kenapa kau tak cakap dari tadi?",
+   "why": "kamu/tidak/bilang"
+  },
+  {
+   "where": "s065",
+   "before": "Kamu di mana sekarang?",
+   "after": "Kau kat mana sekarang?",
+   "why": "di mana→kat mana, kamu→kau"
+  },
+  {
+   "where": "s066",
+   "before": "Rumahmu di mana?",
+   "after": "Rumah awak kat mana?",
+   "why": "-mu→awak, di→kat"
+  },
+  {
+   "where": "s067",
+   "before": "Kamu mau makan apa?",
+   "after": "Kau nak makan apa?",
+   "why": "mau→nak"
+  },
+  {
+   "where": "s068",
+   "before": "Ini punya siapa?",
+   "after": "Ini milik siapa?",
+   "why": "punya siapa→milik siapa"
+  },
+  {
+   "where": "s069",
+   "before": "Bagaimana kalau kita pergi sekarang?",
+   "after": "Macam mana kalau kita pergi sekarang?",
+   "why": "bagaimana→macam mana"
+  },
+  {
+   "where": "s070",
+   "before": "Kamu sudah tahu belum?",
+   "after": "Kau dah tahu ke belum?",
+   "why": "sudah→dah"
+  },
+  {
+   "where": "s071",
+   "before": "Ada yang bisa saya bantu?",
+   "after": "Ada apa-apa yang boleh saya bantu?",
+   "why": "bisa→boleh"
+  },
+  {
+   "where": "s072",
+   "before": "Kalian mau ke mana?",
+   "after": "Korang nak ke mana?",
+   "why": "kalian→korang, mau→nak"
+  },
+  {
+   "where": "s073",
+   "before": "Mereka itu siapa?",
+   "after": "Mereka tu siapa?",
+   "why": "itu→tu"
+  },
+  {
+   "where": "s074",
+   "before": "Kau melihat apa?",
+   "after": "Kau tengok apa?",
+   "why": "melihat→tengok"
+  },
+  {
+   "where": "s075",
+   "before": "Lo lagi di mana, sih?",
+   "after": "Kau kat mana sebenarnya?",
+   "why": "lo…sih→kau…sebenarnya"
+  },
+  {
+   "where": "s076",
+   "before": "Kenapa belum pulang?",
+   "after": "Kenapa belum balik?",
+   "why": "pulang→balik"
+  },
+  {
+   "where": "s079",
+   "before": "Kamu pernah ke sini?",
+   "after": "Kau pernah datang sini?",
+   "why": "ke sini→datang sini"
+  },
+  {
+   "where": "s080",
+   "before": "Benar tidak?",
+   "after": "Betul tak?",
+   "why": "benar tidak→betul tak"
+  },
+  {
+   "where": "s082",
+   "before": "Bantuin aku dong.",
+   "after": "Tolong aku sikit.",
+   "why": "bantuin dong→tolong…sikit"
+  },
+  {
+   "where": "s083",
+   "before": "Aku mau minta tolong.",
+   "after": "Aku nak minta tolong.",
+   "why": "mau→nak"
+  },
+  {
+   "where": "s084",
+   "before": "Sini, aku bantu.",
+   "after": "Sini, aku tolong.",
+   "why": "bantu→tolong"
+  },
+  {
+   "where": "s085",
+   "before": "Ayo kita makan!",
+   "after": "Jom kita makan!",
+   "why": "ayo→jom"
+  },
+  {
+   "where": "s086",
+   "before": "Ayo, kita pergi sekarang.",
+   "after": "Jom, kita pergi sekarang.",
+   "why": "ayo→jom"
+  },
+  {
+   "where": "s087",
+   "before": "Tunggu sebentar, ya.",
+   "after": "Tunggu sekejap, ya.",
+   "why": "sebentar→sekejap"
+  },
+  {
+   "where": "s090",
+   "before": "Jangan bilang siapa-siapa.",
+   "after": "Jangan beritahu sesiapa.",
+   "why": "bilang siapa-siapa→beritahu sesiapa"
+  },
+  {
+   "where": "s091",
+   "before": "Lihat ini dulu.",
+   "after": "Tengok ini dulu.",
+   "why": "lihat→tengok"
+  },
+  {
+   "where": "s092",
+   "before": "Makanlah dulu.",
+   "after": "Jemput makan dulu.",
+   "why": "jemput = 말레이에서 권유 표현"
+  },
+  {
+   "where": "s093",
+   "before": "Kasih tahu aku kalau sudah sampai.",
+   "after": "Beritahu aku kalau dah sampai.",
+   "why": "kasih tahu→beritahu"
+  },
+  {
+   "where": "s094",
+   "before": "Bisa tolong lihat ini sebentar?",
+   "after": "Boleh tolong tengok ini sekejap?",
+   "why": "bisa→boleh"
+  },
+  {
+   "where": "s095",
+   "before": "Silakan duduk, Pak.",
+   "after": "Sila duduk, Encik.",
+   "why": "silakan→sila, Pak→Encik"
+  },
+  {
+   "where": "s097",
+   "before": "Sudah, jangan dipikirin lagi.",
+   "after": "Dah lah, jangan fikir lagi.",
+   "why": "dipikirin→fikir"
+  },
+  {
+   "where": "s098",
+   "before": "Kamu harus makan yang banyak.",
+   "after": "Kau kena makan banyak.",
+   "why": "harus→kena"
+  },
+  {
+   "where": "s099",
+   "before": "Sini, lihat!",
+   "after": "Mari sini, tengok!",
+   "why": "sini→mari sini"
+  },
+  {
+   "where": "s100",
+   "before": "Tolong kasih ini ke ibu.",
+   "after": "Tolong bagi ini kepada mak.",
+   "why": "kasih→bagi, ibu→mak"
+  },
+  {
+   "where": "s101",
+   "before": "Aku sayang kamu.",
+   "after": "Aku sayang kau.",
+   "why": "kamu→kau"
+  },
+  {
+   "where": "s103",
+   "before": "Saya belum bisa bahasa Indonesia.",
+   "after": "Saya belum pandai bercakap bahasa Melayu.",
+   "why": "Indonesia→Melayu(ko도 말레이어로)"
+  },
+  {
+   "where": "s103.ko",
+   "before": "저는 아직 인도네시아어를 못해요.",
+   "after": "저는 아직 말레이어를 못해요.",
+   "why": "인도네시아어→말레이어"
+  },
+  {
+   "where": "s105",
+   "before": "Gue lagi di jalan.",
+   "after": "Aku tengah dalam perjalanan.",
+   "why": "gue lagi di jalan→tengah dalam perjalanan"
+  },
+  {
+   "where": "s106",
+   "before": "Aku mau pulang sendiri.",
+   "after": "Aku nak balik sendiri.",
+   "why": "mau→nak"
+  },
+  {
+   "where": "s107",
+   "before": "Aku sudah di sini dari tadi.",
+   "after": "Aku dah ada kat sini dari tadi.",
+   "why": "sudah→dah"
+  },
+  {
+   "where": "s108",
+   "before": "Saya punya dua anak.",
+   "after": "Saya ada dua orang anak.",
+   "why": "punya→ada"
+  },
+  {
+   "where": "s109",
+   "before": "Ini rumahku.",
+   "after": "Ini rumah aku.",
+   "why": "rumahku→rumah aku"
+  },
+  {
+   "where": "s110",
+   "before": "Aku dan dia sudah lama berteman.",
+   "after": "Aku dan dia dah lama berkawan.",
+   "why": "berteman→berkawan"
+  },
+  {
+   "where": "s111",
+   "before": "Kami dari luar negeri.",
+   "after": "Kami dari luar negara.",
+   "why": "luar negeri→luar negara"
+  },
+  {
+   "where": "s112",
+   "before": "Kita sama, ya.",
+   "after": "Kita sama lah.",
+   "why": "ya→lah"
+  },
+  {
+   "where": "s113",
+   "before": "Aku tahu kamu bisa.",
+   "after": "Aku tahu kau boleh.",
+   "why": "kamu bisa→kau boleh"
+  },
+  {
+   "where": "s116",
+   "before": "Aku lagi nunggu teman.",
+   "after": "Aku tengah tunggu kawan.",
+   "why": "lagi nunggu teman"
+  },
+  {
+   "where": "s118",
+   "before": "Dia orangnya baik.",
+   "after": "Dia baik orangnya.",
+   "why": "orangnya baik 어순"
+  },
+  {
+   "where": "s119",
+   "before": "Aku harus pergi sekarang.",
+   "after": "Aku kena pergi sekarang.",
+   "why": "harus→kena"
+  },
+  {
+   "where": "s121",
+   "before": "Ibu sudah pulang?",
+   "after": "Mak dah balik?",
+   "why": "Ibu sudah pulang→Mak dah balik"
+  },
+  {
+   "where": "s122",
+   "before": "Bapak dan ibu ada di rumah?",
+   "after": "Ayah dan mak ada kat rumah?",
+   "why": "Bapak dan ibu"
+  },
+  {
+   "where": "s123",
+   "before": "Ibu lagi masak di rumah.",
+   "after": "Mak tengah masak kat rumah.",
+   "why": "lagi→tengah"
+  },
+  {
+   "where": "s124",
+   "before": "Anak-anak sudah makan semua.",
+   "after": "Anak-anak dah makan semua.",
+   "why": "sudah→dah"
+  },
+  {
+   "where": "s125",
+   "before": "Mas, tolong lihat ini.",
+   "after": "Abang, tolong tengok ini.",
+   "why": "Mas→Abang"
+  },
+  {
+   "where": "s126",
+   "before": "Anaknya sudah dua.",
+   "after": "Anak dia dah dua orang.",
+   "why": "anaknya→anak dia"
+  },
+  {
+   "where": "s127",
+   "before": "Mereka teman-teman saya.",
+   "after": "Mereka kawan-kawan saya.",
+   "why": "teman→kawan"
+  },
+  {
+   "where": "s128",
+   "before": "Banyak orang di sini.",
+   "after": "Ramai orang kat sini.",
+   "why": "banyak orang→ramai orang"
+  },
+  {
+   "where": "s129",
+   "before": "Semua orang sudah tahu.",
+   "after": "Semua orang dah tahu.",
+   "why": "sudah→dah"
+  },
+  {
+   "where": "s130",
+   "before": "Dia sudah seperti ibu bagi saya.",
+   "after": "Dia dah macam ibu saya.",
+   "why": "seperti ibu bagi saya"
+  },
+  {
+   "where": "s132",
+   "before": "Kata ibu, kita harus pulang sekarang.",
+   "after": "Kata mak, kita kena balik sekarang.",
+   "why": "harus pulang→kena balik"
+  },
+  {
+   "where": "s133",
+   "before": "Pak, ini anak saya.",
+   "after": "Encik, ini anak saya.",
+   "why": "Pak→Encik"
+  },
+  {
+   "where": "s134",
+   "before": "Bu, saya mau bilang sesuatu.",
+   "after": "Mak Cik, saya nak cakap sesuatu.",
+   "why": "Bu→Mak Cik, mau bilang→nak cakap"
+  },
+  {
+   "where": "s135",
+   "before": "Temanmu yang tadi itu siapa?",
+   "after": "Kawan kau yang tadi tu siapa?",
+   "why": "temanmu→kawan kau"
+  },
+  {
+   "where": "s137",
+   "before": "Dia anak pertama.",
+   "after": "Dia anak sulung.",
+   "why": "anak pertama→anak sulung"
+  },
+  {
+   "where": "s138",
+   "before": "Kalian berdua sama saja.",
+   "after": "Korang berdua sama je.",
+   "why": "kalian→korang"
+  },
+  {
+   "where": "s139",
+   "before": "Ibunya baik sekali sama aku.",
+   "after": "Mak dia baik sangat dengan aku.",
+   "why": "ibunya/sekali/sama"
+  },
+  {
+   "where": "s140",
+   "before": "Dia sudah punya pacar.",
+   "after": "Dia dah ada kekasih.",
+   "why": "pacar→kekasih(성별 중립)"
+  },
+  {
+   "where": "s141",
+   "before": "Aku mau yang ini satu.",
+   "after": "Saya nak yang ini satu.",
+   "why": "mau→nak"
+  },
+  {
+   "where": "s144",
+   "before": "Makanannya enak sekali.",
+   "after": "Makanan ni sedap sangat.",
+   "why": "enak→sedap"
+  },
+  {
+   "where": "s145",
+   "before": "Mau makan di sini atau dibungkus?",
+   "after": "Makan sini atau bungkus?",
+   "why": "dibungkus→bungkus(말레이 관용)"
+  },
+  {
+   "where": "s146",
+   "before": "Makan di sini aja.",
+   "after": "Makan sini je.",
+   "why": "aja→je"
+  },
+  {
+   "where": "s147",
+   "before": "Saya mau membeli dua.",
+   "after": "Saya nak beli dua.",
+   "why": "mau membeli→nak beli"
+  },
+  {
+   "where": "s148",
+   "before": "Jangan pedas, ya.",
+   "after": "Tak nak pedas, ya.",
+   "why": "jangan pedas→tak nak pedas"
+  },
+  {
+   "where": "s149",
+   "before": "Aku baru saja makan.",
+   "after": "Aku baru je makan.",
+   "why": "saja→je"
+  },
+  {
+   "where": "s150",
+   "before": "Minumannya apa?",
+   "after": "Nak minum apa?",
+   "why": "Minumannya apa→nak minum apa"
+  },
+  {
+   "where": "s151",
+   "before": "Satu lagi, Mbak.",
+   "after": "Satu lagi, kak.",
+   "why": "Mbak→kak"
+  },
+  {
+   "where": "s152",
+   "before": "Ini untuk kamu.",
+   "after": "Ini untuk kau.",
+   "why": "kamu→kau"
+  },
+  {
+   "where": "s153",
+   "before": "Kita makan apa nanti malam?",
+   "after": "Malam ni kita nak makan apa?",
+   "why": "nanti malam→malam ni"
+  },
+  {
+   "where": "s154",
+   "before": "Aku buatkan makanan, ya.",
+   "after": "Aku masakkan, ya.",
+   "why": "buatkan makanan→masakkan"
+  },
+  {
+   "where": "s155",
+   "before": "Boleh bayar pakai kartu?",
+   "after": "Boleh bayar guna kad?",
+   "why": "pakai→guna"
+  },
+  {
+   "where": "s156",
+   "before": "Tidak ada yang lain?",
+   "after": "Tak ada yang lain ke?",
+   "why": "tidak→tak"
+  },
+  {
+   "where": "s157",
+   "before": "Sudah semua, itu saja.",
+   "after": "Dah semua, itu je.",
+   "why": "sudah/saja"
+  },
+  {
+   "where": "s158",
+   "before": "Pembelinya banyak sekali.",
+   "after": "Pembeli ramai sangat.",
+   "why": "banyak sekali→ramai sangat"
+  },
+  {
+   "where": "s159",
+   "before": "Aku lagi nyari makanan yang enak.",
+   "after": "Aku tengah cari makanan yang sedap.",
+   "why": "nyari/enak"
+  },
+  {
+   "where": "s160",
+   "before": "Ini dibuat dari apa?",
+   "after": "Ini dibuat daripada apa?",
+   "why": "dari→daripada"
+  },
+  {
+   "where": "s161",
+   "before": "Hari ini aku di rumah saja.",
+   "after": "Hari ni aku kat rumah je.",
+   "why": "saja→je"
+  },
+  {
+   "where": "s162",
+   "before": "Nanti saja, aku lagi sibuk.",
+   "after": "Nanti lah, aku tengah sibuk.",
+   "why": "lagi→tengah"
+  },
+  {
+   "where": "s163",
+   "before": "Dulu aku tinggal di sini.",
+   "after": "Dulu aku tinggal kat sini.",
+   "why": "di→kat"
+  },
+  {
+   "where": "s164",
+   "before": "Dari sini ke rumahmu jauh tidak?",
+   "after": "Dari sini ke rumah kau jauh tak?",
+   "why": "rumahmu/tidak"
+  },
+  {
+   "where": "s165",
+   "before": "Aku sudah sampai di rumah.",
+   "after": "Aku dah sampai rumah.",
+   "why": "sudah"
+  },
+  {
+   "where": "s166",
+   "before": "Kita terus saja dari sini.",
+   "after": "Kita terus je dari sini.",
+   "why": "saja→je"
+  },
+  {
+   "where": "s167",
+   "before": "Sampai kapan kamu di sini?",
+   "after": "Kau kat sini sampai bila?",
+   "why": "kapan→bila"
+  },
+  {
+   "where": "s168",
+   "before": "Aku masih ada di sini sampai besok.",
+   "after": "Aku ada kat sini sampai esok.",
+   "why": "besok→esok"
+  },
+  {
+   "where": "s169",
+   "before": "Tadi dia ada di sini.",
+   "after": "Tadi dia ada kat sini.",
+   "why": "di→kat"
+  },
+  {
+   "where": "s170",
+   "before": "Sudah lama sekali.",
+   "after": "Dah lama sangat.",
+   "why": "sudah/sekali"
+  },
+  {
+   "where": "s171",
+   "before": "Ini yang kedua kalinya.",
+   "after": "Ini kali kedua.",
+   "why": "yang kedua kalinya→kali kedua"
+  },
+  {
+   "where": "s173",
+   "before": "Perjalanannya masih jauh.",
+   "after": "Perjalanan masih jauh.",
+   "why": "-nya 제거"
+  },
+  {
+   "where": "s174",
+   "before": "Sebentar lagi sampai.",
+   "after": "Sekejap lagi sampai.",
+   "why": "sebentar→sekejap"
+  },
+  {
+   "where": "s175",
+   "before": "Aku ingin ke sana sekali lagi.",
+   "after": "Aku nak pergi sana sekali lagi.",
+   "why": "ingin ke sana→nak pergi sana"
+  },
+  {
+   "where": "s176",
+   "before": "Terus, kamu bilang apa?",
+   "after": "Lepas tu, kau cakap apa?",
+   "why": "terus/bilang→lepas tu/cakap"
+  },
+  {
+   "where": "s177",
+   "before": "Setelah itu kita pulang.",
+   "after": "Lepas tu kita balik.",
+   "why": "setelah itu→lepas tu"
+  },
+  {
+   "where": "s178",
+   "before": "Kalau sudah sampai, bilang, ya.",
+   "after": "Kalau dah sampai, bagitahu, ya.",
+   "why": "bilang→bagitahu"
+  },
+  {
+   "where": "s179",
+   "before": "Cuma satu kali lagi saja.",
+   "after": "Sekali lagi je.",
+   "why": "cuma satu kali lagi saja"
+  },
+  {
+   "where": "s180",
+   "before": "Tadi malam aku tidak bisa tidur.",
+   "after": "Malam tadi aku tak boleh tidur.",
+   "why": "tadi malam→malam tadi, bisa→boleh"
+  },
+  {
+   "where": "s181",
+   "before": "Aku tidak mau.",
+   "after": "Aku tak nak.",
+   "why": "tidak mau→tak nak"
+  },
+  {
+   "where": "s182",
+   "before": "Aku tidak bisa.",
+   "after": "Aku tak boleh.",
+   "why": "bisa→boleh"
+  },
+  {
+   "where": "s183",
+   "before": "Aku belum tahu harus melakukan apa.",
+   "after": "Aku belum tahu apa yang perlu aku buat.",
+   "why": "melakukan→buat"
+  },
+  {
+   "where": "s184",
+   "before": "Aku pikir juga begitu.",
+   "after": "Aku pun fikir macam tu.",
+   "why": "pikir→fikir"
+  },
+  {
+   "where": "s185",
+   "before": "Karena itu aku bilang jangan.",
+   "after": "Sebab itulah aku cakap jangan.",
+   "why": "karena itu→sebab itulah"
+  },
+  {
+   "where": "s186",
+   "before": "Tapi aku masih sayang sama dia.",
+   "after": "Tapi aku masih sayang dia.",
+   "why": "sama dia→dia"
+  },
+  {
+   "where": "s187",
+   "before": "Kalau kamu mau, aku juga mau.",
+   "after": "Kalau kau nak, aku pun nak.",
+   "why": "kamu mau"
+  },
+  {
+   "where": "s188",
+   "before": "Aku akan selalu ada untukmu.",
+   "after": "Aku akan sentiasa ada untuk kau.",
+   "why": "selalu→sentiasa"
+  },
+  {
+   "where": "s189",
+   "before": "Pada akhirnya semua akan baik-baik saja.",
+   "after": "Akhirnya semuanya akan baik-baik saja.",
+   "why": "pada akhirnya→akhirnya"
+  },
+  {
+   "where": "s190",
+   "before": "Yang benar saja!",
+   "after": "Biar betul!",
+   "why": "Yang benar saja→Biar betul"
+  },
+  {
+   "where": "s191",
+   "before": "Aku senang sekali bisa bertemu dengan kamu.",
+   "after": "Aku gembira sangat dapat jumpa kau.",
+   "why": "senang(=쉽다)→gembira"
+  },
+  {
+   "where": "s192",
+   "before": "Itu bukan urusanmu.",
+   "after": "Itu bukan urusan kau.",
+   "why": "-mu→kau"
+  },
+  {
+   "where": "s193",
+   "before": "Udah, nggak usah dipikirin.",
+   "after": "Dah lah, tak payah fikir.",
+   "why": "udah nggak usah dipikirin"
+  },
+  {
+   "where": "s194",
+   "before": "Gue gak mau tahu.",
+   "after": "Aku tak nak tahu.",
+   "why": "gue gak mau→aku tak nak"
+  },
+  {
+   "where": "s195",
+   "before": "Kamu harus percaya sama aku.",
+   "after": "Kau kena percaya aku.",
+   "why": "harus→kena"
+  },
+  {
+   "where": "s198",
+   "before": "Aku hanya mau lihat kamu bahagia.",
+   "after": "Aku cuma nak tengok kau bahagia.",
+   "why": "hanya mau lihat"
+  },
+  {
+   "where": "s199",
+   "before": "Apa pun yang terjadi, kita harus terus bersama.",
+   "after": "Apa pun yang berlaku, kita mesti terus bersama.",
+   "why": "terjadi→berlaku, harus→mesti"
+  },
+  {
+   "where": "s200",
+   "before": "Tidak ada yang tahu kecuali kita berdua.",
+   "after": "Tiada sesiapa yang tahu kecuali kita berdua.",
+   "why": "tidak ada yang→tiada sesiapa yang"
+  }
+ ],
+ "doubt": [
+  "s102 Saya orang asing 그대로",
+  "s140 pacar→kekasih(성별 중립)",
+  "s058/s190 중복 피하려 s058 을 Ya ke? 로"
+ ]
+}

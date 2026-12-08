@@ -38,8 +38,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Pak Su aku jual buah, sekarang dia kaya gila.",
-   "rd": "빡 수 아꾸 주알 부아흐, 스까랑 디아 까야 길라.",
+   "id": "Pak Su aku jual buah, sekarang kaya gila.",
+   "rd": "빡 수 아꾸 주알 부아흐, 스까랑 까야 길라.",
    "ko": "우리 삼촌 과일 파는데, 지금 엄청 부자야.",
    "tags": [],
    "emotion": "cheerful",
@@ -249,8 +249,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Mari, Kak, mari! Macam tu dia menjerit setiap hari.",
-   "rd": "마리, 깍, 마리! 마짬 뚜 디아 믄즈릿 스띠압 하리.",
+   "id": "Mari, Kak, mari! Tiap hari dia jerit.",
+   "rd": "마리, 깍, 마리! 띠압 하리 디아 즈릿.",
    "ko": "어서 오세요, 어서! 매일 그렇게 외치셔.",
    "tags": [],
    "emotion": "teasing",
