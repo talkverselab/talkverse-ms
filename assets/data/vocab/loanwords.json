@@ -1,16 +1,16 @@
 {
  "_meta": "외국어에서 온 말(kata serapan) — 1단계 핵심 · 2단계 중급까지 · 3단계 전체",
- "intro": "영어·네덜란드어 단어가 인도네시아어 철자로 바뀌는 규칙이에요. 규칙 몇 개면 수천 단어가 읽혀요.",
+ "intro": "영어 단어가 말레이어 철자로 바뀌는 규칙이에요. 규칙 몇 개면 수천 단어가 읽혀요.",
  "rules_table": [
   [
    "-tion · -sion",
-   "-si",
-   "information → informasi"
+   "-si · -syen",
+   "organization → organisasi · television → televisyen"
   ],
   [
    "-ty",
-   "-tas",
-   "university → universitas"
+   "-ti",
+   "university → universiti · quality → kualiti"
   ],
   [
    "c · q (ㅋ 소리)",
@@ -20,17 +20,17 @@
   [
    "-ic (명사)",
    "-ik",
-   "music → musik"
+   "music → muzik (s 가 아니라 z 로 써요)"
   ],
   [
    "-ic · -ical (형용사)",
-   "-is",
-   "practical → praktis"
+   "-ik · -ikal",
+   "automatic → automatik · practical → praktikal"
   ],
   [
    "ph · x · sh",
    "f · ks · sy",
-   "photo → foto · taxi → taksi"
+   "photo → foto · taxi → teksi · shampoo → syampu"
   ],
   [
    "-ure · -ent · -ant",
@@ -45,12 +45,12 @@
   [
    "-ist · -ism",
    "-is · -isme",
-   "tourist → turis"
+   "tourist → turis · capitalism → kapitalisme"
   ],
   [
-   "네덜란드어",
+   "포르투갈어 등",
    "따로 외우기",
-   "kantoor → kantor"
+   "towel → tuala (toalha)"
   ]
  ],
  "branches": [
@@ -85,10 +85,12 @@
      "st": 1
     },
     {
-     "id": "televisi",
+     "id": "televisyen",
      "en": "television",
      "ko": "텔레비전",
-     "st": 1
+     "st": 1,
+     "note": "-sion 은 -syen 으로 써요 — 말레이 철자",
+     "ex": true
     },
     {
      "id": "diskusi",
@@ -121,9 +123,9 @@
      "st": 2
     },
     {
-     "id": "reservasi",
-     "en": "reservation",
-     "ko": "예약",
+     "id": "destinasi",
+     "en": "destination",
+     "ko": "목적지",
      "st": 2
     },
     {
@@ -140,9 +142,9 @@
      "st": 2
     },
     {
-     "id": "administrasi",
-     "en": "administration",
-     "ko": "행정",
+     "id": "inovasi",
+     "en": "innovation",
+     "ko": "혁신",
      "st": 3
     },
     {
@@ -152,96 +154,95 @@
      "st": 3
     },
     {
-     "id": "polisi",
-     "en": "police",
-     "ko": "경찰",
-     "st": 1,
-     "note": "네덜란드어 politie 에서 — 영어처럼 보이지만 -si 로 끝나요"
+     "id": "lokasi",
+     "en": "location",
+     "ko": "장소·위치",
+     "st": 1
     },
     {
-     "id": "stasiun",
+     "id": "stesen",
      "en": "station",
      "ko": "역",
      "st": 1,
-     "note": "-tion 인데 -siun — 네덜란드어 station 소리에서 온 예외",
+     "note": "-tion 인데 -si 가 아니라 -sen — 말레이 예외",
      "ex": true
     }
    ]
   },
   {
    "id": "tas",
-   "title": "-ty → -tas",
+   "title": "-ty → -ti",
    "emoji": "🎓",
-   "rule": "영어 -ty 는 -tas 로 끝나요 (네덜란드어 -teit 를 거쳐 왔어요).",
+   "rule": "영어 -ty 는 -ti 로 끝나요. 이 철자는 -tas 로 끝나는 인도네시아어와 달라요.",
    "words": [
     {
-     "id": "universitas",
+     "id": "universiti",
      "en": "university",
      "ko": "대학교",
      "st": 1
     },
     {
-     "id": "kualitas",
+     "id": "kualiti",
      "en": "quality",
      "ko": "품질",
      "st": 1
     },
     {
-     "id": "aktivitas",
+     "id": "aktiviti",
      "en": "activity",
      "ko": "활동",
      "st": 1
     },
     {
-     "id": "fasilitas",
+     "id": "fasiliti",
      "en": "facility",
      "ko": "시설",
      "st": 1
     },
     {
-     "id": "komunitas",
+     "id": "komuniti",
      "en": "community",
      "ko": "공동체",
      "st": 2
     },
     {
-     "id": "identitas",
+     "id": "identiti",
      "en": "identity",
      "ko": "신원",
      "st": 2
     },
     {
-     "id": "prioritas",
+     "id": "prioriti",
      "en": "priority",
      "ko": "우선순위",
      "st": 2
     },
     {
-     "id": "kapasitas",
+     "id": "kapasiti",
      "en": "capacity",
      "ko": "용량",
      "st": 2
     },
     {
-     "id": "realitas",
+     "id": "realiti",
      "en": "reality",
      "ko": "현실",
      "st": 3
     },
     {
-     "id": "kreativitas",
+     "id": "kreativiti",
      "en": "creativity",
      "ko": "창의성",
      "st": 3
     },
     {
-     "id": "popularitas",
+     "id": "populariti",
      "en": "popularity",
      "ko": "인기",
      "st": 3
     },
     {
-     "id": "mentalitas",
+     "id": "mentaliti",
      "en": "mentality",
      "ko": "사고방식",
      "st": 3
@@ -252,7 +253,7 @@
    "id": "k",
    "title": "c · q → k",
    "emoji": "🔤",
-   "rule": "인도네시아어 철자에는 c(ㅋ 소리)·q 가 없어요. ㅋ 소리는 모두 k 로 써요. c 는 「ㅉ」 소리예요.",
+   "rule": "말레이 철자에는 c(ㅋ 소리)·q 를 쓰지 않아요. ㅋ 소리는 k 로 써요. c 는 「ㅊ」 소리예요.",
    "words": [
     {
      "id": "komputer",
@@ -285,7 +286,7 @@
      "st": 1
     },
     {
-     "id": "kode",
+     "id": "kod",
      "en": "code",
      "ko": "코드",
      "st": 1
@@ -297,7 +298,7 @@
      "st": 2
     },
     {
-     "id": "konser",
+     "id": "konsert",
      "en": "concert",
      "ko": "콘서트",
      "st": 2
@@ -316,9 +317,9 @@
      "note": "cc → k"
     },
     {
-     "id": "praktik",
-     "en": "practice",
-     "ko": "실습",
+     "id": "kaunter",
+     "en": "counter",
+     "ko": "계산대·카운터",
      "st": 3
     },
     {
@@ -340,15 +341,16 @@
   },
   {
    "id": "ik",
-   "title": "-ic → -ik · -ical → -is",
+   "title": "-ic → -ik · -ical → -ikal",
    "emoji": "🎵",
-   "rule": "명사 -ic 는 -ik, 형용사 -ic/-ical 은 -is 로 끝나요.",
+   "rule": "명사 -ic 는 -ik, 형용사 -ic 는 -ik, -ical 은 -ikal 로 끝나요. music 은 s 가 아니라 z 를 써서 muzik 이에요.",
    "words": [
     {
-     "id": "musik",
+     "id": "muzik",
      "en": "music",
      "ko": "음악",
-     "st": 1
+     "st": 1,
+     "note": "s 가 아니라 z"
     },
     {
      "id": "plastik",
@@ -369,13 +371,13 @@
      "st": 1
     },
     {
-     "id": "praktis",
+     "id": "praktikal",
      "en": "practical",
      "ko": "실용적인",
      "st": 1
     },
     {
-     "id": "otomatis",
+     "id": "automatik",
      "en": "automatic",
      "ko": "자동",
      "st": 1
@@ -394,37 +396,37 @@
      "note": "-que → -k"
     },
     {
-     "id": "romantis",
+     "id": "romantik",
      "en": "romantic",
      "ko": "낭만적인",
      "st": 2
     },
     {
-     "id": "logis",
-     "en": "logical",
-     "ko": "논리적인",
+     "id": "logik",
+     "en": "logic",
+     "ko": "논리",
      "st": 2
     },
     {
-     "id": "kritis",
+     "id": "kritikal",
      "en": "critical",
-     "ko": "비판적인",
+     "ko": "비판적인·위급한",
      "st": 3
     },
     {
-     "id": "ekonomis",
-     "en": "economical",
+     "id": "ekonomik",
+     "en": "economic",
      "ko": "경제적인",
      "st": 3
     },
     {
-     "id": "fantastis",
+     "id": "fantastik",
      "en": "fantastic",
      "ko": "환상적인",
      "st": 3
     },
     {
-     "id": "teknis",
+     "id": "teknikal",
      "en": "technical",
      "ko": "기술적인",
      "st": 3
@@ -444,7 +446,7 @@
      "st": 1
     },
     {
-     "id": "taksi",
+     "id": "teksi",
      "en": "taxi",
      "ko": "택시",
      "st": 1
@@ -456,10 +458,11 @@
      "st": 1
     },
     {
-     "id": "fisik",
+     "id": "fizik",
      "en": "physical",
      "ko": "몸·신체적",
-     "st": 2
+     "st": 2,
+     "note": "s 가 아니라 z"
     },
     {
      "id": "ekstra",
@@ -468,19 +471,19 @@
      "st": 2
     },
     {
-     "id": "maksimal",
-     "en": "maximal",
+     "id": "maksimum",
+     "en": "maximum",
      "ko": "최대",
      "st": 2
     },
     {
-     "id": "syampo",
+     "id": "syampu",
      "en": "shampoo",
      "ko": "샴푸",
      "st": 2
     },
     {
-     "id": "ekspor",
+     "id": "eksport",
      "en": "export",
      "ko": "수출",
      "st": 3
@@ -498,12 +501,10 @@
      "st": 3
     },
     {
-     "id": "telepon",
+     "id": "telefon",
      "en": "telephone",
      "ko": "전화",
-     "st": 1,
-     "note": "ph 인데 p — 오래전에 들어와 굳은 예외",
-     "ex": true
+     "st": 1
     }
    ]
   },
@@ -526,10 +527,12 @@
      "st": 1
     },
     {
-     "id": "persen",
+     "id": "peratus",
      "en": "percent",
      "ko": "퍼센트",
-     "st": 1
+     "st": 1,
+     "note": "-ent 가 아니라 per + ratus(백) — 말레이 고유어",
+     "ex": true
     },
     {
      "id": "restoran",
@@ -538,9 +541,9 @@
      "st": 1
     },
     {
-     "id": "kultur",
-     "en": "culture",
-     "ko": "문화",
+     "id": "tekstur",
+     "en": "texture",
+     "ko": "질감",
      "st": 2
     },
     {
@@ -554,7 +557,7 @@
      "en": "consumer",
      "ko": "소비자",
      "st": 2,
-     "note": "-er 인데 -en — 네덜란드어 consument 에서",
+     "note": "-er 인데 -en 으로 끝나요",
      "ex": true
     },
     {
@@ -582,9 +585,9 @@
      "st": 3
     },
     {
-     "id": "temperatur",
-     "en": "temperature",
-     "ko": "온도",
+     "id": "literatur",
+     "en": "literature",
+     "ko": "문헌·문학",
      "st": 3
     }
    ]
@@ -701,9 +704,9 @@
      "st": 2
     },
     {
-     "id": "turisme",
-     "en": "tourism",
-     "ko": "관광업",
+     "id": "kapitalisme",
+     "en": "capitalism",
+     "ko": "자본주의",
      "st": 3
     },
     {
@@ -718,30 +721,30 @@
    "id": "snd",
    "title": "소리 나는 대로",
    "emoji": "🔊",
-   "rule": "들리는 소리를 그대로 인도네시아 철자로 적어요.",
+   "rule": "들리는 소리를 그대로 말레이 철자로 적어요.",
    "words": [
     {
-     "id": "tim",
-     "en": "team",
-     "ko": "팀",
+     "id": "bas",
+     "en": "bus",
+     "ko": "버스",
      "st": 1
     },
     {
-     "id": "bisnis",
+     "id": "bisnes",
      "en": "business",
      "ko": "사업",
      "st": 1
     },
     {
-     "id": "klub",
+     "id": "kelab",
      "en": "club",
      "ko": "동아리·클럽",
      "st": 1
     },
     {
-     "id": "mal",
-     "en": "mall",
-     "ko": "쇼핑몰",
+     "id": "polis",
+     "en": "police",
+     "ko": "경찰",
      "st": 1
     },
     {
@@ -775,109 +778,109 @@
      "st": 2
     },
     {
-     "id": "film",
+     "id": "filem",
      "en": "film",
      "ko": "영화",
      "st": 2
     },
     {
-     "id": "sepak bola",
+     "id": "bola sepak",
      "en": "football",
      "ko": "축구",
      "st": 3,
-     "note": "반만 소리 그대로 — sepak(차다)+bola(공)",
+     "note": "반만 소리 그대로 — bola(공)+sepak(차다)",
      "ex": true
     }
    ]
   },
   {
    "id": "nl",
-   "title": "네덜란드에서 온 말",
-   "emoji": "🇳🇱",
-   "rule": "식민지 시대에 들어온 말이라 영어와 달라요. 따로 외워 두면 생활에서 바로 써요.",
+   "title": "포르투갈어 등에서 온 말",
+   "emoji": "🇵🇹",
+   "rule": "오래전 무역으로 들어온 말이라 영어와 달라요. 따로 외워 두면 생활에서 바로 써요.",
    "words": [
     {
-     "id": "kantor",
-     "en": "kantoor",
-     "ko": "사무실",
-     "st": 1,
-     "ex": true
-    },
-    {
-     "id": "handuk",
-     "en": "handdoek",
+     "id": "tuala",
+     "en": "toalha",
      "ko": "수건",
      "st": 1,
      "ex": true
     },
     {
-     "id": "kulkas",
-     "en": "koelkast",
-     "ko": "냉장고",
+     "id": "kereta",
+     "en": "carreta",
+     "ko": "자동차",
      "st": 1,
      "ex": true
     },
     {
-     "id": "kamar",
-     "en": "kamer",
-     "ko": "방",
+     "id": "meja",
+     "en": "mesa",
+     "ko": "탁자·책상",
      "st": 1,
      "ex": true
     },
     {
-     "id": "wortel",
-     "en": "wortel",
-     "ko": "당근",
+     "id": "sekolah",
+     "en": "escola",
+     "ko": "학교",
+     "st": 1,
+     "ex": true
+    },
+    {
+     "id": "almari",
+     "en": "armário",
+     "ko": "옷장·장롱",
      "st": 2,
      "ex": true
     },
     {
-     "id": "setir",
-     "en": "stuur",
-     "ko": "운전대",
+     "id": "keju",
+     "en": "queijo",
+     "ko": "치즈",
      "st": 2,
      "ex": true
     },
     {
-     "id": "pensiun",
-     "en": "pensioen",
+     "id": "mentega",
+     "en": "manteiga",
+     "ko": "버터",
+     "st": 2,
+     "ex": true
+    },
+    {
+     "id": "bendera",
+     "en": "bandeira",
+     "ko": "깃발",
+     "st": 2,
+     "ex": true
+    },
+    {
+     "id": "gereja",
+     "en": "igreja",
+     "ko": "교회",
+     "st": 3,
+     "ex": true
+    },
+    {
+     "id": "nanas",
+     "en": "ananás",
+     "ko": "파인애플",
+     "st": 3,
+     "ex": true
+    },
+    {
+     "id": "sabun",
+     "en": "sabão",
+     "ko": "비누",
+     "st": 1,
+     "ex": true
+    },
+    {
+     "id": "pensyen",
+     "en": "pension",
      "ko": "연금·은퇴",
      "st": 2,
-     "ex": true
-    },
-    {
-     "id": "om",
-     "en": "oom",
-     "ko": "아저씨(친척)",
-     "st": 2,
-     "ex": true
-    },
-    {
-     "id": "tante",
-     "en": "tante",
-     "ko": "이모·고모",
-     "st": 2,
-     "ex": true
-    },
-    {
-     "id": "buncis",
-     "en": "boontjes",
-     "ko": "껍질콩",
-     "st": 3,
-     "ex": true
-    },
-    {
-     "id": "knalpot",
-     "en": "knalpot",
-     "ko": "머플러(배기관)",
-     "st": 3,
-     "ex": true
-    },
-    {
-     "id": "gratis",
-     "en": "gratis",
-     "ko": "공짜",
-     "st": 1,
      "ex": true
     }
    ]

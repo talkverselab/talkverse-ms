@@ -11,7 +11,7 @@ import '../services/tts_service.dart';
 
 /// 외국어에서 온 말(kata serapan) 퀴즈 복습 — 일본어앱 빌드 110 `gairaigo_quiz_screen.dart` 와 같은 꼴(2026-11-18 이식).
 /// 두 꼴 — 표기(바르게 쓴 말레이어 철자 고르기)와 뜻 고르기, 보기 1~4, 10문제. 틀린 단어는 다음 복습에 먼저.
-/// 표기 문제의 틀린 보기는 규칙을 되돌린 꼴(k→c, -si→-tion, f→ph, ks→x, -tas→-ty …)로 만든다.
+/// 표기 문제의 틀린 보기는 규칙을 되돌린 꼴(k→c, -si→-tion, f→ph, ks→x, -ti→-ty·-tas …)로 만든다.
 const int kLoanQuizSize = 10;
 const String _kWrong = 'loanword_quiz_wrong';
 
@@ -32,6 +32,12 @@ List<String> loanMisspellings(String w, Set<String> real) {
   sub(RegExp(r'si$'), 'sie');
   sub(RegExp(r'tas$'), 'ty');
   sub(RegExp(r'tas$'), 'tet');
+  // 말레이어 철자(2026-12-08): -ti(universiti) · -syen(televisyen) · z(muzik) — 인도네시아어 꼴(-tas·-si·s)도 틀린 보기로
+  sub(RegExp(r'ti$'), 'ty');
+  sub(RegExp(r'ti$'), 'tas');
+  sub(RegExp(r'syen$'), 'sion');
+  sub(RegExp(r'syen$'), 'si');
+  sub('z', 's');
   sub(RegExp(r'ik$'), 'ic');
   sub(RegExp(r'is$'), 'ic');
   sub(RegExp(r'if$'), 'ive');

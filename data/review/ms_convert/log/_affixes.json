@@ -1,0 +1,24 @@
+{
+ "file": "assets/data/grammar/affixes.json",
+ "items": 66,
+ "same": 64,
+ "changes": [
+  {
+   "where": "note",
+   "before": "\"note\": \"인도네시아어·말레이어 핵심 접사. kind 는 lib/core/constants.dart AffixKind 키. position: prefix|suffix|circumfix.\"",
+   "after": "\"note\": \"말레이어(Bahasa Melayu Malaysia) 핵심 접사. kind 는 lib/core/constants.dart AffixKind 키. position: prefix|suffix|circumfix. 말레이어에는 memper-/diper-(memperbaharui·diperlukan) 접사도 있고, 인도네시아 구어의 -in·N- 접사는 없어요.\"",
+   "why": "인니 전용 표기·구어 접사(-in, N-) 없음을 명시, memper-/diper- 추가 설명(항목 추가 없이 note 로)"
+  },
+  {
+   "where": "ter- examples",
+   "before": "{\"word\": \"terlihat\", \"root\": \"lihat\", \"ko\": \"보이다\"}",
+   "after": "{\"word\": \"terbuka\", \"root\": \"buka\", \"ko\": \"열려 있다·열린\"}",
+   "why": "terlihat 은 말레이에서 kelihatan 이 일상형 → 같은 ter- 의 말레이 일상어 terbuka"
+  }
+ ],
+ "doubt": [
+  "memper-/diper- 항목은 코드의 AffixKind 키에 없어 새 항목을 만들지 않고 note 에만 적음 — 항목 추가 여부는 앱 코드 확인 필요",
+  "pembelajaran(peN-an 예)·pengajar(peN- 예)·kehujanan·kebahagiaan: 말레이에서도 쓰이므로 그대로 둠(pembelajaran 은 말레이에서도 사용)",
+  "meN- 의 ko 에 '가장 빈도 높은' 등 문법 설명은 말레이에도 해당해 그대로"
+ ]
+}

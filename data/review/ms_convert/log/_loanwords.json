@@ -1,0 +1,461 @@
+{
+ "file": "assets/data/vocab/loanwords.json",
+ "items": 151,
+ "same": 77,
+ "changes": [
+  {
+   "where": "intro",
+   "before": "영어·네덜란드어 단어가 인도네시아어 철자로 바뀌는 규칙이에요. 규칙 몇 개면 수천 단어가 읽혀요.",
+   "after": "영어 단어가 말레이어 철자로 바뀌는 규칙이에요. 규칙 몇 개면 수천 단어가 읽혀요.",
+   "why": "인도네시아어·네덜란드어 언급 제거(말레이어 loanword 는 영어·포르투갈어 중심)"
+  },
+  {
+   "where": "rules_table[0]",
+   "before": "-tion · -sion | -si | information → informasi",
+   "after": "-tion · -sion | -si · -syen | organization → organisasi · television → televisyen",
+   "why": "televisyen 은 -sion → -syen(말레이 철자)"
+  },
+  {
+   "where": "rules_table[1]",
+   "before": "-ty | -tas | university → universitas",
+   "after": "-ty | -ti | university → universiti · quality → kualiti",
+   "why": "말레이 -ty → -ti (인니 -tas)"
+  },
+  {
+   "where": "rules_table[3]",
+   "before": "-ic (명사) | -ik | music → musik",
+   "after": "-ic (명사) | -ik | music → muzik (s 가 아니라 z 로 써요)",
+   "why": "musik → muzik(말레이는 z)"
+  },
+  {
+   "where": "rules_table[4]",
+   "before": "-ic · -ical (형용사) | -is | practical → praktis",
+   "after": "-ic · -ical (형용사) | -ik · -ikal | automatic → automatik · practical → praktikal",
+   "why": "인니 -is → 말레이 -ik/-ikal, praktis → praktikal"
+  },
+  {
+   "where": "rules_table[5]",
+   "before": "ph · x · sh | f · ks · sy | photo → foto · taxi → taksi",
+   "after": "ph · x · sh | f · ks · sy | photo → foto · taxi → teksi · shampoo → syampu",
+   "why": "taksi → teksi(말레이 철자), shampoo → syampu"
+  },
+  {
+   "where": "rules_table[8]",
+   "before": "-ist · -ism | -is · -isme | tourist → turis",
+   "after": "-ist · -ism | -is · -isme | tourist → turis · capitalism → kapitalisme",
+   "why": "예시 turis·kapitalisme"
+  },
+  {
+   "where": "rules_table[9]",
+   "before": "네덜란드어 | 따로 외우기 | kantoor → kantor",
+   "after": "포르투갈어 등 | 따로 외우기 | towel → tuala (toalha)",
+   "why": "네덜란드어는 인니 전용 → 말레이는 포르투갈어 차용어(tuala 등)"
+  },
+  {
+   "where": "branches[si].televisi",
+   "before": "{\"id\": \"televisi\", \"en\": \"television\", \"ko\": \"텔레비전\", \"st\": 1}",
+   "after": "{\"id\": \"televisyen\", \"en\": \"television\", \"ko\": \"텔레비전\", \"st\": 1, \"note\": \"-sion 은 -syen 으로 써요 — 말레이 철자\", \"ex\": true}",
+   "why": "말레이 철자 televisyen"
+  },
+  {
+   "where": "branches[si].reservasi",
+   "before": "{\"id\": \"reservasi\", \"en\": \"reservation\", \"ko\": \"예약\", \"st\": 2}",
+   "after": "{\"id\": \"destinasi\", \"en\": \"destination\", \"ko\": \"목적지\", \"st\": 2}",
+   "why": "reservasi 는 말레이 일상어가 아님(tempahan) → 같은 -tion → -si 규칙의 destinasi"
+  },
+  {
+   "where": "branches[si].administrasi",
+   "before": "{\"id\": \"administrasi\", \"en\": \"administration\", \"ko\": \"행정\", \"st\": 3}",
+   "after": "{\"id\": \"inovasi\", \"en\": \"innovation\", \"ko\": \"혁신\", \"st\": 3}",
+   "why": "administrasi 는 말레이에서 pentadbiran → -si 예 inovasi"
+  },
+  {
+   "where": "branches[si].polisi",
+   "before": "{\"id\": \"polisi\", \"en\": \"police\", \"ko\": \"경찰\", \"st\": 1, \"note\": \"네덜란드어 politie 에서 — 영어처럼 보이지만 -si 로 끝나요\"}",
+   "after": "{\"id\": \"lokasi\", \"en\": \"location\", \"ko\": \"장소·위치\", \"st\": 1}",
+   "why": "말레이 polisi 는 '정책/보험 증권'이라 경찰 뜻 아님 → lokasi (경찰 polis 는 snd 가지)"
+  },
+  {
+   "where": "branches[si].stasiun",
+   "before": "{\"id\": \"stasiun\", \"en\": \"station\", \"ko\": \"역\", \"st\": 1, \"note\": \"-tion 인데 -siun — 네덜란드어 station 소리에서 온 예외\", \"ex\": true}",
+   "after": "{\"id\": \"stesen\", \"en\": \"station\", \"ko\": \"역\", \"st\": 1, \"note\": \"-tion 인데 -si 가 아니라 -sen — 말레이 예외\", \"ex\": true}",
+   "why": "stasiun → stesen"
+  },
+  {
+   "where": "branches[tas].title",
+   "before": "-ty → -tas",
+   "after": "-ty → -ti",
+   "why": "말레이 -ti"
+  },
+  {
+   "where": "branches[tas].rule",
+   "before": "영어 -ty 는 -tas 로 끝나요 (네덜란드어 -teit 를 거쳐 왔어요).",
+   "after": "영어 -ty 는 -ti 로 끝나요. 이 철자는 -tas 로 끝나는 인도네시아어와 달라요.",
+   "why": "말레이 -ti"
+  },
+  {
+   "where": "branches[tas].universitas",
+   "before": "{\"id\": \"universitas\", \"en\": \"university\", \"ko\": \"대학교\", \"st\": 1}",
+   "after": "{\"id\": \"universiti\", \"en\": \"university\", \"ko\": \"대학교\", \"st\": 1}",
+   "why": "-tas → -ti: universitas → universiti"
+  },
+  {
+   "where": "branches[tas].kualitas",
+   "before": "{\"id\": \"kualitas\", \"en\": \"quality\", \"ko\": \"품질\", \"st\": 1}",
+   "after": "{\"id\": \"kualiti\", \"en\": \"quality\", \"ko\": \"품질\", \"st\": 1}",
+   "why": "-tas → -ti: kualitas → kualiti"
+  },
+  {
+   "where": "branches[tas].aktivitas",
+   "before": "{\"id\": \"aktivitas\", \"en\": \"activity\", \"ko\": \"활동\", \"st\": 1}",
+   "after": "{\"id\": \"aktiviti\", \"en\": \"activity\", \"ko\": \"활동\", \"st\": 1}",
+   "why": "-tas → -ti: aktivitas → aktiviti"
+  },
+  {
+   "where": "branches[tas].fasilitas",
+   "before": "{\"id\": \"fasilitas\", \"en\": \"facility\", \"ko\": \"시설\", \"st\": 1}",
+   "after": "{\"id\": \"fasiliti\", \"en\": \"facility\", \"ko\": \"시설\", \"st\": 1}",
+   "why": "-tas → -ti: fasilitas → fasiliti"
+  },
+  {
+   "where": "branches[tas].komunitas",
+   "before": "{\"id\": \"komunitas\", \"en\": \"community\", \"ko\": \"공동체\", \"st\": 2}",
+   "after": "{\"id\": \"komuniti\", \"en\": \"community\", \"ko\": \"공동체\", \"st\": 2}",
+   "why": "-tas → -ti: komunitas → komuniti"
+  },
+  {
+   "where": "branches[tas].identitas",
+   "before": "{\"id\": \"identitas\", \"en\": \"identity\", \"ko\": \"신원\", \"st\": 2}",
+   "after": "{\"id\": \"identiti\", \"en\": \"identity\", \"ko\": \"신원\", \"st\": 2}",
+   "why": "-tas → -ti: identitas → identiti"
+  },
+  {
+   "where": "branches[tas].prioritas",
+   "before": "{\"id\": \"prioritas\", \"en\": \"priority\", \"ko\": \"우선순위\", \"st\": 2}",
+   "after": "{\"id\": \"prioriti\", \"en\": \"priority\", \"ko\": \"우선순위\", \"st\": 2}",
+   "why": "-tas → -ti: prioritas → prioriti"
+  },
+  {
+   "where": "branches[tas].kapasitas",
+   "before": "{\"id\": \"kapasitas\", \"en\": \"capacity\", \"ko\": \"용량\", \"st\": 2}",
+   "after": "{\"id\": \"kapasiti\", \"en\": \"capacity\", \"ko\": \"용량\", \"st\": 2}",
+   "why": "-tas → -ti: kapasitas → kapasiti"
+  },
+  {
+   "where": "branches[tas].realitas",
+   "before": "{\"id\": \"realitas\", \"en\": \"reality\", \"ko\": \"현실\", \"st\": 3}",
+   "after": "{\"id\": \"realiti\", \"en\": \"reality\", \"ko\": \"현실\", \"st\": 3}",
+   "why": "-tas → -ti: realitas → realiti"
+  },
+  {
+   "where": "branches[tas].kreativitas",
+   "before": "{\"id\": \"kreativitas\", \"en\": \"creativity\", \"ko\": \"창의성\", \"st\": 3}",
+   "after": "{\"id\": \"kreativiti\", \"en\": \"creativity\", \"ko\": \"창의성\", \"st\": 3}",
+   "why": "-tas → -ti: kreativitas → kreativiti"
+  },
+  {
+   "where": "branches[tas].popularitas",
+   "before": "{\"id\": \"popularitas\", \"en\": \"popularity\", \"ko\": \"인기\", \"st\": 3}",
+   "after": "{\"id\": \"populariti\", \"en\": \"popularity\", \"ko\": \"인기\", \"st\": 3}",
+   "why": "-tas → -ti: popularitas → populariti"
+  },
+  {
+   "where": "branches[tas].mentalitas",
+   "before": "{\"id\": \"mentalitas\", \"en\": \"mentality\", \"ko\": \"사고방식\", \"st\": 3}",
+   "after": "{\"id\": \"mentaliti\", \"en\": \"mentality\", \"ko\": \"사고방식\", \"st\": 3}",
+   "why": "-tas → -ti: mentalitas → mentaliti"
+  },
+  {
+   "where": "branches[k].rule",
+   "before": "인도네시아어 철자에는 c(ㅋ 소리)·q 가 없어요. ㅋ 소리는 모두 k 로 써요. c 는 「ㅉ」 소리예요.",
+   "after": "말레이 철자에는 c(ㅋ 소리)·q 를 쓰지 않아요. ㅋ 소리는 k 로 써요. c 는 「ㅊ」 소리예요.",
+   "why": "인도네시아어 → 말레이어, c 소리 ㅉ → ㅊ"
+  },
+  {
+   "where": "branches[k].kode",
+   "before": "{\"id\": \"kode\", \"en\": \"code\", \"ko\": \"코드\", \"st\": 1}",
+   "after": "{\"id\": \"kod\", \"en\": \"code\", \"ko\": \"코드\", \"st\": 1}",
+   "why": "말레이 철자 kod"
+  },
+  {
+   "where": "branches[k].konser",
+   "before": "{\"id\": \"konser\", \"en\": \"concert\", \"ko\": \"콘서트\", \"st\": 2}",
+   "after": "{\"id\": \"konsert\", \"en\": \"concert\", \"ko\": \"콘서트\", \"st\": 2}",
+   "why": "말레이 철자 konsert"
+  },
+  {
+   "where": "branches[k].praktik",
+   "before": "{\"id\": \"praktik\", \"en\": \"practice\", \"ko\": \"실습\", \"st\": 3}",
+   "after": "{\"id\": \"kaunter\", \"en\": \"counter\", \"ko\": \"계산대·카운터\", \"st\": 3}",
+   "why": "praktik 은 말레이 일상어 아님 → 같은 c → k 예 kaunter"
+  },
+  {
+   "where": "branches[ik].title",
+   "before": "-ic → -ik · -ical → -is",
+   "after": "-ic → -ik · -ical → -ikal",
+   "why": "말레이는 형용사도 -ik/-ikal (인니 -is 아님)"
+  },
+  {
+   "where": "branches[ik].rule",
+   "before": "명사 -ic 는 -ik, 형용사 -ic/-ical 은 -is 로 끝나요.",
+   "after": "명사 -ic 는 -ik, 형용사 -ic 는 -ik, -ical 은 -ikal 로 끝나요. music 은 s 가 아니라 z 를 써서 muzik 이에요.",
+   "why": "말레이 규칙"
+  },
+  {
+   "where": "branches[ik].musik",
+   "before": "{\"id\": \"musik\", \"en\": \"music\", \"ko\": \"음악\", \"st\": 1}",
+   "after": "{\"id\": \"muzik\", \"en\": \"music\", \"ko\": \"음악\", \"st\": 1, \"note\": \"s 가 아니라 z\"}",
+   "why": "musik → muzik"
+  },
+  {
+   "where": "branches[ik].praktis",
+   "before": "{\"id\": \"praktis\", \"en\": \"practical\", \"ko\": \"실용적인\", \"st\": 1}",
+   "after": "{\"id\": \"praktikal\", \"en\": \"practical\", \"ko\": \"실용적인\", \"st\": 1}",
+   "why": "-ical → -ikal"
+  },
+  {
+   "where": "branches[ik].otomatis",
+   "before": "{\"id\": \"otomatis\", \"en\": \"automatic\", \"ko\": \"자동\", \"st\": 1}",
+   "after": "{\"id\": \"automatik\", \"en\": \"automatic\", \"ko\": \"자동\", \"st\": 1}",
+   "why": "말레이 철자 automatik"
+  },
+  {
+   "where": "branches[ik].romantis",
+   "before": "{\"id\": \"romantis\", \"en\": \"romantic\", \"ko\": \"낭만적인\", \"st\": 2}",
+   "after": "{\"id\": \"romantik\", \"en\": \"romantic\", \"ko\": \"낭만적인\", \"st\": 2}",
+   "why": "-ic → -ik"
+  },
+  {
+   "where": "branches[ik].logis",
+   "before": "{\"id\": \"logis\", \"en\": \"logical\", \"ko\": \"논리적인\", \"st\": 2}",
+   "after": "{\"id\": \"logik\", \"en\": \"logic\", \"ko\": \"논리\", \"st\": 2}",
+   "why": "말레이 logik (명사 논리·형용사 논리적)"
+  },
+  {
+   "where": "branches[ik].kritis",
+   "before": "{\"id\": \"kritis\", \"en\": \"critical\", \"ko\": \"비판적인\", \"st\": 3}",
+   "after": "{\"id\": \"kritikal\", \"en\": \"critical\", \"ko\": \"비판적인·위급한\", \"st\": 3}",
+   "why": "-ical → -ikal"
+  },
+  {
+   "where": "branches[ik].ekonomis",
+   "before": "{\"id\": \"ekonomis\", \"en\": \"economical\", \"ko\": \"경제적인\", \"st\": 3}",
+   "after": "{\"id\": \"ekonomik\", \"en\": \"economic\", \"ko\": \"경제적인\", \"st\": 3}",
+   "why": "-ic → -ik"
+  },
+  {
+   "where": "branches[ik].fantastis",
+   "before": "{\"id\": \"fantastis\", \"en\": \"fantastic\", \"ko\": \"환상적인\", \"st\": 3}",
+   "after": "{\"id\": \"fantastik\", \"en\": \"fantastic\", \"ko\": \"환상적인\", \"st\": 3}",
+   "why": "-ic → -ik"
+  },
+  {
+   "where": "branches[ik].teknis",
+   "before": "{\"id\": \"teknis\", \"en\": \"technical\", \"ko\": \"기술적인\", \"st\": 3}",
+   "after": "{\"id\": \"teknikal\", \"en\": \"technical\", \"ko\": \"기술적인\", \"st\": 3}",
+   "why": "-ical → -ikal"
+  },
+  {
+   "where": "branches[fks].taksi",
+   "before": "{\"id\": \"taksi\", \"en\": \"taxi\", \"ko\": \"택시\", \"st\": 1}",
+   "after": "{\"id\": \"teksi\", \"en\": \"taxi\", \"ko\": \"택시\", \"st\": 1}",
+   "why": "taksi → teksi"
+  },
+  {
+   "where": "branches[fks].fisik",
+   "before": "{\"id\": \"fisik\", \"en\": \"physical\", \"ko\": \"몸·신체적\", \"st\": 2}",
+   "after": "{\"id\": \"fizik\", \"en\": \"physical\", \"ko\": \"몸·신체적\", \"st\": 2, \"note\": \"s 가 아니라 z\"}",
+   "why": "말레이는 z 유지"
+  },
+  {
+   "where": "branches[fks].maksimal",
+   "before": "{\"id\": \"maksimal\", \"en\": \"maximal\", \"ko\": \"최대\", \"st\": 2}",
+   "after": "{\"id\": \"maksimum\", \"en\": \"maximum\", \"ko\": \"최대\", \"st\": 2}",
+   "why": "말레이 maksimum"
+  },
+  {
+   "where": "branches[fks].syampo",
+   "before": "{\"id\": \"syampo\", \"en\": \"shampoo\", \"ko\": \"샴푸\", \"st\": 2}",
+   "after": "{\"id\": \"syampu\", \"en\": \"shampoo\", \"ko\": \"샴푸\", \"st\": 2}",
+   "why": "말레이 syampu"
+  },
+  {
+   "where": "branches[fks].ekspor",
+   "before": "{\"id\": \"ekspor\", \"en\": \"export\", \"ko\": \"수출\", \"st\": 3}",
+   "after": "{\"id\": \"eksport\", \"en\": \"export\", \"ko\": \"수출\", \"st\": 3}",
+   "why": "말레이 eksport"
+  },
+  {
+   "where": "branches[fks].telepon",
+   "before": "{\"id\": \"telepon\", \"en\": \"telephone\", \"ko\": \"전화\", \"st\": 1, \"note\": \"ph 인데 p — 오래전에 들어와 굳은 예외\", \"ex\": true}",
+   "after": "{\"id\": \"telefon\", \"en\": \"telephone\", \"ko\": \"전화\", \"st\": 1}",
+   "why": "말레이는 ph → f 규칙대로 telefon (예외 아님)"
+  },
+  {
+   "where": "branches[ur].persen",
+   "before": "{\"id\": \"persen\", \"en\": \"percent\", \"ko\": \"퍼센트\", \"st\": 1}",
+   "after": "{\"id\": \"peratus\", \"en\": \"percent\", \"ko\": \"퍼센트\", \"st\": 1, \"note\": \"-ent 가 아니라 per + ratus(백) — 말레이 고유어\", \"ex\": true}",
+   "why": "persen → peratus"
+  },
+  {
+   "where": "branches[ur].kultur",
+   "before": "{\"id\": \"kultur\", \"en\": \"culture\", \"ko\": \"문화\", \"st\": 2}",
+   "after": "{\"id\": \"tekstur\", \"en\": \"texture\", \"ko\": \"질감\", \"st\": 2}",
+   "why": "kultur 는 말레이 일상어 아님(budaya) → 같은 -ure → -ur 예 tekstur"
+  },
+  {
+   "where": "branches[ur].temperatur",
+   "before": "{\"id\": \"temperatur\", \"en\": \"temperature\", \"ko\": \"온도\", \"st\": 3}",
+   "after": "{\"id\": \"literatur\", \"en\": \"literature\", \"ko\": \"문헌·문학\", \"st\": 3}",
+   "why": "temperatur 는 말레이에서 suhu → 같은 -ure → -ur 예 literatur"
+  },
+  {
+   "where": "branches[ur].konsumen",
+   "before": "{\"id\": \"konsumen\", \"en\": \"consumer\", \"ko\": \"소비자\", \"st\": 2, \"note\": \"-er 인데 -en — 네덜란드어 consument 에서\", \"ex\": true}",
+   "after": "{\"id\": \"konsumen\", \"en\": \"consumer\", \"ko\": \"소비자\", \"st\": 2, \"note\": \"-er 인데 -en 으로 끝나요\", \"ex\": true}",
+   "why": "네덜란드어 설명은 인니 전용 → 말레이는 철자 예외로만 설명"
+  },
+  {
+   "where": "branches[is].turisme",
+   "before": "{\"id\": \"turisme\", \"en\": \"tourism\", \"ko\": \"관광업\", \"st\": 3}",
+   "after": "{\"id\": \"kapitalisme\", \"en\": \"capitalism\", \"ko\": \"자본주의\", \"st\": 3}",
+   "why": "turisme 는 말레이에서 pelancongan → -ism → -isme 예 kapitalisme"
+  },
+  {
+   "where": "branches[snd].rule",
+   "before": "들리는 소리를 그대로 인도네시아 철자로 적어요.",
+   "after": "들리는 소리를 그대로 말레이 철자로 적어요.",
+   "why": "인도네시아 → 말레이"
+  },
+  {
+   "where": "branches[snd].tim",
+   "before": "{\"id\": \"tim\", \"en\": \"team\", \"ko\": \"팀\", \"st\": 1}",
+   "after": "{\"id\": \"bas\", \"en\": \"bus\", \"ko\": \"버스\", \"st\": 1}",
+   "why": "tim 은 말레이에서 pasukan → 소리 나는 대로 쓴 bas"
+  },
+  {
+   "where": "branches[snd].bisnis",
+   "before": "{\"id\": \"bisnis\", \"en\": \"business\", \"ko\": \"사업\", \"st\": 1}",
+   "after": "{\"id\": \"bisnes\", \"en\": \"business\", \"ko\": \"사업\", \"st\": 1}",
+   "why": "말레이 bisnes"
+  },
+  {
+   "where": "branches[snd].klub",
+   "before": "{\"id\": \"klub\", \"en\": \"club\", \"ko\": \"동아리·클럽\", \"st\": 1}",
+   "after": "{\"id\": \"kelab\", \"en\": \"club\", \"ko\": \"동아리·클럽\", \"st\": 1}",
+   "why": "말레이 kelab"
+  },
+  {
+   "where": "branches[snd].mal",
+   "before": "{\"id\": \"mal\", \"en\": \"mall\", \"ko\": \"쇼핑몰\", \"st\": 1}",
+   "after": "{\"id\": \"polis\", \"en\": \"police\", \"ko\": \"경찰\", \"st\": 1}",
+   "why": "mal 은 말레이 일상어 아님(pusat membeli-belah) → polis (polisi 는 말레이에서 '정책')"
+  },
+  {
+   "where": "branches[snd].film",
+   "before": "{\"id\": \"film\", \"en\": \"film\", \"ko\": \"영화\", \"st\": 2}",
+   "after": "{\"id\": \"filem\", \"en\": \"film\", \"ko\": \"영화\", \"st\": 2}",
+   "why": "말레이 filem"
+  },
+  {
+   "where": "branches[snd].sepak bola",
+   "before": "{\"id\": \"sepak bola\", \"en\": \"football\", \"ko\": \"축구\", \"st\": 3, \"note\": \"반만 소리 그대로 — sepak(차다)+bola(공)\", \"ex\": true}",
+   "after": "{\"id\": \"bola sepak\", \"en\": \"football\", \"ko\": \"축구\", \"st\": 3, \"note\": \"반만 소리 그대로 — bola(공)+sepak(차다)\", \"ex\": true}",
+   "why": "말레이 어순 bola sepak"
+  },
+  {
+   "where": "branches[nl].title/emoji",
+   "before": "네덜란드에서 온 말",
+   "after": "포르투갈어 등에서 온 말",
+   "why": "네덜란드어 차용어는 인니 전용 → 말레이는 포르투갈어 차용어"
+  },
+  {
+   "where": "branches[nl].rule",
+   "before": "식민지 시대에 들어온 말이라 영어와 달라요. 따로 외워 두면 생활에서 바로 써요.",
+   "after": "오래전 무역으로 들어온 말이라 영어와 달라요. 따로 외워 두면 생활에서 바로 써요.",
+   "why": "식민지 시대(네덜란드) 설명 제거"
+  },
+  {
+   "where": "branches[nl].kantor",
+   "before": "{\"id\": \"kantor\", \"en\": \"kantoor\", \"ko\": \"사무실\", \"st\": 1, \"ex\": true}",
+   "after": "{\"id\": \"tuala\", \"en\": \"toalha\", \"ko\": \"수건\", \"st\": 1, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].handuk",
+   "before": "{\"id\": \"handuk\", \"en\": \"handdoek\", \"ko\": \"수건\", \"st\": 1, \"ex\": true}",
+   "after": "{\"id\": \"kereta\", \"en\": \"carreta\", \"ko\": \"자동차\", \"st\": 1, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].kulkas",
+   "before": "{\"id\": \"kulkas\", \"en\": \"koelkast\", \"ko\": \"냉장고\", \"st\": 1, \"ex\": true}",
+   "after": "{\"id\": \"meja\", \"en\": \"mesa\", \"ko\": \"탁자·책상\", \"st\": 1, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].kamar",
+   "before": "{\"id\": \"kamar\", \"en\": \"kamer\", \"ko\": \"방\", \"st\": 1, \"ex\": true}",
+   "after": "{\"id\": \"sekolah\", \"en\": \"escola\", \"ko\": \"학교\", \"st\": 1, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].wortel",
+   "before": "{\"id\": \"wortel\", \"en\": \"wortel\", \"ko\": \"당근\", \"st\": 2, \"ex\": true}",
+   "after": "{\"id\": \"almari\", \"en\": \"armário\", \"ko\": \"옷장·장롱\", \"st\": 2, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].setir",
+   "before": "{\"id\": \"setir\", \"en\": \"stuur\", \"ko\": \"운전대\", \"st\": 2, \"ex\": true}",
+   "after": "{\"id\": \"keju\", \"en\": \"queijo\", \"ko\": \"치즈\", \"st\": 2, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].pensiun",
+   "before": "{\"id\": \"pensiun\", \"en\": \"pensioen\", \"ko\": \"연금·은퇴\", \"st\": 2, \"ex\": true}",
+   "after": "{\"id\": \"mentega\", \"en\": \"manteiga\", \"ko\": \"버터\", \"st\": 2, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].om",
+   "before": "{\"id\": \"om\", \"en\": \"oom\", \"ko\": \"아저씨(친척)\", \"st\": 2, \"ex\": true}",
+   "after": "{\"id\": \"bendera\", \"en\": \"bandeira\", \"ko\": \"깃발\", \"st\": 2, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].tante",
+   "before": "{\"id\": \"tante\", \"en\": \"tante\", \"ko\": \"이모·고모\", \"st\": 2, \"ex\": true}",
+   "after": "{\"id\": \"gereja\", \"en\": \"igreja\", \"ko\": \"교회\", \"st\": 3, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].buncis",
+   "before": "{\"id\": \"buncis\", \"en\": \"boontjes\", \"ko\": \"껍질콩\", \"st\": 3, \"ex\": true}",
+   "after": "{\"id\": \"nanas\", \"en\": \"ananás\", \"ko\": \"파인애플\", \"st\": 3, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].knalpot",
+   "before": "{\"id\": \"knalpot\", \"en\": \"knalpot\", \"ko\": \"머플러(배기관)\", \"st\": 3, \"ex\": true}",
+   "after": "{\"id\": \"sabun\", \"en\": \"sabão\", \"ko\": \"비누\", \"st\": 1, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  },
+  {
+   "where": "branches[nl].gratis",
+   "before": "{\"id\": \"gratis\", \"en\": \"gratis\", \"ko\": \"공짜\", \"st\": 1, \"ex\": true}",
+   "after": "{\"id\": \"pensyen\", \"en\": \"pension\", \"ko\": \"연금·은퇴\", \"st\": 2, \"ex\": true}",
+   "why": "네덜란드어 차용어(인니) → 말레이 포르투갈어 차용어 등으로 교체(번호·st 순서 유지)"
+  }
+ ],
+ "doubt": [
+  "branches[si].diskusi·posisi·generasi: 말레이어에서도 쓰이나 perbincangan·kedudukan·generasi 가 더 일상 — 그대로 둠",
+  "branches[si].televisyen: -sion → -syen 이라 si 가지의 규칙 예외로 ex 표시함",
+  "branches[ik].logik·kritikal: ko 를 말레이 뜻(논리 / 비판적·위급한)으로 조정",
+  "branches[nl] 전체: 가지 id 'nl' 은 코드 호환을 위해 유지, 제목만 '포르투갈어 등'으로 바꿈; sabun(sabão)·pensyen(영어) 어원 표시는 단순화(확신 중간)",
+  "branches[tas] id 도 코드 호환 위해 유지(제목은 -ty → -ti)",
+  "branches[snd].polis: 'polisi' 는 말레이에서 '정책'이라 si 가지에서 빼고 snd 에 polis 로 넣음",
+  "branches[ik] id 'ik' 의 형용사 규칙은 rules_table 와 일치시켰으나 앱이 -is 를 하드코딩했는지 확인 필요",
+  "예시 en 필드: 일부 낱말(egois 등)은 말레이 일상어 빈도가 낮지만 그대로 둠"
+ ]
+}

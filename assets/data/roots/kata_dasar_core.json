@@ -82,7 +82,7 @@
      "ko": "떠남·출발"
     },
     {
-     "word": "bepergian",
+     "word": "berpergian",
      "affix": "ber-an",
      "ko": "여행 다니다"
     }
@@ -293,7 +293,7 @@
    ]
   },
   {
-   "root": "mau",
+   "root": "mahu",
    "rank": 12,
    "pos": "aux",
    "phase": 1,
@@ -301,20 +301,46 @@
    "ms": "nak / hendak",
    "family": [
     {
-     "word": "kemauan",
+     "word": "kemahuan",
      "affix": "ke-an",
      "ko": "의지·바람"
+    },
+    {
+     "word": "mahukan",
+     "affix": "-kan",
+     "ko": "원하다"
+    },
+    {
+     "word": "dimahukan",
+     "affix": "di-kan",
+     "ko": "원해지다"
     }
    ]
   },
   {
-   "root": "bisa",
+   "root": "boleh",
    "rank": 13,
    "pos": "aux",
    "phase": 1,
-   "ko": "할 수 있다",
+   "ko": "할 수 있다·~해도 된다",
    "ms": "boleh",
-   "family": []
+   "family": [
+    {
+     "word": "membolehkan",
+     "affix": "meN-kan",
+     "ko": "허락하다·가능하게 하다"
+    },
+    {
+     "word": "dibolehkan",
+     "affix": "di-kan",
+     "ko": "허용되다"
+    },
+    {
+     "word": "kebolehan",
+     "affix": "ke-an",
+     "ko": "능력·재능"
+    }
+   ]
   },
   {
    "root": "suka",
@@ -365,7 +391,7 @@
     {
      "word": "bercinta",
      "affix": "ber-",
-     "ko": "성관계하다"
+     "ko": "연애하다·사랑을 나누다"
     }
    ]
   },
@@ -465,9 +491,9 @@
      "ko": "겪다"
     },
     {
-     "word": "jalanan",
-     "affix": "-an",
-     "ko": "길거리"
+     "word": "berjalan-jalan",
+     "affix": "ber- 중첩",
+     "ko": "산책하다·거닐다"
     }
    ]
   },
@@ -544,7 +570,7 @@
     {
      "word": "jualan",
      "affix": "-an",
-     "ko": "파는 물건·장사"
+     "ko": "판매·파는 물건"
     },
     {
      "word": "terjual",
@@ -728,7 +754,7 @@
    ]
   },
   {
-   "root": "pikir",
+   "root": "fikir",
    "rank": 28,
    "pos": "v",
    "phase": 1,
@@ -736,12 +762,12 @@
    "ms": "fikir",
    "family": [
     {
-     "word": "berpikir",
+     "word": "berfikir",
      "affix": "ber-",
      "ko": "생각하다"
     },
     {
-     "word": "pikiran",
+     "word": "fikiran",
      "affix": "-an",
      "ko": "생각"
     },
@@ -756,7 +782,7 @@
      "ko": "사고"
     },
     {
-     "word": "pikirkan",
+     "word": "fikirkan",
      "affix": "-kan",
      "ko": "생각해라"
     }
@@ -1146,9 +1172,9 @@
      "ko": "만나다"
     },
     {
-     "word": "menemukan",
-     "affix": "meN-kan",
-     "ko": "발견하다"
+     "word": "menemui",
+     "affix": "meN-i",
+     "ko": "만나다·찾아내다"
     },
     {
      "word": "pertemuan",
@@ -1156,9 +1182,9 @@
      "ko": "만남·회의"
     },
     {
-     "word": "ditemukan",
-     "affix": "di-kan",
-     "ko": "발견되다"
+     "word": "ditemui",
+     "affix": "di-i",
+     "ko": "발견되다·만나지다"
     }
    ]
   },
@@ -1384,36 +1410,36 @@
    ]
   },
   {
-   "root": "kirim",
+   "root": "hantar",
    "rank": 50,
    "pos": "v",
    "phase": 1,
    "ko": "보내다",
    "family": [
     {
-     "word": "mengirim",
+     "word": "menghantar",
      "affix": "meN-",
-     "ko": "보내다"
+     "ko": "보내다·배웅하다"
     },
     {
-     "word": "kiriman",
+     "word": "hantaran",
      "affix": "-an",
-     "ko": "보낸 것·소포"
+     "ko": "보낸 것·배송"
     },
     {
-     "word": "pengiriman",
+     "word": "penghantaran",
      "affix": "peN-an",
      "ko": "배송"
     },
     {
-     "word": "dikirim",
+     "word": "dihantar",
      "affix": "di-",
      "ko": "보내지다"
     },
     {
-     "word": "mengirimkan",
+     "word": "menghantarkan",
      "affix": "meN-kan",
-     "ko": "보내다"
+     "ko": "보내 주다"
     }
    ]
   },
@@ -1442,15 +1468,15 @@
    ]
   },
   {
-   "root": "mulai",
+   "root": "mula",
    "rank": 52,
    "pos": "v",
    "phase": 1,
    "ko": "시작하다",
    "family": [
     {
-     "word": "memulai",
-     "affix": "meN-",
+     "word": "memulakan",
+     "affix": "meN-kan",
      "ko": "시작하다"
     },
     {
@@ -1459,8 +1485,13 @@
      "ko": "시작·초반"
     },
     {
-     "word": "dimulai",
-     "affix": "di-",
+     "word": "dimulakan",
+     "affix": "di-kan",
+     "ko": "시작되다"
+    },
+    {
+     "word": "bermula",
+     "affix": "ber-",
      "ko": "시작되다"
     }
    ]
@@ -1485,21 +1516,26 @@
    ]
   },
   {
-   "root": "coba",
+   "root": "cuba",
    "rank": 54,
    "pos": "v",
    "phase": 1,
    "ko": "시도하다",
    "family": [
     {
-     "word": "mencoba",
+     "word": "mencuba",
      "affix": "meN-",
      "ko": "시도하다"
     },
     {
-     "word": "percobaan",
+     "word": "percubaan",
      "affix": "per-an",
-     "ko": "실험·시도"
+     "ko": "시도·실험"
+    },
+    {
+     "word": "cubaan",
+     "affix": "-an",
+     "ko": "시도·시험"
     }
    ]
   },
@@ -1692,7 +1728,7 @@
    ]
   },
   {
-   "root": "senang",
+   "root": "gembira",
    "rank": 62,
    "pos": "adj",
    "phase": 1,
@@ -1700,14 +1736,19 @@
    "ms": "MS 에선 '쉽다' 뜻 주의",
    "family": [
     {
-     "word": "kesenangan",
+     "word": "kegembiraan",
      "affix": "ke-an",
-     "ko": "기쁨·취미"
+     "ko": "기쁨"
     },
     {
-     "word": "menyenangkan",
+     "word": "menggembirakan",
      "affix": "meN-kan",
-     "ko": "즐겁게 하는"
+     "ko": "기쁘게 하는"
+    },
+    {
+     "word": "bergembira",
+     "affix": "ber-",
+     "ko": "기뻐하다·즐거워하다"
     }
    ]
   },
@@ -1808,7 +1849,7 @@
    ]
   },
   {
-   "root": "sehat",
+   "root": "sihat",
    "rank": 67,
    "pos": "adj",
    "phase": 1,
@@ -1816,12 +1857,12 @@
    "ms": "sihat",
    "family": [
     {
-     "word": "kesehatan",
+     "word": "kesihatan",
      "affix": "ke-an",
      "ko": "건강"
     },
     {
-     "word": "menyehatkan",
+     "word": "menyihatkan",
      "affix": "meN-kan",
      "ko": "건강하게 하는"
     }
@@ -1893,7 +1934,7 @@
    "ko": "새로운·막",
    "family": [
     {
-     "word": "memperbarui",
+     "word": "memperbaharui",
      "affix": "memper-i",
      "ko": "갱신하다"
     },
@@ -1903,7 +1944,7 @@
      "ko": "최신의"
     },
     {
-     "word": "pembaruan",
+     "word": "pembaharuan",
      "affix": "peN-an",
      "ko": "갱신·개혁"
     }
@@ -1946,9 +1987,9 @@
      "ko": "가속하다"
     },
     {
-     "word": "kecepatan",
-     "affix": "ke-an",
-     "ko": "속도"
+     "word": "mencepatkan",
+     "affix": "meN-kan",
+     "ko": "빠르게 하다"
     }
    ]
   },
@@ -1992,7 +2033,7 @@
    ]
   },
   {
-   "root": "sulit",
+   "root": "sukar",
    "rank": 75,
    "pos": "adj",
    "phase": 1,
@@ -2000,12 +2041,17 @@
    "ms": "susah/payah",
    "family": [
     {
-     "word": "kesulitan",
+     "word": "kesukaran",
      "affix": "ke-an",
      "ko": "어려움"
     },
     {
-     "word": "mempersulit",
+     "word": "menyukarkan",
+     "affix": "meN-kan",
+     "ko": "어렵게 하다"
+    },
+    {
+     "word": "mempersukar",
      "affix": "memper-",
      "ko": "어렵게 하다"
     }
@@ -2227,9 +2273,9 @@
      "ko": "왜"
     },
     {
-     "word": "apaan",
-     "affix": "-an",
-     "ko": "뭐"
+     "word": "apa-apa",
+     "affix": "중첩",
+     "ko": "아무것·무엇이든"
     }
    ]
   },
@@ -2612,6 +2658,11 @@
      "word": "memerlukan",
      "affix": "meN-kan",
      "ko": "필요로 하다"
+    },
+    {
+     "word": "keperluan",
+     "affix": "ke-an",
+     "ko": "필요·필수품"
     }
    ]
   },
@@ -2886,9 +2937,9 @@
    "ko": "결과",
    "family": [
     {
-     "word": "berhasil",
-     "affix": "ber-",
-     "ko": "성공하다"
+     "word": "penghasilan",
+     "affix": "peN-an",
+     "ko": "수입·생산"
     },
     {
      "word": "menghasilkan",
@@ -2975,31 +3026,26 @@
    ]
   },
   {
-   "root": "butuh",
+   "root": "mesti",
    "rank": 279,
-   "pos": "v",
+   "pos": "aux",
    "phase": 2,
-   "ko": "필요하다",
+   "ko": "반드시 ~해야 하다",
    "family": [
     {
-     "word": "membutuhkan",
-     "affix": "meN-kan",
-     "ko": "필요로 하다"
+     "word": "semestinya",
+     "affix": "se-nya",
+     "ko": "마땅히·당연히"
     },
     {
-     "word": "kebutuhan",
+     "word": "kemestian",
      "affix": "ke-an",
-     "ko": "필요"
+     "ko": "필연·필수"
     },
     {
-     "word": "dibutuhkan",
-     "affix": "di-kan",
-     "ko": "필요하다"
-    },
-    {
-     "word": "butuhkan",
-     "affix": "-kan",
-     "ko": "필요로 하다"
+     "word": "mestilah",
+     "affix": "-lah",
+     "ko": "반드시 ~해야 한다"
     }
    ]
   },
@@ -3237,7 +3283,7 @@
     {
      "word": "perusahaan",
      "affix": "per-an",
-     "ko": "회사"
+     "ko": "기업·사업(체)"
     },
     {
      "word": "berusaha",
@@ -3369,12 +3415,12 @@
    "ko": "~당",
    "family": [
     {
-     "word": "peran",
+     "word": "peranan",
      "affix": "-an",
      "ko": "역할"
     },
     {
-     "word": "berperan",
+     "word": "berperanan",
      "affix": "ber-an",
      "ko": "역할을 하다"
     }
@@ -3515,20 +3561,25 @@
    ]
   },
   {
-   "root": "temukan",
+   "root": "jumpa",
    "rank": 803,
    "pos": "v",
    "phase": 3,
-   "ko": "찾으세요",
+   "ko": "만나다·발견하다",
    "family": [
     {
-     "word": "menemukan",
-     "affix": "meN-",
-     "ko": "발견하다"
+     "word": "berjumpa",
+     "affix": "ber-",
+     "ko": "만나다"
     },
     {
-     "word": "ditemukan",
-     "affix": "di-",
+     "word": "menjumpai",
+     "affix": "meN-i",
+     "ko": "~를 만나다·발견하다"
+    },
+    {
+     "word": "dijumpai",
+     "affix": "di-i",
      "ko": "발견되다"
     }
    ]
@@ -3663,19 +3714,19 @@
    ]
   },
   {
-   "root": "beda",
+   "root": "beza",
    "rank": 976,
    "pos": "adj",
    "phase": 3,
    "ko": "다른",
    "family": [
     {
-     "word": "berbeda",
+     "word": "berbeza",
      "affix": "ber-",
      "ko": "다르다"
     },
     {
-     "word": "perbedaan",
+     "word": "perbezaan",
      "affix": "per-an",
      "ko": "차이"
     }
@@ -3847,9 +3898,9 @@
    "ko": "공정하다",
    "family": [
     {
-     "word": "pengadilan",
-     "affix": "peN-an",
-     "ko": "법원"
+     "word": "mengadili",
+     "affix": "meN-i",
+     "ko": "재판하다"
     },
     {
      "word": "keadilan",
@@ -3892,7 +3943,7 @@
     {
      "word": "angkatan",
      "affix": "-an",
-     "ko": "세대"
+     "ko": "군(대)·세력"
     },
     {
      "word": "diangkat",
@@ -4156,7 +4207,7 @@
    ]
   },
   {
-   "root": "nonton",
+   "root": "tonton",
    "rank": 2083,
    "pos": "v",
    "phase": 3,
@@ -4165,12 +4216,17 @@
     {
      "word": "menonton",
      "affix": "meN-",
-     "ko": "보다"
+     "ko": "보다·시청하다"
     },
     {
      "word": "penonton",
      "affix": "peN-",
      "ko": "관객"
+    },
+    {
+     "word": "tontonan",
+     "affix": "-an",
+     "ko": "볼거리·시청물"
     }
    ]
   },
@@ -4203,7 +4259,7 @@
    "rank": 2358,
    "pos": "adj",
    "phase": 3,
-   "ko": "맛있는/즐거운",
+   "ko": "즐거운·은혜로운",
    "family": [
     {
      "word": "menikmati",

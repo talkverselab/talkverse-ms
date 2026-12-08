@@ -1,6 +1,6 @@
 {
  "version": "v1-2026-08-16",
- "note": "인도네시아어·말레이어 핵심 접사. kind 는 lib/core/constants.dart AffixKind 키. position: prefix|suffix|circumfix.",
+ "note": "말레이어(Bahasa Melayu Malaysia) 핵심 접사. kind 는 lib/core/constants.dart AffixKind 키. position: prefix|suffix|circumfix. 말레이어에는 memper-/diper-(memperbaharui·diperlukan) 접사도 있고, 인도네시아 구어의 -in·N- 접사는 없어요.",
  "affixes": [
   {
    "form": "meN-", "kind": "me", "position": "prefix",
@@ -47,7 +47,7 @@
    "examples": [
     {"word": "tertidur", "root": "tidur", "ko": "잠들어 버리다"},
     {"word": "terbesar", "root": "besar", "ko": "가장 큰"},
-    {"word": "terlihat", "root": "lihat", "ko": "보이다"}
+    {"word": "terbuka", "root": "buka", "ko": "열려 있다·열린"}
    ]
   },
   {

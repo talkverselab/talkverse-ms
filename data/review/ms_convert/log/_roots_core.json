@@ -1,0 +1,186 @@
+{
+ "file": "assets/data/roots/kata_dasar_core.json",
+ "items": 178,
+ "same": 150,
+ "changes": [
+  {
+   "where": "roots[3] pergi",
+   "before": "pergi (가다) | kepergian; bepergian",
+   "after": "pergi (가다) | kepergian; berpergian",
+   "why": "bepergian 은 인니 철자 → 말레이 berpergian"
+  },
+  {
+   "where": "roots[11] mau",
+   "before": "mau (원하다·~할 것이다) | kemauan",
+   "after": "mahu (원하다·~할 것이다) | kemahuan; mahukan; dimahukan",
+   "why": "mau(인니) → mahu(말레이 어근), 가족도 말레이 형태로"
+  },
+  {
+   "where": "roots[12] bisa",
+   "before": "bisa (할 수 있다) | ",
+   "after": "boleh (할 수 있다·~해도 된다) | membolehkan; dibolehkan; kebolehan",
+   "why": "bisa 는 말레이에서 '독' → boleh"
+  },
+  {
+   "where": "roots[14] cinta",
+   "before": "cinta (사랑) | mencintai; kecintaan; pecinta; bercinta",
+   "after": "cinta (사랑) | mencintai; kecintaan; pecinta; bercinta",
+   "why": "bercinta 의 ko '성관계하다'는 인니 쪽 풀이 → 말레이 뜻(연애하다)"
+  },
+  {
+   "where": "roots[17] jalan",
+   "before": "jalan (길·걷다) | berjalan; jalan-jalan; perjalanan; menjalankan; menjalani; jalanan",
+   "after": "jalan (길·걷다) | berjalan; jalan-jalan; perjalanan; menjalankan; menjalani; berjalan-jalan",
+   "why": "jalanan 은 인니 형태 → 말레이 berjalan-jalan"
+  },
+  {
+   "where": "roots[20] jual",
+   "before": "jual (팔다) | menjual; penjual; jualan; terjual; dijual; penjualan",
+   "after": "jual (팔다) | menjual; penjual; jualan; terjual; dijual; penjualan",
+   "why": "말레이 jualan 은 '판매(세일)' 뜻"
+  },
+  {
+   "where": "roots[27] pikir",
+   "before": "pikir (생각하다) | berpikir; pikiran; memikirkan; pemikiran; pikirkan",
+   "after": "fikir (생각하다) | berfikir; fikiran; memikirkan; pemikiran; fikirkan",
+   "why": "pikir → fikir(말레이 표준 철자, f 유지)"
+  },
+  {
+   "where": "roots[39] temu",
+   "before": "temu (만나다(어근)) | bertemu; menemukan; pertemuan; ditemukan",
+   "after": "temu (만나다(어근)) | bertemu; menemui; pertemuan; ditemui",
+   "why": "menemukan/ditemukan 은 인니 형 → 말레이 menemui/ditemui(문어)"
+  },
+  {
+   "where": "roots[49] kirim",
+   "before": "kirim (보내다) | mengirim; kiriman; pengiriman; dikirim; mengirimkan",
+   "after": "hantar (보내다) | menghantar; hantaran; penghantaran; dihantar; menghantarkan",
+   "why": "kirim 은 말레이에서 드묾 → 일상어 hantar"
+  },
+  {
+   "where": "roots[51] mulai",
+   "before": "mulai (시작하다) | memulai; permulaan; dimulai",
+   "after": "mula (시작하다) | memulakan; permulaan; dimulakan; bermula",
+   "why": "mulai(인니) → mula(말레이), memulai → memulakan"
+  },
+  {
+   "where": "roots[53] coba",
+   "before": "coba (시도하다) | mencoba; percobaan",
+   "after": "cuba (시도하다) | mencuba; percubaan; cubaan",
+   "why": "coba → cuba(말레이 철자)"
+  },
+  {
+   "where": "roots[61] senang",
+   "before": "senang (기쁜) | kesenangan; menyenangkan",
+   "after": "gembira (기쁜) | kegembiraan; menggembirakan; bergembira",
+   "why": "senang 은 말레이에서 '쉽다·편하다' → '기쁜'은 gembira"
+  },
+  {
+   "where": "roots[66] sehat",
+   "before": "sehat (건강한) | kesehatan; menyehatkan",
+   "after": "sihat (건강한) | kesihatan; menyihatkan",
+   "why": "sehat → sihat(말레이 철자)"
+  },
+  {
+   "where": "roots[69] baru",
+   "before": "baru (새로운·막) | memperbarui; terbaru; pembaruan",
+   "after": "baru (새로운·막) | memperbaharui; terbaru; pembaharuan",
+   "why": "말레이 표준은 baharu 계열(DBP)"
+  },
+  {
+   "where": "roots[71] cepat",
+   "before": "cepat (빠른) | secepat; mempercepat; kecepatan",
+   "after": "cepat (빠른) | secepat; mempercepat; mencepatkan",
+   "why": "kecepatan(속도)은 인니 — 말레이 '속도'는 kelajuan(laju 계열) → 가족에서 교체"
+  },
+  {
+   "where": "roots[74] sulit",
+   "before": "sulit (어려운) | kesulitan; mempersulit",
+   "after": "sukar (어려운) | kesukaran; menyukarkan; mempersukar",
+   "why": "sulit 은 말레이에서 '비밀(rahsia)' → '어려운'은 sukar"
+  },
+  {
+   "where": "roots[83] apa",
+   "before": "apa (무엇) | berapa; mengapa; apaan",
+   "after": "apa (무엇) | berapa; mengapa; apa-apa",
+   "why": "apaan 은 인니 구어 → 말레이 apa-apa"
+  },
+  {
+   "where": "roots[101] perlu",
+   "before": "perlu (필요하다) | diperlukan; memerlukan",
+   "after": "perlu (필요하다) | diperlukan; memerlukan; keperluan",
+   "why": "butuh 의 kebutuhan 자리를 말레이 keperluan 으로 보충"
+  },
+  {
+   "where": "roots[114] hasil",
+   "before": "hasil (결과) | berhasil; menghasilkan; dihasilkan",
+   "after": "hasil (결과) | penghasilan; menghasilkan; dihasilkan",
+   "why": "berhasil(성공하다)은 인니 위주 — 말레이는 berjaya → 가족에서 교체"
+  },
+  {
+   "where": "roots[118] butuh",
+   "before": "butuh (필요하다) | membutuhkan; kebutuhan; dibutuhkan; butuhkan",
+   "after": "mesti (반드시 ~해야 하다) | semestinya; kemestian; mestilah",
+   "why": "butuh 는 말레이 비속어 → perlu 는 이미 101번 → 다른 낱말 mesti 로 교체(rank 유지)"
+  },
+  {
+   "where": "roots[130] usaha",
+   "before": "usaha (노력/사업) | perusahaan; berusaha; pengusaha",
+   "after": "usaha (노력/사업) | perusahaan; berusaha; pengusaha",
+   "why": "말레이 perusahaan 은 '기업·산업'(회사는 syarikat)"
+  },
+  {
+   "where": "roots[136] per",
+   "before": "per (~당) | peran; berperan",
+   "after": "per (~당) | peranan; berperanan",
+   "why": "말레이는 peranan"
+  },
+  {
+   "where": "roots[143] temukan",
+   "before": "temukan (찾으세요) | menemukan; ditemukan",
+   "after": "jumpa (만나다·발견하다) | berjumpa; menjumpai; dijumpai",
+   "why": "temukan(명령형, 인니) → 말레이 일상어 jumpa"
+  },
+  {
+   "where": "roots[150] beda",
+   "before": "beda (다른) | berbeda; perbedaan",
+   "after": "beza (다른) | berbeza; perbezaan",
+   "why": "beda → beza(말레이 철자)"
+  },
+  {
+   "where": "roots[158] adil",
+   "before": "adil (공정하다) | pengadilan; keadilan",
+   "after": "adil (공정하다) | mengadili; keadilan",
+   "why": "pengadilan(법원)은 인니 — 말레이 법원은 mahkamah"
+  },
+  {
+   "where": "roots[160] angkat",
+   "before": "angkat (들다) | mengangkat; angkatan; diangkat",
+   "after": "angkat (들다) | mengangkat; angkatan; diangkat",
+   "why": "말레이 angkatan = 군·세력(세대 아님)"
+  },
+  {
+   "where": "roots[172] nonton",
+   "before": "nonton (보다(영상)) | menonton; penonton",
+   "after": "tonton (보다(영상)) | menonton; penonton; tontonan",
+   "why": "nonton → 말레이 어근 tonton"
+  },
+  {
+   "where": "roots[174] nikmat",
+   "before": "nikmat (맛있는/즐거운) | menikmati; nikmati",
+   "after": "nikmat (즐거운·은혜로운) | menikmati; nikmati",
+   "why": "말레이 nikmat 은 '즐거운·은혜(복)' 뜻; '맛있다'는 sedap"
+  }
+ ],
+ "doubt": [
+  "roots[118] butuh → mesti: perlu 는 이미 101번에 있어 중복을 피해 다른 '필요·당위' 낱말로 교체 — 의미가 필요(need)에서 당위(must)로 살짝 이동",
+  "roots[69] baru: 가족만 baharu 계열(memperbaharui·pembaharuan)로 바꿨고 어근은 baru 유지(말레이시아 일상 표기는 baru, DBP 표준은 baharu) — 통일 여부 결정 필요",
+  "roots[172] nonton → tonton: 말레이 구어는 tengok 이 흔하나 가족(menonton·penonton)을 만들 수 있는 어근은 tonton",
+  "roots[3] bepergian → berpergian: 말레이 사전형 확신 중간",
+  "roots[143] temukan → jumpa 로 교체, roots[39] temu 의 menemukan 도 menemui 로 바꿈(문어) — 말레이에서 menemukan 도 쓰이나 인니 색채가 강함",
+  "roots[130] usaha 는 perusahaan 만 ko 수정(기업·사업체), 가족 어휘 자체는 말레이 사전에 있음",
+  "roots[17] jalan: jalanan 을 berjalan-jalan 으로 교체(중첩형 분류) — 확신 중간",
+  "roots[11] mau → mahu: 구어 nak 은 conv 쪽에서 처리; 가족 dimahukan 은 희귀 — 확신 낮음",
+  "roots[71] cepat: 말레이 '속도'는 kelajuan(laju)이 일반적이라 kecepatan 을 mencepatkan 으로 교체"
+ ]
+}

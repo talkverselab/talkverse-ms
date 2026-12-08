@@ -1,0 +1,475 @@
+{
+ "file": "assets/data/roots/kata_conv.json",
+ "items": 193,
+ "same": 117,
+ "changes": [
+  {
+   "where": "roots[0]",
+   "before": "banget | 매우·진짜 | 방엣",
+   "after": "sangat | 매우·진짜 | 상앗",
+   "why": "banget(인니 구어) → sangat"
+  },
+  {
+   "where": "roots[1]",
+   "before": "nggak | 아니다 · ~않다 (=tidak) | 응각",
+   "after": "tiada | 없다·아니다(=tidak ada) | 티아다",
+   "why": "nggak(인니 구어) → 말레이 tiada(없다). tak 은 40번에 있어 중복 회피"
+  },
+  {
+   "where": "roots[2]",
+   "before": "bilang | 말하다·~라고 하다 | 빌랑",
+   "after": "cakap | 말하다·~라고 하다 | 차캅",
+   "why": "bilang(인니 구어) → cakap"
+  },
+  {
+   "where": "roots[4]",
+   "before": "udah | 이미 (=sudah) | 우다",
+   "after": "dah | 이미 (=sudah) | 다",
+   "why": "udah → dah"
+  },
+  {
+   "where": "roots[5]",
+   "before": "iya | 응·네 | 이야",
+   "after": "ya | 응·네 | 야",
+   "why": "iya → ya"
+  },
+  {
+   "where": "roots[10]",
+   "before": "besok | 내일 | 베속",
+   "after": "esok | 내일 | 에속",
+   "why": "besok → esok"
+  },
+  {
+   "where": "roots[16]",
+   "before": "oke | 좋아·오케이 | 오케",
+   "after": "okey | 좋아·오케이 | 오케이",
+   "why": "oke → okey"
+  },
+  {
+   "where": "roots[21]",
+   "before": "kantor | 사무실 | 칸토르",
+   "after": "pejabat | 사무실 | 프자밧",
+   "why": "kantor → pejabat"
+  },
+  {
+   "where": "roots[23]",
+   "before": "kasih | 주다·사랑 | 카시",
+   "after": "bagi | 주다 | 바기",
+   "why": "kasih → bagi (말레이 kasih 는 '사랑'이라 '주다'로 쓰지 않음)"
+  },
+  {
+   "where": "roots[27]",
+   "before": "lagi | 더·또·~하는 중 | 라기",
+   "after": "lagi | 더·또 | 라기",
+   "why": "말레이 lagi 에 '~하는 중' 뜻 없음(tengah)"
+  },
+  {
+   "where": "roots[28]",
+   "before": "es | 얼음·아이스 | 에스",
+   "after": "ais | 얼음·아이스 | 아이스",
+   "why": "es → ais"
+  },
+  {
+   "where": "roots[29]",
+   "before": "makasih | 고마워 (=terima kasih) | 마카시",
+   "after": "terima kasih | 고맙습니다 | 트리마 카시",
+   "why": "makasih(인니 구어) → terima kasih"
+  },
+  {
+   "where": "roots[32]",
+   "before": "gitu | 그렇게 (=begitu) | 기투",
+   "after": "macam tu | 그렇게 (=begitu) | 마참 투",
+   "why": "gitu(인니 구어) → macam tu"
+  },
+  {
+   "where": "roots[34]",
+   "before": "menit | 분 | 므닛",
+   "after": "minit | 분 | 미닛",
+   "why": "menit → minit"
+  },
+  {
+   "where": "roots[39]",
+   "before": "rahasia | 비밀 | 라하시아",
+   "after": "rahsia | 비밀 | 라흐시아",
+   "why": "rahasia → rahsia"
+  },
+  {
+   "where": "roots[41]",
+   "before": "rapat | 회의·촘촘하다 | 라팟",
+   "after": "mesyuarat | 회의 | 므슈아랏",
+   "why": "rapat 은 말레이에서 '가깝다·촘촘하다'(회의는 mesyuarat)"
+  },
+  {
+   "where": "roots[42]",
+   "before": "pesan | 메시지·주문하다 | 프산",
+   "after": "pesan | 주문하다·전갈(메시지는 mesej) | 프산",
+   "why": "말레이 pesan 은 주문·당부, 메시지는 mesej"
+  },
+  {
+   "where": "roots[43]",
+   "before": "enak | 맛있다·편하다 | 에낙",
+   "after": "sedap | 맛있다 | 스답",
+   "why": "enak 은 말레이에서 문어적 → sedap"
+  },
+  {
+   "where": "roots[49]",
+   "before": "pacar | 애인 | 파차르",
+   "after": "kekasih | 애인 | 크카시",
+   "why": "pacar(인니) → kekasih"
+  },
+  {
+   "where": "roots[54]",
+   "before": "stasiun | 역 | 스타시운",
+   "after": "stesen | 역 | 스테센",
+   "why": "stasiun → stesen"
+  },
+  {
+   "where": "roots[59]",
+   "before": "tau | 알다 (=tahu) | 타우",
+   "after": "tahu | 알다 (=tahu) | 타후",
+   "why": "tau(구어 표기) → tahu"
+  },
+  {
+   "where": "roots[61]",
+   "before": "malem | 밤 (=malam) | 말름",
+   "after": "petang | 저녁 (오후 늦게) | 프탕",
+   "why": "malem(인니 구어) → malam 은 37번과 중복 → petang 으로 교체"
+  },
+  {
+   "where": "roots[62]",
+   "before": "traktir | 한턱내다 | 트락티르",
+   "after": "belanja | 한턱내다 | 블란자",
+   "why": "traktir → belanja"
+  },
+  {
+   "where": "roots[69]",
+   "before": "doang | ~뿐 (=saja) | 도앙",
+   "after": "je | ~뿐 (=saja) | 제",
+   "why": "doang → je"
+  },
+  {
+   "where": "roots[75]",
+   "before": "ledak | 터지다 | 르닥",
+   "after": "letup | 터지다 | 르툽",
+   "why": "ledak → letup"
+  },
+  {
+   "where": "roots[79]",
+   "before": "gimana | 어떻게 (=bagaimana) | 기마나",
+   "after": "macam mana | 어떻게 (=bagaimana) | 마참 마나",
+   "why": "gimana → macam mana"
+  },
+  {
+   "where": "roots[82]",
+   "before": "nanya | 묻다 (=bertanya) | 나냐",
+   "after": "tanya | 묻다 (=bertanya) | 탄야",
+   "why": "nanya → tanya"
+  },
+  {
+   "where": "roots[83]",
+   "before": "bikin | 만들다 (=membuat) | 비킨",
+   "after": "buat | 만들다 (=membuat) | 부앗",
+   "why": "bikin → buat"
+  },
+  {
+   "where": "roots[84]",
+   "before": "paspor | 여권 | 파스포르",
+   "after": "pasport | 여권 | 파스포트",
+   "why": "paspor → pasport"
+  },
+  {
+   "where": "roots[85]",
+   "before": "cek | 확인하다 | 첵",
+   "after": "semak | 확인하다 | 스막",
+   "why": "cek → semak"
+  },
+  {
+   "where": "roots[88]",
+   "before": "angkot | 앙콧(소형 버스) | 앙콧",
+   "after": "bas mini | 소형 버스 | 바스 미니",
+   "why": "angkot 은 인니 전용"
+  },
+  {
+   "where": "roots[93]",
+   "before": "klien | 고객 | 클리엔",
+   "after": "pelanggan | 고객 | 플랑간",
+   "why": "klien → pelanggan(말레이 일상어)"
+  },
+  {
+   "where": "roots[96]",
+   "before": "seleb | 연예인 (=selebriti) | 셀렙",
+   "after": "selebriti | 연예인 | 슬레브리티",
+   "why": "seleb → selebriti"
+  },
+  {
+   "where": "roots[99]",
+   "before": "tetangga | 이웃 | 트탕가",
+   "after": "jiran | 이웃 | 지란",
+   "why": "tetangga → jiran"
+  },
+  {
+   "where": "roots[100]",
+   "before": "ketok | 똑똑 두드리다 | 크톡",
+   "after": "ketuk | 똑똑 두드리다 | 크툭",
+   "why": "ketok → ketuk"
+  },
+  {
+   "where": "roots[102]",
+   "before": "kenceng | 세다 (=kencang) | 켄첸",
+   "after": "kencang | 팽팽하다·세다 | 켄창",
+   "why": "kenceng(인니 구어) → kencang"
+  },
+  {
+   "where": "roots[104]",
+   "before": "gak | 아니다 (=tidak) | 각",
+   "after": "takde | 없다 (입말, =tiada) | 타크데",
+   "why": "gak(인니 구어) → takde; tak·tidak 와 중복 회피"
+  },
+  {
+   "where": "roots[105]",
+   "before": "duit | 돈 (=uang) | 두잇",
+   "after": "duit | 돈 (=wang) | 두잇",
+   "why": "duit 은 그대로, 주석 uang → wang"
+  },
+  {
+   "where": "roots[106]",
+   "before": "enggak | 아니다 (=tidak) | 응각",
+   "after": "takkan | 결코 ~않을 것이다 | 탁칸",
+   "why": "enggak(인니 구어) → takkan; tak·tidak 와 중복 회피"
+  },
+  {
+   "where": "roots[108]",
+   "before": "sate | 사떼(꼬치구이) | 사테",
+   "after": "satay | 사떼(꼬치구이) | 사테",
+   "why": "sate → satay"
+  },
+  {
+   "where": "roots[111]",
+   "before": "duluan | 먼저 (=dulu) | 둘루안",
+   "after": "dahulu | 먼저 (=dulu) | 다훌루",
+   "why": "duluan(인니) → dahulu"
+  },
+  {
+   "where": "roots[115]",
+   "before": "denger | 듣다 (=dengar) | 등에르",
+   "after": "dengar | 듣다 | 등아르",
+   "why": "denger(인니 구어) → dengar"
+  },
+  {
+   "where": "roots[119]",
+   "before": "kantong | 봉지·주머니 | 칸통",
+   "after": "poket | 주머니 | 포켓",
+   "why": "kantong → poket (봉지는 beg plastik)"
+  },
+  {
+   "where": "roots[120]",
+   "before": "struknya | 영수증 | 스트룩냐",
+   "after": "resit | 영수증 | 레싯",
+   "why": "struknya(인니) → resit"
+  },
+  {
+   "where": "roots[121]",
+   "before": "promo | 프로모션 | 프로모",
+   "after": "promosi | 프로모션 | 프로모시",
+   "why": "promo → promosi"
+  },
+  {
+   "where": "roots[122]",
+   "before": "gratis | 무료 | 그라티스",
+   "after": "percuma | 무료 | 프르추마",
+   "why": "gratis → percuma(말레이 '공짜')"
+  },
+  {
+   "where": "roots[129]",
+   "before": "liat | 보다 (=lihat) | 리앗",
+   "after": "tengok | 보다 (=lihat) | 퉁옥",
+   "why": "liat(인니 구어) → tengok(말레이 입말)"
+  },
+  {
+   "where": "roots[130]",
+   "before": "nak | 얘야 (=anak) | 낙",
+   "after": "nak | 원하다 (=mahu) | 낙",
+   "why": "말레이 nak 은 '원하다'(인니 nak=얘야 아님)"
+  },
+  {
+   "where": "roots[131]",
+   "before": "kemarin | 어제 | 크마린",
+   "after": "semalam | 어제 | 스말람",
+   "why": "kemarin → semalam"
+  },
+  {
+   "where": "roots[132]",
+   "before": "gampang | 쉽다 | 감팡",
+   "after": "mudah | 쉽다 | 무다",
+   "why": "gampang → mudah"
+  },
+  {
+   "where": "roots[136]",
+   "before": "kursi | 의자 | 쿠르시",
+   "after": "kerusi | 의자 | 크루시",
+   "why": "kursi → kerusi"
+  },
+  {
+   "where": "roots[137]",
+   "before": "lumayan | 꽤 괜찮다 | 루마얀",
+   "after": "boleh tahan | 꽤 괜찮다 | 볼레 타한",
+   "why": "lumayan → boleh tahan"
+  },
+  {
+   "where": "roots[138]",
+   "before": "nungguin | 기다려 주다 (=menunggui) | 눙구인",
+   "after": "tunggukan | 기다려 주다 | 퉁구칸",
+   "why": "nungguin(인니 구어) → tunggukan"
+  },
+  {
+   "where": "roots[141]",
+   "before": "dokter | 의사 | 독테르",
+   "after": "doktor | 의사 | 독토르",
+   "why": "dokter → doktor"
+  },
+  {
+   "where": "roots[143]",
+   "before": "bareng | 함께 (=bersama) | 바렝",
+   "after": "bersama | 함께 (=bareng) | 브르사마",
+   "why": "bareng(인니) → bersama"
+  },
+  {
+   "where": "roots[145]",
+   "before": "bobok | 자다 (아기말) | 보복",
+   "after": "tido | 자다 (입말, =tidur) | 티도",
+   "why": "bobok(아기말, 인니) → tido"
+  },
+  {
+   "where": "roots[149]",
+   "before": "diem | 조용하다 (=diam) | 디엠",
+   "after": "senyap | 조용하다 | 스냡",
+   "why": "diem → diam 은 101번과 중복 → senyap"
+  },
+  {
+   "where": "roots[151]",
+   "before": "kabur | 도망치다 | 카부르",
+   "after": "melarikan diri | 도망치다 | 믈라리깐 디리",
+   "why": "kabur 는 말레이에서 '흐릿하다' → melarikan diri"
+  },
+  {
+   "where": "roots[152]",
+   "before": "lucu | 웃기다·귀엽다 | 루추",
+   "after": "kelakar | 웃기다 | 클라카르",
+   "why": "lucu 는 말레이에서 '이상하다/웃기다' 겹침 → kelakar"
+  },
+  {
+   "where": "roots[157]",
+   "before": "pribadi | 개인의 | 프리바디",
+   "after": "peribadi | 개인의 | 프리바디",
+   "why": "pribadi → peribadi"
+  },
+  {
+   "where": "roots[158]",
+   "before": "beneran | 진짜 (=benar) | 브느란",
+   "after": "sungguh | 진짜 (=benar) | 숭구",
+   "why": "beneran(인니 구어) → sungguh"
+  },
+  {
+   "where": "roots[159]",
+   "before": "presentasi | 발표 | 프레젠타시",
+   "after": "pembentangan | 발표 | 프번탕안",
+   "why": "presentasi → pembentangan"
+  },
+  {
+   "where": "roots[160]",
+   "before": "dosen | 대학 교수 | 도센",
+   "after": "pensyarah | 대학 교수 | 펜샤라",
+   "why": "dosen → pensyarah"
+  },
+  {
+   "where": "roots[162]",
+   "before": "tas | 가방 | 타스",
+   "after": "beg | 가방 | 벡",
+   "why": "tas → beg"
+  },
+  {
+   "where": "roots[170]",
+   "before": "jas | 재킷·우비 | 자스",
+   "after": "kot | 재킷·코트 | 콧",
+   "why": "jas(인니) → kot"
+  },
+  {
+   "where": "roots[171]",
+   "before": "kayak | ~처럼 (=seperti) | 카약",
+   "after": "macam | ~처럼 (=seperti) | 마참",
+   "why": "kayak(인니 구어) → macam"
+  },
+  {
+   "where": "roots[172]",
+   "before": "bebek | 오리 | 베벡",
+   "after": "itik | 오리 | 이틱",
+   "why": "bebek → itik"
+  },
+  {
+   "where": "roots[174]",
+   "before": "telat | 늦다 | 트랏",
+   "after": "lewat | 늦다 | 레왓",
+   "why": "telat(인니 구어) → lewat"
+  },
+  {
+   "where": "roots[176]",
+   "before": "gang | 골목 | 강",
+   "after": "lorong | 골목 | 로롱",
+   "why": "gang → lorong"
+  },
+  {
+   "where": "roots[177]",
+   "before": "istri | 아내 | 이스트리",
+   "after": "isteri | 아내 | 이스트리",
+   "why": "istri → isteri"
+  },
+  {
+   "where": "roots[178]",
+   "before": "ember | 양동이 | 엠브르",
+   "after": "baldi | 양동이 | 발디",
+   "why": "ember → baldi"
+  },
+  {
+   "where": "roots[179]",
+   "before": "kereta | 기차 | 크레타",
+   "after": "tren | 기차 | 트렌",
+   "why": "kereta 는 말레이에서 '자동차' → 기차는 tren"
+  },
+  {
+   "where": "roots[180]",
+   "before": "helm | 헬멧 | 헬름",
+   "after": "topi keledar | 헬멧 | 토피 클르다르",
+   "why": "helm → topi keledar"
+  },
+  {
+   "where": "roots[182]",
+   "before": "teman | 친구 | 트만",
+   "after": "kawan | 친구 | 카완",
+   "why": "teman → kawan"
+  },
+  {
+   "where": "roots[183]",
+   "before": "nomor | 번호 | 노모르",
+   "after": "nombor | 번호 | 놈보르",
+   "why": "nomor → nombor"
+  },
+  {
+   "where": "roots[189]",
+   "before": "tertawa | 웃다 | 트르타와",
+   "after": "ketawa | 웃다 | 크타와",
+   "why": "tertawa → ketawa(말레이 일상)"
+  }
+ ],
+ "doubt": [
+  "roots[49] pacar → kekasih(GUIDE 는 teman lelaki/teman wanita 지시지만 두 낱말이라 성중립 어근으로 kekasih 선택) — 회화와 맞는지 확인",
+  "roots[1],[104],[106] nggak·gak·enggak: 말레이는 tak/tidak 하나뿐이고 둘은 이미 있어 tiada·takde·takkan 으로 교체(구어 칩 용도에서 의미가 달라짐)",
+  "roots[61] malem → petang, [149] diem → senyap: 중복 회피용 교체(뜻 달라짐)",
+  "roots[138] nungguin → tunggukan: 말레이 입말 확신 낮음",
+  "roots[145] bobok → tido: 말레이 입말 확신 낮음",
+  "roots[42] pesan: 말레이 '메시지'는 mesej 이므로 문장에서 pesan 이 메시지 뜻으로 쓰였다면 어근 교체 필요",
+  "roots[19] punya, [6] bagus, [26] harus, [155] pintar 는 말레이에도 쓰이나 입말 빈도는 낮음 — 그대로 둠",
+  "roots[159] presentasi → pembentangan: 일상 입말은 presentation 도 흔함",
+  "rd(한글 독음) 는 새 낱말 철자에 맞춰 직접 적었음(자동 도구 아님)",
+  "roots[36] nyanyi, [12] belum, [47] kosong, [112] bro, [116] bos, [142] bodoh 은 그대로 둠"
+ ]
+}
