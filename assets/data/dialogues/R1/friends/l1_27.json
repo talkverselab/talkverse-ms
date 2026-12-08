@@ -1,29 +1,30 @@
 {
+ "lang": "ms",
  "id": "l1_27",
  "free": false,
  "island": "friends",
  "kind": "short",
- "title": "박소 사장님",
+ "title": "미 버볼라 사장님",
  "emoji": "🤝",
- "scene": "Raka 가 올린 음식 사진을 보고 어디냐고 묻는 메시지",
+ "scene": "Amir 가 올린 음식 사진을 보고 어디냐고 묻는 메시지",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "kick": "가게 사장님이라고 불러 줬더니 그 사장님은 지금 그릇을 닦고 있다",
  "expressions": [
-  "Enak kayaknya",
-  "Uangku lagi tipis",
+  "Nampak sedap",
+  "Duit aku tengah kering",
   "Mulai sekarang"
  ],
  "expression_notes": [
   {
-   "id": "Enak kayaknya",
-   "ko": "맛있어 보인다 — 「형용사 + kayaknya」로 '~인 것 같다'"
+   "id": "Nampak sedap",
+   "ko": "맛있어 보인다 — 「Nampak + 형용사」로 '~해 보인다'"
   },
   {
-   "id": "Uangku lagi tipis",
+   "id": "Duit aku tengah kering",
    "ko": "요즘 돈이 없어 — 주머니 사정이 안 좋다고 할 때"
   },
   {
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Raka, itu makan di mana? Enak kayaknya.",
+   "id": "Amir, tu makan kat mana? Nampak sedap.",
    "rd": "라까, 이뚜 마깐 디 마나? 에낙 까약냐.",
-   "ko": "Raka, 그거 어디서 먹는 거야? 맛있어 보인다.",
+   "ko": "Amir, 그거 어디서 먹는 거야? 맛있어 보인다.",
    "tags": [],
    "emotion": "excited",
    "lemmas": [
@@ -68,9 +69,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Di warung bakso dekat rumahku.",
+   "id": "Kat kedai mi bebola dekat rumah aku.",
    "rd": "디 와룽 박소 드깟 루마흐꾸.",
-   "ko": "우리 집 근처 박소 가게야.",
+   "ko": "우리 집 근처 미 버볼라(고기완자 국수) 가게야.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -99,7 +100,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Mahal nggak? Uangku lagi tipis.",
+   "id": "Mahal tak? Duit aku tengah kering.",
    "rd": "마할 응각? 우앙꾸 라기 띠삐스.",
    "ko": "비싸? 나 요즘 돈이 없어서.",
    "tags": [],
@@ -130,7 +131,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Tenang, buat kamu gratis.",
+   "id": "Rilek, untuk kau percuma.",
    "rd": "뜨낭, 부앗 까무 그라띠스.",
    "ko": "걱정 마, 너는 공짜야.",
    "tags": [],
@@ -151,7 +152,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Gratis? Kok bisa?",
+   "id": "Percuma? Macam mana boleh?",
    "rd": "그라띠스? 꼭 비사?",
    "ko": "공짜? 어떻게?",
    "tags": [],
@@ -172,7 +173,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Itu usaha keluargaku sendiri.",
+   "id": "Tu perniagaan keluarga aku sendiri.",
    "rd": "이뚜 우사하 끌루아르가꾸 슨디리.",
    "ko": "거기 우리 가족이 하는 가게거든.",
    "tags": [],
@@ -198,9 +199,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Wah! Mulai sekarang kupanggil Bos Bakso.",
+   "id": "Wah! Mulai sekarang aku panggil Bos Mi Bebola.",
    "rd": "와! 물라이 스까랑 꾸빵길 보스 박소.",
-   "ko": "와! 이제부터 박소 사장님이라고 부를게.",
+   "ko": "와! 이제부터 미 버볼라 사장님이라고 부를게.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
@@ -229,7 +230,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Siap. Bos lagi cuci mangkuk, nih.",
+   "id": "Baik. Bos tengah cuci mangkuk ni.",
    "rd": "시압. 보스 라기 쭈찌 망꾹, 니흐.",
    "ko": "그래. 사장님 지금 그릇 닦는 중이야.",
    "tags": [],

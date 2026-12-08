@@ -1,0 +1,143 @@
+{
+ "ep": "l1_12",
+ "file": "assets/data/dialogues/R1/friends/l1_12.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "kok bisa",
+    "Tadi pagi buru-buru",
+    "Rasanya enak banget"
+   ],
+   "after": [
+    "macam mana boleh",
+    "Tadi pagi kelam-kabut",
+    "Rasanya sedap gila"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "kok bisa",
+    "ko": "어쩌다가, 어떻게 그럴 수가 — 뜻밖의 일의 까닭을 물을 때"
+   },
+   "after": {
+    "id": "macam mana boleh",
+    "ko": "어쩌다가, 어떻게 그럴 수가 — 뜻밖의 일의 까닭을 물을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Tadi pagi buru-buru",
+    "ko": "아침에 급하게 나왔어 — 깜빡한 까닭을 댈 때"
+   },
+   "after": {
+    "id": "Tadi pagi kelam-kabut",
+    "ko": "아침에 급하게 나왔어 — 깜빡한 까닭을 댈 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Rasanya enak banget",
+    "ko": "진짜 맛있어 — 맛을 칭찬할 때 통째로"
+   },
+   "after": {
+    "id": "Rasanya sedap gila",
+    "ko": "진짜 맛있어 — 맛을 칭찬할 때 통째로"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Ayu, lagi makan siang apa?",
+    "ko": "Ayu, 점심 뭐 먹고 있어?"
+   },
+   "after": {
+    "id": "Ayu, makan tengah hari apa ni?",
+    "ko": "Ayu, 점심 뭐 먹고 있어?"
+   },
+   "why": "lagi makan siang→makan tengah hari"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Cuma kopi. Dompetku ketinggalan di rumah.",
+    "ko": "커피만. 지갑을 집에 두고 왔어."
+   },
+   "after": {
+    "id": "Kopi je. Dompet aku tertinggal kat rumah.",
+    "ko": "커피만. 지갑을 집에 두고 왔어."
+   },
+   "why": "Cuma→je, Dompetku→Dompet aku, di rumah→kat rumah"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Lho, kok bisa lupa dompet?",
+    "ko": "어, 어쩌다 지갑을 잊어버렸어?"
+   },
+   "after": {
+    "id": "Eh, macam mana boleh lupa dompet?",
+    "ko": "어, 어쩌다 지갑을 잊어버렸어?"
+   },
+   "why": "Lho kok bisa→Eh macam mana boleh"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Tadi pagi buru-buru. Kamu makan apa?",
+    "ko": "아침에 급하게 나왔거든. 넌 뭐 먹어?"
+   },
+   "after": {
+    "id": "Tadi pagi kelam-kabut. Kau makan apa?",
+    "ko": "아침에 급하게 나왔거든. 넌 뭐 먹어?"
+   },
+   "why": "buru-buru→kelam-kabut, Kamu→Kau"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Mi goreng. Rasanya enak banget.",
+    "ko": "볶음면. 진짜 맛있어."
+   },
+   "after": {
+    "id": "Mi goreng. Rasanya sedap gila.",
+    "ko": "볶음면. 진짜 맛있어."
+   },
+   "why": "enak banget→sedap gila"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Eh, akhirnya temanku traktir bakso!",
+    "ko": "어, 결국 친구가 박소 사 준대!"
+   },
+   "after": {
+    "id": "Eh, akhirnya kawan aku belanja mi bebola!",
+    "ko": "어, 결국 친구가 미 버볼라(고기완자 국수) 사 준대!"
+   },
+   "why": "temanku→kawan aku, traktir→belanja, bakso→mi bebola(음식 표)"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Besok lupa dompet lagi aja.",
+    "ko": "내일도 지갑 두고 가라."
+   },
+   "after": {
+    "id": "Esok lupa dompet lagi lah.",
+    "ko": "내일도 지갑 두고 가라."
+   },
+   "why": "Besok→Esok, aja→lah"
+  }
+ ],
+ "doubt": []
+}

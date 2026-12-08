@@ -1,0 +1,119 @@
+{
+ "ep": "l1_36",
+ "file": "assets/data/dialogues/R1/friends/l1_36.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Semangat!",
+    "tentu aja",
+    "gara-gara"
+   ],
+   "after": [
+    "Semangat!",
+    "mestilah",
+    "gara-gara"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "tentu aja",
+    "ko": "당연히 — 틀림없다고 북돋울 때"
+   },
+   "after": {
+    "id": "mestilah",
+    "ko": "당연히 — 틀림없다고 북돋울 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Nadia, besok ujian ya? Semangat!",
+    "ko": "Nadia, 내일 시험이지? 힘내!"
+   },
+   "after": {
+    "id": "Nadia, esok ada ujian ya? Semangat!",
+    "ko": "Nadia, 내일 시험이지? 힘내!"
+   },
+   "why": "besok→esok"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Makasih. Aku gugup gila, nih.",
+    "ko": "고마워. 나 미치게 떨려."
+   },
+   "after": {
+    "id": "Terima kasih. Aku gementar gila ni.",
+    "ko": "고마워. 나 미치게 떨려."
+   },
+   "why": "Makasih→Terima kasih, gugup→gementar, nih→ni"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Kamu kan pintar, tentu aja lulus.",
+    "ko": "넌 똑똑하잖아, 당연히 붙지."
+   },
+   "after": {
+    "id": "Kau kan pandai, mestilah lulus.",
+    "ko": "넌 똑똑하잖아, 당연히 붙지."
+   },
+   "why": "Kamu→Kau, pintar→pandai, tentu aja→mestilah"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Kalo gagal lagi, aku malu.",
+    "ko": "또 떨어지면 창피해."
+   },
+   "after": {
+    "id": "Kalau gagal lagi, aku malu.",
+    "ko": "또 떨어지면 창피해."
+   },
+   "why": "Kalo→Kalau"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Lagi? Emang udah berapa kali?",
+    "ko": "또? 대체 몇 번 봤는데?"
+   },
+   "after": {
+    "id": "Lagi? Dah berapa kali?",
+    "ko": "또? 대체 몇 번 봤는데?"
+   },
+   "why": "Emang udah→Dah"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Tunggu, ini ujian apa sih?",
+    "ko": "잠깐, 이거 무슨 시험이야?"
+   },
+   "after": {
+    "id": "Tunggu, ni ujian apa sebenarnya?",
+    "ko": "잠깐, 이거 무슨 시험이야?"
+   },
+   "why": "ini→ni, sih→sebenarnya"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Ujian SIM motor. Kamu nggak tau?",
+    "ko": "오토바이 면허 시험. 몰랐어?"
+   },
+   "after": {
+    "id": "Ujian lesen motosikal. Kau tak tahu?",
+    "ko": "오토바이 면허 시험. 몰랐어?"
+   },
+   "why": "SIM motor→lesen motosikal, nggak tau→tak tahu"
+  }
+ ],
+ "doubt": []
+}

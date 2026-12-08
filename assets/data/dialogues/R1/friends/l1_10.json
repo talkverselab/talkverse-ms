@@ -1,30 +1,31 @@
 {
+ "lang": "ms",
  "id": "l1_10",
  "free": true,
  "island": "friends",
  "kind": "short",
  "title": "주말에 도운 일",
  "emoji": "🤝",
- "scene": "주말에 뭐 했는지 Raka 와 주고받는 채팅",
+ "scene": "주말에 뭐 했는지 Amir 와 주고받는 채팅",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "kick": "요리를 도왔다더니 결국 도운 건 시킨 치킨을 먹어 치우는 일",
  "expressions": [
-  "ngapain aja",
-  "Susah nggak?",
+  "buat apa je",
+  "Susah tak?",
   "Akhirnya"
  ],
  "expression_notes": [
   {
-   "id": "ngapain aja",
+   "id": "buat apa je",
    "ko": "뭐 하고 지냈어 — 한 일을 두루 물을 때"
   },
   {
-   "id": "Susah nggak?",
-   "ko": "어렵지 않아? — 「형용사 + nggak?」로 가볍게 물을 때"
+   "id": "Susah tak?",
+   "ko": "어렵지 않아? — 「형용사 + tak?」로 가볍게 물을 때"
   },
   {
    "id": "Akhirnya",
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Raka, akhir pekan kemarin ngapain aja?",
+   "id": "Amir, hujung minggu lepas buat apa je?",
    "rd": "라까, 악히르 쁘깐 끄마린 은가빠인 아자?",
-   "ko": "Raka, 지난 주말에 뭐 했어?",
+   "ko": "Amir, 지난 주말에 뭐 했어?",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -68,7 +69,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Aku bantu keluarga masak rendang.",
+   "id": "Aku tolong keluarga masak rendang.",
    "rd": "아꾸 반뚜 끌루아르가 마삭 른당.",
    "ko": "가족들 른당 만드는 거 도왔어.",
    "tags": [],
@@ -99,7 +100,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Wah, kamu bisa masak? Susah nggak?",
+   "id": "Wah, kau reti masak? Susah tak?",
    "rd": "와, 까무 비사 마삭? 수사흐 응각?",
    "ko": "와, 너 요리할 줄 알아? 어렵지 않아?",
    "tags": [],
@@ -125,7 +126,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Susah banget. Punyaku terlalu asin.",
+   "id": "Susah gila. Masakan aku terlalu masin.",
    "rd": "수사흐 방읏. 뿌냐꾸 뜨르랄루 아신.",
    "ko": "엄청 어려워. 내가 한 건 너무 짰어.",
    "tags": [],
@@ -156,7 +157,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Terus, tetap dimakan?",
+   "id": "Lepas tu, tetap makan juga?",
    "rd": "뜨루스, 뜨땁 디마깐?",
    "ko": "그래서, 그래도 먹었어?",
    "tags": [],
@@ -177,7 +178,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Nggak. Akhirnya kami pesan ayam goreng.",
+   "id": "Tak. Akhirnya kami order ayam goreng.",
    "rd": "응각. 악히르냐 까미 쁘산 아얌 고렝.",
    "ko": "아니. 결국 치킨 시켜 먹었어.",
    "tags": [],
@@ -208,7 +209,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Jadi kamu bantu apa, dong?",
+   "id": "Jadi kau tolong apa, sebenarnya?",
    "rd": "자디 까무 반뚜 아빠, 동?",
    "ko": "그럼 넌 뭘 도운 거야?",
    "tags": [],
@@ -234,7 +235,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Bantu habisin ayamnya.",
+   "id": "Tolong habiskan ayam tu.",
    "rd": "반뚜 하비신 아얌냐.",
    "ko": "치킨 다 먹는 거 도왔지.",
    "tags": [],

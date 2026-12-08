@@ -1,0 +1,155 @@
+{
+ "ep": "l1_26",
+ "file": "assets/data/dialogues/R1/friends/l1_26.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "lagi liburan",
+    "biar nggak bosan",
+    "Terserah"
+   ],
+   "after": [
+    "tengah bercuti",
+    "supaya tak bosan",
+    "Suka hati kau lah"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "lagi liburan",
+    "ko": "휴가 중이야 — 「lagi + 동사」로 지금 하는 일을 말할 때"
+   },
+   "after": {
+    "id": "tengah bercuti",
+    "ko": "휴가 중이야 — 「tengah + 동사」로 지금 하는 일을 말할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "biar nggak bosan",
+    "ko": "심심하지 않게 — 「biar nggak + 형용사」로 '~하지 않게'"
+   },
+   "after": {
+    "id": "supaya tak bosan",
+    "ko": "심심하지 않게 — 「supaya tak + 형용사」로 '~하지 않게'"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Terserah",
+    "ko": "마음대로 해 — 결정을 상대에게 맡길 때"
+   },
+   "after": {
+    "id": "Suka hati kau lah",
+    "ko": "마음대로 해 — 결정을 상대에게 맡길 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Ayu, foto pantainya bagus banget!",
+    "ko": "Ayu, 바다 사진 진짜 예쁘다!"
+   },
+   "after": {
+    "id": "Ayu, gambar pantai tu cantik gila!",
+    "ko": "Ayu, 바다 사진 진짜 예쁘다!"
+   },
+   "why": "foto→gambar, bagus banget→cantik gila"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Makasih! Lautnya biru banget, kan?",
+    "ko": "고마워! 바다 엄청 파랗지?"
+   },
+   "after": {
+    "id": "Terima kasih! Laut tu biru sangat, kan?",
+    "ko": "고마워! 바다 엄청 파랗지?"
+   },
+   "why": "Makasih→Terima kasih, banget→sangat"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Iya. Kamu lagi liburan di sana?",
+    "ko": "응. 지금 거기서 휴가 중이야?"
+   },
+   "after": {
+    "id": "Ya. Kau tengah bercuti kat sana?",
+    "ko": "응. 지금 거기서 휴가 중이야?"
+   },
+   "why": "Iya→Ya, lagi liburan→tengah bercuti"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Nggak. Itu foto tahun lalu.",
+    "ko": "아니. 그거 작년 사진이야."
+   },
+   "after": {
+    "id": "Tak. Tu gambar tahun lepas.",
+    "ko": "아니. 그거 작년 사진이야."
+   },
+   "why": "Nggak→Tak, tahun lalu→tahun lepas"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Lho, sekarang kamu di mana?",
+    "ko": "어, 그럼 지금은 어디야?"
+   },
+   "after": {
+    "id": "Eh, sekarang kau kat mana?",
+    "ko": "어, 그럼 지금은 어디야?"
+   },
+   "why": "Lho→Eh, kamu di mana→kau kat mana"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Di kamar. Kipas angin pun mati.",
+    "ko": "방이야. 선풍기마저 고장 났어."
+   },
+   "after": {
+    "id": "Kat bilik. Kipas pun rosak.",
+    "ko": "방이야. 선풍기마저 고장 났어."
+   },
+   "why": "kamar→bilik, mati→rosak"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Mau aku telepon biar nggak bosan?",
+    "ko": "심심하지 않게 전화해 줄까?"
+   },
+   "after": {
+    "id": "Nak aku telefon supaya kau tak bosan?",
+    "ko": "심심하지 않게 전화해 줄까?"
+   },
+   "why": "Mau→Nak, telepon→telefon, biar nggak→supaya kau tak"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Terserah, tapi aku belum mandi.",
+    "ko": "마음대로 해, 근데 나 아직 안 씻었어."
+   },
+   "after": {
+    "id": "Suka hati kau lah, tapi aku belum mandi.",
+    "ko": "마음대로 해, 근데 나 아직 안 씻었어."
+   },
+   "why": "Terserah→Suka hati kau lah"
+  }
+ ],
+ "doubt": []
+}

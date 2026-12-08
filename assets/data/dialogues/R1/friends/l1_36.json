@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_36",
  "free": false,
  "island": "friends",
@@ -14,7 +15,7 @@
  "kick": "학교 시험인 줄 알고 응원했는데, 기둥 때문에 세 번 떨어진 오토바이 면허 시험이었다",
  "expressions": [
   "Semangat!",
-  "tentu aja",
+  "mestilah",
   "gara-gara"
  ],
  "expression_notes": [
@@ -23,7 +24,7 @@
    "ko": "힘내! — 시험이나 큰일을 앞둔 사람에게"
   },
   {
-   "id": "tentu aja",
+   "id": "mestilah",
    "ko": "당연히 — 틀림없다고 북돋울 때"
   },
   {
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Nadia, besok ujian ya? Semangat!",
+   "id": "Nadia, esok ada ujian ya? Semangat!",
    "rd": "나디아, 베속 우지안 야? 스망앗!",
    "ko": "Nadia, 내일 시험이지? 힘내!",
    "tags": [],
@@ -58,7 +59,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Makasih. Aku gugup gila, nih.",
+   "id": "Terima kasih. Aku gementar gila ni.",
    "rd": "마까시흐. 아꾸 구굽 길라, 니흐.",
    "ko": "고마워. 나 미치게 떨려.",
    "tags": [],
@@ -84,7 +85,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Kamu kan pintar, tentu aja lulus.",
+   "id": "Kau kan pandai, mestilah lulus.",
    "rd": "까무 깐 삔따르, 뜬뚜 아자 룰루스.",
    "ko": "넌 똑똑하잖아, 당연히 붙지.",
    "tags": [],
@@ -110,7 +111,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Kalo gagal lagi, aku malu.",
+   "id": "Kalau gagal lagi, aku malu.",
    "rd": "깔로 가갈 라기, 아꾸 말루.",
    "ko": "또 떨어지면 창피해.",
    "tags": [],
@@ -141,7 +142,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Lagi? Emang udah berapa kali?",
+   "id": "Lagi? Dah berapa kali?",
    "rd": "라기? 으망 우다흐 브라빠 깔리?",
    "ko": "또? 대체 몇 번 봤는데?",
    "tags": [],
@@ -208,7 +209,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Tunggu, ini ujian apa sih?",
+   "id": "Tunggu, ni ujian apa sebenarnya?",
    "rd": "뚱구, 이니 우지안 아빠 시흐?",
    "ko": "잠깐, 이거 무슨 시험이야?",
    "tags": [],
@@ -234,7 +235,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Ujian SIM motor. Kamu nggak tau?",
+   "id": "Ujian lesen motosikal. Kau tak tahu?",
    "rd": "우지안 심 모또르. 까무 응각 따우?",
    "ko": "오토바이 면허 시험. 몰랐어?",
    "tags": [],

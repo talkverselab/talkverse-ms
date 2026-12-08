@@ -1,0 +1,155 @@
+{
+ "ep": "l1_16",
+ "file": "assets/data/dialogues/R1/friends/l1_16.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Nggak masalah",
+    "Kamu udah di mana?",
+    "udah berangkat"
+   ],
+   "after": [
+    "Tak ada masalah",
+    "Kau dah sampai mana?",
+    "dah bertolak"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Nggak masalah",
+    "ko": "괜찮아, 문제없어 — 상대의 사과를 받아 줄 때"
+   },
+   "after": {
+    "id": "Tak ada masalah",
+    "ko": "괜찮아, 문제없어 — 상대의 사과를 받아 줄 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Kamu udah di mana?",
+    "ko": "어디까지 왔어? — 오는 중인 사람에게 위치를 물을 때"
+   },
+   "after": {
+    "id": "Kau dah sampai mana?",
+    "ko": "어디까지 왔어? — 오는 중인 사람에게 위치를 물을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "udah berangkat",
+    "ko": "벌써 출발했어 — 길을 나섰다고 알릴 때"
+   },
+   "after": {
+    "id": "dah bertolak",
+    "ko": "벌써 출발했어 — 길을 나섰다고 알릴 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Nadia, maaf, aku telat sepuluh menit.",
+    "ko": "Nadia, 미안, 나 십 분 늦어."
+   },
+   "after": {
+    "id": "Nadia, maaf, aku lambat sepuluh minit.",
+    "ko": "Nadia, 미안, 나 십 분 늦어."
+   },
+   "why": "telat→lambat"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Nggak masalah. Kamu udah di mana?",
+    "ko": "괜찮아. 어디까지 왔어?"
+   },
+   "after": {
+    "id": "Tak ada masalah. Kau dah sampai mana?",
+    "ko": "괜찮아. 어디까지 왔어?"
+   },
+   "why": "Nggak masalah→Tak ada masalah, Kamu udah di mana→Kau dah sampai mana"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Baru turun bus, lalu jalan kaki.",
+    "ko": "방금 버스에서 내렸고, 이제 걸어가."
+   },
+   "after": {
+    "id": "Baru turun bas, lepas tu jalan kaki.",
+    "ko": "방금 버스에서 내렸고, 이제 걸어가."
+   },
+   "why": "bus→bas, lalu→lepas tu"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Oke, tunggu di depan kafe ya.",
+    "ko": "알았어, 카페 앞에서 기다려."
+   },
+   "after": {
+    "id": "Okey, tunggu depan kafe ya.",
+    "ko": "알았어, 카페 앞에서 기다려."
+   },
+   "why": "Oke→Okey, di depan→depan"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Lho, kamu belum sampai juga?",
+    "ko": "어, 너도 아직 안 왔어?"
+   },
+   "after": {
+    "id": "Eh, kau pun belum sampai lagi?",
+    "ko": "어, 너도 아직 안 왔어?"
+   },
+   "why": "Lho kamu belum sampai juga→Eh kau pun belum sampai lagi"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Belum. Aku baru mau mandi.",
+    "ko": "아직. 나 이제 씻으려고."
+   },
+   "after": {
+    "id": "Belum. Aku baru nak mandi.",
+    "ko": "아직. 나 이제 씻으려고."
+   },
+   "why": "mau→nak"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Hah? Tadi kamu tulis udah berangkat!",
+    "ko": "뭐? 아까 출발했다고 썼잖아!"
+   },
+   "after": {
+    "id": "Hah? Tadi kau tulis dah bertolak!",
+    "ko": "뭐? 아까 출발했다고 썼잖아!"
+   },
+   "why": "kamu→kau, udah berangkat→dah bertolak"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Maksudku, hatiku udah berangkat.",
+    "ko": "내 말은, 마음은 벌써 출발했다고."
+   },
+   "after": {
+    "id": "Maksud aku, hati aku dah bertolak.",
+    "ko": "내 말은, 마음은 벌써 출발했다고."
+   },
+   "why": "Maksudku→Maksud aku, hatiku udah berangkat→hati aku dah bertolak"
+  }
+ ],
+ "doubt": []
+}

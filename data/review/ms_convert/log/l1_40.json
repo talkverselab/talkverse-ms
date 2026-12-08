@@ -1,0 +1,143 @@
+{
+ "ep": "l1_40",
+ "file": "assets/data/dialogues/R1/friends/l1_40.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Selamat tidur, mimpi indah",
+    "ngomong-ngomong",
+    "katanya mau tidur"
+   ],
+   "after": [
+    "Selamat tidur, mimpi indah",
+    "Oh ya",
+    "kata nak tidur"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "ngomong-ngomong",
+    "ko": "그건 그렇고 — 화제를 바꿀 때"
+   },
+   "after": {
+    "id": "Oh ya",
+    "ko": "그건 그렇고 — 화제를 바꿀 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "katanya mau tidur",
+    "ko": "잔다며 — 「katanya + 문장」으로 상대가 한 말을 되짚을 때"
+   },
+   "after": {
+    "id": "kata nak tidur",
+    "ko": "잔다며 — 「kata + 문장」으로 상대가 한 말을 되짚을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Ayu, aku udah ngantuk, nih.",
+    "ko": "Ayu, 나 이제 졸려."
+   },
+   "after": {
+    "id": "Ayu, aku dah mengantuk ni.",
+    "ko": "Ayu, 나 이제 졸려."
+   },
+   "why": "udah→dah, nih→ni"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Sama. Besok pagi kita lanjut ya.",
+    "ko": "나도. 내일 아침에 이어서 얘기하자."
+   },
+   "after": {
+    "id": "Sama. Esok pagi kita sambung ya.",
+    "ko": "나도. 내일 아침에 이어서 얘기하자."
+   },
+   "why": "Besok→Esok, lanjut→sambung"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Oke. Selamat tidur, mimpi indah.",
+    "ko": "그래. 잘 자, 좋은 꿈 꿔."
+   },
+   "after": {
+    "id": "Okey. Selamat tidur, mimpi indah.",
+    "ko": "그래. 잘 자, 좋은 꿈 꿔."
+   },
+   "why": "Oke→Okey"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Eh, ngomong-ngomong, tadi kamu makan apa?",
+    "ko": "아, 그건 그렇고, 아까 뭐 먹었어?"
+   },
+   "after": {
+    "id": "Eh, oh ya, tadi kau makan apa?",
+    "ko": "아, 그건 그렇고, 아까 뭐 먹었어?"
+   },
+   "why": "ngomong-ngomong→oh ya, kamu→kau"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Lho, katanya mau tidur?",
+    "ko": "어, 잔다며?"
+   },
+   "after": {
+    "id": "Eh, kata nak tidur?",
+    "ko": "어, 잔다며?"
+   },
+   "why": "Lho katanya mau→Eh kata nak"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Belum sempat tanya tadi.",
+    "ko": "아까 물어볼 틈이 없었거든."
+   },
+   "after": {
+    "id": "Tadi tak sempat tanya.",
+    "ko": "아까 물어볼 틈이 없었거든."
+   },
+   "why": "Belum sempat→Tak sempat"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Nasi goreng. Udah, jangan baca chat lagi!",
+    "ko": "볶음밥. 됐지, 이제 채팅 그만 봐!"
+   },
+   "after": {
+    "id": "Nasi goreng. Dah, jangan baca chat lagi!",
+    "ko": "볶음밥. 됐지, 이제 채팅 그만 봐!"
+   },
+   "why": "Udah→Dah"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Iya, iya. Eh, satu lagi!",
+    "ko": "알았어, 알았어. 아, 하나만 더!"
+   },
+   "after": {
+    "id": "Ya, ya. Eh, satu lagi!",
+    "ko": "알았어, 알았어. 아, 하나만 더!"
+   },
+   "why": "Iya→Ya"
+  }
+ ],
+ "doubt": []
+}

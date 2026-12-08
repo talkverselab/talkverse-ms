@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r1_friends_a2",
  "free": true,
  "island": "friends",
  "kind": "short",
  "title": "한 곡 더",
  "emoji": "🎤",
- "scene": "Raka 네 원룸에서 둘이 노래방 앱을 켰다. 벽이 얇다",
+ "scene": "Amir 네 원룸에서 둘이 노래방 앱을 켰다. 벽이 얇다",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "twist": 5,
@@ -21,9 +22,9 @@
   "friends"
  ],
  "expressions": [
-  "Ayo",
+  "Jom",
   "lebih bagus",
-  "harus diam",
+  "mesti diam",
   "satu lagi"
  ],
  "region": "R1",
@@ -31,10 +32,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Yuk nyanyi duet sama gue dong!",
+   "id": "Jom nyanyi duet dengan aku!",
    "rd": "육 냐니 두읏 사마 구에 동!",
    "ko": "자, 나랑 듀엣 노래하자!",
-   "note": "ayo = 자·하자 · dan = 그리고",
+   "note": "jom = 자·하자 · dengan = ~와",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_1.jpg",
    "lemmas": [
@@ -54,7 +55,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Oke. Suara lo bagus nggak?",
+   "id": "Okey. Suara kau sedap ke?",
    "rd": "오께. 수아라 로 바구스 응각?",
    "ko": "오케이. 너 목소리 좋긴 해?",
    "note": "",
@@ -115,7 +116,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Aduh, telinga gue! Stop dulu!",
+   "id": "Aduh, telinga aku! Stop dulu!",
    "rd": "아두흐, 뜰링아 구에! 스똡 둘루!",
    "ko": "아이고 내 귀! 일단 멈춰!",
    "note": "dulu = 먼저·일단",
@@ -138,7 +139,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kenapa sih tetangga ketok terus?",
+   "id": "Kenapa jiran asyik ketuk?",
    "rd": "끄나빠 시흐 뜨땅가 끄똑 뜨루스?",
    "ko": "왜 이웃이 계속 두드려?",
    "note": "",
@@ -166,10 +167,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Mereka bilang kami harus diam.",
+   "id": "Diorang kata kami mesti diam.",
    "rd": "므르까 빌랑 까미 하루스 디암.",
    "ko": "우리 조용히 하래.",
-   "note": "mereka = 그들 · kami = 우리(상대 제외) · harus = ~해야 한다",
+   "note": "diorang = 그들(구어) · kami = 우리(상대 제외) · mesti = ~해야 한다",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_3.jpg",
    "lemmas": [
@@ -194,10 +195,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Nggak bisa! Lebih kenceng lagi!",
+   "id": "Tak boleh! Lagi kuat!",
    "rd": "응각 비사! 르비흐 끈쯩 라기!",
    "ko": "안 돼! 더 크게!",
-   "note": "bisa = 할 수 있다 · untuk = ~위해",
+   "note": "boleh = 할 수 있다",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_4.jpg",
    "lemmas": [

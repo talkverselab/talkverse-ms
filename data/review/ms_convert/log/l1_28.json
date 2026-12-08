@@ -1,0 +1,143 @@
+{
+ "ep": "l1_28",
+ "file": "assets/data/dialogues/R1/friends/l1_28.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Selamat ulang tahun",
+    "makin tua",
+    "Jahat banget!"
+   ],
+   "after": [
+    "Selamat hari jadi",
+    "makin tua",
+    "Jahat betul!"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Selamat ulang tahun",
+    "ko": "생일 축하해 — 생일 인사"
+   },
+   "after": {
+    "id": "Selamat hari jadi",
+    "ko": "생일 축하해 — 생일 인사"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Jahat banget!",
+    "ko": "너무하네! — 짓궂은 말이나 장난에 대꾸할 때"
+   },
+   "after": {
+    "id": "Jahat betul!",
+    "ko": "너무하네! — 짓궂은 말이나 장난에 대꾸할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Selamat ulang tahun, Nadia!",
+    "ko": "생일 축하해, Nadia!"
+   },
+   "after": {
+    "id": "Selamat hari jadi, Nadia!",
+    "ko": "생일 축하해, Nadia!"
+   },
+   "why": "ulang tahun→hari jadi"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Makasih! Tapi aku takut makin tua.",
+    "ko": "고마워! 근데 나이 드는 게 무서워."
+   },
+   "after": {
+    "id": "Terima kasih! Tapi aku takut makin tua.",
+    "ko": "고마워! 근데 나이 드는 게 무서워."
+   },
+   "why": "Makasih→Terima kasih"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Tenang, kamu masih kelihatan muda.",
+    "ko": "걱정 마, 아직 어려 보여."
+   },
+   "after": {
+    "id": "Rilek, kau masih nampak muda.",
+    "ko": "걱정 마, 아직 어려 보여."
+   },
+   "why": "Tenang→Rilek, kamu kelihatan→kau nampak"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Adikku bilang aku kayak tante-tante.",
+    "ko": "동생은 나더러 아줌마 같대."
+   },
+   "after": {
+    "id": "Adik aku cakap aku macam makcik-makcik.",
+    "ko": "동생은 나더러 아줌마 같대."
+   },
+   "why": "Adikku bilang→Adik aku cakap, kayak tante-tante→macam makcik-makcik"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Jahat banget! Udah tiup lilin?",
+    "ko": "너무하네! 촛불은 불었어?"
+   },
+   "after": {
+    "id": "Jahat betul! Dah tiup lilin?",
+    "ko": "너무하네! 촛불은 불었어?"
+   },
+   "why": "Jahat banget→Jahat betul, Udah→Dah"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Udah. Kuenya adikku yang pilih.",
+    "ko": "불었어. 케이크는 동생이 골랐어."
+   },
+   "after": {
+    "id": "Dah. Kek tu adik aku yang pilih.",
+    "ko": "불었어. 케이크는 동생이 골랐어."
+   },
+   "why": "Udah→Dah, Kuenya adikku→Kek tu adik aku"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Tuh, adikmu baik juga, kan.",
+    "ko": "봐, 동생도 착하네."
+   },
+   "after": {
+    "id": "Tengok, adik kau pun baik, kan.",
+    "ko": "봐, 동생도 착하네."
+   },
+   "why": "Tuh→Tengok, adikmu→adik kau"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Lilinnya angka lima puluh, lho.",
+    "ko": "초가 숫자 오십이었다니까."
+   },
+   "after": {
+    "id": "Lilinnya nombor lima puluh, tau.",
+    "ko": "초가 숫자 오십이었다니까."
+   },
+   "why": "angka→nombor, lho→tau"
+  }
+ ],
+ "doubt": []
+}

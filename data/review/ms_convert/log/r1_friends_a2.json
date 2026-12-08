@@ -1,0 +1,121 @@
+{
+ "ep": "r1_friends_a2",
+ "file": "assets/data/dialogues/R1/friends/r1_friends_a2.json",
+ "turns": 7,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 네 원룸에서 둘이 노래방 앱을 켰다. 벽이 얇다",
+   "after": "Amir 네 원룸에서 둘이 노래방 앱을 켰다. 벽이 얇다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Ayo",
+    "lebih bagus",
+    "harus diam",
+    "satu lagi"
+   ],
+   "after": [
+    "Jom",
+    "lebih bagus",
+    "mesti diam",
+    "satu lagi"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Yuk nyanyi duet sama gue dong!",
+    "ko": "자, 나랑 듀엣 노래하자!",
+    "note": "ayo = 자·하자 · dan = 그리고"
+   },
+   "after": {
+    "id": "Jom nyanyi duet dengan aku!",
+    "ko": "자, 나랑 듀엣 노래하자!",
+    "note": "jom = 자·하자 · dengan = ~와"
+   },
+   "why": "Yuk→Jom, sama gue dong→dengan aku"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Oke. Suara lo bagus nggak?",
+    "ko": "오케이. 너 목소리 좋긴 해?"
+   },
+   "after": {
+    "id": "Okey. Suara kau sedap ke?",
+    "ko": "오케이. 너 목소리 좋긴 해?",
+    "note": ""
+   },
+   "why": "Oke→Okey, lo→kau, bagus nggak→sedap ke, gue→aku"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Aduh, telinga gue! Stop dulu!",
+    "ko": "아이고 내 귀! 일단 멈춰!",
+    "note": "dulu = 먼저·일단"
+   },
+   "after": {
+    "id": "Aduh, telinga aku! Stop dulu!",
+    "ko": "아이고 내 귀! 일단 멈춰!",
+    "note": "dulu = 먼저·일단"
+   },
+   "why": "gue→aku"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Kenapa sih tetangga ketok terus?",
+    "ko": "왜 이웃이 계속 두드려?"
+   },
+   "after": {
+    "id": "Kenapa jiran asyik ketuk?",
+    "ko": "왜 이웃이 계속 두드려?",
+    "note": ""
+   },
+   "why": "tetangga→jiran, ketok terus→asyik ketuk"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Mereka bilang kami harus diam.",
+    "ko": "우리 조용히 하래.",
+    "note": "mereka = 그들 · kami = 우리(상대 제외) · harus = ~해야 한다"
+   },
+   "after": {
+    "id": "Diorang kata kami mesti diam.",
+    "ko": "우리 조용히 하래.",
+    "note": "diorang = 그들(구어) · kami = 우리(상대 제외) · mesti = ~해야 한다"
+   },
+   "why": "Mereka bilang→Diorang kata, harus→mesti"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Nggak bisa! Lebih kenceng lagi!",
+    "ko": "안 돼! 더 크게!",
+    "note": "bisa = 할 수 있다 · untuk = ~위해"
+   },
+   "after": {
+    "id": "Tak boleh! Lagi kuat!",
+    "ko": "안 돼! 더 크게!",
+    "note": "boleh = 할 수 있다"
+   },
+   "why": "Nggak bisa→Tak boleh, Lebih kenceng lagi→Lagi kuat"
+  }
+ ],
+ "doubt": [
+  "턴 3 `Lebih bagus dari penyanyi` 는 원문 그대로(말레이어로도 자연스러움)"
+ ]
+}

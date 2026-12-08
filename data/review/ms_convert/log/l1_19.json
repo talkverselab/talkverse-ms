@@ -1,0 +1,173 @@
+{
+ "ep": "l1_19",
+ "file": "assets/data/dialogues/R1/friends/l1_19.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 가 영상 통화 할 시간이 되는지 묻는 채팅",
+   "after": "Amir 가 영상 통화 할 시간이 되는지 묻는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "밤 여덟 시에 하자던 Raka 가 방도 치우기 전에 지금 걸겠다고 한다",
+   "after": "밤 여덟 시에 하자던 Amir 가 방도 치우기 전에 지금 걸겠다고 한다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Jam berapa enaknya?",
+    "Nggak usah",
+    "santai aja"
+   ],
+   "after": [
+    "Pukul berapa sesuai?",
+    "Tak payah",
+    "rilek je"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Jam berapa enaknya?",
+    "ko": "몇 시가 좋을까? — 서로 편한 시간을 물을 때"
+   },
+   "after": {
+    "id": "Pukul berapa sesuai?",
+    "ko": "몇 시가 좋을까? — 서로 편한 시간을 물을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Nggak usah",
+    "ko": "~할 필요 없어 — 그럴 것 없다고 말릴 때"
+   },
+   "after": {
+    "id": "Tak payah",
+    "ko": "~할 필요 없어 — 그럴 것 없다고 말릴 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "santai aja",
+    "ko": "편하게 해 — 긴장하지 말라고 할 때"
+   },
+   "after": {
+    "id": "rilek je",
+    "ko": "편하게 해 — 긴장하지 말라고 할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "{name}, nanti malam bisa video call?",
+    "ko": "{name}, 이따 밤에 영상 통화 돼?"
+   },
+   "after": {
+    "id": "{name}, malam nanti boleh video call?",
+    "ko": "{name}, 이따 밤에 영상 통화 돼?"
+   },
+   "why": "nanti malam→malam nanti, bisa→boleh"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Bisa. Jam berapa enaknya?",
+    "ko": "돼. 몇 시가 좋을까?"
+   },
+   "after": {
+    "id": "Boleh. Pukul berapa sesuai?",
+    "ko": "돼. 몇 시가 좋을까?"
+   },
+   "why": "Bisa→Boleh, Jam berapa enaknya→Pukul berapa sesuai"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Jam delapan, aku baru pulang kantor.",
+    "ko": "여덟 시, 그때 회사에서 돌아오거든."
+   },
+   "after": {
+    "id": "Pukul lapan, aku baru balik pejabat.",
+    "ko": "여덟 시, 그때 회사에서 돌아오거든."
+   },
+   "why": "Jam→Pukul, pulang kantor→balik pejabat"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Oke. Aku siap-siap dulu ya.",
+    "ko": "알았어. 나 준비 좀 할게."
+   },
+   "after": {
+    "id": "Okey. Aku bersiap dulu ya.",
+    "ko": "알았어. 나 준비 좀 할게."
+   },
+   "why": "Oke→Okey, siap-siap→bersiap"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Nggak usah dandan, santai aja.",
+    "ko": "꾸밀 필요 없어, 편하게 해."
+   },
+   "after": {
+    "id": "Tak payah bersolek, rilek je.",
+    "ko": "꾸밀 필요 없어, 편하게 해."
+   },
+   "why": "Nggak usah dandan santai aja→Tak payah bersolek rilek je"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Siapa yang dandan? Aku beresin kamar.",
+    "ko": "누가 꾸민대? 방 치우는 거야."
+   },
+   "after": {
+    "id": "Siapa nak bersolek? Aku kemas bilik.",
+    "ko": "누가 꾸민대? 방 치우는 거야."
+   },
+   "why": "Siapa yang dandan→Siapa nak bersolek, beresin kamar→kemas bilik"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Bagus, soalnya aku telepon sekarang.",
+    "ko": "잘됐네, 나 지금 걸 거거든."
+   },
+   "after": {
+    "id": "Bagus, sebab aku telefon sekarang.",
+    "ko": "잘됐네, 나 지금 걸 거거든."
+   },
+   "why": "soalnya→sebab, telepon→telefon"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Jangan! Kamarku masih berantakan!",
+    "ko": "안 돼! 방 아직 엉망이야!"
+   },
+   "after": {
+    "id": "Jangan! Bilik aku masih bersepah!",
+    "ko": "안 돼! 방 아직 엉망이야!"
+   },
+   "why": "Kamarku→Bilik aku, berantakan→bersepah"
+  }
+ ],
+ "doubt": []
+}

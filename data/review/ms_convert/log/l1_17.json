@@ -1,0 +1,173 @@
+{
+ "ep": "l1_17",
+ "file": "assets/data/dialogues/R1/friends/l1_17.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "약속 장소에 도착했는데 Dimas 가 안 보여서 보내는 문자",
+   "after": "약속 장소에 도착했는데 Hafiz 가 안 보여서 보내는 문자",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "안 보인다고 찾던 Dimas 가 바로 뒤에서 지켜보고 있었다",
+   "after": "안 보인다고 찾던 Hafiz 가 바로 뒤에서 지켜보고 있었다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "aku udah sampai",
+    "Kok kamu tahu?",
+    "Coba lihat"
+   ],
+   "after": [
+    "aku dah sampai",
+    "Macam mana kau tahu?",
+    "Cuba tengok"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "aku udah sampai",
+    "ko": "나 도착했어 — 약속 장소에 닿았다고 알릴 때"
+   },
+   "after": {
+    "id": "aku dah sampai",
+    "ko": "나 도착했어 — 약속 장소에 닿았다고 알릴 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Kok kamu tahu?",
+    "ko": "어떻게 알았어? — 상대가 뜻밖에 알고 있을 때"
+   },
+   "after": {
+    "id": "Macam mana kau tahu?",
+    "ko": "어떻게 알았어? — 상대가 뜻밖에 알고 있을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Coba lihat",
+    "ko": "한번 봐 봐 — 「coba + 동사」로 부드럽게 시킬 때"
+   },
+   "after": {
+    "id": "Cuba tengok",
+    "ko": "한번 봐 봐 — 「coba + 동사」로 부드럽게 시킬 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Dimas, aku udah sampai. Kamu di mana?",
+    "ko": "Dimas, 나 도착했어. 넌 어디야?"
+   },
+   "after": {
+    "id": "Hafiz, aku dah sampai. Kau kat mana?",
+    "ko": "Hafiz, 나 도착했어. 넌 어디야?"
+   },
+   "why": "인물 이름, udah→dah, Kamu di mana→Kau kat mana · ko 인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Tenang, aku juga udah di sini.",
+    "ko": "걱정 마, 나도 벌써 와 있어."
+   },
+   "after": {
+    "id": "Rilek, aku pun dah kat sini.",
+    "ko": "걱정 마, 나도 벌써 와 있어."
+   },
+   "why": "Tenang→Rilek, juga udah di sini→pun dah kat sini"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Di mana? Aku di dekat air mancur.",
+    "ko": "어디? 난 분수대 근처야."
+   },
+   "after": {
+    "id": "Kat mana? Aku dekat air pancut.",
+    "ko": "어디? 난 분수대 근처야."
+   },
+   "why": "air mancur→air pancut"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Kamu pakai jaket biru, kan?",
+    "ko": "너 파란 재킷 입었지?"
+   },
+   "after": {
+    "id": "Kau pakai jaket biru, kan?",
+    "ko": "너 파란 재킷 입었지?"
+   },
+   "why": "Kamu→Kau"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Iya. Kok kamu tahu?",
+    "ko": "응. 어떻게 알았어?"
+   },
+   "after": {
+    "id": "Ya. Macam mana kau tahu?",
+    "ko": "응. 어떻게 알았어?"
+   },
+   "why": "Iya→Ya, Kok kamu tahu→Macam mana kau tahu"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Kamu kayak orang hilang, lho.",
+    "ko": "너 꼭 길 잃은 사람 같아."
+   },
+   "after": {
+    "id": "Kau macam orang sesat, tau.",
+    "ko": "너 꼭 길 잃은 사람 같아."
+   },
+   "why": "kayak→macam, hilang→sesat, lho→tau"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Kamu ngapain sih? Cepat ke sini!",
+    "ko": "너 뭐 하는 거야? 빨리 이리 와!"
+   },
+   "after": {
+    "id": "Kau buat apa ni? Cepat datang sini!",
+    "ko": "너 뭐 하는 거야? 빨리 이리 와!"
+   },
+   "why": "ngapain sih→buat apa ni, ke sini→datang sini"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Coba lihat ke belakang.",
+    "ko": "뒤를 한번 봐 봐."
+   },
+   "after": {
+    "id": "Cuba tengok belakang.",
+    "ko": "뒤를 한번 봐 봐."
+   },
+   "why": "Coba lihat ke belakang→Cuba tengok belakang"
+  }
+ ],
+ "doubt": []
+}

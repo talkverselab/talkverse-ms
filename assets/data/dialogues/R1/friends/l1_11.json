@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_11",
  "free": true,
  "island": "friends",
@@ -13,22 +14,22 @@
  "register": "casual",
  "kick": "걱정해 줘서 좋다던 Nadia, 쉬지 않고 계속 접속해 있던 걸 들킨다",
  "expressions": [
-  "Udah minum obat?",
-  "biar cepat sembuh",
-  "Ketahuan deh"
+  "Dah makan ubat?",
+  "supaya cepat sembuh",
+  "Kantoi lah"
  ],
  "expression_notes": [
   {
-   "id": "Udah minum obat?",
+   "id": "Dah makan ubat?",
    "ko": "약은 먹었어? — 아픈 사람에게 가장 먼저 묻는 말"
   },
   {
-   "id": "biar cepat sembuh",
+   "id": "supaya cepat sembuh",
    "ko": "빨리 낫게 — 쉬라고 권하며 붙이는 말"
   },
   {
-   "id": "Ketahuan deh",
-   "ko": "들켰네 — 몰래 하던 걸 들켰을 때"
+   "id": "Kantoi lah",
+   "ko": "들켰네 — 몰래 하던 걸 들켰을 때(입말)"
   }
  ],
  "region": "R1",
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Nadia, katanya kamu lagi sakit?",
+   "id": "Nadia, katanya kau tengah sakit?",
    "rd": "나디아, 까따냐 까무 라기 사낏?",
    "ko": "Nadia, 너 아프다며?",
    "tags": [],
@@ -63,7 +64,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Iya, demamku naik dari semalam.",
+   "id": "Ya, demam aku naik dari malam tadi.",
    "rd": "이야, 드맘꾸 나익 다리 스말람.",
    "ko": "응, 어젯밤부터 열이 올랐어.",
    "tags": [],
@@ -94,7 +95,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Udah minum obat? Istirahat ya.",
+   "id": "Dah makan ubat? Berehat tau.",
    "rd": "우다흐 미눔 오밧? 이스띠라핫 야.",
    "ko": "약은 먹었어? 좀 쉬어.",
    "tags": [],
@@ -120,7 +121,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Udah, tapi tugasku masih banyak.",
+   "id": "Dah, tapi kerja aku masih banyak.",
    "rd": "우다흐, 따삐 뚜가스꾸 마시흐 바냑.",
    "ko": "먹었어, 근데 할 일이 아직 많아.",
    "tags": [],
@@ -151,7 +152,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Tugas nanti aja, biar cepat sembuh.",
+   "id": "Kerja tu nanti je, supaya cepat sembuh.",
    "rd": "뚜가스 난띠 아자, 비아르 쯔빳 슴부흐.",
    "ko": "일은 나중에 해, 빨리 나아야지.",
    "tags": [],
@@ -182,7 +183,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Aku senang kamu ingat aku.",
+   "id": "Aku gembira kau ingat aku.",
    "rd": "아꾸 스낭 까무 잉앗 아꾸.",
    "ko": "네가 나 생각해 줘서 좋다.",
    "tags": [],
@@ -203,7 +204,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Iya dong. Eh, kok masih online?",
+   "id": "Mestilah. Eh, kenapa kau masih online?",
    "rd": "이야 동. 에, 꼭 마시흐 온리느?",
    "ko": "당연하지. 어, 근데 왜 아직 접속 중이야?",
    "tags": [],
@@ -229,7 +230,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Ketahuan deh. Iya, aku tidur.",
+   "id": "Kantoi lah. Ya, aku tidur.",
    "rd": "끄따후안 데흐. 이야, 아꾸 띠두르.",
    "ko": "들켰네. 알았어, 잘게.",
    "tags": [],

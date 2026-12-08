@@ -1,0 +1,155 @@
+{
+ "ep": "l1_10",
+ "file": "assets/data/dialogues/R1/friends/l1_10.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "주말에 뭐 했는지 Raka 와 주고받는 채팅",
+   "after": "주말에 뭐 했는지 Amir 와 주고받는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "ngapain aja",
+    "Susah nggak?",
+    "Akhirnya"
+   ],
+   "after": [
+    "buat apa je",
+    "Susah tak?",
+    "Akhirnya"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "ngapain aja",
+    "ko": "뭐 하고 지냈어 — 한 일을 두루 물을 때"
+   },
+   "after": {
+    "id": "buat apa je",
+    "ko": "뭐 하고 지냈어 — 한 일을 두루 물을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Susah nggak?",
+    "ko": "어렵지 않아? — 「형용사 + nggak?」로 가볍게 물을 때"
+   },
+   "after": {
+    "id": "Susah tak?",
+    "ko": "어렵지 않아? — 「형용사 + tak?」로 가볍게 물을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Raka, akhir pekan kemarin ngapain aja?",
+    "ko": "Raka, 지난 주말에 뭐 했어?"
+   },
+   "after": {
+    "id": "Amir, hujung minggu lepas buat apa je?",
+    "ko": "Amir, 지난 주말에 뭐 했어?"
+   },
+   "why": "인물 이름, akhir pekan→hujung minggu, kemarin→lepas, ngapain aja→buat apa je · ko 인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Aku bantu keluarga masak rendang.",
+    "ko": "가족들 른당 만드는 거 도왔어."
+   },
+   "after": {
+    "id": "Aku tolong keluarga masak rendang.",
+    "ko": "가족들 른당 만드는 거 도왔어."
+   },
+   "why": "bantu→tolong(입말)"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Wah, kamu bisa masak? Susah nggak?",
+    "ko": "와, 너 요리할 줄 알아? 어렵지 않아?"
+   },
+   "after": {
+    "id": "Wah, kau reti masak? Susah tak?",
+    "ko": "와, 너 요리할 줄 알아? 어렵지 않아?"
+   },
+   "why": "bisa masak→reti masak, nggak→tak"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Susah banget. Punyaku terlalu asin.",
+    "ko": "엄청 어려워. 내가 한 건 너무 짰어."
+   },
+   "after": {
+    "id": "Susah gila. Masakan aku terlalu masin.",
+    "ko": "엄청 어려워. 내가 한 건 너무 짰어."
+   },
+   "why": "banget→gila, Punyaku→Masakan aku, asin→masin"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Terus, tetap dimakan?",
+    "ko": "그래서, 그래도 먹었어?"
+   },
+   "after": {
+    "id": "Lepas tu, tetap makan juga?",
+    "ko": "그래서, 그래도 먹었어?"
+   },
+   "why": "Terus→Lepas tu, dimakan→makan juga"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Nggak. Akhirnya kami pesan ayam goreng.",
+    "ko": "아니. 결국 치킨 시켜 먹었어."
+   },
+   "after": {
+    "id": "Tak. Akhirnya kami order ayam goreng.",
+    "ko": "아니. 결국 치킨 시켜 먹었어."
+   },
+   "why": "Nggak→Tak, pesan(말레이=메시지 보내다)→order"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Jadi kamu bantu apa, dong?",
+    "ko": "그럼 넌 뭘 도운 거야?"
+   },
+   "after": {
+    "id": "Jadi kau tolong apa, sebenarnya?",
+    "ko": "그럼 넌 뭘 도운 거야?"
+   },
+   "why": "kamu→kau, bantu→tolong, dong→sebenarnya"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Bantu habisin ayamnya.",
+    "ko": "치킨 다 먹는 거 도왔지."
+   },
+   "after": {
+    "id": "Tolong habiskan ayam tu.",
+    "ko": "치킨 다 먹는 거 도왔지."
+   },
+   "why": "Bantu habisin→Tolong habiskan, ayamnya→ayam tu"
+  }
+ ],
+ "doubt": []
+}

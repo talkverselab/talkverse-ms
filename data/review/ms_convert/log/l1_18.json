@@ -1,0 +1,143 @@
+{
+ "ep": "l1_18",
+ "file": "assets/data/dialogues/R1/friends/l1_18.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kita kan udah janji",
+    "Bukan gitu!",
+    "aku yang bayar"
+   ],
+   "after": [
+    "Kita kan dah janji",
+    "Bukan macam tu!",
+    "aku yang bayar"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Kita kan udah janji",
+    "ko": "우리 약속했잖아 — 약속을 상기시킬 때"
+   },
+   "after": {
+    "id": "Kita kan dah janji",
+    "ko": "우리 약속했잖아 — 약속을 상기시킬 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Bukan gitu!",
+    "ko": "그게 아니라! — 오해를 바로 풀 때"
+   },
+   "after": {
+    "id": "Bukan macam tu!",
+    "ko": "그게 아니라! — 오해를 바로 풀 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Ayu, maaf, hari ini aku nggak bisa.",
+    "ko": "Ayu, 미안, 오늘 나 안 되겠어."
+   },
+   "after": {
+    "id": "Ayu, maaf, hari ni aku tak boleh.",
+    "ko": "Ayu, 미안, 오늘 나 안 되겠어."
+   },
+   "why": "hari ini→hari ni, nggak bisa→tak boleh"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Lho, kenapa? Kita kan udah janji.",
+    "ko": "어, 왜? 우리 약속했잖아."
+   },
+   "after": {
+    "id": "Eh, kenapa? Kita kan dah janji.",
+    "ko": "어, 왜? 우리 약속했잖아."
+   },
+   "why": "Lho→Eh, udah→dah"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Tiba-tiba ada kerjaan. Ketemu besok aja ya?",
+    "ko": "갑자기 일이 생겼어. 내일 보면 안 될까?"
+   },
+   "after": {
+    "id": "Tiba-tiba ada kerja. Jumpa esok je, boleh?",
+    "ko": "갑자기 일이 생겼어. 내일 보면 안 될까?"
+   },
+   "why": "kerjaan→kerja, Ketemu besok aja ya→Jumpa esok je boleh"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Hmm, aneh. Kok aku malah lega?",
+    "ko": "음, 이상하네. 왜 오히려 마음이 놓이지?"
+   },
+   "after": {
+    "id": "Hmm, pelik. Kenapa aku rasa lega pula?",
+    "ko": "음, 이상하네. 왜 오히려 마음이 놓이지?"
+   },
+   "why": "aneh→pelik, Kok aku malah lega→Kenapa aku rasa lega pula"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Lega? Kamu nggak mau ketemu aku?",
+    "ko": "마음이 놓여? 나 보기 싫었어?"
+   },
+   "after": {
+    "id": "Lega? Kau tak nak jumpa aku?",
+    "ko": "마음이 놓여? 나 보기 싫었어?"
+   },
+   "why": "Kamu nggak mau ketemu→Kau tak nak jumpa"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Bukan gitu! Aku baru bangun tidur.",
+    "ko": "그게 아니라! 나 방금 일어났거든."
+   },
+   "after": {
+    "id": "Bukan macam tu! Aku baru bangun tidur.",
+    "ko": "그게 아니라! 나 방금 일어났거든."
+   },
+   "why": "Bukan gitu→Bukan macam tu"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Ya ampun. Besok jangan telat, dong.",
+    "ko": "세상에. 내일은 늦지 마라."
+   },
+   "after": {
+    "id": "Alamak. Esok jangan lambat, tau.",
+    "ko": "세상에. 내일은 늦지 마라."
+   },
+   "why": "Ya ampun(인니색)→Alamak, Besok→Esok, telat dong→lambat tau"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Siap! Besok aku yang bayar.",
+    "ko": "알겠습니다! 내일은 내가 살게."
+   },
+   "after": {
+    "id": "Baik! Esok aku yang bayar.",
+    "ko": "알겠습니다! 내일은 내가 살게."
+   },
+   "why": "Siap→Baik, Besok→Esok"
+  }
+ ],
+ "doubt": []
+}

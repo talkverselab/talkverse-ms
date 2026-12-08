@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_26",
  "free": false,
  "island": "friends",
@@ -13,21 +14,21 @@
  "register": "casual",
  "kick": "파란 바다 사진은 작년 것, 지금은 선풍기도 고장 난 방에서 씻지도 않았다",
  "expressions": [
-  "lagi liburan",
-  "biar nggak bosan",
-  "Terserah"
+  "tengah bercuti",
+  "supaya tak bosan",
+  "Suka hati kau lah"
  ],
  "expression_notes": [
   {
-   "id": "lagi liburan",
-   "ko": "휴가 중이야 — 「lagi + 동사」로 지금 하는 일을 말할 때"
+   "id": "tengah bercuti",
+   "ko": "휴가 중이야 — 「tengah + 동사」로 지금 하는 일을 말할 때"
   },
   {
-   "id": "biar nggak bosan",
-   "ko": "심심하지 않게 — 「biar nggak + 형용사」로 '~하지 않게'"
+   "id": "supaya tak bosan",
+   "ko": "심심하지 않게 — 「supaya tak + 형용사」로 '~하지 않게'"
   },
   {
-   "id": "Terserah",
+   "id": "Suka hati kau lah",
    "ko": "마음대로 해 — 결정을 상대에게 맡길 때"
   }
  ],
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Ayu, foto pantainya bagus banget!",
+   "id": "Ayu, gambar pantai tu cantik gila!",
    "rd": "아유, 포또 빤따이냐 바구스 방읏!",
    "ko": "Ayu, 바다 사진 진짜 예쁘다!",
    "tags": [],
@@ -68,7 +69,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Makasih! Lautnya biru banget, kan?",
+   "id": "Terima kasih! Laut tu biru sangat, kan?",
    "rd": "마까시흐! 라웃냐 비루 방읏, 깐?",
    "ko": "고마워! 바다 엄청 파랗지?",
    "tags": [],
@@ -94,7 +95,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Iya. Kamu lagi liburan di sana?",
+   "id": "Ya. Kau tengah bercuti kat sana?",
    "rd": "이야. 까무 라기 리부란 디 사나?",
    "ko": "응. 지금 거기서 휴가 중이야?",
    "tags": [],
@@ -120,7 +121,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Nggak. Itu foto tahun lalu.",
+   "id": "Tak. Tu gambar tahun lepas.",
    "rd": "응각. 이뚜 포또 따훈 랄루.",
    "ko": "아니. 그거 작년 사진이야.",
    "tags": [],
@@ -146,7 +147,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Lho, sekarang kamu di mana?",
+   "id": "Eh, sekarang kau kat mana?",
    "rd": "로, 스까랑 까무 디 마나?",
    "ko": "어, 그럼 지금은 어디야?",
    "tags": [],
@@ -167,7 +168,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Di kamar. Kipas angin pun mati.",
+   "id": "Kat bilik. Kipas pun rosak.",
    "rd": "디 까마르. 끼빠스 앙인 뿐 마띠.",
    "ko": "방이야. 선풍기마저 고장 났어.",
    "tags": [],
@@ -193,7 +194,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Mau aku telepon biar nggak bosan?",
+   "id": "Nak aku telefon supaya kau tak bosan?",
    "rd": "마우 아꾸 뗄레뽄 비아르 응각 보산?",
    "ko": "심심하지 않게 전화해 줄까?",
    "tags": [],
@@ -224,7 +225,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Terserah, tapi aku belum mandi.",
+   "id": "Suka hati kau lah, tapi aku belum mandi.",
    "rd": "뜨르스라흐, 따삐 아꾸 블룸 만디.",
    "ko": "마음대로 해, 근데 나 아직 안 씻었어.",
    "tags": [],

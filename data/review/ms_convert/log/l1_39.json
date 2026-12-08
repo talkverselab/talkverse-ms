@@ -1,0 +1,173 @@
+{
+ "ep": "l1_39",
+ "file": "assets/data/dialogues/R1/friends/l1_39.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "오랜만에 연락한 Raka 와 다시 안부를 나누는 채팅",
+   "after": "오랜만에 연락한 Amir 와 다시 안부를 나누는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "선생님이 누구냐고 떠보던 Raka, 「첫 선생님은 너잖아」에 한턱내고 싶어진다",
+   "after": "선생님이 누구냐고 떠보던 Amir, 「첫 선생님은 너잖아」에 한턱내고 싶어진다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "apa kabar?",
+    "Udah lama banget",
+    "Masih dong"
+   ],
+   "after": [
+    "apa khabar?",
+    "Dah lama gila",
+    "Masih lah"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "apa kabar?",
+    "ko": "잘 지내? — 안부를 묻는 기본 인사"
+   },
+   "after": {
+    "id": "apa khabar?",
+    "ko": "잘 지내? — 안부를 묻는 기본 인사"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Udah lama banget",
+    "ko": "진짜 오랜만이다 — 오랜만에 연락할 때"
+   },
+   "after": {
+    "id": "Dah lama gila",
+    "ko": "진짜 오랜만이다 — 오랜만에 연락할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Masih dong",
+    "ko": "당연히 아직 하지 — 「masih」로 여전히 한다고 답할 때"
+   },
+   "after": {
+    "id": "Masih lah",
+    "ko": "당연히 아직 하지 — 「masih」로 여전히 한다고 답할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Raka, apa kabar? Udah lama banget!",
+    "ko": "Raka, 잘 지내? 진짜 오랜만이다!"
+   },
+   "after": {
+    "id": "Amir, apa khabar? Dah lama gila!",
+    "ko": "Amir, 잘 지내? 진짜 오랜만이다!"
+   },
+   "why": "인물 이름, kabar→khabar, Udah→Dah, banget→gila · ko 인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Baik! Kemarin aku baru mau tanya kabarmu.",
+    "ko": "잘 지내! 어제 마침 네 안부 물어보려던 참이었어."
+   },
+   "after": {
+    "id": "Baik! Semalam aku baru nak tanya khabar kau.",
+    "ko": "잘 지내! 어제 마침 네 안부 물어보려던 참이었어."
+   },
+   "why": "Kemarin→Semalam, mau→nak, kabarmu→khabar kau"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Serius? Di situ lagi sibuk?",
+    "ko": "진짜? 거긴 요즘 바빠?"
+   },
+   "after": {
+    "id": "Serius? Kat sana tengah sibuk?",
+    "ko": "진짜? 거긴 요즘 바빠?"
+   },
+   "why": "Di situ lagi→Kat sana tengah"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Lumayan. Kamu masih belajar bahasa Indonesia?",
+    "ko": "좀 바빠. 인도네시아어는 아직 공부해?"
+   },
+   "after": {
+    "id": "Boleh tahan. Kau masih belajar bahasa Melayu?",
+    "ko": "좀 바빠. 말레이어는 아직 공부해?"
+   },
+   "why": "Lumayan→Boleh tahan, bahasa Indonesia→bahasa Melayu(ko 도 맞춤)"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Masih dong, tiap hari malah.",
+    "ko": "당연하지, 오히려 매일 해."
+   },
+   "after": {
+    "id": "Masih lah, setiap hari lagi.",
+    "ko": "당연하지, 오히려 매일 해."
+   },
+   "why": "Masih dong→Masih lah, tiap→setiap, malah→lagi"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Pantas makin lancar. Gurunya siapa?",
+    "ko": "어쩐지 더 잘하더라. 선생님이 누구야?"
+   },
+   "after": {
+    "id": "Patutlah makin lancar. Siapa cikgu kau?",
+    "ko": "어쩐지 더 잘하더라. 선생님이 누구야?"
+   },
+   "why": "Pantas→Patutlah, Gurunya siapa→Siapa cikgu kau"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Banyak. Tapi yang pertama kan kamu.",
+    "ko": "많아. 근데 첫 선생님은 너잖아."
+   },
+   "after": {
+    "id": "Ramai. Tapi yang pertama kan kau.",
+    "ko": "많아. 근데 첫 선생님은 너잖아."
+   },
+   "why": "Banyak→Ramai, kamu→kau"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Aduh, aku jadi mau traktir minum.",
+    "ko": "아, 마실 거 한 잔 사 주고 싶어지네."
+   },
+   "after": {
+    "id": "Aduh, aku jadi nak belanja minum.",
+    "ko": "아, 마실 거 한 잔 사 주고 싶어지네."
+   },
+   "why": "mau→nak, traktir→belanja"
+  }
+ ],
+ "doubt": []
+}

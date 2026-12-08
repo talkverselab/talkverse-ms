@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_08",
  "free": true,
  "island": "friends",
@@ -13,22 +14,22 @@
  "register": "casual",
  "kick": "천둥소리에 투덜대다가 밖에 널어 둔 빨래가 생각난다",
  "expressions": [
-  "Enak dong",
-  "Enak apanya",
-  "Ya sudah"
+  "Best lah",
+  "Best apa",
+  "Habislah"
  ],
  "expression_notes": [
   {
-   "id": "Enak dong",
+   "id": "Best lah",
    "ko": "좋겠다 — 상대 상황이 부러울 때 가볍게"
   },
   {
-   "id": "Enak apanya",
-   "ko": "좋긴 뭐가 좋아 — 「형용사 + apanya」로 상대 말을 받아칠 때"
+   "id": "Best apa",
+   "ko": "좋긴 뭐가 좋아 — 「형용사 + apa」로 상대 말을 받아칠 때"
   },
   {
-   "id": "Ya sudah",
-   "ko": "뭐 어쩔 수 없지, 됐네 — 이미 벌어진 일을 받아들일 때"
+   "id": "Habislah",
+   "ko": "끝났다, 망했다 — 이미 벌어진 일을 받아들일 때"
   }
  ],
  "region": "R1",
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "{name}, di sini hujan deras banget.",
+   "id": "{name}, kat sini hujan lebat sangat.",
    "rd": "{name}, 디 시니 후잔 드라스 방읏.",
    "ko": "{name}, 여기 비가 엄청 쏟아져.",
    "tags": [],
@@ -63,7 +64,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Enak dong, bisa tidur siang.",
+   "id": "Best lah, boleh tidur tengah hari.",
    "rd": "에낙 동, 비사 띠두르 시앙.",
    "ko": "좋겠다, 낮잠 자기 딱이네.",
    "tags": [],
@@ -94,7 +95,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Enak apanya, suara petirnya keras.",
+   "id": "Best apa, bunyi guruh kuat gila.",
    "rd": "에낙 아빠냐, 수아라 쁘띠르냐 끄라스.",
    "ko": "좋긴 뭐가 좋아, 천둥소리가 얼마나 큰데.",
    "tags": [],
@@ -130,7 +131,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Jangan buka jendela dulu, ya.",
+   "id": "Jangan buka tingkap dulu, tau.",
    "rd": "장안 부까 즌들라 둘루, 야.",
    "ko": "창문은 당분간 열지 마.",
    "tags": [],
@@ -187,7 +188,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Lupa apa? Payung kamu?",
+   "id": "Lupa apa? Payung kau?",
    "rd": "루빠 아빠? 빠융 까무?",
    "ko": "뭘 잊어? 우산?",
    "tags": [],
@@ -213,7 +214,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Jemuranku masih di luar!",
+   "id": "Kain jemuran aku masih kat luar!",
    "rd": "즈무란꾸 마시흐 디 루아르!",
    "ko": "빨래를 아직 밖에 널어 놨어!",
    "tags": [],
@@ -239,7 +240,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Ya sudah, jelas basah semua.",
+   "id": "Habislah, mesti basah semua.",
    "rd": "야 수다흐, 즐라스 바사흐 스무아.",
    "ko": "끝났네, 보나 마나 다 젖었지.",
    "tags": [],

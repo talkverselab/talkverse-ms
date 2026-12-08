@@ -1,0 +1,167 @@
+{
+ "ep": "l1_13",
+ "file": "assets/data/dialogues/R1/friends/l1_13.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "잠이 안 오는 밤에 Dimas 와 나누는 짧은 채팅",
+   "after": "잠이 안 오는 밤에 Hafiz 와 나누는 짧은 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "nggak bisa tidur",
+    "Ya udah",
+    "Tapi berhasil, kan?"
+   ],
+   "after": [
+    "tak boleh tidur",
+    "Kalau macam tu",
+    "Tapi berjaya, kan?"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "nggak bisa tidur",
+    "ko": "잠이 안 와 — 밤에 잠 못 들 때"
+   },
+   "after": {
+    "id": "tak boleh tidur",
+    "ko": "잠이 안 와 — 밤에 잠 못 들 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Ya udah",
+    "ko": "그럼, 알았어 — 다음 제안으로 넘어갈 때"
+   },
+   "after": {
+    "id": "Kalau macam tu",
+    "ko": "그럼, 알았어 — 다음 제안으로 넘어갈 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Tapi berhasil, kan?",
+    "ko": "그래도 통했잖아? — 결과는 좋았다고 우길 때"
+   },
+   "after": {
+    "id": "Tapi berjaya, kan?",
+    "ko": "그래도 통했잖아? — 결과는 좋았다고 우길 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Dimas, aku nggak bisa tidur.",
+    "ko": "Dimas, 나 잠이 안 와."
+   },
+   "after": {
+    "id": "Hafiz, aku tak boleh tidur.",
+    "ko": "Hafiz, 나 잠이 안 와."
+   },
+   "why": "인물 이름, nggak bisa→tak boleh · ko 인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Kamu kurang olahraga, mungkin.",
+    "ko": "너 운동이 부족한가 보다."
+   },
+   "after": {
+    "id": "Kau kurang bersenam, kot.",
+    "ko": "너 운동이 부족한가 보다."
+   },
+   "why": "Kamu→Kau, olahraga→bersenam, mungkin→kot"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Mungkin. Udah coba dengar lagu juga.",
+    "ko": "그런가 봐. 노래도 들어 봤는데."
+   },
+   "after": {
+    "id": "Mungkin. Dah cuba dengar lagu juga.",
+    "ko": "그런가 봐. 노래도 들어 봤는데."
+   },
+   "why": "Udah→Dah"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Terus tetap nggak ngantuk?",
+    "ko": "그런데도 안 졸려?"
+   },
+   "after": {
+    "id": "Lepas tu masih tak mengantuk?",
+    "ko": "그런데도 안 졸려?"
+   },
+   "why": "Terus tetap nggak ngantuk→Lepas tu masih tak mengantuk"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Iya, mataku tetap segar.",
+    "ko": "응, 눈이 여전히 말똥말똥해."
+   },
+   "after": {
+    "id": "Ya, mata aku masih segar.",
+    "ko": "응, 눈이 여전히 말똥말똥해."
+   },
+   "why": "Iya→Ya, mataku→mata aku"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Ya udah, aku cerita soal kerjaanku deh.",
+    "ko": "그럼 내가 회사 얘기 해 줄게."
+   },
+   "after": {
+    "id": "Kalau macam tu, aku cerita pasal kerja aku lah.",
+    "ko": "그럼 내가 회사 얘기 해 줄게."
+   },
+   "why": "Ya udah→Kalau macam tu, soal kerjaanku→pasal kerja aku, deh→lah"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Baru dengar itu, aku langsung ngantuk.",
+    "ko": "그 말 듣자마자 바로 졸리다."
+   },
+   "after": {
+    "id": "Baru dengar tu, aku terus mengantuk.",
+    "ko": "그 말 듣자마자 바로 졸리다."
+   },
+   "why": "itu→tu, langsung ngantuk→terus mengantuk"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Jahat! Tapi berhasil, kan?",
+    "ko": "너무해! 그래도 통했잖아?"
+   },
+   "after": {
+    "id": "Jahat! Tapi berjaya, kan?",
+    "ko": "너무해! 그래도 통했잖아?"
+   },
+   "why": "berhasil→berjaya"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,155 @@
+{
+ "ep": "l1_29",
+ "file": "assets/data/dialogues/R1/friends/l1_29.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 가 내 사진에 단 댓글에 답하는 대화",
+   "after": "Hafiz 가 내 사진에 단 댓글에 답하는 대화",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "aku iri",
+    "Maksudnya?",
+    "Pantas"
+   ],
+   "after": [
+    "aku cemburu",
+    "Maksudnya?",
+    "Patutlah"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "aku iri",
+    "ko": "부럽다 — 상대가 가진 게 부러울 때"
+   },
+   "after": {
+    "id": "aku cemburu",
+    "ko": "부럽다 — 상대가 가진 게 부러울 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Pantas",
+    "ko": "어쩐지 — 이유를 알고 고개를 끄덕일 때"
+   },
+   "after": {
+    "id": "Patutlah",
+    "ko": "어쩐지 — 이유를 알고 고개를 끄덕일 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "{name}, fotonya bagus. Kelihatan bahagia banget.",
+    "ko": "{name}, 사진 좋다. 엄청 행복해 보여."
+   },
+   "after": {
+    "id": "{name}, gambar tu cantik. Nampak gembira sangat.",
+    "ko": "{name}, 사진 좋다. 엄청 행복해 보여."
+   },
+   "why": "fotonya bagus→gambar tu cantik, bahagia banget→gembira sangat"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Makasih! Itu di kamar baruku.",
+    "ko": "고마워! 거기 내 새 방이야."
+   },
+   "after": {
+    "id": "Terima kasih! Tu bilik baru aku.",
+    "ko": "고마워! 거기 내 새 방이야."
+   },
+   "why": "Makasih→Terima kasih, kamar→bilik"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Kamarnya rapi ya, aku iri.",
+    "ko": "방이 깔끔하네, 부럽다."
+   },
+   "after": {
+    "id": "Bilik kau kemas, aku cemburu.",
+    "ko": "방이 깔끔하네, 부럽다."
+   },
+   "why": "Kamarnya rapi→Bilik kau kemas, iri→cemburu"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Soalnya cuma rapi di foto.",
+    "ko": "사진에서만 깔끔한 거라서."
+   },
+   "after": {
+    "id": "Sebab kemas dalam gambar je.",
+    "ko": "사진에서만 깔끔한 거라서."
+   },
+   "why": "Soalnya cuma rapi di foto→Sebab kemas dalam gambar je"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Maksudnya? Aslinya berantakan?",
+    "ko": "무슨 말이야? 실제론 엉망이야?"
+   },
+   "after": {
+    "id": "Maksudnya? Sebenarnya bersepah?",
+    "ko": "무슨 말이야? 실제론 엉망이야?"
+   },
+   "why": "Aslinya berantakan→Sebenarnya bersepah"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Semua barang kudorong ke belakang kamera.",
+    "ko": "짐을 전부 카메라 뒤로 밀어 놨어."
+   },
+   "after": {
+    "id": "Semua barang aku tolak ke belakang kamera.",
+    "ko": "짐을 전부 카메라 뒤로 밀어 놨어."
+   },
+   "why": "kudorong→aku tolak"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Pantas, tumpukan bajunya kelihatan di cermin.",
+    "ko": "어쩐지, 거울에 옷 더미가 보이더라."
+   },
+   "after": {
+    "id": "Patutlah, longgokan baju nampak kat cermin.",
+    "ko": "어쩐지, 거울에 옷 더미가 보이더라."
+   },
+   "why": "Pantas→Patutlah, tumpukan→longgokan, kelihatan→nampak"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Aduh! Fotonya bakal kuhapus sekarang!",
+    "ko": "악! 그 사진 지금 지울 거야!"
+   },
+   "after": {
+    "id": "Aduh! Gambar tu aku padam sekarang!",
+    "ko": "악! 그 사진 지금 지울 거야!"
+   },
+   "why": "Fotonya bakal kuhapus→Gambar tu aku padam"
+  }
+ ],
+ "doubt": []
+}

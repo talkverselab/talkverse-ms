@@ -1,0 +1,137 @@
+{
+ "ep": "r1_friends_a1",
+ "file": "assets/data/dialogues/R1/friends/r1_friends_a1.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 와 공원에서 셀카를 찍는데 사람이 자꾸 늘어난다",
+   "after": "Amir 와 공원에서 셀카를 찍는데 사람이 자꾸 늘어난다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Ayo",
+    "Senyum",
+    "Siapa?",
+    "Satu lagi"
+   ],
+   "after": [
+    "Jom",
+    "Senyum",
+    "Siapa?",
+    "Satu lagi"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Yuk foto! Senyum lebar dong!",
+    "ko": "자, 사진 찍자! 크게 웃어 봐!",
+    "note": "ayo = 자·하자(권유)"
+   },
+   "after": {
+    "id": "Jom bergambar! Senyum lebar-lebar lah!",
+    "ko": "자, 사진 찍자! 크게 웃어 봐!",
+    "note": "jom = 자·하자(권유)"
+   },
+   "why": "Yuk foto→Jom bergambar, dong→lah"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Oke, satu dua tiga.",
+    "ko": "오케이, 하나 둘 셋."
+   },
+   "after": {
+    "id": "Okey, satu dua tiga.",
+    "ko": "오케이, 하나 둘 셋.",
+    "note": ""
+   },
+   "why": "Oke→Okey"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Eh, bapak di belakang ikutan.",
+    "ko": "어, 뒤에 아저씨가 끼었어.",
+    "note": "ikut = 따라·같이"
+   },
+   "after": {
+    "id": "Eh, pak cik kat belakang ikut sekali.",
+    "ko": "어, 뒤에 아저씨가 끼었어.",
+    "note": "ikut = 따라·같이"
+   },
+   "why": "bapak→pak cik"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Siapa sih orang itu?",
+    "ko": "그 사람 누구야?",
+    "note": "siapa = 누구"
+   },
+   "after": {
+    "id": "Siapa orang tu?",
+    "ko": "그 사람 누구야?",
+    "note": "siapa = 누구"
+   },
+   "why": "sih itu→tu"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Nggak tau! Anjing sama seratus orang!",
+    "ko": "몰라! 강아지에 백 명까지!",
+    "note": "anjing = 개"
+   },
+   "after": {
+    "id": "Entah! Anjing pun ada, seratus orang!",
+    "ko": "몰라! 강아지에 백 명까지!",
+    "note": "anjing = 개"
+   },
+   "why": "Nggak tau→Entah, sama→pun ada"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Kok semua orang datang?",
+    "ko": "왜 다들 오는 거야?",
+    "note": "kenapa = 왜"
+   },
+   "after": {
+    "id": "Kenapa semua orang datang?",
+    "ko": "왜 다들 오는 거야?",
+    "note": "kenapa = 왜"
+   },
+   "why": "Kok→Kenapa"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Kita jadi seleb deh!",
+    "ko": "우리 갑자기 셀럽 됐어!",
+    "note": "minta = 달라고 하다"
+   },
+   "after": {
+    "id": "Kita dah jadi seleb!",
+    "ko": "우리 갑자기 셀럽 됐어!",
+    "note": "minta = 달라고 하다"
+   },
+   "why": "jadi seleb deh→dah jadi seleb"
+  }
+ ],
+ "doubt": [
+  "턴 7 note 「minta = 달라고 하다」 는 원문부터 문장과 안 맞음 — 손대지 않음",
+  "턴 5: anjing(개) 은 말레이 무슬림에게 민감할 수 있으나 강아지 뜻이라 유지"
+ ]
+}

@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_16",
  "free": true,
  "island": "friends",
@@ -13,21 +14,21 @@
  "register": "casual",
  "kick": "십 분 늦는다고 사과했더니, 상대는 아직 씻지도 않았다",
  "expressions": [
-  "Nggak masalah",
-  "Kamu udah di mana?",
-  "udah berangkat"
+  "Tak ada masalah",
+  "Kau dah sampai mana?",
+  "dah bertolak"
  ],
  "expression_notes": [
   {
-   "id": "Nggak masalah",
+   "id": "Tak ada masalah",
    "ko": "괜찮아, 문제없어 — 상대의 사과를 받아 줄 때"
   },
   {
-   "id": "Kamu udah di mana?",
+   "id": "Kau dah sampai mana?",
    "ko": "어디까지 왔어? — 오는 중인 사람에게 위치를 물을 때"
   },
   {
-   "id": "udah berangkat",
+   "id": "dah bertolak",
    "ko": "벌써 출발했어 — 길을 나섰다고 알릴 때"
   }
  ],
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Nadia, maaf, aku telat sepuluh menit.",
+   "id": "Nadia, maaf, aku lambat sepuluh minit.",
    "rd": "나디아, 마아프, 아꾸 뜰랏 스뿔루흐 므닛.",
    "ko": "Nadia, 미안, 나 십 분 늦어.",
    "tags": [],
@@ -68,7 +69,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Nggak masalah. Kamu udah di mana?",
+   "id": "Tak ada masalah. Kau dah sampai mana?",
    "rd": "응각 마살라흐. 까무 우다흐 디 마나?",
    "ko": "괜찮아. 어디까지 왔어?",
    "tags": [],
@@ -99,7 +100,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Baru turun bus, lalu jalan kaki.",
+   "id": "Baru turun bas, lepas tu jalan kaki.",
    "rd": "바루 뚜룬 부스, 랄루 잘란 까끼.",
    "ko": "방금 버스에서 내렸고, 이제 걸어가.",
    "tags": [],
@@ -135,7 +136,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Oke, tunggu di depan kafe ya.",
+   "id": "Okey, tunggu depan kafe ya.",
    "rd": "오께, 뚱구 디 드빤 까페 야.",
    "ko": "알았어, 카페 앞에서 기다려.",
    "tags": [],
@@ -166,7 +167,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Lho, kamu belum sampai juga?",
+   "id": "Eh, kau pun belum sampai lagi?",
    "rd": "로, 까무 블룸 삼빠이 주가?",
    "ko": "어, 너도 아직 안 왔어?",
    "tags": [],
@@ -182,7 +183,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Belum. Aku baru mau mandi.",
+   "id": "Belum. Aku baru nak mandi.",
    "rd": "블룸. 아꾸 바루 마우 만디.",
    "ko": "아직. 나 이제 씻으려고.",
    "tags": [],
@@ -213,7 +214,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Hah? Tadi kamu tulis udah berangkat!",
+   "id": "Hah? Tadi kau tulis dah bertolak!",
    "rd": "하? 따디 까무 뚤리스 우다흐 브랑깟!",
    "ko": "뭐? 아까 출발했다고 썼잖아!",
    "tags": [],
@@ -244,7 +245,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Maksudku, hatiku udah berangkat.",
+   "id": "Maksud aku, hati aku dah bertolak.",
    "rd": "막숫꾸, 하띠꾸 우다흐 브랑깟.",
    "ko": "내 말은, 마음은 벌써 출발했다고.",
    "tags": [],

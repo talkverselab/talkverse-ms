@@ -1,0 +1,143 @@
+{
+ "ep": "l1_08",
+ "file": "assets/data/dialogues/R1/friends/l1_08.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Enak dong",
+    "Enak apanya",
+    "Ya sudah"
+   ],
+   "after": [
+    "Best lah",
+    "Best apa",
+    "Habislah"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Enak dong",
+    "ko": "좋겠다 — 상대 상황이 부러울 때 가볍게"
+   },
+   "after": {
+    "id": "Best lah",
+    "ko": "좋겠다 — 상대 상황이 부러울 때 가볍게"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Enak apanya",
+    "ko": "좋긴 뭐가 좋아 — 「형용사 + apanya」로 상대 말을 받아칠 때"
+   },
+   "after": {
+    "id": "Best apa",
+    "ko": "좋긴 뭐가 좋아 — 「형용사 + apa」로 상대 말을 받아칠 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Ya sudah",
+    "ko": "뭐 어쩔 수 없지, 됐네 — 이미 벌어진 일을 받아들일 때"
+   },
+   "after": {
+    "id": "Habislah",
+    "ko": "끝났다, 망했다 — 이미 벌어진 일을 받아들일 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "{name}, di sini hujan deras banget.",
+    "ko": "{name}, 여기 비가 엄청 쏟아져."
+   },
+   "after": {
+    "id": "{name}, kat sini hujan lebat sangat.",
+    "ko": "{name}, 여기 비가 엄청 쏟아져."
+   },
+   "why": "di sini→kat sini(입말), deras banget→lebat sangat"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Enak dong, bisa tidur siang.",
+    "ko": "좋겠다, 낮잠 자기 딱이네."
+   },
+   "after": {
+    "id": "Best lah, boleh tidur tengah hari.",
+    "ko": "좋겠다, 낮잠 자기 딱이네."
+   },
+   "why": "Enak dong→Best lah, bisa→boleh, siang→tengah hari"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Enak apanya, suara petirnya keras.",
+    "ko": "좋긴 뭐가 좋아, 천둥소리가 얼마나 큰데."
+   },
+   "after": {
+    "id": "Best apa, bunyi guruh kuat gila.",
+    "ko": "좋긴 뭐가 좋아, 천둥소리가 얼마나 큰데."
+   },
+   "why": "enak apanya→best apa, suara petir→bunyi guruh"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Jangan buka jendela dulu, ya.",
+    "ko": "창문은 당분간 열지 마."
+   },
+   "after": {
+    "id": "Jangan buka tingkap dulu, tau.",
+    "ko": "창문은 당분간 열지 마."
+   },
+   "why": "jendela→tingkap, ya→tau"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Lupa apa? Payung kamu?",
+    "ko": "뭘 잊어? 우산?"
+   },
+   "after": {
+    "id": "Lupa apa? Payung kau?",
+    "ko": "뭘 잊어? 우산?"
+   },
+   "why": "kamu→kau(친구 입말)"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Jemuranku masih di luar!",
+    "ko": "빨래를 아직 밖에 널어 놨어!"
+   },
+   "after": {
+    "id": "Kain jemuran aku masih kat luar!",
+    "ko": "빨래를 아직 밖에 널어 놨어!"
+   },
+   "why": "Jemuranku→Kain jemuran aku, di luar→kat luar"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Ya sudah, jelas basah semua.",
+    "ko": "끝났네, 보나 마나 다 젖었지."
+   },
+   "after": {
+    "id": "Habislah, mesti basah semua.",
+    "ko": "끝났네, 보나 마나 다 젖었지."
+   },
+   "why": "Ya sudah(인니 색채)→Habislah, jelas→mesti"
+  }
+ ],
+ "doubt": []
+}

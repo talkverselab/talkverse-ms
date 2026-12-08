@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r1_friends_a1",
  "free": true,
  "island": "friends",
  "kind": "short",
  "title": "셀카 한 장",
  "emoji": "🤳",
- "scene": "Raka 와 공원에서 셀카를 찍는데 사람이 자꾸 늘어난다",
+ "scene": "Amir 와 공원에서 셀카를 찍는데 사람이 자꾸 늘어난다",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
  "twist": 5,
@@ -21,7 +22,7 @@
   "friends"
  ],
  "expressions": [
-  "Ayo",
+  "Jom",
   "Senyum",
   "Siapa?",
   "Satu lagi"
@@ -31,10 +32,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Yuk foto! Senyum lebar dong!",
+   "id": "Jom bergambar! Senyum lebar-lebar lah!",
    "rd": "육 포또! 스늄 르바르 동!",
    "ko": "자, 사진 찍자! 크게 웃어 봐!",
-   "note": "ayo = 자·하자(권유)",
+   "note": "jom = 자·하자(권유)",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a1_1.jpg",
    "lemmas": [
@@ -59,7 +60,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Oke, satu dua tiga.",
+   "id": "Okey, satu dua tiga.",
    "rd": "오께, 사뚜 두아 띠가.",
    "ko": "오케이, 하나 둘 셋.",
    "note": "",
@@ -92,7 +93,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Eh, bapak di belakang ikutan.",
+   "id": "Eh, pak cik kat belakang ikut sekali.",
    "rd": "에, 바빡 디 블라깡 이꾸딴.",
    "ko": "어, 뒤에 아저씨가 끼었어.",
    "note": "ikut = 따라·같이",
@@ -115,7 +116,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Siapa sih orang itu?",
+   "id": "Siapa orang tu?",
    "rd": "시아빠 시흐 오랑 이뚜?",
    "ko": "그 사람 누구야?",
    "note": "siapa = 누구",
@@ -138,7 +139,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Nggak tau! Anjing sama seratus orang!",
+   "id": "Entah! Anjing pun ada, seratus orang!",
    "rd": "응각 따우! 안징 사마 스라뚜스 오랑!",
    "ko": "몰라! 강아지에 백 명까지!",
    "note": "anjing = 개",
@@ -171,7 +172,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Kok semua orang datang?",
+   "id": "Kenapa semua orang datang?",
    "rd": "꼭 스무아 오랑 다땅?",
    "ko": "왜 다들 오는 거야?",
    "note": "kenapa = 왜",
@@ -199,7 +200,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Kita jadi seleb deh!",
+   "id": "Kita dah jadi seleb!",
    "rd": "끼따 자디 슬릅 데흐!",
    "ko": "우리 갑자기 셀럽 됐어!",
    "note": "minta = 달라고 하다",

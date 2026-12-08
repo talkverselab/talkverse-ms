@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_30",
  "free": false,
  "island": "friends",
@@ -13,21 +14,21 @@
  "register": "casual",
  "kick": "연못에 빠지는 웃긴 영상 속 주인공이 보낸 사람 본인이다",
  "expressions": [
-  "Perutku sakit",
-  "Siapa sih",
-  "jaga rahasia"
+  "Perut aku sakit",
+  "Siapa sebenarnya",
+  "simpan rahsia"
  ],
  "expression_notes": [
   {
-   "id": "Perutku sakit",
+   "id": "Perut aku sakit",
    "ko": "배 아파 — 너무 웃어서 배가 아플 때도 쓴다"
   },
   {
-   "id": "Siapa sih",
-   "ko": "대체 누구야 — 「의문사 + sih」로 궁금함을 실어 물을 때"
+   "id": "Siapa sebenarnya",
+   "ko": "대체 누구야 — 「의문사 + sebenarnya」로 궁금함을 실어 물을 때"
   },
   {
-   "id": "jaga rahasia",
+   "id": "simpan rahsia",
    "ko": "비밀을 지키다 — 남에게 말하지 말라고 부탁할 때"
   }
  ],
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Ayu, videonya lucu banget! Perutku sakit.",
+   "id": "Ayu, video tu kelakar gila! Perut aku sakit.",
    "rd": "아유, 피드오냐 루쭈 방읏! 쁘룻꾸 사낏.",
    "ko": "Ayu, 영상 너무 웃겨! 배 아파.",
    "tags": [],
@@ -68,7 +69,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Kan! Yang jatuh di kolam itu.",
+   "id": "Kan! Yang jatuh dalam kolam tu.",
    "rd": "깐! 양 자뚜흐 디 꼴람 이뚜.",
    "ko": "그치! 연못에 빠지는 그 사람.",
    "tags": [],
@@ -89,7 +90,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Iya! Siapa sih orang itu?",
+   "id": "Ya! Siapa sebenarnya orang tu?",
    "rd": "이야! 시아빠 시흐 오랑 이뚜?",
    "ko": "응! 그 사람 누구야?",
    "tags": [],
@@ -115,7 +116,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Hmm, coba lihat bajunya baik-baik.",
+   "id": "Hmm, cuba tengok baju dia betul-betul.",
    "rd": "흐므므, 쪼바 리핫 바주냐 바익-바익.",
    "ko": "음, 옷을 잘 한번 봐 봐.",
    "tags": [],
@@ -151,7 +152,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Tunggu. Itu kamu sendiri?",
+   "id": "Tunggu. Tu kau sendiri?",
    "rd": "뚱구. 이뚜 까무 슨디리?",
    "ko": "잠깐. 그거 너야?",
    "tags": [],
@@ -172,7 +173,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Iya. Sepatuku sampai sekarang belum kembali.",
+   "id": "Ya. Kasut aku sampai sekarang tak balik.",
    "rd": "이야. 스빠뚜꾸 삼빠이 스까랑 블룸 끔발리.",
    "ko": "응. 내 신발은 아직도 못 찾았어.",
    "tags": [],
@@ -203,7 +204,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Kamu berani banget kirim ke aku.",
+   "id": "Berani betul kau hantar kat aku.",
    "rd": "까무 브라니 방읏 끼림 끄 아꾸.",
    "ko": "이걸 나한테 보내다니 용감하다.",
    "tags": [],
@@ -229,7 +230,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Makanya, jaga rahasia ini ya.",
+   "id": "Sebab tu, simpan rahsia ni ya.",
    "rd": "마까냐, 자가 라하시아 이니 야.",
    "ko": "그러니까 이건 비밀로 해 줘.",
    "tags": [],

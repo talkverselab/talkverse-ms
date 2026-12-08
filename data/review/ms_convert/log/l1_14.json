@@ -1,0 +1,167 @@
+{
+ "ep": "l1_14",
+ "file": "assets/data/dialogues/R1/friends/l1_14.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 와 이번 주말에 만날 시간을 정하는 문자",
+   "after": "Amir 와 이번 주말에 만날 시간을 정하는 문자",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Paling enak jam berapa?",
+    "Maksudku",
+    "Nah, gitu dong!"
+   ],
+   "after": [
+    "Paling sesuai pukul berapa?",
+    "Maksud aku",
+    "Haa, macam tu lah!"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Paling enak jam berapa?",
+    "ko": "몇 시가 제일 좋아? — 약속 시간을 맞출 때"
+   },
+   "after": {
+    "id": "Paling sesuai pukul berapa?",
+    "ko": "몇 시가 제일 좋아? — 약속 시간을 맞출 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Maksudku",
+    "ko": "내 말은 — 상대가 잘못 알아들었을 때 바로잡으며"
+   },
+   "after": {
+    "id": "Maksud aku",
+    "ko": "내 말은 — 상대가 잘못 알아들었을 때 바로잡으며"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Nah, gitu dong!",
+    "ko": "그래, 그래야지! — 마음에 드는 답이 나왔을 때"
+   },
+   "after": {
+    "id": "Haa, macam tu lah!",
+    "ko": "그래, 그래야지! — 마음에 드는 답이 나왔을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "{name}, Sabtu aku mau ajak kamu nonton film.",
+    "ko": "{name}, 토요일에 너랑 영화 보러 가고 싶은데."
+   },
+   "after": {
+    "id": "{name}, Sabtu aku nak ajak kau tengok wayang.",
+    "ko": "{name}, 토요일에 너랑 영화 보러 가고 싶은데."
+   },
+   "why": "mau→nak, nonton film→tengok wayang"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Boleh! Paling enak jam berapa?",
+    "ko": "좋아! 몇 시가 제일 좋아?"
+   },
+   "after": {
+    "id": "Boleh! Paling sesuai pukul berapa?",
+    "ko": "좋아! 몇 시가 제일 좋아?"
+   },
+   "why": "jam→pukul, enak→sesuai"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Jam sepuluh aja, gimana?",
+    "ko": "열 시 어때?"
+   },
+   "after": {
+    "id": "Pukul sepuluh je, macam mana?",
+    "ko": "열 시 어때?"
+   },
+   "why": "aja→je, gimana→macam mana"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Oke, jam sepuluh pagi ya.",
+    "ko": "좋아, 아침 열 시지?"
+   },
+   "after": {
+    "id": "Okey, pukul sepuluh pagi ya.",
+    "ko": "좋아, 아침 열 시지?"
+   },
+   "why": "Oke→Okey, jam→pukul"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Pagi? Maksudku jam sepuluh malam.",
+    "ko": "아침? 난 밤 열 시 말한 건데."
+   },
+   "after": {
+    "id": "Pagi? Maksud aku pukul sepuluh malam.",
+    "ko": "아침? 난 밤 열 시 말한 건데."
+   },
+   "why": "Maksudku→Maksud aku"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Malam banget! Aku udah ngantuk.",
+    "ko": "너무 늦잖아! 난 그때 졸려."
+   },
+   "after": {
+    "id": "Lewat sangat! Aku dah mengantuk.",
+    "ko": "너무 늦잖아! 난 그때 졸려."
+   },
+   "why": "Malam banget→Lewat sangat, udah→dah"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Ya udah, jam tujuh. Gitu aja?",
+    "ko": "그럼 일곱 시. 그렇게 할까?"
+   },
+   "after": {
+    "id": "Tak apalah, pukul tujuh. Macam tu je?",
+    "ko": "그럼 일곱 시. 그렇게 할까?"
+   },
+   "why": "Ya udah→Tak apalah, Gitu aja→Macam tu je"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Nah, gitu dong!",
+    "ko": "그래, 그래야지!"
+   },
+   "after": {
+    "id": "Haa, macam tu lah!",
+    "ko": "그래, 그래야지!"
+   },
+   "why": "Nah gitu dong→Haa macam tu lah"
+  }
+ ],
+ "doubt": []
+}

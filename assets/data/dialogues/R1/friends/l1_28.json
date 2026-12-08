@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_28",
  "free": false,
  "island": "friends",
@@ -13,13 +14,13 @@
  "register": "casual",
  "kick": "케이크를 골라 준 착한 동생인 줄 알았는데 초가 숫자 오십",
  "expressions": [
-  "Selamat ulang tahun",
+  "Selamat hari jadi",
   "makin tua",
-  "Jahat banget!"
+  "Jahat betul!"
  ],
  "expression_notes": [
   {
-   "id": "Selamat ulang tahun",
+   "id": "Selamat hari jadi",
    "ko": "생일 축하해 — 생일 인사"
   },
   {
@@ -27,7 +28,7 @@
    "ko": "점점 나이 들어 — 「makin + 형용사」로 '점점 더'"
   },
   {
-   "id": "Jahat banget!",
+   "id": "Jahat betul!",
    "ko": "너무하네! — 짓궂은 말이나 장난에 대꾸할 때"
   }
  ],
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Selamat ulang tahun, Nadia!",
+   "id": "Selamat hari jadi, Nadia!",
    "rd": "슬라맛 울랑 따훈, 나디아!",
    "ko": "생일 축하해, Nadia!",
    "tags": [],
@@ -63,7 +64,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Makasih! Tapi aku takut makin tua.",
+   "id": "Terima kasih! Tapi aku takut makin tua.",
    "rd": "마까시흐! 따삐 아꾸 따꿋 마낀 뚜아.",
    "ko": "고마워! 근데 나이 드는 게 무서워.",
    "tags": [],
@@ -94,7 +95,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Tenang, kamu masih kelihatan muda.",
+   "id": "Rilek, kau masih nampak muda.",
    "rd": "뜨낭, 까무 마시흐 끌리하딴 무다.",
    "ko": "걱정 마, 아직 어려 보여.",
    "tags": [],
@@ -125,7 +126,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Adikku bilang aku kayak tante-tante.",
+   "id": "Adik aku cakap aku macam makcik-makcik.",
    "rd": "아딕꾸 빌랑 아꾸 까약 딴뜨-딴뜨.",
    "ko": "동생은 나더러 아줌마 같대.",
    "tags": [],
@@ -151,7 +152,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Jahat banget! Udah tiup lilin?",
+   "id": "Jahat betul! Dah tiup lilin?",
    "rd": "자핫 방읏! 우다흐 띠웁 릴린?",
    "ko": "너무하네! 촛불은 불었어?",
    "tags": [],
@@ -187,7 +188,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Udah. Kuenya adikku yang pilih.",
+   "id": "Dah. Kek tu adik aku yang pilih.",
    "rd": "우다흐. 꾸으냐 아딕꾸 양 삘리흐.",
    "ko": "불었어. 케이크는 동생이 골랐어.",
    "tags": [],
@@ -213,7 +214,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Tuh, adikmu baik juga, kan.",
+   "id": "Tengok, adik kau pun baik, kan.",
    "rd": "뚜흐, 아딕무 바익 주가, 깐.",
    "ko": "봐, 동생도 착하네.",
    "tags": [],
@@ -234,7 +235,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Lilinnya angka lima puluh, lho.",
+   "id": "Lilinnya nombor lima puluh, tau.",
    "rd": "릴린냐 앙까 리마 뿔루흐, 로.",
    "ko": "초가 숫자 오십이었다니까.",
    "tags": [],

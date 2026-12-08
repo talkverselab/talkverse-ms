@@ -1,0 +1,143 @@
+{
+ "ep": "l1_15",
+ "file": "assets/data/dialogues/R1/friends/l1_15.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "ketemu di mana",
+    "Belum sih",
+    "Yang penting"
+   ],
+   "after": [
+    "jumpa kat mana",
+    "Belum lagi",
+    "Yang penting"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "ketemu di mana",
+    "ko": "어디서 볼까 — 만날 곳을 정할 때"
+   },
+   "after": {
+    "id": "jumpa kat mana",
+    "ko": "어디서 볼까 — 만날 곳을 정할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Belum sih",
+    "ko": "아직은 아닌데 — 안 해 봤다고 멋쩍게 털어놓을 때"
+   },
+   "after": {
+    "id": "Belum lagi",
+    "ko": "아직은 아닌데 — 안 해 봤다고 멋쩍게 털어놓을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Ayu, besok malam ketemu di mana?",
+    "ko": "Ayu, 내일 저녁에 어디서 볼까?"
+   },
+   "after": {
+    "id": "Ayu, esok malam jumpa kat mana?",
+    "ko": "Ayu, 내일 저녁에 어디서 볼까?"
+   },
+   "why": "besok→esok, ketemu→jumpa"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Di kafe dekat stasiun, lantai tiga.",
+    "ko": "역 근처 카페, 삼 층에서."
+   },
+   "after": {
+    "id": "Kat kafe dekat stesen, tingkat tiga.",
+    "ko": "역 근처 카페, 삼 층에서."
+   },
+   "why": "Di→Kat, stasiun→stesen, lantai→tingkat"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Yang di atas toko buku itu?",
+    "ko": "그 서점 위에 있는 데?"
+   },
+   "after": {
+    "id": "Yang atas kedai buku tu?",
+    "ko": "그 서점 위에 있는 데?"
+   },
+   "why": "toko→kedai, itu→tu"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Iya. Kopinya paling enak sedunia.",
+    "ko": "응. 거기 커피가 세상에서 제일 맛있어."
+   },
+   "after": {
+    "id": "Ya. Kopinya paling sedap sedunia.",
+    "ko": "응. 거기 커피가 세상에서 제일 맛있어."
+   },
+   "why": "Iya→Ya, enak→sedap"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Jangan bohong, kamu pernah ke sana?",
+    "ko": "거짓말하지 마, 가 본 적 있어?"
+   },
+   "after": {
+    "id": "Jangan tipu, kau pernah pergi sana?",
+    "ko": "거짓말하지 마, 가 본 적 있어?"
+   },
+   "why": "bohong→tipu, kamu→kau, ke sana→pergi sana"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Belum sih, cuma lihat fotonya.",
+    "ko": "아직은 아니고, 사진만 봤어."
+   },
+   "after": {
+    "id": "Belum lagi, tengok gambar je.",
+    "ko": "아직은 아니고, 사진만 봤어."
+   },
+   "why": "Belum sih→Belum lagi, cuma lihat foto→tengok gambar je"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Kalau kopinya nggak enak, gimana?",
+    "ko": "커피가 맛없으면 어떡하지?"
+   },
+   "after": {
+    "id": "Kalau kopinya tak sedap, macam mana?",
+    "ko": "커피가 맛없으면 어떡하지?"
+   },
+   "why": "nggak enak→tak sedap, gimana→macam mana"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Nggak penting. Yang penting ada kamu.",
+    "ko": "상관없어. 네가 있는 게 중요하지."
+   },
+   "after": {
+    "id": "Tak penting. Yang penting ada kau.",
+    "ko": "상관없어. 네가 있는 게 중요하지."
+   },
+   "why": "Nggak→Tak, kamu→kau"
+  }
+ ],
+ "doubt": []
+}

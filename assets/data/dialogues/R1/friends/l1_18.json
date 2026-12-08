@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_18",
  "free": true,
  "island": "friends",
@@ -13,17 +14,17 @@
  "register": "casual",
  "kick": "약속을 미루자니까 서운해할 줄 알았던 Ayu 가 마음을 놓는다, 방금 일어났으니까",
  "expressions": [
-  "Kita kan udah janji",
-  "Bukan gitu!",
+  "Kita kan dah janji",
+  "Bukan macam tu!",
   "aku yang bayar"
  ],
  "expression_notes": [
   {
-   "id": "Kita kan udah janji",
+   "id": "Kita kan dah janji",
    "ko": "우리 약속했잖아 — 약속을 상기시킬 때"
   },
   {
-   "id": "Bukan gitu!",
+   "id": "Bukan macam tu!",
    "ko": "그게 아니라! — 오해를 바로 풀 때"
   },
   {
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Ayu, maaf, hari ini aku nggak bisa.",
+   "id": "Ayu, maaf, hari ni aku tak boleh.",
    "rd": "아유, 마아프, 하리 이니 아꾸 응각 비사.",
    "ko": "Ayu, 미안, 오늘 나 안 되겠어.",
    "tags": [],
@@ -68,7 +69,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Lho, kenapa? Kita kan udah janji.",
+   "id": "Eh, kenapa? Kita kan dah janji.",
    "rd": "로, 끄나빠? 끼따 깐 우다흐 잔지.",
    "ko": "어, 왜? 우리 약속했잖아.",
    "tags": [],
@@ -94,7 +95,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Tiba-tiba ada kerjaan. Ketemu besok aja ya?",
+   "id": "Tiba-tiba ada kerja. Jumpa esok je, boleh?",
    "rd": "띠바-띠바 아다 끄르자안. 끄뜨무 베속 아자 야?",
    "ko": "갑자기 일이 생겼어. 내일 보면 안 될까?",
    "tags": [],
@@ -125,7 +126,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Hmm, aneh. Kok aku malah lega?",
+   "id": "Hmm, pelik. Kenapa aku rasa lega pula?",
    "rd": "흐므므, 아느흐. 꼭 아꾸 말라흐 르가?",
    "ko": "음, 이상하네. 왜 오히려 마음이 놓이지?",
    "tags": [],
@@ -156,7 +157,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Lega? Kamu nggak mau ketemu aku?",
+   "id": "Lega? Kau tak nak jumpa aku?",
    "rd": "르가? 까무 응각 마우 끄뜨무 아꾸?",
    "ko": "마음이 놓여? 나 보기 싫었어?",
    "tags": [],
@@ -187,7 +188,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Bukan gitu! Aku baru bangun tidur.",
+   "id": "Bukan macam tu! Aku baru bangun tidur.",
    "rd": "부깐 기뚜! 아꾸 바루 방운 띠두르.",
    "ko": "그게 아니라! 나 방금 일어났거든.",
    "tags": [],
@@ -223,7 +224,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Ya ampun. Besok jangan telat, dong.",
+   "id": "Alamak. Esok jangan lambat, tau.",
    "rd": "야 암뿐. 베속 장안 뜰랏, 동.",
    "ko": "세상에. 내일은 늦지 마라.",
    "tags": [],
@@ -254,7 +255,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Siap! Besok aku yang bayar.",
+   "id": "Baik! Esok aku yang bayar.",
    "rd": "시압! 베속 아꾸 양 바야르.",
    "ko": "알겠습니다! 내일은 내가 살게.",
    "tags": [],

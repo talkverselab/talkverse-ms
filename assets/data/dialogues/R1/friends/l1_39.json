@@ -1,33 +1,34 @@
 {
+ "lang": "ms",
  "id": "l1_39",
  "free": false,
  "island": "friends",
  "kind": "short",
  "title": "첫 선생님",
  "emoji": "🤝",
- "scene": "오랜만에 연락한 Raka 와 다시 안부를 나누는 채팅",
+ "scene": "오랜만에 연락한 Amir 와 다시 안부를 나누는 채팅",
  "speakers": {
   "A": "{name}",
-  "B": "Raka"
+  "B": "Amir"
  },
  "register": "casual",
- "kick": "선생님이 누구냐고 떠보던 Raka, 「첫 선생님은 너잖아」에 한턱내고 싶어진다",
+ "kick": "선생님이 누구냐고 떠보던 Amir, 「첫 선생님은 너잖아」에 한턱내고 싶어진다",
  "expressions": [
-  "apa kabar?",
-  "Udah lama banget",
-  "Masih dong"
+  "apa khabar?",
+  "Dah lama gila",
+  "Masih lah"
  ],
  "expression_notes": [
   {
-   "id": "apa kabar?",
+   "id": "apa khabar?",
    "ko": "잘 지내? — 안부를 묻는 기본 인사"
   },
   {
-   "id": "Udah lama banget",
+   "id": "Dah lama gila",
    "ko": "진짜 오랜만이다 — 오랜만에 연락할 때"
   },
   {
-   "id": "Masih dong",
+   "id": "Masih lah",
    "ko": "당연히 아직 하지 — 「masih」로 여전히 한다고 답할 때"
   }
  ],
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Raka, apa kabar? Udah lama banget!",
+   "id": "Amir, apa khabar? Dah lama gila!",
    "rd": "라까, 아빠 까바르? 우다흐 라마 방읏!",
-   "ko": "Raka, 잘 지내? 진짜 오랜만이다!",
+   "ko": "Amir, 잘 지내? 진짜 오랜만이다!",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -73,7 +74,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Baik! Kemarin aku baru mau tanya kabarmu.",
+   "id": "Baik! Semalam aku baru nak tanya khabar kau.",
    "rd": "바익! 끄마린 아꾸 바루 마우 따냐 까바르무.",
    "ko": "잘 지내! 어제 마침 네 안부 물어보려던 참이었어.",
    "tags": [],
@@ -114,7 +115,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Serius? Di situ lagi sibuk?",
+   "id": "Serius? Kat sana tengah sibuk?",
    "rd": "스리우스? 디 시뚜 라기 시북?",
    "ko": "진짜? 거긴 요즘 바빠?",
    "tags": [],
@@ -140,9 +141,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Lumayan. Kamu masih belajar bahasa Indonesia?",
+   "id": "Boleh tahan. Kau masih belajar bahasa Melayu?",
    "rd": "루마얀. 까무 마시흐 블라자르 바하사 인도느시아?",
-   "ko": "좀 바빠. 인도네시아어는 아직 공부해?",
+   "ko": "좀 바빠. 말레이어는 아직 공부해?",
    "tags": [],
    "emotion": "neutral",
    "lemmas": [
@@ -171,7 +172,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Masih dong, tiap hari malah.",
+   "id": "Masih lah, setiap hari lagi.",
    "rd": "마시흐 동, 띠압 하리 말라흐.",
    "ko": "당연하지, 오히려 매일 해.",
    "tags": [],
@@ -202,7 +203,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Pantas makin lancar. Gurunya siapa?",
+   "id": "Patutlah makin lancar. Siapa cikgu kau?",
    "rd": "빤따스 마낀 란짜르. 구루냐 시아빠?",
    "ko": "어쩐지 더 잘하더라. 선생님이 누구야?",
    "tags": [],
@@ -233,7 +234,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Banyak. Tapi yang pertama kan kamu.",
+   "id": "Ramai. Tapi yang pertama kan kau.",
    "rd": "바냑. 따삐 양 쁘르따마 깐 까무.",
    "ko": "많아. 근데 첫 선생님은 너잖아.",
    "tags": [],
@@ -254,7 +255,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Aduh, aku jadi mau traktir minum.",
+   "id": "Aduh, aku jadi nak belanja minum.",
    "rd": "아두흐, 아꾸 자디 마우 뜨락띠르 미눔.",
    "ko": "아, 마실 거 한 잔 사 주고 싶어지네.",
    "tags": [],

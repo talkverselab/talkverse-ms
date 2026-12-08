@@ -1,33 +1,34 @@
 {
+ "lang": "ms",
  "id": "l1_38",
  "free": false,
  "island": "friends",
  "kind": "short",
  "title": "더 운 없는 사람",
  "emoji": "🤝",
- "scene": "일이 잘 안 풀린 날 Dimas 에게 털어놓는 채팅",
+ "scene": "일이 잘 안 풀린 날 Hafiz 에게 털어놓는 채팅",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
- "kick": "위로하던 Dimas 가 사실은 찢어진 바지를 입은 채 하루를 버티고 있었다",
+ "kick": "위로하던 Hafiz 가 사실은 찢어진 바지를 입은 채 하루를 버티고 있었다",
  "expressions": [
-  "aku sial banget",
-  "cerita sama aku",
-  "lebih parah"
+  "aku malang gila",
+  "cerita kat aku",
+  "lagi teruk"
  ],
  "expression_notes": [
   {
-   "id": "aku sial banget",
+   "id": "aku malang gila",
    "ko": "나 진짜 운이 없어 — 일이 계속 꼬이는 날"
   },
   {
-   "id": "cerita sama aku",
+   "id": "cerita kat aku",
    "ko": "나한테 얘기해 — 털어놓으라고 할 때"
   },
   {
-   "id": "lebih parah",
+   "id": "lagi teruk",
    "ko": "더 심해 — 상대보다 더 안 좋은 상황을 말할 때"
   }
  ],
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Dimas, hari ini aku sial banget.",
+   "id": "Hafiz, hari ni aku malang gila.",
    "rd": "디마스, 하리 이니 아꾸 시알 방읏.",
-   "ko": "Dimas, 나 오늘 진짜 운이 없어.",
+   "ko": "Hafiz, 나 오늘 진짜 운이 없어.",
    "tags": [],
    "emotion": "sad",
    "lemmas": [
@@ -63,7 +64,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Kenapa? Sini, cerita sama aku.",
+   "id": "Kenapa? Meh, cerita kat aku.",
    "rd": "끄나빠? 시니, 쯔리따 사마 아꾸.",
    "ko": "왜? 자, 나한테 얘기해 봐.",
    "tags": [],
@@ -84,7 +85,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Busku lewat, terus aku telat.",
+   "id": "Aku tertinggal bas, lepas tu lambat.",
    "rd": "부스꾸 르왓, 뜨루스 아꾸 뜰랏.",
    "ko": "버스를 놓쳐서 지각했어.",
    "tags": [],
@@ -110,7 +111,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Aduh. Terus bosmu marah?",
+   "id": "Aduh. Lepas tu bos kau marah?",
    "rd": "아두흐. 뜨루스 보스무 마라흐?",
    "ko": "저런. 그래서 상사가 화냈어?",
    "tags": [],
@@ -131,7 +132,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Dua kali! Aku nggak bisa jawab.",
+   "id": "Dua kali! Aku tak dapat jawab.",
    "rd": "두아 깔리! 아꾸 응각 비사 자왑.",
    "ko": "두 번이나! 아무 대답도 못 했어.",
    "tags": [],
@@ -167,7 +168,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Tenang, hariku lebih parah, kok.",
+   "id": "Rilek, hari aku lagi teruk, tau.",
    "rd": "뜨낭, 하리꾸 르비흐 빠라흐, 꼭.",
    "ko": "괜찮아, 내 하루가 더 심했어.",
    "tags": [],
@@ -198,7 +199,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Masa? Emang kamu kenapa?",
+   "id": "Ye ke? Kenapa dengan kau?",
    "rd": "마사? 으망 까무 끄나빠?",
    "ko": "설마? 넌 무슨 일인데?",
    "tags": [],
@@ -219,7 +220,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Celanaku robek, belum ganti sampai sekarang.",
+   "id": "Seluar aku koyak, tak tukar lagi sampai sekarang.",
    "rd": "쯜라나꾸 로븍, 블룸 간띠 삼빠이 스까랑.",
    "ko": "바지가 찢어졌는데 아직도 못 갈아입었어.",
    "tags": [],

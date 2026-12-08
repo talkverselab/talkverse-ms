@@ -1,0 +1,173 @@
+{
+ "ep": "l1_38",
+ "file": "assets/data/dialogues/R1/friends/l1_38.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "일이 잘 안 풀린 날 Dimas 에게 털어놓는 채팅",
+   "after": "일이 잘 안 풀린 날 Hafiz 에게 털어놓는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "위로하던 Dimas 가 사실은 찢어진 바지를 입은 채 하루를 버티고 있었다",
+   "after": "위로하던 Hafiz 가 사실은 찢어진 바지를 입은 채 하루를 버티고 있었다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "aku sial banget",
+    "cerita sama aku",
+    "lebih parah"
+   ],
+   "after": [
+    "aku malang gila",
+    "cerita kat aku",
+    "lagi teruk"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "aku sial banget",
+    "ko": "나 진짜 운이 없어 — 일이 계속 꼬이는 날"
+   },
+   "after": {
+    "id": "aku malang gila",
+    "ko": "나 진짜 운이 없어 — 일이 계속 꼬이는 날"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "cerita sama aku",
+    "ko": "나한테 얘기해 — 털어놓으라고 할 때"
+   },
+   "after": {
+    "id": "cerita kat aku",
+    "ko": "나한테 얘기해 — 털어놓으라고 할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "lebih parah",
+    "ko": "더 심해 — 상대보다 더 안 좋은 상황을 말할 때"
+   },
+   "after": {
+    "id": "lagi teruk",
+    "ko": "더 심해 — 상대보다 더 안 좋은 상황을 말할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Dimas, hari ini aku sial banget.",
+    "ko": "Dimas, 나 오늘 진짜 운이 없어."
+   },
+   "after": {
+    "id": "Hafiz, hari ni aku malang gila.",
+    "ko": "Hafiz, 나 오늘 진짜 운이 없어."
+   },
+   "why": "인물 이름, hari ini→hari ni, sial banget→malang gila · ko 인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Kenapa? Sini, cerita sama aku.",
+    "ko": "왜? 자, 나한테 얘기해 봐."
+   },
+   "after": {
+    "id": "Kenapa? Meh, cerita kat aku.",
+    "ko": "왜? 자, 나한테 얘기해 봐."
+   },
+   "why": "Sini→Meh, sama→kat"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Busku lewat, terus aku telat.",
+    "ko": "버스를 놓쳐서 지각했어."
+   },
+   "after": {
+    "id": "Aku tertinggal bas, lepas tu lambat.",
+    "ko": "버스를 놓쳐서 지각했어."
+   },
+   "why": "Busku lewat→Aku tertinggal bas, terus→lepas tu, telat→lambat"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Aduh. Terus bosmu marah?",
+    "ko": "저런. 그래서 상사가 화냈어?"
+   },
+   "after": {
+    "id": "Aduh. Lepas tu bos kau marah?",
+    "ko": "저런. 그래서 상사가 화냈어?"
+   },
+   "why": "Terus→Lepas tu, bosmu→bos kau"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Dua kali! Aku nggak bisa jawab.",
+    "ko": "두 번이나! 아무 대답도 못 했어."
+   },
+   "after": {
+    "id": "Dua kali! Aku tak dapat jawab.",
+    "ko": "두 번이나! 아무 대답도 못 했어."
+   },
+   "why": "nggak bisa→tak dapat"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Tenang, hariku lebih parah, kok.",
+    "ko": "괜찮아, 내 하루가 더 심했어."
+   },
+   "after": {
+    "id": "Rilek, hari aku lagi teruk, tau.",
+    "ko": "괜찮아, 내 하루가 더 심했어."
+   },
+   "why": "Tenang→Rilek, lebih parah kok→lagi teruk tau"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Masa? Emang kamu kenapa?",
+    "ko": "설마? 넌 무슨 일인데?"
+   },
+   "after": {
+    "id": "Ye ke? Kenapa dengan kau?",
+    "ko": "설마? 넌 무슨 일인데?"
+   },
+   "why": "Masa→Ye ke, Emang kamu kenapa→Kenapa dengan kau"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Celanaku robek, belum ganti sampai sekarang.",
+    "ko": "바지가 찢어졌는데 아직도 못 갈아입었어."
+   },
+   "after": {
+    "id": "Seluar aku koyak, tak tukar lagi sampai sekarang.",
+    "ko": "바지가 찢어졌는데 아직도 못 갈아입었어."
+   },
+   "why": "Celanaku robek→Seluar aku koyak, belum ganti→tak tukar lagi"
+  }
+ ],
+ "doubt": []
+}

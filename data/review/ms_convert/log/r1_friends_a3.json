@@ -1,0 +1,123 @@
+{
+ "ep": "r1_friends_a3",
+ "file": "assets/data/dialogues/R1/friends/r1_friends_a3.json",
+ "turns": 7,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kalian mau ke mana?",
+    "Mau ikut?",
+    "Benar?",
+    "untuk"
+   ],
+   "after": [
+    "Korang nak pergi mana?",
+    "Nak ikut tak?",
+    "Betul ke?",
+    "untuk"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Kalian mau ke mana sih malem ini?",
+    "ko": "너희 오늘 밤 어디 가?",
+    "note": "kalian = 너희"
+   },
+   "after": {
+    "id": "Korang nak pergi mana malam ni?",
+    "ko": "너희 오늘 밤 어디 가?",
+    "note": "korang = 너희(구어)"
+   },
+   "why": "Kalian→Korang, mau ke mana sih malem ini→nak pergi mana malam ni"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Ke pasar malam. Mau ikut yuk?",
+    "ko": "야시장. 같이 가자?",
+    "note": "ikut = 따라가다"
+   },
+   "after": {
+    "id": "Ke pasar malam. Nak ikut tak?",
+    "ko": "야시장. 같이 가자?",
+    "note": "ikut = 따라가다"
+   },
+   "why": "Mau ikut yuk→Nak ikut tak"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Mau banget! Tapi aku gak punya duit.",
+    "ko": "완전 갈래! 근데 나 돈 없어.",
+    "note": "gak = 안(구어)"
+   },
+   "after": {
+    "id": "Nak sangat! Tapi aku tak ada duit.",
+    "ko": "완전 갈래! 근데 나 돈 없어.",
+    "note": "tak = 안(구어)"
+   },
+   "why": "Mau banget→Nak sangat, gak punya→tak ada"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Enggak apa-apa. Aku traktir deh.",
+    "ko": "괜찮아. 내가 쏠게.",
+    "note": "enggak = 안(구어)"
+   },
+   "after": {
+    "id": "Tak apa. Aku belanja lah.",
+    "ko": "괜찮아. 내가 쏠게.",
+    "note": "tak apa = 괜찮아"
+   },
+   "why": "Enggak apa-apa→Tak apa, traktir deh→belanja lah"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Benar? Aku makan sate sepuluh, es teh dua!",
+    "ko": "진짜? 나 사테 열 개에 아이스티 두 잔!",
+    "note": "benar = 정말"
+   },
+   "after": {
+    "id": "Betul ke? Aku nak makan satay sepuluh cucuk, teh ais dua!",
+    "ko": "진짜? 나 사테 열 개에 아이스티 두 잔!",
+    "note": "betul = 정말"
+   },
+   "why": "Benar→Betul ke, sate→satay, es teh→teh ais, makan→nak makan"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Sepuluh? Untuk kamu sendiri?",
+    "ko": "열 개? 너 혼자?",
+    "note": "untuk = ~을 위해"
+   },
+   "after": {
+    "id": "Sepuluh? Untuk kau sorang?",
+    "ko": "열 개? 너 혼자?",
+    "note": "untuk = ~을 위해"
+   },
+   "why": "kamu sendiri→kau sorang"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Untuk aku sendiri. Kamu makan nasi saja.",
+    "ko": "나 혼자. 넌 밥만 먹어.",
+    "note": "saja = ~만"
+   },
+   "after": {
+    "id": "Untuk aku sorang. Kau makan nasi je.",
+    "ko": "나 혼자. 넌 밥만 먹어.",
+    "note": "je = ~만(구어)"
+   },
+   "why": "sendiri→sorang, saja→je"
+  }
+ ],
+ "doubt": []
+}

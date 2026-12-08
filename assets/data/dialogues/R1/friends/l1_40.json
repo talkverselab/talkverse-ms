@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_40",
  "free": false,
  "island": "friends",
@@ -14,8 +15,8 @@
  "kick": "잘 자라고 인사한 뒤에도 Ayu 의 「하나만 더」가 끝나지 않는다",
  "expressions": [
   "Selamat tidur, mimpi indah",
-  "ngomong-ngomong",
-  "katanya mau tidur"
+  "Oh ya",
+  "kata nak tidur"
  ],
  "expression_notes": [
   {
@@ -23,12 +24,12 @@
    "ko": "잘 자, 좋은 꿈 꿔 — 자기 전 인사 통째로"
   },
   {
-   "id": "ngomong-ngomong",
+   "id": "Oh ya",
    "ko": "그건 그렇고 — 화제를 바꿀 때"
   },
   {
-   "id": "katanya mau tidur",
-   "ko": "잔다며 — 「katanya + 문장」으로 상대가 한 말을 되짚을 때"
+   "id": "kata nak tidur",
+   "ko": "잔다며 — 「kata + 문장」으로 상대가 한 말을 되짚을 때"
   }
  ],
  "region": "R1",
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Ayu, aku udah ngantuk, nih.",
+   "id": "Ayu, aku dah mengantuk ni.",
    "rd": "아유, 아꾸 우다흐 은간뚝, 니흐.",
    "ko": "Ayu, 나 이제 졸려.",
    "tags": [],
@@ -58,7 +59,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Sama. Besok pagi kita lanjut ya.",
+   "id": "Sama. Esok pagi kita sambung ya.",
    "rd": "사마. 베속 빠기 끼따 란줏 야.",
    "ko": "나도. 내일 아침에 이어서 얘기하자.",
    "tags": [],
@@ -84,7 +85,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Oke. Selamat tidur, mimpi indah.",
+   "id": "Okey. Selamat tidur, mimpi indah.",
    "rd": "오께. 슬라맛 띠두르, 밈삐 인다흐.",
    "ko": "그래. 잘 자, 좋은 꿈 꿔.",
    "tags": [],
@@ -120,7 +121,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Eh, ngomong-ngomong, tadi kamu makan apa?",
+   "id": "Eh, oh ya, tadi kau makan apa?",
    "rd": "에, 은고몽-은고몽, 따디 까무 마깐 아빠?",
    "ko": "아, 그건 그렇고, 아까 뭐 먹었어?",
    "tags": [],
@@ -151,7 +152,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Lho, katanya mau tidur?",
+   "id": "Eh, kata nak tidur?",
    "rd": "로, 까따냐 마우 띠두르?",
    "ko": "어, 잔다며?",
    "tags": [],
@@ -177,7 +178,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Belum sempat tanya tadi.",
+   "id": "Tadi tak sempat tanya.",
    "rd": "블룸 슴빳 따냐 따디.",
    "ko": "아까 물어볼 틈이 없었거든.",
    "tags": [],
@@ -208,7 +209,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Nasi goreng. Udah, jangan baca chat lagi!",
+   "id": "Nasi goreng. Dah, jangan baca chat lagi!",
    "rd": "나시 고렝. 우다흐, 장안 바짜 쯔핫 라기!",
    "ko": "볶음밥. 됐지, 이제 채팅 그만 봐!",
    "tags": [],
@@ -254,7 +255,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Iya, iya. Eh, satu lagi!",
+   "id": "Ya, ya. Eh, satu lagi!",
    "rd": "이야, 이야. 에, 사뚜 라기!",
    "ko": "알았어, 알았어. 아, 하나만 더!",
    "tags": [],

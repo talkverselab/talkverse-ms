@@ -1,0 +1,155 @@
+{
+ "ep": "l1_30",
+ "file": "assets/data/dialogues/R1/friends/l1_30.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Perutku sakit",
+    "Siapa sih",
+    "jaga rahasia"
+   ],
+   "after": [
+    "Perut aku sakit",
+    "Siapa sebenarnya",
+    "simpan rahsia"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Perutku sakit",
+    "ko": "배 아파 — 너무 웃어서 배가 아플 때도 쓴다"
+   },
+   "after": {
+    "id": "Perut aku sakit",
+    "ko": "배 아파 — 너무 웃어서 배가 아플 때도 쓴다"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Siapa sih",
+    "ko": "대체 누구야 — 「의문사 + sih」로 궁금함을 실어 물을 때"
+   },
+   "after": {
+    "id": "Siapa sebenarnya",
+    "ko": "대체 누구야 — 「의문사 + sebenarnya」로 궁금함을 실어 물을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "jaga rahasia",
+    "ko": "비밀을 지키다 — 남에게 말하지 말라고 부탁할 때"
+   },
+   "after": {
+    "id": "simpan rahsia",
+    "ko": "비밀을 지키다 — 남에게 말하지 말라고 부탁할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Ayu, videonya lucu banget! Perutku sakit.",
+    "ko": "Ayu, 영상 너무 웃겨! 배 아파."
+   },
+   "after": {
+    "id": "Ayu, video tu kelakar gila! Perut aku sakit.",
+    "ko": "Ayu, 영상 너무 웃겨! 배 아파."
+   },
+   "why": "lucu(말레이=이상한/웃긴)→kelakar, banget→gila"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Kan! Yang jatuh di kolam itu.",
+    "ko": "그치! 연못에 빠지는 그 사람."
+   },
+   "after": {
+    "id": "Kan! Yang jatuh dalam kolam tu.",
+    "ko": "그치! 연못에 빠지는 그 사람."
+   },
+   "why": "di kolam itu→dalam kolam tu"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Iya! Siapa sih orang itu?",
+    "ko": "응! 그 사람 누구야?"
+   },
+   "after": {
+    "id": "Ya! Siapa sebenarnya orang tu?",
+    "ko": "응! 그 사람 누구야?"
+   },
+   "why": "Iya→Ya, Siapa sih→Siapa sebenarnya"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Hmm, coba lihat bajunya baik-baik.",
+    "ko": "음, 옷을 잘 한번 봐 봐."
+   },
+   "after": {
+    "id": "Hmm, cuba tengok baju dia betul-betul.",
+    "ko": "음, 옷을 잘 한번 봐 봐."
+   },
+   "why": "coba lihat bajunya baik-baik→cuba tengok baju dia betul-betul"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Tunggu. Itu kamu sendiri?",
+    "ko": "잠깐. 그거 너야?"
+   },
+   "after": {
+    "id": "Tunggu. Tu kau sendiri?",
+    "ko": "잠깐. 그거 너야?"
+   },
+   "why": "Itu kamu→Tu kau"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Iya. Sepatuku sampai sekarang belum kembali.",
+    "ko": "응. 내 신발은 아직도 못 찾았어."
+   },
+   "after": {
+    "id": "Ya. Kasut aku sampai sekarang tak balik.",
+    "ko": "응. 내 신발은 아직도 못 찾았어."
+   },
+   "why": "sepatu→kasut, belum kembali→tak balik"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Kamu berani banget kirim ke aku.",
+    "ko": "이걸 나한테 보내다니 용감하다."
+   },
+   "after": {
+    "id": "Berani betul kau hantar kat aku.",
+    "ko": "이걸 나한테 보내다니 용감하다."
+   },
+   "why": "banget→betul, kamu kirim→kau hantar"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Makanya, jaga rahasia ini ya.",
+    "ko": "그러니까 이건 비밀로 해 줘."
+   },
+   "after": {
+    "id": "Sebab tu, simpan rahsia ni ya.",
+    "ko": "그러니까 이건 비밀로 해 줘."
+   },
+   "why": "Makanya→Sebab tu, jaga rahasia→simpan rahsia"
+  }
+ ],
+ "doubt": []
+}

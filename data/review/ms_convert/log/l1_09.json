@@ -1,0 +1,173 @@
+{
+ "ep": "l1_09",
+ "file": "assets/data/dialogues/R1/friends/l1_09.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "title",
+   "before": "마르타박 두 개",
+   "after": "무르타박 두 개",
+   "why": "음식 표기(말레이 음식)·인물 이름"
+  },
+  {
+   "where": "scene",
+   "before": "퇴근길 Dimas 와 오늘 하루가 어땠는지 주고받는 문자",
+   "after": "퇴근길 Hafiz 와 오늘 하루가 어땠는지 주고받는 문자",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "udah pulang kerja belum",
+    "nggak sempat",
+    "Sebentar lagi"
+   ],
+   "after": [
+    "dah balik kerja ke belum",
+    "tak sempat",
+    "Sekejap lagi"
+   ],
+   "why": "인니 입말→말레이 입말"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "udah pulang kerja belum",
+    "ko": "퇴근했어? — 「udah … belum」으로 했는지 안 했는지 물을 때"
+   },
+   "after": {
+    "id": "dah balik kerja ke belum",
+    "ko": "퇴근했어? — 「dah … ke belum」으로 했는지 안 했는지 물을 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "nggak sempat",
+    "ko": "~할 틈이 없었어 — 바빠서 못 했다고 할 때"
+   },
+   "after": {
+    "id": "tak sempat",
+    "ko": "~할 틈이 없었어 — 바빠서 못 했다고 할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "expression_notes",
+   "before": {
+    "id": "Sebentar lagi",
+    "ko": "조금 있으면, 곧 — 금방 일어날 일을 말할 때"
+   },
+   "after": {
+    "id": "Sekejap lagi",
+    "ko": "조금 있으면, 곧 — 금방 일어날 일을 말할 때"
+   },
+   "why": "표현·설명을 말레이어에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": {
+    "id": "Dimas, udah pulang kerja belum?",
+    "ko": "Dimas, 퇴근했어?"
+   },
+   "after": {
+    "id": "Hafiz, dah balik kerja ke belum?",
+    "ko": "Hafiz, 퇴근했어?"
+   },
+   "why": "인물 이름, udah→dah, pulang→balik, 의문 ke belum · ko 인물 이름"
+  },
+  {
+   "where": "turn 2",
+   "before": {
+    "id": "Baru di kereta. Capek banget hari ini.",
+    "ko": "이제 전철 탔어. 오늘 진짜 피곤하다."
+   },
+   "after": {
+    "id": "Baru naik LRT. Penat gila hari ini.",
+    "ko": "이제 전철 탔어. 오늘 진짜 피곤하다."
+   },
+   "why": "kereta(기차)→LRT, capek banget→penat gila"
+  },
+  {
+   "where": "turn 3",
+   "before": {
+    "id": "Kenapa? Tadi siang sibuk ya?",
+    "ko": "왜? 낮에 바빴어?"
+   },
+   "after": {
+    "id": "Kenapa? Tadi tengah hari sibuk ke?",
+    "ko": "왜? 낮에 바빴어?"
+   },
+   "why": "siang→tengah hari, ya→ke"
+  },
+  {
+   "where": "turn 4",
+   "before": {
+    "id": "Iya, makan siang aja nggak sempat.",
+    "ko": "응, 점심 먹을 틈도 없었어."
+   },
+   "after": {
+    "id": "Ya, makan tengah hari pun tak sempat.",
+    "ko": "응, 점심 먹을 틈도 없었어."
+   },
+   "why": "makan siang aja nggak→makan tengah hari pun tak"
+  },
+  {
+   "where": "turn 5",
+   "before": {
+    "id": "Kamu butuh makan enak, tuh.",
+    "ko": "너 맛있는 거 좀 먹어야겠다."
+   },
+   "after": {
+    "id": "Kau perlu makan sedap-sedap tu.",
+    "ko": "너 맛있는 거 좀 먹어야겠다."
+   },
+   "why": "butuh→perlu(말레이에서 비속), enak→sedap"
+  },
+  {
+   "where": "turn 6",
+   "before": {
+    "id": "Makanya tadi aku beli martabak dua.",
+    "ko": "그래서 아까 마르타박 두 개 샀지."
+   },
+   "after": {
+    "id": "Sebab tu tadi aku beli murtabak dua.",
+    "ko": "그래서 아까 마르타박 두 개 샀지."
+   },
+   "why": "Makanya→Sebab tu, martabak→murtabak"
+  },
+  {
+   "where": "turn 7",
+   "before": {
+    "id": "Loh, dua? Buat siapa satunya?",
+    "ko": "어, 두 개? 하나는 누구 건데?"
+   },
+   "after": {
+    "id": "Eh, dua? Satu lagi untuk siapa?",
+    "ko": "어, 두 개? 하나는 누구 건데?"
+   },
+   "why": "Loh→Eh, Buat→Untuk"
+  },
+  {
+   "where": "turn 8",
+   "before": {
+    "id": "Buat aku juga. Sebentar lagi habis.",
+    "ko": "그것도 내 거야. 좀 있으면 다 먹어."
+   },
+   "after": {
+    "id": "Untuk aku juga. Sekejap lagi habis.",
+    "ko": "그것도 내 거야. 좀 있으면 다 먹어."
+   },
+   "why": "Buat→Untuk, Sebentar→Sekejap"
+  }
+ ],
+ "doubt": []
+}

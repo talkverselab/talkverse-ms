@@ -1,33 +1,34 @@
 {
+ "lang": "ms",
  "id": "l1_17",
  "free": true,
  "island": "friends",
  "kind": "short",
  "title": "뒤를 봐",
  "emoji": "🤝",
- "scene": "약속 장소에 도착했는데 Dimas 가 안 보여서 보내는 문자",
+ "scene": "약속 장소에 도착했는데 Hafiz 가 안 보여서 보내는 문자",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
- "kick": "안 보인다고 찾던 Dimas 가 바로 뒤에서 지켜보고 있었다",
+ "kick": "안 보인다고 찾던 Hafiz 가 바로 뒤에서 지켜보고 있었다",
  "expressions": [
-  "aku udah sampai",
-  "Kok kamu tahu?",
-  "Coba lihat"
+  "aku dah sampai",
+  "Macam mana kau tahu?",
+  "Cuba tengok"
  ],
  "expression_notes": [
   {
-   "id": "aku udah sampai",
+   "id": "aku dah sampai",
    "ko": "나 도착했어 — 약속 장소에 닿았다고 알릴 때"
   },
   {
-   "id": "Kok kamu tahu?",
+   "id": "Macam mana kau tahu?",
    "ko": "어떻게 알았어? — 상대가 뜻밖에 알고 있을 때"
   },
   {
-   "id": "Coba lihat",
+   "id": "Cuba tengok",
    "ko": "한번 봐 봐 — 「coba + 동사」로 부드럽게 시킬 때"
   }
  ],
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Dimas, aku udah sampai. Kamu di mana?",
+   "id": "Hafiz, aku dah sampai. Kau kat mana?",
    "rd": "디마스, 아꾸 우다흐 삼빠이. 까무 디 마나?",
-   "ko": "Dimas, 나 도착했어. 넌 어디야?",
+   "ko": "Hafiz, 나 도착했어. 넌 어디야?",
    "tags": [],
    "emotion": "worried",
    "lemmas": [
@@ -58,7 +59,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Tenang, aku juga udah di sini.",
+   "id": "Rilek, aku pun dah kat sini.",
    "rd": "뜨낭, 아꾸 주가 우다흐 디 시니.",
    "ko": "걱정 마, 나도 벌써 와 있어.",
    "tags": [],
@@ -79,7 +80,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Di mana? Aku di dekat air mancur.",
+   "id": "Kat mana? Aku dekat air pancut.",
    "rd": "디 마나? 아꾸 디 드깟 아이르 만쭈르.",
    "ko": "어디? 난 분수대 근처야.",
    "tags": [],
@@ -110,7 +111,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Kamu pakai jaket biru, kan?",
+   "id": "Kau pakai jaket biru, kan?",
    "rd": "까무 빠까이 자끗 비루, 깐?",
    "ko": "너 파란 재킷 입었지?",
    "tags": [],
@@ -136,7 +137,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Iya. Kok kamu tahu?",
+   "id": "Ya. Macam mana kau tahu?",
    "rd": "이야. 꼭 까무 따후?",
    "ko": "응. 어떻게 알았어?",
    "tags": [],
@@ -157,7 +158,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Kamu kayak orang hilang, lho.",
+   "id": "Kau macam orang sesat, tau.",
    "rd": "까무 까약 오랑 힐랑, 로.",
    "ko": "너 꼭 길 잃은 사람 같아.",
    "tags": [],
@@ -183,7 +184,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Kamu ngapain sih? Cepat ke sini!",
+   "id": "Kau buat apa ni? Cepat datang sini!",
    "rd": "까무 은가빠인 시흐? 쯔빳 끄 시니!",
    "ko": "너 뭐 하는 거야? 빨리 이리 와!",
    "tags": [],
@@ -204,7 +205,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Coba lihat ke belakang.",
+   "id": "Cuba tengok belakang.",
    "rd": "쪼바 리핫 끄 블라깡.",
    "ko": "뒤를 한번 봐 봐.",
    "tags": [],

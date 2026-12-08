@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r1_friends_a3",
  "island": "friends",
  "kind": "short",
@@ -20,9 +21,9 @@
   "friends"
  ],
  "expressions": [
-  "Kalian mau ke mana?",
-  "Mau ikut?",
-  "Benar?",
+  "Korang nak pergi mana?",
+  "Nak ikut tak?",
+  "Betul ke?",
   "untuk"
  ],
  "keep": [
@@ -38,10 +39,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Kalian mau ke mana sih malem ini?",
+   "id": "Korang nak pergi mana malam ni?",
    "rd": "깔리안 마우 끄 마나 시흐 말름 이니?",
    "ko": "너희 오늘 밤 어디 가?",
-   "note": "kalian = 너희",
+   "note": "korang = 너희(구어)",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a3_1.jpg",
    "lemmas": [
@@ -66,7 +67,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Ke pasar malam. Mau ikut yuk?",
+   "id": "Ke pasar malam. Nak ikut tak?",
    "rd": "끄 빠사르 말람. 마우 이꿋 육?",
    "ko": "야시장. 같이 가자?",
    "note": "ikut = 따라가다",
@@ -99,10 +100,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Mau banget! Tapi aku gak punya duit.",
+   "id": "Nak sangat! Tapi aku tak ada duit.",
    "rd": "마우 방읏! 따삐 아꾸 각 뿌냐 두잇.",
    "ko": "완전 갈래! 근데 나 돈 없어.",
-   "note": "gak = 안(구어)",
+   "note": "tak = 안(구어)",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a3_2.jpg",
    "lemmas": [
@@ -137,10 +138,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Enggak apa-apa. Aku traktir deh.",
+   "id": "Tak apa. Aku belanja lah.",
    "rd": "엥각 아빠-아빠. 아꾸 뜨락띠르 데흐.",
    "ko": "괜찮아. 내가 쏠게.",
-   "note": "enggak = 안(구어)",
+   "note": "tak apa = 괜찮아",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a3_2.jpg",
    "lemmas": [
@@ -165,10 +166,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Benar? Aku makan sate sepuluh, es teh dua!",
+   "id": "Betul ke? Aku nak makan satay sepuluh cucuk, teh ais dua!",
    "rd": "브나르? 아꾸 마깐 사떼 스뿔루흐, 에스 떼흐 두아!",
    "ko": "진짜? 나 사테 열 개에 아이스티 두 잔!",
-   "note": "benar = 정말",
+   "note": "betul = 정말",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a3_3.jpg",
    "lemmas": [
@@ -213,7 +214,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Sepuluh? Untuk kamu sendiri?",
+   "id": "Sepuluh? Untuk kau sorang?",
    "rd": "스뿔루흐? 운뚝 까무 슨디리?",
    "ko": "열 개? 너 혼자?",
    "note": "untuk = ~을 위해",
@@ -236,10 +237,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Untuk aku sendiri. Kamu makan nasi saja.",
+   "id": "Untuk aku sorang. Kau makan nasi je.",
    "rd": "운뚝 아꾸 슨디리. 까무 마깐 나시 사자.",
    "ko": "나 혼자. 넌 밥만 먹어.",
-   "note": "saja = ~만",
+   "note": "je = ~만(구어)",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a3_4.jpg",
    "lemmas": [
