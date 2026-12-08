@@ -17,7 +17,7 @@ void main() {
     UiLang.setForTest('en', const {'{0}편 남음': '{0} episodes left'});
     expect(trf('{0}편 남음', [3]), '3 episodes left');
   });
-  test('가르치는 말(인도네시아어)은 목록에 없고 베트남어가 있다', () {
+  test('가르치는 말(말레이어)은 목록에 없고 베트남어가 있다', () {
     final codes = [for (final l in UiLang.langs) l.$1];
     expect(codes.contains('id'), isFalse);
     expect(codes.contains('vi'), isTrue);

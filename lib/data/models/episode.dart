@@ -52,6 +52,6 @@ class Speaker {
 
   static const defaults = {
     'A': Speaker(code: 'A', name: 'Mark', role: '외국인 학습자(남)', gender: 'male'),
-    'B': Speaker(code: 'B', name: 'Sari', role: '인도네시아 여성(여)', gender: 'female'),
+    'B': Speaker(code: 'B', name: 'Sari', role: '말레이시아 여성(여)', gender: 'female'),
   };
 }

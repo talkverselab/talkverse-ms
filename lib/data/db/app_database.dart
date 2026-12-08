@@ -6,7 +6,7 @@ part 'app_database.g.dart';
 // ─── Tables ─────────────────────────────────────────────────────────────────
 
 /// 대화 턴. zh 의 Turns 와 동일 구조 — zh/pinyin/tones 대신
-/// body(인도네시아어) / ms(말레이어 변이) / gloss(단어별 뜻).
+/// body(말레이어) / ms(말레이어 변이) / gloss(단어별 뜻).
 @DataClassName('TurnRow')
 class Turns extends Table {
   IntColumn get id => integer().autoIncrement()();
@@ -15,7 +15,7 @@ class Turns extends Table {
   TextColumn get episodeId => text().nullable()(); // 'ep1' .. 'ep5'
   IntColumn get num => integer()();
   TextColumn get speaker => text()(); // 'A' | 'B'
-  TextColumn get body => text()(); // 인도네시아어 원문
+  TextColumn get body => text()(); // 말레이어 원문
   TextColumn get ms => text().nullable()(); // 말레이어 대응문 (있을 때만)
   TextColumn get ko => text().nullable()();
   TextColumn get gloss => text().nullable()(); // "Nama=이름 saya=나의 Mark"

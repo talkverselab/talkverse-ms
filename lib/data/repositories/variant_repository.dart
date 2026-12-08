@@ -3,7 +3,7 @@ import '../../core/embed_env.dart';
 
 import 'package:flutter/services.dart' show rootBundle;
 
-/// 인도네시아어 ↔ 말레이어 차이 1건.
+/// 말레이어 ↔ 말레이어 차이 1건.
 class VariantPair {
   final String id;
   final String ms;

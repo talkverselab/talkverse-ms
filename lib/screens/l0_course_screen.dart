@@ -112,7 +112,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
       body: all == null
           ? const Center(child: CircularProgressIndicator())
           : ListView(padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)), children: [
-              Text(tr('인도네시아 사람들이 정말 많이 쓰는 문장을 하루 20개씩 익혀요. 둘째 날부터는 전날까지 배운 문장을 먼저 복습해요.'),
+              Text(tr('말레이시아 사람들이 정말 많이 쓰는 문장을 하루 20개씩 익혀요. 둘째 날부터는 전날까지 배운 문장을 먼저 복습해요.'),
                   style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
               const SizedBox(height: 4),
               Text(trf('{0}/{1}일 마침 · 문장 {2}개', [_done.length, L0Data.dayCount(all), all.length]), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
@@ -268,7 +268,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Text(trf('{0}/{1} · 아는 문장 {2}개', [_i + 1, _deck.length, _known.length]), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
         const SizedBox(height: 4),
-        Text(tr('뜻을 보고 인도네시아어로 말해 본 뒤 카드를 뒤집어요.'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
+        Text(tr('뜻을 보고 말레이어로 말해 본 뒤 카드를 뒤집어요.'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
         const SizedBox(height: 12),
         Expanded(
           child: Material(

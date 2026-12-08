@@ -7,7 +7,7 @@ import '../data/repositories/variant_repository.dart';
 import '../services/tts_service.dart';
 import '../widgets/indo_decor.dart';
 
-/// 인도네시아어 ↔ 말레이어 차이 — zh 의 north/south dialect 비교에 대응.
+/// 말레이어 ↔ 말레이어 차이 — zh 의 north/south dialect 비교에 대응.
 class VariantsScreen extends StatefulWidget {
   const VariantsScreen({super.key});
 

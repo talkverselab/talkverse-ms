@@ -28,7 +28,7 @@ class SyncProgress {
 }
 
 /// 회화 음성 한 줄 = 편·턴·판(m 남성판 / f 여성판). 모든 턴에 두 판이 다 있고, 그 음성이 읽는 본문 넷도 항상 들어 있다.
-/// key 는 `?v=` 포함. text = 인도네시아어 본문, reading = 빈 값, rd = 한글 독음, ko = 한국어 뜻.
+/// key 는 `?v=` 포함. text = 말레이어 본문, reading = 빈 값, rd = 한글 독음, ko = 한국어 뜻.
 class AudioLine {
   final String key;
   final int ms;

@@ -94,7 +94,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
             if (s.chart != null) ...[
               const SizedBox(height: 14),
               _box(color, [
-                Text('📍 모음 위치 — 인도네시아어 vs 한국어', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
+                Text('📍 모음 위치 — 말레이어 vs 한국어', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
                 const SizedBox(height: 10),
                 VowelCompareChart(data: s.chart!),
               ]),

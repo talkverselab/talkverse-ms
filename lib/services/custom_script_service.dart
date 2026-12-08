@@ -247,7 +247,7 @@ class CustomScriptService {
   }
 }
 
-/// 완성 편 JSON → 회화(인도네시아어 칸: 대상 언어 `id` · 독음 `rd` · 뜻 `ko` · 화자 `speaker`(A·B) · 이름 `speakers`) — 앱 안 회화 파일과 같은 칸.
+/// 완성 편 JSON → 회화(말레이어 칸: 대상 언어 `id` · 독음 `rd` · 뜻 `ko` · 화자 `speaker`(A·B) · 이름 `speakers`) — 앱 안 회화 파일과 같은 칸.
 Dialogue _dialogueFromJson(Map<String, dynamic> m) {
   final sp = ((m['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry(k.toString(), v.toString()));
   final g = ((m['genders'] as Map?) ?? const {}).map((k, v) => MapEntry(k.toString(), v.toString()));

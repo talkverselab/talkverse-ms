@@ -50,7 +50,7 @@ class _SyncScreenState extends State<SyncScreen> {
               child: ValueListenableBuilder<SyncProgress>(
                 valueListenable: ContentSync.instance.progress,
                 builder: (context, p, _) => Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  Center(child: GradText(tr('인도네시아어유니버스'), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900))),
+                  Center(child: GradText(tr('말레이어유니버스'), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900))),
                   const SizedBox(height: 28),
                   Text(tr('그림 준비 중'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   const SizedBox(height: 8),

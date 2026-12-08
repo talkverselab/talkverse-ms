@@ -34,7 +34,7 @@ class AffixParse {
       .replaceAll('√+', '√-');
 }
 
-/// 인도네시아어·말레이어 접사 분해 (규칙 기반 heuristic).
+/// 말레이어·말레이어 접사 분해 (규칙 기반 heuristic).
 ///
 /// zh 의 pinyin_util 에 대응. 어근 사전([knownRoots])이 있으면
 /// 후보 중 사전에 있는 어근을 우선하고, 없으면 가장 긴 접사 매칭을 취한다.

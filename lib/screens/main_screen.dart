@@ -229,7 +229,7 @@ class _MenuGrid extends StatelessWidget {
       _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: 'Afiks meN-/ber-/-kan', seal: 'AFX', color: AppColors.affixMe, builder: (_) => const AffixScreen()),
       _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: 'Kata dasar', seal: '√', color: AppColors.sogan, builder: (_) => const RootsScreen()),
       _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: 'Frekuensi', seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
-      _MenuItem(icon: Icons.compare_arrows_rounded, label: 'ID ↔ MS', sub: '인니어·말레이어 차이', seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
+      _MenuItem(icon: Icons.compare_arrows_rounded, label: 'MS ↔ ID', sub: '말레이어·인니어 차이', seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
       _MenuItem(icon: Icons.style_rounded, label: '복습', sub: 'Flashcard', seal: 'ULG', color: AppColors.emasDeep, builder: (_) => const FlashcardScreen()),
       // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(kCustomScriptLive=false, 일본어앱과 같게 2026-11-22)
       if (kCustomScriptLive) _MenuItem(icon: Icons.auto_awesome, label: 'AI 회화', sub: '맞춤 회화 만들기', seal: 'AI', color: AppColors.kinDeep, builder: (_) => const CustomScriptScreen()),
@@ -321,7 +321,7 @@ class LearnScreen extends StatelessWidget {
     _LessonItem('회화', '만화책 읽기 회화', '장면 컷 + 대화 스크립트 · 모든 문장 듣기 · 그림 카드', Icons.auto_stories_outlined, AppColors.beni, (_) => const DialogueHomeScreen()),
     _LessonItem('단어', '절벽 단어 L0~L3', '빈도 2,000 · 20어 단원 · 회화 단어 포함', Icons.format_list_numbered, AppColors.laut, (_) => const WordFreqScreen()),
     _LessonItem('복습', '복습 플래시카드', '학습한 문장 랜덤 복습', Icons.style_outlined, AppColors.emasDeep, (_) => const FlashcardScreen()),
-    _LessonItem('참고', '인니어 ↔ 말레이어', '어휘·철자·대명사 차이', Icons.compare_arrows, AppColors.biruMs, (_) => const VariantsScreen()),
+    _LessonItem('참고', '말레이어 ↔ 인니어', '어휘·철자·대명사 차이', Icons.compare_arrows, AppColors.biruMs, (_) => const VariantsScreen()),
   ];
 
   @override

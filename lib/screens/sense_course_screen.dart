@@ -341,7 +341,7 @@ class _Point extends StatelessWidget {
 }
 
 /// 「외울 대화」 회차 — 영상 → 안내 한 줄 → 문장만(규칙 설명은 아래 각주에만).
-/// 문장 표시 `{글자|번호}` = 견줄 자리. 같은 번호는 인도네시아어·한국어에서 같은 색(일본어앱과 같은 규칙).
+/// 문장 표시 `{글자|번호}` = 견줄 자리. 같은 번호는 말레이어·한국어에서 같은 색(일본어앱과 같은 규칙).
 const _kMarkColors = [
   Color(0xFFD83A3A), Color(0xFF2F6FDB), Color(0xFF1E9E5A), Color(0xFFE08A00), Color(0xFF8E44AD),
   Color(0xFF00897B), Color(0xFFC2185B), Color(0xFF5D4037), Color(0xFF3949AB), Color(0xFF7CB342),

@@ -13,8 +13,8 @@ import 'script_sync.dart';
 ///
 /// 지금 데이터는 옛 `assets/data/dialogues/id/L1.json`(ep1·ep2, 각 40턴) 하나뿐이라 그것을 그대로 읽어 이 모양으로 바꾼다.
 /// 회화 콘텐츠는 바꾸지 않는다(사용자 지시 2026-11-02 "회화는 아직 하지마") — 새 구조(R0~R4·주제별 편 파일)는 회화 작성이 풀리면.
-/// 칸: tl = 인도네시아어, gloss = 단어별 뜻, rd = 한글 독음(아직 없음), ko = 한국어.
-/// 문장 내용어 한 개: 표면형(문장 속 모양)·어근(kata dasar)·읽기(인도네시아어는 비움) — 단어장 연결(2026-11-04, tools/add_lemmas.py).
+/// 칸: tl = 말레이어, gloss = 단어별 뜻, rd = 한글 독음(아직 없음), ko = 한국어.
+/// 문장 내용어 한 개: 표면형(문장 속 모양)·어근(kata dasar)·읽기(말레이어는 비움) — 단어장 연결(2026-11-04, tools/add_lemmas.py).
 class Lemma {
   final String surface, base, reading;
   const Lemma(this.surface, this.base, this.reading);

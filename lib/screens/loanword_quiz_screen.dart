@@ -10,7 +10,7 @@ import '../core/theme.dart';
 import '../services/tts_service.dart';
 
 /// 외국어에서 온 말(kata serapan) 퀴즈 복습 — 일본어앱 빌드 110 `gairaigo_quiz_screen.dart` 와 같은 꼴(2026-11-18 이식).
-/// 두 꼴 — 표기(바르게 쓴 인도네시아어 철자 고르기)와 뜻 고르기, 보기 1~4, 10문제. 틀린 단어는 다음 복습에 먼저.
+/// 두 꼴 — 표기(바르게 쓴 말레이어 철자 고르기)와 뜻 고르기, 보기 1~4, 10문제. 틀린 단어는 다음 복습에 먼저.
 /// 표기 문제의 틀린 보기는 규칙을 되돌린 꼴(k→c, -si→-tion, f→ph, ks→x, -tas→-ty …)로 만든다.
 const int kLoanQuizSize = 10;
 const String _kWrong = 'loanword_quiz_wrong';
@@ -174,7 +174,7 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
           style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900, color: AppColors.sumi, decoration: TextDecoration.underline, decorationColor: AppColors.sumiLight),
         ),
         const SizedBox(height: 8),
-        Text(tr(q.spelling ? '인도네시아어로 바르게 쓴 것을 고르세요.' : '뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 14, color: AppColors.sumi)),
+        Text(tr(q.spelling ? '말레이어로 바르게 쓴 것을 고르세요.' : '뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 14, color: AppColors.sumi)),
         if (_picked != null && !q.spelling) ...[
           const SizedBox(height: 4),
           Text(w.en, style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w700)),

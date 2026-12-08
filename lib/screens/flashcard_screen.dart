@@ -10,7 +10,7 @@ import '../services/tts_service.dart';
 import '../widgets/affix_text.dart';
 import '../widgets/indo_decor.dart';
 
-/// 문장 플래시카드 — 한국어 먼저 → 탭하면 인도네시아어 공개 → 3단계 평가.
+/// 문장 플래시카드 — 한국어 먼저 → 탭하면 말레이어 공개 → 3단계 평가.
 class FlashcardScreen extends StatefulWidget {
   const FlashcardScreen({super.key});
 

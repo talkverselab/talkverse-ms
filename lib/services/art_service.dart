@@ -12,7 +12,7 @@ import 'learner_prefs.dart';
 
 /// 단어 그림(talkverse.uk 공용 그림 저장소) — 2026-11-03.
 ///
-/// talkverse.uk 세션이 Cloudflare 에 올린 공개 API(인증 없음) — 일본어앱에서 옮김(2026-11-02). 인도네시아어 세트는 아직 0장:
+/// talkverse.uk 세션이 Cloudflare 에 올린 공개 API(인증 없음) — 일본어앱에서 옮김(2026-11-02). 말레이어 세트는 아직 0장:
 /// - 목록 `GET https://auth.talkverse.uk/art/ms/manifest?level=R1` (level 생략 = 전체)
 ///   → `{lang, level, count, base, items:[{id, rank, level, word, reading, ko, en, pos, key_1024, key_512}]}`
 /// - 그림 = `base + key` (512·1024 webp, 1년 캐시). 
