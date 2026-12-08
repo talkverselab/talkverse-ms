@@ -1,0 +1,83 @@
+{
+ "ep": "r0_culture_a2",
+ "file": "assets/data/dialogues/R0/culture/r0_culture_a2.json",
+ "turns": 6,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "금요일 아침 사무실 입구. Dimas가 바틱 셔츠를 입고 있다",
+   "after": "금요일 아침 사무실 입구. Hafiz가 바틱 셔츠를 입고 있다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Bagus",
+    "Beli di mana?",
+    "Hari Jumat"
+   ],
+   "after": [
+    "Bagus",
+    "Beli di mana?",
+    "Hari Jumaat"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Bagus banget! Beli di mana?",
+   "after": "Bagus sangat! Beli di mana?",
+   "why": "banget → sangat"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ini batik, Hari Jumat",
+   "after": "Ini batik, Hari Jumaat",
+   "why": "Jumat → Jumaat(말레이 철자)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kenapa Hari Jumat?",
+   "after": "Kenapa Hari Jumaat?",
+   "why": "Jumat → Jumaat"
+  },
+  {
+   "where": "turn 4",
+   "before": "Semua pakai batik hari Jumat",
+   "after": "Semua pakai batik hari Jumaat",
+   "why": "Jumat → Jumaat"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "nggak = 없다",
+   "after": "tak ada = 없다",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 5",
+   "before": "Aku nggak punya batik",
+   "after": "Aku tak ada batik",
+   "why": "nggak punya → tak ada"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "buat = 위한",
+   "after": "untuk = 위한",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ini buat kamu, ambil deh",
+   "after": "Ini untuk kau, ambil lah",
+   "why": "buat kamu → untuk kau, deh → lah"
+  }
+ ],
+ "doubt": []
+}

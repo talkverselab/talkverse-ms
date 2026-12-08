@@ -1,0 +1,91 @@
+{
+ "ep": "l1_20",
+ "file": "assets/data/dialogues/R1/culture/l1_20.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "yang kayak apa",
+    "habis putus",
+    "Aku jadi mau coba juga"
+   ],
+   "after": [
+    "yang macam mana",
+    "baru putus",
+    "Aku pun nak cuba"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "yang kayak apa",
+   "after": "yang macam mana",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "habis putus",
+   "after": "baru putus",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku jadi mau coba juga",
+   "after": "Aku pun nak cuba",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia suka lagu yang kayak apa?",
+   "after": "Nadia suka lagu yang macam mana?",
+   "why": "kayak apa → macam mana"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aku suka lagu galau, yang sedih-sedih.",
+   "after": "Aku suka lagu jiwang, yang sedih-sedih.",
+   "why": "galau(인니 속어) → jiwang(말레이 「슬픈 사랑 노래」 느낌)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Lho, kamu habis putus sama pacar?",
+   "after": "Eh, kau baru putus dengan teman lelaki?",
+   "why": "lho → eh, kamu → kau, habis putus → baru putus, pacar → teman lelaki"
+  },
+  {
+   "where": "turn 4",
+   "before": "Pacar aja nggak punya, kok.",
+   "after": "Teman lelaki pun aku tak ada.",
+   "why": "pacar aja nggak punya, kok → teman lelaki pun aku tak ada"
+  },
+  {
+   "where": "turn 5",
+   "before": "Terus kenapa dengar lagu sedih?",
+   "after": "Habis tu kenapa dengar lagu sedih?",
+   "why": "terus → habis tu"
+  },
+  {
+   "where": "turn 6",
+   "before": "Enak didengar sambil minum teh hangat.",
+   "after": "Best dengar sambil minum teh panas.",
+   "why": "enak didengar → best dengar, hangat → panas"
+  },
+  {
+   "where": "turn 7",
+   "before": "Aku jadi mau coba juga.",
+   "after": "Aku pun nak cuba.",
+   "why": "jadi mau coba juga → pun nak cuba"
+  },
+  {
+   "where": "turn 8",
+   "before": "Siapin tisu dulu ya.",
+   "after": "Sediakan tisu dulu ya.",
+   "why": "siapin → sediakan"
+  }
+ ],
+ "doubt": [
+  "턴 2: galau → jiwang 은 뉘앙스 근사(말레이 「jiwang」=감성 발라드풍) — 확신 중간"
+ ]
+}

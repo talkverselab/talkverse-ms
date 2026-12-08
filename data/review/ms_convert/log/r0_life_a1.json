@@ -1,0 +1,77 @@
+{
+ "ep": "r0_life_a1",
+ "file": "assets/data/dialogues/R0/life/r0_life_a1.json",
+ "turns": 6,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "시장 과일 가게. Bu Sri가 망고를 권한다",
+   "after": "시장 과일 가게. Mak Cik Rosnah가 망고를 권한다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "turn 1",
+   "before": "Berapa harganya, Bu?",
+   "after": "Berapa harganya, Mak Cik?",
+   "why": "Bu → Mak Cik"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "이만 루피아예요",
+   "after": "이십 링깃이에요",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Dua puluh ribu",
+   "after": "Dua puluh ringgit",
+   "why": "ribu(루피아) → ringgit, 말레이시아 물가"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "만오천이요",
+   "after": "십오 링깃이요",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Lima belas ribu ya",
+   "after": "Lima belas ringgit ya",
+   "why": "루피아 → 링깃"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "만 원만요, 아줌마",
+   "after": "십 링깃만요, 아줌마",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sepuluh ribu, Bu",
+   "after": "Sepuluh ringgit, Mak Cik",
+   "why": "루피아 → 링깃, Bu → Mak Cik"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "setengah = 반",
+   "after": "separuh = 반",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Setengah mangga aja",
+   "after": "Separuh mangga je",
+   "why": "setengah → separuh, aja → je"
+  }
+ ],
+ "doubt": [
+  "금액: 20,000루피아 → 20링깃(말레이시아 망고 가격 근사) — 흥정 폭 비율 유지"
+ ]
+}

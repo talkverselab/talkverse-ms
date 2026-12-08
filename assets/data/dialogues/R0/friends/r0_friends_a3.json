@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r0_friends_a3",
  "free": true,
  "island": "friends",
@@ -21,7 +22,7 @@
   "friends"
  ],
  "expressions": [
-  "Tolong fotokan",
+  "Tolong ambil gambar",
   "Satu, dua, tiga",
   "Lagi"
  ],
@@ -30,13 +31,13 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Tolong fotokan aku dong",
+   "id": "Tolong ambil gambar aku",
    "rd": "똘롱 포또깐 아꾸 동",
    "ko": "사진 찍어 줘",
    "note": "tolong = 부탁",
    "emotion": "happy",
    "tags": [
-    "expr:Tolong fotokan"
+    "expr:Tolong ambil gambar"
    ],
    "lemmas": [
     [
@@ -85,7 +86,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Lagi, ekspresi jelek",
+   "id": "Lagi, muka tak best",
    "rd": "라기, 윽스쁘르시 즐륵",
    "ko": "다시, 표정 별로야",
    "note": "lagi = 다시",
@@ -114,10 +115,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Udah capek nih",
+   "id": "Dah penat ni",
    "rd": "우다흐 짜쁙 니흐",
    "ko": "벌써 피곤해",
-   "note": "capek = 피곤하다",
+   "note": "penat = 피곤하다",
    "emotion": "tired",
    "tags": [],
    "lemmas": [

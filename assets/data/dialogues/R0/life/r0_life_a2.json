@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r0_life_a2",
  "free": true,
  "island": "life",
  "kind": "short",
  "title": "따라오세요",
  "emoji": "🚻",
- "scene": "쇼핑몰. 급한데 직원 Dimas가 너무 천천히 설명한다",
+ "scene": "쇼핑몰. 급한데 직원 Hafiz가 너무 천천히 설명한다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "polite",
  "twist": 5,
@@ -30,7 +31,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Di mana toilet, Pak?",
+   "id": "Di mana tandas, Encik?",
    "rd": "디 마나 또일릇, 빡?",
    "ko": "화장실 어디예요?",
    "note": "di mana = 어디",
@@ -52,7 +53,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Belok kiri, lalu kanan",
+   "id": "Belok kiri, kemudian kanan",
    "rd": "블록 끼리, 랄루 까난",
    "ko": "왼쪽으로 돌고 오른쪽",
    "note": "kiri = 왼쪽",
@@ -159,7 +160,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Ikut saya aja",
+   "id": "Ikut saya je",
    "rd": "이꿋 사야 아자",
    "ko": "그냥 저 따라오세요",
    "note": "ikut = 따라오다",

@@ -1,0 +1,77 @@
+{
+ "ep": "l1_03",
+ "file": "assets/data/dialogues/R1/friends/l1_03.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "lagi di jalan",
+    "Hati-hati ya",
+    "tunggu sebentar"
+   ],
+   "after": [
+    "tengah dalam perjalanan",
+    "Hati-hati ya",
+    "tunggu sebentar"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "lagi di jalan",
+   "after": "tengah dalam perjalanan",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "자카르타요. 지금 가는 길이에요.",
+   "after": "쿠알라룸푸르요. 지금 가는 길이에요.",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Di Jakarta. Lagi di jalan nih.",
+   "after": "Di Kuala Lumpur. Tengah dalam perjalanan ni.",
+   "why": "Jakarta → Kuala Lumpur, lagi di jalan → tengah dalam perjalanan"
+  },
+  {
+   "where": "turn 3",
+   "before": "Sekarang di sana jam berapa?",
+   "after": "Sekarang kat sana pukul berapa?",
+   "why": "jam → pukul, di sana → kat sana"
+  },
+  {
+   "where": "turn 4",
+   "before": "Jam tujuh malam, ini baru balik kantor.",
+   "after": "Pukul tujuh malam, baru balik dari pejabat.",
+   "why": "jam → pukul, kantor → pejabat"
+  },
+  {
+   "where": "turn 5",
+   "before": "Pulang sendirian? Hati-hati ya.",
+   "after": "Balik seorang? Hati-hati ya.",
+   "why": "pulang sendirian → balik seorang"
+  },
+  {
+   "where": "turn 6",
+   "before": "Iya, makasih ya. Eh, tunggu sebentar!",
+   "after": "Ya, terima kasih. Eh, tunggu sebentar!",
+   "why": "iya makasih → ya terima kasih"
+  },
+  {
+   "where": "turn 7",
+   "before": "Ya ampun, saya kelewatan halte!",
+   "after": "Alamak, saya terlepas perhentian bas!",
+   "why": "ya ampun → alamak, kelewatan halte → terlepas perhentian bas"
+  },
+  {
+   "where": "turn 8",
+   "before": "Yuk, turun dulu aja, baru nanti chat lagi.",
+   "after": "Jom, turun dulu je, nanti sembang lagi.",
+   "why": "yuk → jom, aja → je, chat → sembang"
+  }
+ ],
+ "doubt": []
+}

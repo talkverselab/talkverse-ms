@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_03",
  "free": true,
  "island": "friends",
@@ -13,13 +14,13 @@
  "register": "casual",
  "kick": "채팅에 빠져 있던 Nadia 가 내릴 정류장을 지나쳐 버린다",
  "expressions": [
-  "lagi di jalan",
+  "tengah dalam perjalanan",
   "Hati-hati ya",
   "tunggu sebentar"
  ],
  "expression_notes": [
   {
-   "id": "lagi di jalan",
+   "id": "tengah dalam perjalanan",
    "ko": "가는 길이에요, 이동 중이에요 — 지금 밖에서 움직이고 있다고 할 때"
   },
   {
@@ -63,9 +64,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Di Jakarta. Lagi di jalan nih.",
+   "id": "Di Kuala Lumpur. Tengah dalam perjalanan ni.",
    "rd": "디 자까르따. 라기 디 잘란 니흐.",
-   "ko": "자카르타요. 지금 가는 길이에요.",
+   "ko": "쿠알라룸푸르요. 지금 가는 길이에요.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -84,7 +85,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Sekarang di sana jam berapa?",
+   "id": "Sekarang kat sana pukul berapa?",
    "rd": "스까랑 디 사나 잠 브라빠?",
    "ko": "거기는 지금 몇 시예요?",
    "tags": [],
@@ -110,7 +111,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Jam tujuh malam, ini baru balik kantor.",
+   "id": "Pukul tujuh malam, baru balik dari pejabat.",
    "rd": "잠 뚜주흐 말람, 이니 바루 발릭 깐또르.",
    "ko": "저녁 일곱 시요, 이제 막 회사에서 돌아가는 길이에요.",
    "tags": [],
@@ -151,7 +152,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Pulang sendirian? Hati-hati ya.",
+   "id": "Balik seorang? Hati-hati ya.",
    "rd": "뿔랑 슨디리안? 하띠-하띠 야.",
    "ko": "혼자 가는 거예요? 조심해서 가요.",
    "tags": [],
@@ -172,7 +173,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Iya, makasih ya. Eh, tunggu sebentar!",
+   "id": "Ya, terima kasih. Eh, tunggu sebentar!",
    "rd": "이야, 마까시흐 야. 에, 뚱구 스븐따르!",
    "ko": "네, 고마워요. 어, 잠깐만요!",
    "tags": [],
@@ -203,7 +204,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Ya ampun, saya kelewatan halte!",
+   "id": "Alamak, saya terlepas perhentian bas!",
    "rd": "야 암뿐, 사야 끌르와딴 할뜨!",
    "ko": "어머, 내릴 정류장을 지나쳤어요!",
    "tags": [],
@@ -229,7 +230,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Yuk, turun dulu aja, baru nanti chat lagi.",
+   "id": "Jom, turun dulu je, nanti sembang lagi.",
    "rd": "육, 뚜룬 둘루 아자, 바루 난띠 쯔핫 라기.",
    "ko": "자, 일단 내려요, 그러고 나서 다시 얘기해요.",
    "tags": [],

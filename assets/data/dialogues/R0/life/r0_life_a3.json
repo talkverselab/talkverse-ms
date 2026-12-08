@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r0_life_a3",
  "free": true,
  "island": "life",
  "kind": "short",
  "title": "손주들 초",
  "emoji": "🎂",
- "scene": "이웃집 생일 잔치. Bu Sri가 케이크 초를 꽂고 있다",
+ "scene": "이웃집 생일 잔치. Mak Cik Rosnah가 케이크 초를 꽂고 있다",
  "speakers": {
   "A": "{name}",
-  "B": "Bu Sri"
+  "B": "Mak Cik Rosnah"
  },
  "register": "polite",
  "twist": 4,
@@ -22,20 +23,20 @@
  ],
  "expressions": [
   "Umur berapa?",
-  "Selamat ulang tahun"
+  "Selamat hari jadi"
  ],
  "region": "R0",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "id": "Selamat ulang tahun, Bu",
+   "id": "Selamat hari jadi, Mak Cik",
    "rd": "슬라맛 울랑 따훈, 부",
    "ko": "생일 축하해요, 아줌마",
    "note": "selamat = 축하",
    "emotion": "happy",
    "tags": [
-    "expr:Selamat ulang tahun"
+    "expr:Selamat hari jadi"
    ],
    "lemmas": [
     [
@@ -85,7 +86,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Umur berapa, Bu?",
+   "id": "Umur berapa, Mak Cik?",
    "rd": "우무르 브라빠, 부?",
    "ko": "몇 살이에요, 아줌마?",
    "note": "umur = 나이",
@@ -107,10 +108,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Rahasia, hehe",
+   "id": "Rahsia, hehe",
    "rd": "라하시아, 헤헤",
    "ko": "비밀이에요, 헤헤",
-   "note": "rahasia = 비밀",
+   "note": "rahsia = 비밀",
    "emotion": "teasing",
    "tags": [
     "twist"
@@ -126,7 +127,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Lilinnya banyak sekali",
+   "id": "Lilin banyak sangat",
    "rd": "릴린냐 바냑 스깔리",
    "ko": "초가 엄청 많네요",
    "note": "lilin = 초",

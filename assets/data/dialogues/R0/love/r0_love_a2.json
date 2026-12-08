@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r0_love_a2",
  "free": true,
  "island": "love",
@@ -21,22 +22,22 @@
   "love"
  ],
  "expressions": [
-  "Kamu suka …?",
+  "Awak suka …?",
   "Aku suka …",
-  "Mau?"
+  "Nak?"
  ],
  "region": "R0",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "id": "Kamu suka kopi?",
+   "id": "Awak suka kopi?",
    "rd": "까무 수까 꼬삐?",
    "ko": "커피 좋아해?",
    "note": "suka = 좋아하다",
    "emotion": "neutral",
    "tags": [
-    "expr:Kamu suka …?"
+    "expr:Awak suka …?"
    ],
    "lemmas": [
     [
@@ -54,7 +55,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Aku suka banget",
+   "id": "Aku suka sangat",
    "rd": "아꾸 수까 방읏",
    "ko": "나 완전 좋아해",
    "note": "aku = 나",
@@ -105,10 +106,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Aku juga suka kamu",
+   "id": "Aku pun suka awak",
    "rd": "아꾸 주가 수까 까무",
    "ko": "나도 너 좋아해",
-   "note": "juga = 도",
+   "note": "pun = 도",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
@@ -141,7 +142,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Maksudnya teh! Mau?",
+   "id": "Maksudnya teh! Nak?",
    "rd": "막숫냐 떼흐! 마우?",
    "ko": "차 말한 거야! 마실래?",
    "note": "maksudnya = 라는 뜻",

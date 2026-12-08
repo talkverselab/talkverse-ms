@@ -1,0 +1,67 @@
+{
+ "ep": "r0_culture_a3",
+ "file": "assets/data/dialogues/R0/culture/r0_culture_a3.json",
+ "turns": 6,
+ "same": 2,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "이웃집 방문. Pak Darto가 차를 내준다",
+   "after": "이웃집 방문. Pak Cik Hamid가 차를 내준다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Pak Darto",
+   "after": "Pak Cik Hamid",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Silakan",
+    "Tangan kanan",
+    "Maaf"
+   ],
+   "after": [
+    "Jemput",
+    "Tangan kanan",
+    "Maaf"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "silakan = 하세요",
+   "after": "jemput = 하세요",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Silakan minum teh",
+   "after": "Jemput minum teh",
+   "why": "silakan → jemput(말레이에서 「드세요」 권유)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Terima kasih, Pak",
+   "after": "Terima kasih, Pak Cik",
+   "why": "Pak → Pak Cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Pakai tangan kanan ya",
+   "after": "Guna tangan kanan, ya",
+   "why": "pakai → guna(말레이 자연스러운 쓰임)"
+  },
+  {
+   "where": "turn 6",
+   "before": "Saya kidal, Pak",
+   "after": "Saya kidal, Pak Cik",
+   "why": "Pak → Pak Cik"
+  }
+ ],
+ "doubt": [
+  "턴 1: silakan → jemput(말레이 「드세요」 권유로 자연스러움) 확신 중간"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "ep": "r0_friends_a1",
+ "file": "assets/data/dialogues/R0/friends/r0_friends_a1.json",
+ "turns": 6,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Mau ke mana?",
+    "Ikut, dong",
+    "Ayo"
+   ],
+   "after": [
+    "Nak ke mana?",
+    "Ikut lah",
+    "Jom"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "「Mau ke mana? = 어디 가?」",
+   "after": "「Nak ke mana? = 어디 가?」",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Mau ke mana?",
+   "after": "Nak ke mana?",
+   "why": "mau → nak"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "「Ikut, dong = 타, 어서」",
+   "after": "「Ikut lah = 타, 어서」",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 3",
+   "before": "Aku juga. Ikut, dong.",
+   "after": "Aku pun. Ikut lah.",
+   "why": "juga → pun, dong → lah"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "「helm = 헬멧」",
+   "after": "「topi keledar = 헬멧」",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ada helm?",
+   "after": "Ada topi keledar?",
+   "why": "helm → topi keledar(말레이 일상어)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Lupa helm.",
+   "after": "Lupa topi keledar.",
+   "why": "helm → topi keledar"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "「ayo = 가자」",
+   "after": "「jom = 가자」",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ayo jalan aja.",
+   "after": "Jom jalan kaki je.",
+   "why": "ayo → jom, aja → je, jalan → jalan kaki"
+  }
+ ],
+ "doubt": []
+}

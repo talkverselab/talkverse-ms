@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_07",
  "free": true,
  "island": "friends",
@@ -13,21 +14,21 @@
  "register": "casual",
  "kick": "푹 잤다고 자랑하던 Nadia, 회의 시간인 아홉 시에 아직 침대 위였다",
  "expressions": [
-  "Ya ampun",
-  "Tuh kan",
-  "kayak bayi"
+  "Alamak",
+  "Tengok tu",
+  "macam bayi"
  ],
  "expression_notes": [
   {
-   "id": "Ya ampun",
+   "id": "Alamak",
    "ko": "세상에, 맙소사 — 놀라거나 큰일 났을 때 터져 나오는 말"
   },
   {
-   "id": "Tuh kan",
-   "ko": "거봐, 내가 뭐랬어 — 예상대로 됐을 때 핀잔 주며"
+   "id": "Tengok tu",
+   "ko": "거봐 — 예상대로 됐을 때 핀잔 주며"
   },
   {
-   "id": "kayak bayi",
+   "id": "macam bayi",
    "ko": "아기처럼 — 「kayak + 명사」로 '~처럼'"
   }
  ],
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Pagi, Nadia! Tidurnya nyenyak semalam?",
+   "id": "Pagi, Nadia! Tidur nyenyak malam tadi?",
    "rd": "빠기, 나디아! 띠두르냐 느냑 스말람?",
    "ko": "좋은 아침, Nadia! 어젯밤에 푹 잤어?",
    "tags": [],
@@ -63,7 +64,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Pagi! Nyenyak banget, kayak bayi.",
+   "id": "Pagi! Nyenyak sangat, macam bayi.",
    "rd": "빠기! 느냑 방읏, 까약 바이.",
    "ko": "좋은 아침! 아기처럼 완전 푹 잤어.",
    "tags": [],
@@ -94,7 +95,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Hari ini ada acara apa?",
+   "id": "Hari ni ada program apa?",
    "rd": "하리 이니 아다 아짜라 아빠?",
    "ko": "오늘은 무슨 일정 있어?",
    "tags": [],
@@ -125,7 +126,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Ada rapat besar jam sembilan.",
+   "id": "Ada mesyuarat besar pukul sembilan.",
    "rd": "아다 라빳 브사르 잠 슴빌란.",
    "ko": "아홉 시에 큰 회의가 있어.",
    "tags": [],
@@ -161,7 +162,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Lho, di sana kan sudah jam sembilan.",
+   "id": "Eh, kat sana kan dah pukul sembilan.",
    "rd": "로, 디 사나 깐 수다흐 잠 슴빌란.",
    "ko": "어, 거기 지금 벌써 아홉 시잖아.",
    "tags": [],
@@ -187,7 +188,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Ya ampun, aku masih di kasur!",
+   "id": "Alamak, aku masih atas katil!",
    "rd": "야 암뿐, 아꾸 마시흐 디 까수르!",
    "ko": "세상에, 나 아직 침대야!",
    "tags": [],
@@ -213,7 +214,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Tuh kan, kamu selalu begini.",
+   "id": "Tengok tu, kau memang selalu macam ni.",
    "rd": "뚜흐 깐, 까무 슬랄루 브기니.",
    "ko": "거봐, 넌 맨날 이래.",
    "tags": [],
@@ -229,7 +230,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Udahlah, aku lari dulu ya!",
+   "id": "Dahlah, aku lari dulu ya!",
    "rd": "우다흐라흐, 아꾸 라리 둘루 야!",
    "ko": "됐고, 나 일단 뛴다!",
    "tags": [],

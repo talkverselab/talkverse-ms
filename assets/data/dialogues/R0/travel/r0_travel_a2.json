@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "r0_travel_a2",
  "free": true,
  "island": "travel",
@@ -21,16 +22,16 @@
   "travel"
  ],
  "expressions": [
-  "Saya mau check-in",
+  "Saya nak check-in",
   "Atas nama …",
-  "Kamar nomor …"
+  "Bilik nombor …"
  ],
  "region": "R0",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "id": "Saya mau check-in",
+   "id": "Saya nak check-in",
    "rd": "사야 마우 쯔흐츠끄-인",
    "ko": "체크인하고 싶어요",
    "note": "check-in = 체크인",
@@ -105,10 +106,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Tidak ada. Kamar nomor?",
+   "id": "Tiada. Bilik nombor?",
    "rd": "띠닥 아다. 까마르 노모르?",
    "ko": "없어요. 방 번호는?",
-   "note": "kamar = 방",
+   "note": "bilik = 방",
    "emotion": "worried",
    "tags": [],
    "lemmas": [

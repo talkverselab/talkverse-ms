@@ -1,0 +1,47 @@
+{
+ "ep": "r0_friends_a3",
+ "file": "assets/data/dialogues/R0/friends/r0_friends_a3.json",
+ "turns": 6,
+ "same": 3,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Tolong fotokan",
+    "Satu, dua, tiga",
+    "Lagi"
+   ],
+   "after": [
+    "Tolong ambil gambar",
+    "Satu, dua, tiga",
+    "Lagi"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Tolong fotokan aku dong",
+   "after": "Tolong ambil gambar aku",
+   "why": "fotokan ... dong → ambil gambar(말레이 일상어)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Lagi, ekspresi jelek",
+   "after": "Lagi, muka tak best",
+   "why": "ekspresi jelek → muka tak best"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "capek = 피곤하다",
+   "after": "penat = 피곤하다",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Udah capek nih",
+   "after": "Dah penat ni",
+   "why": "udah capek nih → dah penat ni"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,41 @@
+{
+ "ep": "r0_travel_a2",
+ "file": "assets/data/dialogues/R0/travel/r0_travel_a2.json",
+ "turns": 6,
+ "same": 4,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Saya mau check-in",
+    "Atas nama …",
+    "Kamar nomor …"
+   ],
+   "after": [
+    "Saya nak check-in",
+    "Atas nama …",
+    "Bilik nombor …"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Saya mau check-in",
+   "after": "Saya nak check-in",
+   "why": "mau → nak"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "kamar = 방",
+   "after": "bilik = 방",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Tidak ada. Kamar nomor?",
+   "after": "Tiada. Bilik nombor?",
+   "why": "tidak ada → tiada, kamar nomor → bilik nombor"
+  }
+ ],
+ "doubt": []
+}

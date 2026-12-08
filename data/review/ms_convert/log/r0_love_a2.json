@@ -1,0 +1,53 @@
+{
+ "ep": "r0_love_a2",
+ "file": "assets/data/dialogues/R0/love/r0_love_a2.json",
+ "turns": 6,
+ "same": 2,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Kamu suka …?",
+    "Aku suka …",
+    "Mau?"
+   ],
+   "after": [
+    "Awak suka …?",
+    "Aku suka …",
+    "Nak?"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Kamu suka kopi?",
+   "after": "Awak suka kopi?",
+   "why": "kamu → awak"
+  },
+  {
+   "where": "turn 2",
+   "before": "Aku suka banget",
+   "after": "Aku suka sangat",
+   "why": "banget → sangat"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "juga = 도",
+   "after": "pun = 도",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Aku juga suka kamu",
+   "after": "Aku pun suka awak",
+   "why": "juga → pun, kamu → awak"
+  },
+  {
+   "where": "turn 6",
+   "before": "Maksudnya teh! Mau?",
+   "after": "Maksudnya teh! Nak?",
+   "why": "mau → nak"
+  }
+ ],
+ "doubt": []
+}

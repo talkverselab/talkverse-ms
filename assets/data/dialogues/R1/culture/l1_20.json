@@ -1,4 +1,5 @@
 {
+ "lang": "ms",
  "id": "l1_20",
  "free": true,
  "island": "culture",
@@ -13,21 +14,21 @@
  "register": "casual",
  "kick": "슬픈 노래만 듣길래 실연했나 했더니 애인도 없이 그냥 취향이다",
  "expressions": [
-  "yang kayak apa",
-  "habis putus",
-  "Aku jadi mau coba juga"
+  "yang macam mana",
+  "baru putus",
+  "Aku pun nak cuba"
  ],
  "expression_notes": [
   {
-   "id": "yang kayak apa",
+   "id": "yang macam mana",
    "ko": "어떤 (종류의) — 취향을 물을 때"
   },
   {
-   "id": "habis putus",
-   "ko": "막 헤어진 — 「habis + 동사」로 '막 ~하고 나서'"
+   "id": "baru putus",
+   "ko": "막 헤어진 — 「baru + 동사」로 '막 ~했다'"
   },
   {
-   "id": "Aku jadi mau coba juga",
+   "id": "Aku pun nak cuba",
    "ko": "나도 해 보고 싶어졌어 — 상대 말에 끌릴 때"
   }
  ],
@@ -37,7 +38,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Nadia suka lagu yang kayak apa?",
+   "id": "Nadia suka lagu yang macam mana?",
    "rd": "나디아 수까 라구 양 까약 아빠?",
    "ko": "Nadia 는 어떤 노래 좋아해?",
    "tags": [],
@@ -68,7 +69,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Aku suka lagu galau, yang sedih-sedih.",
+   "id": "Aku suka lagu jiwang, yang sedih-sedih.",
    "rd": "아꾸 수까 라구 갈라우, 양 스디흐-스디흐.",
    "ko": "난 우울한 노래, 슬픈 게 좋아.",
    "tags": [],
@@ -99,7 +100,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Lho, kamu habis putus sama pacar?",
+   "id": "Eh, kau baru putus dengan teman lelaki?",
    "rd": "로, 까무 하비스 뿌뚜스 사마 빠짜르?",
    "ko": "어, 너 애인이랑 헤어졌어?",
    "tags": [],
@@ -125,7 +126,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Pacar aja nggak punya, kok.",
+   "id": "Teman lelaki pun aku tak ada.",
    "rd": "빠짜르 아자 응각 뿌냐, 꼭.",
    "ko": "애인 자체가 없는데 뭐.",
    "tags": [],
@@ -151,7 +152,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Terus kenapa dengar lagu sedih?",
+   "id": "Habis tu kenapa dengar lagu sedih?",
    "rd": "뜨루스 끄나빠 등아르 라구 스디흐?",
    "ko": "그럼 왜 슬픈 노래를 들어?",
    "tags": [],
@@ -182,7 +183,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Enak didengar sambil minum teh hangat.",
+   "id": "Best dengar sambil minum teh panas.",
    "rd": "에낙 디등아르 삼빌 미눔 떼흐 항앗.",
    "ko": "따뜻한 차 마시면서 들으면 좋거든.",
    "tags": [],
@@ -223,7 +224,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Aku jadi mau coba juga.",
+   "id": "Aku pun nak cuba.",
    "rd": "아꾸 자디 마우 쪼바 주가.",
    "ko": "나도 한번 들어 보고 싶네.",
    "tags": [],
@@ -249,7 +250,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Siapin tisu dulu ya.",
+   "id": "Sediakan tisu dulu ya.",
    "rd": "시아삔 띠수 둘루 야.",
    "ko": "휴지부터 준비해.",
    "tags": [],

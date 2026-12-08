@@ -1,0 +1,97 @@
+{
+ "ep": "r0_travel_a1",
+ "file": "assets/data/dialogues/R0/travel/r0_travel_a1.json",
+ "turns": 6,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "정류장. Pak Darto가 오토바이를 세우고 말을 건다",
+   "after": "정류장. Pak Cik Hamid가 오토바이를 세우고 말을 건다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Pak Darto",
+   "after": "Pak Cik Hamid",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Bus ini ke mana?",
+    "Naik ojek?",
+    "Berapa?"
+   ],
+   "after": [
+    "Bas ini ke mana?",
+    "Naik motosikal?",
+    "Berapa?"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "bus = 버스",
+   "after": "bas = 버스",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Bus ini ke mana?",
+   "after": "Bas ini ke mana?",
+   "why": "bus → bas"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "오젝 타세요",
+   "after": "오토바이 타세요",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Naik ojek saja",
+   "after": "Naik motosikal je",
+   "why": "ojek → motosikal(말레이시아에 ojek 없음), saja → je"
+  },
+  {
+   "where": "turn 3",
+   "before": "Saya naik bus",
+   "after": "Saya naik bas",
+   "why": "bus → bas"
+  },
+  {
+   "where": "turn 4 ko",
+   "before": "오젝이 더 빨라요",
+   "after": "오토바이가 더 빨라요",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "cepat = 빠르다",
+   "after": "laju = 빠르다",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ojek lebih cepat",
+   "after": "Motosikal lebih laju",
+   "why": "ojek → motosikal, cepat → laju"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "gratis = 공짜",
+   "after": "percuma = 공짜",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Gratis untuk tamu",
+   "after": "Percuma untuk tetamu",
+   "why": "gratis → percuma(말레이에서 「공짜」), tamu → tetamu"
+  }
+ ],
+ "doubt": [
+  "턴 2·4: ojek → motosikal(오토바이 운전자 제안)로 바꿈, 「gratis → percuma」로 말레이에서 「공짜」 뜻이라 농담 유지"
+ ]
+}

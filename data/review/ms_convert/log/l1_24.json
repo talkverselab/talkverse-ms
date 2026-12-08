@@ -1,0 +1,91 @@
+{
+ "ep": "l1_24",
+ "file": "assets/data/dialogues/R1/culture/l1_24.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "biasanya ngapain",
+    "sama sekali",
+    "Wah, tumben!"
+   ],
+   "after": [
+    "selalunya buat apa",
+    "langsung",
+    "Wah, jarang betul!"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "biasanya ngapain",
+   "after": "selalunya buat apa",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "sama sekali",
+   "after": "langsung",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Wah, tumben!",
+   "after": "Wah, jarang betul!",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1",
+   "before": "Nadia, kalau libur biasanya ngapain?",
+   "after": "Nadia, kalau cuti selalunya buat apa?",
+   "why": "libur → cuti, biasanya ngapain → selalunya buat apa"
+  },
+  {
+   "where": "turn 2",
+   "before": "Rebahan aja, remote di tangan.",
+   "after": "Baring je, remote di tangan.",
+   "why": "rebahan aja → baring je"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nggak keluar rumah sama sekali?",
+   "after": "Tak keluar rumah langsung?",
+   "why": "nggak ... sama sekali → tak ... langsung"
+  },
+  {
+   "where": "turn 4",
+   "before": "Jarang. Bulan ini baru sekali.",
+   "after": "Jarang. Bulan ni baru sekali.",
+   "why": "ini → ni(입말)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Udah dari tahun lalu begini?",
+   "after": "Dah dari tahun lepas macam ni?",
+   "why": "udah → dah, tahun lalu → tahun lepas, begini → macam ni"
+  },
+  {
+   "where": "turn 6",
+   "before": "Iya. Tapi besok aku mau keluar.",
+   "after": "Ya. Tapi esok aku nak keluar.",
+   "why": "iya → ya, besok → esok, mau → nak"
+  },
+  {
+   "where": "turn 7",
+   "before": "Wah, tumben! Mau ke mana?",
+   "after": "Wah, jarang betul! Nak ke mana?",
+   "why": "tumben(인니 속어) → jarang betul, mau → nak"
+  },
+  {
+   "where": "turn 8",
+   "before": "Ke depan, ambil paket.",
+   "after": "Ke depan pintu, ambil parcel.",
+   "why": "paket → parcel"
+  }
+ ],
+ "doubt": [
+  "턴 7: tumben → 「jarang betul」 확신 낮음(자연스러운 말레이 입말 확인 필요)"
+ ]
+}

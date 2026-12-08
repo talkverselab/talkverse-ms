@@ -1,0 +1,39 @@
+{
+ "ep": "r0_life_a2",
+ "file": "assets/data/dialogues/R0/life/r0_life_a2.json",
+ "turns": 6,
+ "same": 3,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "쇼핑몰. 급한데 직원 Dimas가 너무 천천히 설명한다",
+   "after": "쇼핑몰. 급한데 직원 Hafiz가 너무 천천히 설명한다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "turn 1",
+   "before": "Di mana toilet, Pak?",
+   "after": "Di mana tandas, Encik?",
+   "why": "toilet → tandas, Pak → Encik(가게 직원)"
+  },
+  {
+   "where": "turn 2",
+   "before": "Belok kiri, lalu kanan",
+   "after": "Belok kiri, kemudian kanan",
+   "why": "lalu → kemudian"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ikut saya aja",
+   "after": "Ikut saya je",
+   "why": "aja → je"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,107 @@
+{
+ "ep": "l1_06",
+ "file": "assets/data/dialogues/R1/friends/l1_06.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 에게 답장이 늦어서 미안하다고 다시 말을 거는 채팅",
+   "after": "Amir 에게 답장이 늦어서 미안하다고 다시 말을 거는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "「조금 기대했다」던 Raka 의 조금은 오 분마다 채팅을 확인하는 것이었다",
+   "after": "「조금 기대했다」던 Amir 의 조금은 오 분마다 채팅을 확인하는 것이었다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "baru balas sekarang",
+    "Aku kira",
+    "Nggak juga sih"
+   ],
+   "after": [
+    "baru balas sekarang",
+    "Aku sangka",
+    "Tak juga lah"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku kira",
+   "after": "Aku sangka",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Nggak juga sih",
+   "after": "Tak juga lah",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Raka, 미안, 이제야 답장하네.",
+   "after": "Amir, 미안, 이제야 답장하네.",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 1",
+   "before": "Raka, maaf ya, baru balas sekarang.",
+   "after": "Amir, maaf ya, baru balas sekarang.",
+   "why": "Raka → Amir"
+  },
+  {
+   "where": "turn 2",
+   "before": "Wah, akhirnya! Tiga hari kamu diam.",
+   "after": "Wah, akhirnya! Tiga hari kau senyap.",
+   "why": "kamu diam → kau senyap"
+  },
+  {
+   "where": "turn 3",
+   "before": "Maaf, kemarin-kemarin aku nggak ada waktu.",
+   "after": "Maaf, beberapa hari ni aku tak ada masa.",
+   "why": "kemarin-kemarin → beberapa hari ni, nggak ada waktu → tak ada masa"
+  },
+  {
+   "where": "turn 4",
+   "before": "Serius? Aku kira kamu marah.",
+   "after": "Serius? Aku sangka kau marah.",
+   "why": "aku kira → aku sangka, kamu → kau"
+  },
+  {
+   "where": "turn 5",
+   "before": "Nggak kok! Kamu nungguin aku?",
+   "after": "Taklah! Kau tunggu aku ke?",
+   "why": "nggak kok → taklah, nungguin → tunggu ... ke"
+  },
+  {
+   "where": "turn 6",
+   "before": "Nggak juga sih, cuma berharap sedikit.",
+   "after": "Tak juga lah, cuma berharap sikit.",
+   "why": "nggak juga sih → tak juga lah, sedikit → sikit"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sedikit itu seberapa banyak?",
+   "after": "Sikit tu berapa banyak?",
+   "why": "sedikit itu seberapa → sikit tu berapa"
+  },
+  {
+   "where": "turn 8",
+   "before": "Cek chat tiap lima menit.",
+   "after": "Tengok chat setiap lima minit.",
+   "why": "cek → tengok, tiap → setiap, menit → minit"
+  }
+ ],
+ "doubt": []
+}

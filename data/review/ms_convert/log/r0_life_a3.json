@@ -1,0 +1,63 @@
+{
+ "ep": "r0_life_a3",
+ "file": "assets/data/dialogues/R0/life/r0_life_a3.json",
+ "turns": 6,
+ "same": 2,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "이웃집 생일 잔치. Bu Sri가 케이크 초를 꽂고 있다",
+   "after": "이웃집 생일 잔치. Mak Cik Rosnah가 케이크 초를 꽂고 있다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Bu Sri",
+   "after": "Mak Cik Rosnah",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Umur berapa?",
+    "Selamat ulang tahun"
+   ],
+   "after": [
+    "Umur berapa?",
+    "Selamat hari jadi"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Selamat ulang tahun, Bu",
+   "after": "Selamat hari jadi, Mak Cik",
+   "why": "ulang tahun → hari jadi, Bu → Mak Cik"
+  },
+  {
+   "where": "turn 3",
+   "before": "Umur berapa, Bu?",
+   "after": "Umur berapa, Mak Cik?",
+   "why": "Bu → Mak Cik"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "rahasia = 비밀",
+   "after": "rahsia = 비밀",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Rahasia, hehe",
+   "after": "Rahsia, hehe",
+   "why": "rahasia → rahsia(말레이 철자)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Lilinnya banyak sekali",
+   "after": "Lilin banyak sangat",
+   "why": "lilinnya banyak sekali → lilin banyak sangat"
+  }
+ ],
+ "doubt": []
+}

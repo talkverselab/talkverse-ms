@@ -1,0 +1,89 @@
+{
+ "ep": "r0_love_a1",
+ "file": "assets/data/dialogues/R0/love/r0_love_a1.json",
+ "turns": 6,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "동네 카페. 옆자리 Raka가 자꾸 쳐다보다 말을 건다",
+   "after": "동네 카페. 옆자리 Amir가 자꾸 쳐다보다 말을 건다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Siapa nama kamu?",
+    "Nama saya …",
+    "Senang kenalan"
+   ],
+   "after": [
+    "Siapa nama awak?",
+    "Nama saya …",
+    "Seronok kenal awak"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Siapa nama kamu?",
+   "after": "Siapa nama awak?",
+   "why": "kamu → awak"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nama kamu cantik banget",
+   "after": "Nama awak cantik sangat",
+   "why": "kamu → awak, banget → sangat"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "senang = 기쁘다",
+   "after": "seronok = 기쁘다",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Senang kenalan. Kamu siapa?",
+   "after": "Seronok kenal awak. Awak siapa?",
+   "why": "senang(말레이=쉽다) → seronok, kamu → awak"
+  },
+  {
+   "where": "turn 5 ko",
+   "before": "라카, 바로 옆집이야",
+   "after": "아미르, 바로 옆집이야",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 5 note",
+   "before": "tetangga = 이웃",
+   "after": "jiran = 이웃",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 5",
+   "before": "Raka, tetangga sebelah",
+   "after": "Amir, jiran sebelah",
+   "why": "Raka → Amir, tetangga → jiran"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "nyanyi = 노래하다",
+   "after": "menyanyi = 노래하다",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Yang nyanyi tiap malam?",
+   "after": "Yang menyanyi setiap malam?",
+   "why": "nyanyi → menyanyi, tiap → setiap"
+  }
+ ],
+ "doubt": []
+}

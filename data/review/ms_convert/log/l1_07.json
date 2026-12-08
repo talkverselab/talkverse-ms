@@ -1,0 +1,89 @@
+{
+ "ep": "l1_07",
+ "file": "assets/data/dialogues/R1/friends/l1_07.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Ya ampun",
+    "Tuh kan",
+    "kayak bayi"
+   ],
+   "after": [
+    "Alamak",
+    "Tengok tu",
+    "macam bayi"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Ya ampun",
+   "after": "Alamak",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Tuh kan",
+   "after": "Tengok tu",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kayak bayi",
+   "after": "macam bayi",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1",
+   "before": "Pagi, Nadia! Tidurnya nyenyak semalam?",
+   "after": "Pagi, Nadia! Tidur nyenyak malam tadi?",
+   "why": "semalam(말레이=어제) → malam tadi"
+  },
+  {
+   "where": "turn 2",
+   "before": "Pagi! Nyenyak banget, kayak bayi.",
+   "after": "Pagi! Nyenyak sangat, macam bayi.",
+   "why": "banget → sangat, kayak → macam"
+  },
+  {
+   "where": "turn 3",
+   "before": "Hari ini ada acara apa?",
+   "after": "Hari ni ada program apa?",
+   "why": "hari ini ada acara apa → hari ni ada program apa"
+  },
+  {
+   "where": "turn 4",
+   "before": "Ada rapat besar jam sembilan.",
+   "after": "Ada mesyuarat besar pukul sembilan.",
+   "why": "rapat → mesyuarat, jam → pukul"
+  },
+  {
+   "where": "turn 5",
+   "before": "Lho, di sana kan sudah jam sembilan.",
+   "after": "Eh, kat sana kan dah pukul sembilan.",
+   "why": "lho → eh, di sana → kat sana, sudah jam → dah pukul"
+  },
+  {
+   "where": "turn 6",
+   "before": "Ya ampun, aku masih di kasur!",
+   "after": "Alamak, aku masih atas katil!",
+   "why": "ya ampun → alamak, di kasur → atas katil"
+  },
+  {
+   "where": "turn 7",
+   "before": "Tuh kan, kamu selalu begini.",
+   "after": "Tengok tu, kau memang selalu macam ni.",
+   "why": "tuh kan → tengok tu, kamu selalu begini → kau memang selalu macam ni"
+  },
+  {
+   "where": "turn 8",
+   "before": "Udahlah, aku lari dulu ya!",
+   "after": "Dahlah, aku lari dulu ya!",
+   "why": "udahlah → dahlah"
+  }
+ ],
+ "doubt": []
+}

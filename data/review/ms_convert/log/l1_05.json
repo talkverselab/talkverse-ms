@@ -1,0 +1,83 @@
+{
+ "ep": "l1_05",
+ "file": "assets/data/dialogues/R1/friends/l1_05.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Lucu, kan?",
+    "Lucu banget!",
+    "baru turun"
+   ],
+   "after": [
+    "Comel, kan?",
+    "Comel sangat!",
+    "baru turun"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Lucu, kan?",
+   "after": "Comel, kan?",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Lucu banget!",
+   "after": "Comel sangat!",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1",
+   "before": "Itu kucing Kakak yang ada di foto profil?",
+   "after": "Itu kucing awak dalam gambar profil?",
+   "why": "kucing Kakak → kucing awak, foto → gambar"
+  },
+  {
+   "where": "turn 2",
+   "before": "Betul, namanya Mochi. Lucu, kan?",
+   "after": "Betul, namanya Mochi. Comel, kan?",
+   "why": "lucu(말레이=이상한/웃긴) → comel"
+  },
+  {
+   "where": "turn 3",
+   "before": "Lucu banget! Kok bisa di atas kepala?",
+   "after": "Comel sangat! Macam mana boleh atas kepala?",
+   "why": "lucu banget → comel sangat, kok bisa → macam mana boleh"
+  },
+  {
+   "where": "turn 4",
+   "before": "Dia nggak mau turun-turun dari sana.",
+   "after": "Dia tak nak turun-turun dari situ.",
+   "why": "nggak mau → tak nak, sana → situ"
+  },
+  {
+   "where": "turn 5",
+   "before": "Terus, kapan dia mau turunnya?",
+   "after": "Habis tu, bila dia nak turun?",
+   "why": "terus kapan → habis tu bila, mau turunnya → nak turun"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kalau sudah dikasih makan, baru turun.",
+   "after": "Kalau dah bagi makan, baru turun.",
+   "why": "sudah dikasih → dah bagi"
+  },
+  {
+   "where": "turn 7",
+   "before": "Sekarang kucingnya lagi di mana?",
+   "after": "Sekarang kucing tu kat mana?",
+   "why": "kucingnya lagi di mana → kucing tu kat mana"
+  },
+  {
+   "where": "turn 8",
+   "before": "Masih di atas kepala saya, nih.",
+   "after": "Masih atas kepala saya ni.",
+   "why": "nih → ni"
+  }
+ ],
+ "doubt": []
+}

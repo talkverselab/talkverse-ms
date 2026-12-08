@@ -1,0 +1,77 @@
+{
+ "ep": "r0_friends_a2",
+ "file": "assets/data/dialogues/R0/friends/r0_friends_a2.json",
+ "turns": 6,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "저녁 기숙사. Raka가 라면을 들고 문을 두드린다",
+   "after": "저녁 기숙사. Amir가 라면을 들고 문을 두드린다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Aku lapar",
+    "Ada makanan?",
+    "Enak"
+   ],
+   "after": [
+    "Aku lapar",
+    "Ada makanan?",
+    "Sedap"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1",
+   "before": "Aku lapar banget",
+   "after": "Aku lapar sangat",
+   "why": "banget → sangat"
+  },
+  {
+   "where": "turn 3",
+   "before": "Mie instan cuma satu",
+   "after": "Mi segera cuma satu",
+   "why": "mie instan → mi segera"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "bagi = 나누다",
+   "after": "kongsi = 나누다",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Kita bagi dua aja",
+   "after": "Kita kongsi je",
+   "why": "bagi dua aja → kongsi je(말레이 자연스러운 「나누다」)"
+  },
+  {
+   "where": "turn 5",
+   "before": "Kamu baik banget",
+   "after": "Kau baik sangat",
+   "why": "kamu → kau, banget → sangat"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "enak = 맛있다",
+   "after": "sedap = 맛있다",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Itu mie aku! Enak banget",
+   "after": "Itu mi aku! Sedap sangat",
+   "why": "mie → mi, enak → sedap, banget → sangat"
+  }
+ ],
+ "doubt": []
+}

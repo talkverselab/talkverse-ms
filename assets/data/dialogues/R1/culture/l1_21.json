@@ -1,29 +1,30 @@
 {
+ "lang": "ms",
  "id": "l1_21",
  "free": true,
  "island": "culture",
  "kind": "short",
  "title": "엄마 손 꼭 잡고",
  "emoji": "🎬",
- "scene": "Dimas 와 요즘 보는 드라마·영화 얘기를 하는 채팅",
+ "scene": "Hafiz 와 요즘 보는 드라마·영화 얘기를 하는 채팅",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
- "kick": "살인 사건 드라마를 본다던 Dimas, 무서운 장면에서는 눈 감고 엄마 손을 잡는다",
+ "kick": "살인 사건 드라마를 본다던 Hafiz, 무서운 장면에서는 눈 감고 엄마 손을 잡는다",
  "expressions": [
-  "Seram dong!",
-  "kayak gini",
+  "Seram lah!",
+  "macam ni",
   "jauh lebih berani"
  ],
  "expression_notes": [
   {
-   "id": "Seram dong!",
-   "ko": "무섭겠다! — 「형용사 + dong」으로 '~하겠다' 하고 맞장구칠 때"
+   "id": "Seram lah!",
+   "ko": "무섭겠다! — 「형용사 + lah」로 '~하겠다' 하고 맞장구칠 때"
   },
   {
-   "id": "kayak gini",
+   "id": "macam ni",
    "ko": "이런, 이렇게 — 눈앞의 것을 가리키며"
   },
   {
@@ -37,9 +38,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Dimas lagi nonton drama apa sekarang?",
+   "id": "Hafiz tengah tengok drama apa sekarang?",
    "rd": "디마스 라기 논똔 드라마 아빠 스까랑?",
-   "ko": "Dimas 는 요즘 무슨 드라마 봐?",
+   "ko": "Hafiz 는 요즘 무슨 드라마 봐?",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -73,7 +74,7 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Drama detektif, tentang kasus pembunuhan.",
+   "id": "Drama detektif, pasal kes pembunuhan.",
    "rd": "드라마 드뜩띠프, 뜬땅 까수스 쁨부누한.",
    "ko": "탐정 드라마, 살인 사건 얘기야.",
    "tags": [],
@@ -104,7 +105,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Seram dong! Kamu berani nonton sendiri?",
+   "id": "Seram lah! Kau berani tengok sendiri?",
    "rd": "스람 동! 까무 브라니 논똔 슨디리?",
    "ko": "무섭겠다! 혼자 볼 수 있어?",
    "tags": [],
@@ -135,7 +136,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Nggak. Aku nonton sama mama.",
+   "id": "Tak. Aku tengok dengan mak.",
    "rd": "응각. 아꾸 논똔 사마 마마.",
    "ko": "아니. 엄마랑 같이 봐.",
    "tags": [],
@@ -161,7 +162,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Mamamu suka drama kayak gini?",
+   "id": "Mak kau suka drama macam ni?",
    "rd": "마마무 수까 드라마 까약 기니?",
    "ko": "어머니가 이런 드라마 좋아하셔?",
    "tags": [],
@@ -197,7 +198,7 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Suka banget. Dia jauh lebih berani.",
+   "id": "Suka sangat. Dia jauh lebih berani.",
    "rd": "수까 방읏. 디아 자우흐 르비흐 브라니.",
    "ko": "엄청 좋아하셔. 나보다 훨씬 겁이 없어.",
    "tags": [],
@@ -233,7 +234,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Terus kamu ngapain pas adegan seram?",
+   "id": "Habis tu kau buat apa masa adegan seram?",
    "rd": "뜨루스 까무 은가빠인 빠스 아드간 스람?",
    "ko": "그럼 넌 무서운 장면에서 뭐 해?",
    "tags": [],
@@ -264,7 +265,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Tutup mata, pegang tangan mama.",
+   "id": "Tutup mata, pegang tangan mak.",
    "rd": "뚜뚭 마따, 쁘강 땅안 마마.",
    "ko": "눈 감고, 엄마 손 잡아.",
    "tags": [],

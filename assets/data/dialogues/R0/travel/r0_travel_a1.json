@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r0_travel_a1",
  "free": true,
  "island": "travel",
  "kind": "short",
  "title": "손님은 공짜",
  "emoji": "🚌",
- "scene": "정류장. Pak Darto가 오토바이를 세우고 말을 건다",
+ "scene": "정류장. Pak Cik Hamid가 오토바이를 세우고 말을 건다",
  "speakers": {
   "A": "{name}",
-  "B": "Pak Darto"
+  "B": "Pak Cik Hamid"
  },
  "register": "polite",
  "twist": 4,
@@ -21,8 +22,8 @@
   "travel"
  ],
  "expressions": [
-  "Bus ini ke mana?",
-  "Naik ojek?",
+  "Bas ini ke mana?",
+  "Naik motosikal?",
   "Berapa?"
  ],
  "region": "R0",
@@ -30,10 +31,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Bus ini ke mana?",
+   "id": "Bas ini ke mana?",
    "rd": "부스 이니 끄 마나?",
    "ko": "이 버스 어디 가요?",
-   "note": "bus = 버스",
+   "note": "bas = 버스",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -52,13 +53,13 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Naik ojek saja",
+   "id": "Naik motosikal je",
    "rd": "나익 오젝 사자",
-   "ko": "오젝 타세요",
+   "ko": "오토바이 타세요",
    "note": "naik = 타다",
    "emotion": "happy",
    "tags": [
-    "expr:Naik ojek?"
+    "expr:Naik motosikal?"
    ],
    "lemmas": [
     [
@@ -76,7 +77,7 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Saya naik bus",
+   "id": "Saya naik bas",
    "rd": "사야 나익 부스",
    "ko": "저 버스 탈게요",
    "note": "saya = 저",
@@ -98,10 +99,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Ojek lebih cepat",
+   "id": "Motosikal lebih laju",
    "rd": "오젝 르비흐 쯔빳",
-   "ko": "오젝이 더 빨라요",
-   "note": "cepat = 빠르다",
+   "ko": "오토바이가 더 빨라요",
+   "note": "laju = 빠르다",
    "emotion": "teasing",
    "tags": [
     "twist"
@@ -151,10 +152,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Gratis untuk tamu",
+   "id": "Percuma untuk tetamu",
    "rd": "그라띠스 운뚝 따무",
    "ko": "손님은 공짜예요",
-   "note": "gratis = 공짜",
+   "note": "percuma = 공짜",
    "emotion": "excited",
    "tags": [],
    "lemmas": [

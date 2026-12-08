@@ -1,0 +1,77 @@
+{
+ "ep": "l1_22",
+ "file": "assets/data/dialogues/R1/culture/l1_22.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "expressions",
+   "before": [
+    "Aku nggak kuat",
+    "Masa?",
+    "dari sekarang"
+   ],
+   "after": [
+    "Aku tak tahan",
+    "Biar betul?",
+    "dari sekarang"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Aku nggak kuat",
+   "after": "Aku tak tahan",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Masa?",
+   "after": "Biar betul?",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 2",
+   "before": "Sate ayam. Aku cinta banget!",
+   "after": "Satay ayam. Aku suka gila!",
+   "why": "sate → satay, cinta banget → suka gila(친구 입말)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kalau yang nggak bisa dimakan?",
+   "after": "Kalau yang tak boleh makan?",
+   "why": "nggak bisa dimakan → tak boleh makan(bisa 회피)"
+  },
+  {
+   "where": "turn 4",
+   "before": "Yang pedas. Aku nggak kuat.",
+   "after": "Yang pedas. Aku tak tahan.",
+   "why": "nggak kuat → tak tahan"
+  },
+  {
+   "where": "turn 5",
+   "before": "Masa? Sambal biasa aja nggak bisa?",
+   "after": "Biar betul? Sambal biasa pun tak boleh?",
+   "why": "masa → biar betul, aja nggak bisa → pun tak boleh"
+  },
+  {
+   "where": "turn 6",
+   "before": "Nggak bisa. Mulutku langsung kebakaran.",
+   "after": "Tak boleh. Mulut aku terus terbakar.",
+   "why": "nggak bisa → tak boleh, mulutku langsung kebakaran → mulut aku terus terbakar"
+  },
+  {
+   "where": "turn 7",
+   "before": "Mulai latihan dari sekarang, yuk.",
+   "after": "Mula latihan dari sekarang, jom.",
+   "why": "mulai → mula, yuk → jom"
+  },
+  {
+   "where": "turn 8",
+   "before": "Boleh, tapi kamu siapin susu ya.",
+   "after": "Boleh, tapi kau sediakan susu ya.",
+   "why": "kamu siapin → kau sediakan"
+  }
+ ],
+ "doubt": []
+}

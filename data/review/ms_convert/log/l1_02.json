@@ -1,0 +1,109 @@
+{
+ "ep": "l1_02",
+ "file": "assets/data/dialogues/R1/friends/l1_02.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "언어교류 앱에서 Raka 가 왜 인도네시아어를 배우는지 물어보는 채팅",
+   "after": "언어교류 앱에서 Amir 가 왜 말레이어를 배우는지 물어보는 채팅",
+   "why": "인도네시아어 → 말레이어"
+  },
+  {
+   "where": "kick",
+   "before": "또래 남자인 Raka 를 「Ibu」라고 불렀다가, 사과하면서 이번엔 「Pak」이라고 부른다",
+   "after": "또래 남자인 Amir 를 「Mak Cik」라고 불렀다가, 사과하면서 이번엔 「Pak Cik」이라고 부른다",
+   "why": "인도네시아어 → 말레이어"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Serius?",
+    "Iya sih",
+    "Aduh, maaf ya"
+   ],
+   "after": [
+    "Serius?",
+    "Betul juga",
+    "Aduh, maaf ya"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Iya sih",
+   "after": "Betul juga",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "{name} 님, 인도네시아어를 배우는 이유가 뭐예요?",
+   "after": "{name} 님, 말레이어를 배우는 이유가 뭐예요?",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "{name}, apa alasan belajar bahasa Indonesia?",
+   "after": "{name}, apa sebab belajar bahasa Melayu?",
+   "why": "bahasa Indonesia → bahasa Melayu, alasan → sebab"
+  },
+  {
+   "where": "turn 2",
+   "before": "Soalnya saya suka sekali nasi goreng.",
+   "after": "Sebab saya sangat suka nasi goreng.",
+   "why": "soalnya → sebab, sekali → sangat"
+  },
+  {
+   "where": "turn 3",
+   "before": "Serius? Itu saja tujuannya?",
+   "after": "Serius? Itu je tujuannya?",
+   "why": "saja → je"
+  },
+  {
+   "where": "turn 4",
+   "before": "Betul, mau coba pesan sendiri saat liburan nanti.",
+   "after": "Betul, nak cuba pesan sendiri masa bercuti nanti.",
+   "why": "mau → nak, saat liburan → masa bercuti"
+  },
+  {
+   "where": "turn 5",
+   "before": "Belajarnya cepat sekali, sudah lancar begini.",
+   "after": "Cepat betul awak belajar, dah lancar macam ni.",
+   "why": "belajarnya cepat sekali → cepat betul awak belajar, sudah → dah"
+  },
+  {
+   "where": "turn 6",
+   "before": "Enggak kok, saya malah masih sering salah.",
+   "after": "Taklah, saya masih selalu salah.",
+   "why": "enggak kok → taklah, malah 삭제"
+  },
+  {
+   "where": "turn 7",
+   "before": "Iya sih, soalnya tadi saya dipanggil Ibu.",
+   "after": "Betul juga, tadi awak panggil saya Mak Cik.",
+   "why": "iya sih → betul juga, Ibu → Mak Cik(웃음 포인트 유지)"
+  },
+  {
+   "where": "turn 8 ko",
+   "before": "앗, 죄송해요, Raka 아저씨!",
+   "after": "앗, 죄송해요, Amir 아저씨!",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 8",
+   "before": "Aduh, maaf ya, Pak Raka!",
+   "after": "Aduh, maaf ya, Pak Cik Amir!",
+   "why": "Pak Raka → Pak Cik Amir(Mak Cik ↔ Pak Cik 웃음 유지)"
+  }
+ ],
+ "doubt": [
+  "Ibu/Pak 농담 → Mak Cik/Pak Cik 로 유지(또래에게 쓰면 웃긴 호칭)"
+ ]
+}

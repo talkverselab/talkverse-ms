@@ -1,0 +1,95 @@
+{
+ "ep": "r0_love_a3",
+ "file": "assets/data/dialogues/R0/love/r0_love_a3.json",
+ "turns": 6,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "퇴근길 정류장. Dimas가 휴대폰 달력을 보며 묻는다",
+   "after": "퇴근길 정류장. Hafiz가 휴대폰 달력을 보며 묻는다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Besok ada waktu?",
+    "Jam berapa?",
+    "Boleh"
+   ],
+   "after": [
+    "Esok ada masa?",
+    "Pukul berapa?",
+    "Boleh"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "turn 1 note",
+   "before": "besok = 내일",
+   "after": "esok = 내일",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 1",
+   "before": "Besok ada waktu?",
+   "after": "Esok ada masa?",
+   "why": "besok → esok, waktu → masa"
+  },
+  {
+   "where": "turn 2",
+   "before": "Kenapa sih?",
+   "after": "Kenapa?",
+   "why": "sih 삭제"
+  },
+  {
+   "where": "turn 3 note",
+   "before": "nonton = 보다",
+   "after": "tengok = 보다",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 3",
+   "before": "Nonton film bareng",
+   "after": "Jom tengok filem sama-sama",
+   "why": "nonton → tengok, film → filem, bareng → sama-sama, 제안형(jom)"
+  },
+  {
+   "where": "turn 4 note",
+   "before": "jam = 시간",
+   "after": "pukul = ~시",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 4",
+   "before": "Jam berapa? Boleh",
+   "after": "Pukul berapa? Boleh",
+   "why": "jam berapa → pukul berapa"
+  },
+  {
+   "where": "turn 5",
+   "before": "Jam lima pagi",
+   "after": "Pukul lima pagi",
+   "why": "jam → pukul"
+  },
+  {
+   "where": "turn 6 note",
+   "before": "film = 영화",
+   "after": "filem = 영화",
+   "why": "말레이 낱말에 맞춤"
+  },
+  {
+   "where": "turn 6",
+   "before": "Film jam lima pagi?",
+   "after": "Filem pukul lima pagi?",
+   "why": "film → filem, jam → pukul"
+  }
+ ],
+ "doubt": []
+}

@@ -1,0 +1,89 @@
+{
+ "ep": "l1_23",
+ "file": "assets/data/dialogues/R1/culture/l1_23.json",
+ "turns": 8,
+ "same": 1,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Raka 와 운동을 하는지, 얼마나 자주 하는지 묻는 채팅",
+   "after": "Amir 와 운동을 하는지, 얼마나 자주 하는지 묻는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Raka",
+   "after": "Amir",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "lima kali seminggu",
+    "Sebenarnya",
+    "Oh gitu"
+   ],
+   "after": [
+    "lima kali seminggu",
+    "Sebenarnya",
+    "Oh macam tu"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Oh gitu",
+   "after": "Oh macam tu",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Raka 는 운동 좋아해?",
+   "after": "Amir 는 운동 좋아해?",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 1",
+   "before": "Raka suka olahraga nggak?",
+   "after": "Amir suka sukan tak?",
+   "why": "Raka → Amir, olahraga nggak → sukan tak"
+  },
+  {
+   "where": "turn 3",
+   "before": "Betul? Rajin banget kamu!",
+   "after": "Betul ke? Rajin betul kau!",
+   "why": "betul? → betul ke?, banget → betul, kamu → kau"
+  },
+  {
+   "where": "turn 4",
+   "before": "Sebenarnya disuruh dokter, sih.",
+   "after": "Sebenarnya doktor yang suruh.",
+   "why": "disuruh dokter, sih → doktor yang suruh"
+  },
+  {
+   "where": "turn 5",
+   "before": "Oh gitu. Larinya jauh?",
+   "after": "Oh macam tu. Jauh ke larinya?",
+   "why": "gitu → macam tu, jauh? → jauh ke"
+  },
+  {
+   "where": "turn 6",
+   "before": "Sampai warung depan, terus berhenti.",
+   "after": "Sampai kedai depan, lepas tu berhenti.",
+   "why": "warung → kedai, terus → lepas tu"
+  },
+  {
+   "where": "turn 7",
+   "before": "Lho, berhenti buat apa?",
+   "after": "Eh, berhenti nak buat apa?",
+   "why": "lho → eh, buat apa → nak buat apa"
+  },
+  {
+   "where": "turn 8",
+   "before": "Beli gorengan. Kakiku butuh hadiah.",
+   "after": "Beli pisang goreng. Kaki aku perlu hadiah.",
+   "why": "gorengan → pisang goreng, kakiku butuh → kaki aku perlu(butuh 회피)"
+  }
+ ],
+ "doubt": []
+}

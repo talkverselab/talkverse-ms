@@ -1,0 +1,107 @@
+{
+ "ep": "l1_21",
+ "file": "assets/data/dialogues/R1/culture/l1_21.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 와 요즘 보는 드라마·영화 얘기를 하는 채팅",
+   "after": "Hafiz 와 요즘 보는 드라마·영화 얘기를 하는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "살인 사건 드라마를 본다던 Dimas, 무서운 장면에서는 눈 감고 엄마 손을 잡는다",
+   "after": "살인 사건 드라마를 본다던 Hafiz, 무서운 장면에서는 눈 감고 엄마 손을 잡는다",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Seram dong!",
+    "kayak gini",
+    "jauh lebih berani"
+   ],
+   "after": [
+    "Seram lah!",
+    "macam ni",
+    "jauh lebih berani"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Seram dong!",
+   "after": "Seram lah!",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "kayak gini",
+   "after": "macam ni",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Dimas 는 요즘 무슨 드라마 봐?",
+   "after": "Hafiz 는 요즘 무슨 드라마 봐?",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dimas lagi nonton drama apa sekarang?",
+   "after": "Hafiz tengah tengok drama apa sekarang?",
+   "why": "Dimas → Hafiz, lagi nonton → tengah tengok"
+  },
+  {
+   "where": "turn 2",
+   "before": "Drama detektif, tentang kasus pembunuhan.",
+   "after": "Drama detektif, pasal kes pembunuhan.",
+   "why": "tentang → pasal(입말)"
+  },
+  {
+   "where": "turn 3",
+   "before": "Seram dong! Kamu berani nonton sendiri?",
+   "after": "Seram lah! Kau berani tengok sendiri?",
+   "why": "dong → lah, kamu → kau, nonton → tengok"
+  },
+  {
+   "where": "turn 4",
+   "before": "Nggak. Aku nonton sama mama.",
+   "after": "Tak. Aku tengok dengan mak.",
+   "why": "nggak → tak, nonton sama mama → tengok dengan mak"
+  },
+  {
+   "where": "turn 5",
+   "before": "Mamamu suka drama kayak gini?",
+   "after": "Mak kau suka drama macam ni?",
+   "why": "mamamu → mak kau, kayak gini → macam ni"
+  },
+  {
+   "where": "turn 6",
+   "before": "Suka banget. Dia jauh lebih berani.",
+   "after": "Suka sangat. Dia jauh lebih berani.",
+   "why": "banget → sangat"
+  },
+  {
+   "where": "turn 7",
+   "before": "Terus kamu ngapain pas adegan seram?",
+   "after": "Habis tu kau buat apa masa adegan seram?",
+   "why": "terus → habis tu, ngapain → buat apa, pas → masa"
+  },
+  {
+   "where": "turn 8",
+   "before": "Tutup mata, pegang tangan mama.",
+   "after": "Tutup mata, pegang tangan mak.",
+   "why": "mama → mak"
+  }
+ ],
+ "doubt": []
+}

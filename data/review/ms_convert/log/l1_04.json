@@ -1,0 +1,109 @@
+{
+ "ep": "l1_04",
+ "file": "assets/data/dialogues/R1/friends/l1_04.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "언어교류 앱에서 Dimas 와 하는 일·공부를 서로 소개하는 채팅",
+   "after": "언어교류 앱에서 Hafiz 와 하는 일·공부를 서로 소개하는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "Wah, keren!",
+    "Kerjanya gimana?",
+    "saya urus nanti"
+   ],
+   "after": [
+    "Wah, hebat!",
+    "Kerja tu macam mana?",
+    "nanti saya uruskan"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Wah, keren!",
+   "after": "Wah, hebat!",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kerjanya gimana?",
+   "after": "Kerja tu macam mana?",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "saya urus nanti",
+   "after": "nanti saya uruskan",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1",
+   "before": "Selamat malam, {name}. Kerjanya apa?",
+   "after": "Selamat malam, {name}. Kerja apa?",
+   "why": "kerjanya apa → kerja apa"
+  },
+  {
+   "where": "turn 2 ko",
+   "before": "저는 아직 대학생이에요. Dimas 님은요?",
+   "after": "저는 아직 대학생이에요. Hafiz 님은요?",
+   "why": "한국어 뜻 맞춤"
+  },
+  {
+   "where": "turn 2",
+   "before": "Saya masih mahasiswa. Dimas sendiri?",
+   "after": "Saya masih pelajar universiti. Hafiz pula?",
+   "why": "mahasiswa → pelajar universiti, sendiri → pula, Dimas → Hafiz"
+  },
+  {
+   "where": "turn 3",
+   "before": "Saya fotografer, seringnya foto pernikahan.",
+   "after": "Saya jurugambar, selalunya ambil gambar kahwin.",
+   "why": "fotografer → jurugambar, foto pernikahan → gambar kahwin"
+  },
+  {
+   "where": "turn 4",
+   "before": "Wah, keren! Kerjanya gimana, sih?",
+   "after": "Wah, hebat! Kerja tu macam mana?",
+   "why": "keren → hebat, kerjanya gimana → kerja tu macam mana"
+  },
+  {
+   "where": "turn 5",
+   "before": "Rasa capeknya hilang kalau sudah lihat hasilnya.",
+   "after": "Penat hilang kalau dah tengok hasilnya.",
+   "why": "rasa capeknya → penat, sudah lihat → dah tengok"
+  },
+  {
+   "where": "turn 6",
+   "before": "Nanti tolong fotoin pernikahan saya, ya!",
+   "after": "Nanti tolong ambil gambar kahwin saya ya!",
+   "why": "fotoin pernikahan → ambil gambar kahwin"
+  },
+  {
+   "where": "turn 7",
+   "before": "Boleh banget. Calon pasangannya sudah ada?",
+   "after": "Boleh sangat. Dah ada bakal pasangan?",
+   "why": "banget → sangat, calon pasangannya sudah → dah ... bakal pasangan"
+  },
+  {
+   "where": "turn 8",
+   "before": "Belum ada, itu saya urus nanti.",
+   "after": "Belum ada, itu nanti saya uruskan.",
+   "why": "saya urus nanti → nanti saya uruskan"
+  }
+ ],
+ "doubt": [
+  "턴 3: fotografer → jurugambar 가 원문보다 어려울 수 있음(level)"
+ ]
+}

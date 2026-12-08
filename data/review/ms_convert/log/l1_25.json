@@ -1,0 +1,113 @@
+{
+ "ep": "l1_25",
+ "file": "assets/data/dialogues/R1/culture/l1_25.json",
+ "turns": 8,
+ "same": 0,
+ "changes": [
+  {
+   "where": "scene",
+   "before": "Dimas 와 가 보고 싶은 곳을 얘기하는 채팅",
+   "after": "Hafiz 와 가 보고 싶은 곳을 얘기하는 채팅",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "kick",
+   "before": "같이 바다에 가자던 Dimas 의 저금은 코코넛 주스 한 잔 값",
+   "after": "같이 바다에 가자던 Hafiz 의 저금은 코코넛 주스 한 잔 값",
+   "why": "인물 이름·말레이 표기"
+  },
+  {
+   "where": "speakers.B",
+   "before": "Dimas",
+   "after": "Hafiz",
+   "why": "인물 이름 표"
+  },
+  {
+   "where": "expressions",
+   "before": [
+    "bikin hati tenang",
+    "Kalau gitu",
+    "pergi bareng"
+   ],
+   "after": [
+    "buat hati tenang",
+    "Kalau macam tu",
+    "pergi sama-sama"
+   ],
+   "why": "말레이 표현으로"
+  },
+  {
+   "where": "expression_notes",
+   "before": "bikin hati tenang",
+   "after": "buat hati tenang",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "Kalau gitu",
+   "after": "Kalau macam tu",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "expression_notes",
+   "before": "pergi bareng",
+   "after": "pergi sama-sama",
+   "why": "말레이 표현"
+  },
+  {
+   "where": "turn 1 ko",
+   "before": "Dimas 는 어디로 제일 놀러 가고 싶어?",
+   "after": "Hafiz 는 어디로 제일 놀러 가고 싶어?",
+   "why": "인물 이름"
+  },
+  {
+   "where": "turn 1",
+   "before": "Dimas paling mau jalan-jalan ke mana?",
+   "after": "Hafiz paling nak bercuti ke mana?",
+   "why": "Dimas → Hafiz, paling mau jalan-jalan → paling nak bercuti"
+  },
+  {
+   "where": "turn 2",
+   "before": "Ke pantai yang sepi, bikin hati tenang.",
+   "after": "Ke pantai yang sunyi, buat hati tenang.",
+   "why": "sepi → sunyi, bikin → buat"
+  },
+  {
+   "where": "turn 3",
+   "before": "Kamu sering ke pantai, ya?",
+   "after": "Kau selalu ke pantai, ya?",
+   "why": "kamu sering → kau selalu"
+  },
+  {
+   "where": "turn 4",
+   "before": "Jarang. Perlu cuti, perlu uang juga.",
+   "after": "Jarang. Perlu cuti, perlu duit juga.",
+   "why": "uang → duit"
+  },
+  {
+   "where": "turn 5",
+   "before": "Sama. Aku juga pengin lihat laut.",
+   "after": "Sama. Aku pun nak tengok laut.",
+   "why": "juga pengin → pun nak, lihat → tengok"
+  },
+  {
+   "where": "turn 6",
+   "before": "Kalau gitu, kita pergi bareng aja.",
+   "after": "Kalau macam tu, kita pergi sama-sama.",
+   "why": "gitu → macam tu, bareng aja → sama-sama"
+  },
+  {
+   "where": "turn 7",
+   "before": "Boleh! Tabunganmu udah cukup?",
+   "after": "Boleh! Simpanan kau dah cukup?",
+   "why": "tabunganmu udah → simpanan kau dah"
+  },
+  {
+   "where": "turn 8",
+   "before": "Cukup buat beli es kelapa.",
+   "after": "Cukup untuk beli air kelapa.",
+   "why": "buat → untuk, es kelapa → air kelapa"
+  }
+ ],
+ "doubt": []
+}

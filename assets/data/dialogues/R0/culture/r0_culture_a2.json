@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r0_culture_a2",
  "free": true,
  "island": "culture",
  "kind": "short",
  "title": "금요일 바틱 데이",
  "emoji": "👕",
- "scene": "금요일 아침 사무실 입구. Dimas가 바틱 셔츠를 입고 있다",
+ "scene": "금요일 아침 사무실 입구. Hafiz가 바틱 셔츠를 입고 있다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
  "twist": 4,
@@ -23,14 +24,14 @@
  "expressions": [
   "Bagus",
   "Beli di mana?",
-  "Hari Jumat"
+  "Hari Jumaat"
  ],
  "region": "R0",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "id": "Bagus banget! Beli di mana?",
+   "id": "Bagus sangat! Beli di mana?",
    "rd": "바구스 방읏! 블리 디 마나?",
    "ko": "완전 예쁘다! 어디서 샀어?",
    "note": "bagus = 좋다",
@@ -64,13 +65,13 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Ini batik, Hari Jumat",
+   "id": "Ini batik, Hari Jumaat",
    "rd": "이니 바띡, 하리 주맛",
    "ko": "이거 바틱이야, 금요일에",
    "note": "batik = 바틱",
    "emotion": "proud",
    "tags": [
-    "expr:Hari Jumat"
+    "expr:Hari Jumaat"
    ],
    "lemmas": [
     [
@@ -88,13 +89,13 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Kenapa Hari Jumat?",
+   "id": "Kenapa Hari Jumaat?",
    "rd": "끄나빠 하리 주맛?",
    "ko": "왜 하필 금요일?",
    "note": "kenapa = 왜",
    "emotion": "curious",
    "tags": [
-    "expr:Hari Jumat"
+    "expr:Hari Jumaat"
    ],
    "lemmas": [
     [
@@ -112,7 +113,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Semua pakai batik hari Jumat",
+   "id": "Semua pakai batik hari Jumaat",
    "rd": "스무아 빠까이 바띡 하리 주맛",
    "ko": "금요일엔 다 바틱 입어",
    "note": "semua = 모두",
@@ -146,10 +147,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Aku nggak punya batik",
+   "id": "Aku tak ada batik",
    "rd": "아꾸 응각 뿌냐 바띡",
    "ko": "나 바틱 없는데",
-   "note": "nggak = 없다",
+   "note": "tak ada = 없다",
    "emotion": "worried",
    "tags": [],
    "lemmas": [
@@ -173,10 +174,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Ini buat kamu, ambil deh",
+   "id": "Ini untuk kau, ambil lah",
    "rd": "이니 부앗 까무, 암빌 데흐",
    "ko": "이거 너 거, 그냥 가져",
-   "note": "buat = 위한",
+   "note": "untuk = 위한",
    "emotion": "shy",
    "tags": [],
    "lemmas": [

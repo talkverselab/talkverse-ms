@@ -1,14 +1,15 @@
 {
+ "lang": "ms",
  "id": "r0_love_a3",
  "free": true,
  "island": "love",
  "kind": "short",
  "title": "새벽 다섯 시",
  "emoji": "📅",
- "scene": "퇴근길 정류장. Dimas가 휴대폰 달력을 보며 묻는다",
+ "scene": "퇴근길 정류장. Hafiz가 휴대폰 달력을 보며 묻는다",
  "speakers": {
   "A": "{name}",
-  "B": "Dimas"
+  "B": "Hafiz"
  },
  "register": "casual",
  "twist": 6,
@@ -21,8 +22,8 @@
   "love"
  ],
  "expressions": [
-  "Besok ada waktu?",
-  "Jam berapa?",
+  "Esok ada masa?",
+  "Pukul berapa?",
   "Boleh"
  ],
  "region": "R0",
@@ -30,10 +31,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Besok ada waktu?",
+   "id": "Esok ada masa?",
    "rd": "베속 아다 왁뚜?",
    "ko": "내일 시간 있어?",
-   "note": "besok = 내일",
+   "note": "esok = 내일",
    "emotion": "shy",
    "tags": [],
    "lemmas": [
@@ -57,7 +58,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Kenapa sih?",
+   "id": "Kenapa?",
    "rd": "끄나빠 시흐?",
    "ko": "왜 물어?",
    "note": "kenapa = 왜",
@@ -74,10 +75,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Nonton film bareng",
+   "id": "Jom tengok filem sama-sama",
    "rd": "논똔 필므 바릉",
    "ko": "같이 영화 보자",
-   "note": "nonton = 보다",
+   "note": "tengok = 보다",
    "emotion": "warm",
    "tags": [],
    "lemmas": [
@@ -101,13 +102,13 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Jam berapa? Boleh",
+   "id": "Pukul berapa? Boleh",
    "rd": "잠 브라빠? 볼레흐",
    "ko": "몇 시야? 좋아",
-   "note": "jam = 시간",
+   "note": "pukul = ~시",
    "emotion": "happy",
    "tags": [
-    "expr:Jam berapa?",
+    "expr:Pukul berapa?",
     "expr:Boleh"
    ],
    "lemmas": [
@@ -131,7 +132,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Jam lima pagi",
+   "id": "Pukul lima pagi",
    "rd": "잠 리마 빠기",
    "ko": "새벽 다섯 시",
    "note": "lima = 다섯",
@@ -158,10 +159,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Film jam lima pagi?",
+   "id": "Filem pukul lima pagi?",
    "rd": "필므 잠 리마 빠기?",
    "ko": "새벽 다섯 시 영화?",
-   "note": "film = 영화",
+   "note": "filem = 영화",
    "emotion": "surprised",
    "tags": [
     "twist"
