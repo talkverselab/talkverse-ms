@@ -1,0 +1,182 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:malay_universe/screens/curriculum_screen.dart';
+import 'package:malay_universe/services/curriculum_service.dart';
+import 'package:malay_universe/services/dialogue_service.dart';
+
+Dialogue _d(String id, String island, int n) => Dialogue(
+      id: id, region: 'R1', island: island, title: id, emoji: '', scene: '', speakers: const {}, genders: const {}, expressions: const [],
+      turns: [for (var i = 1; i <= n; i++) DialogueTurn.fromL1({'num': i, 'speaker': i.isOdd ? 'A' : 'B', 'id': 'Kalimat $id$i', 'ko': '뜻$id$i'})],
+    );
+
+void main() {
+  group('점수 80% 경계', () {
+    test('소수점 버림', () {
+      expect(scorePercent(7, 9), 77);
+      expect(scorePercent(2, 3), 66);
+      expect(scorePercent(0, 0), 0);
+    });
+    test('80% 이상만 통과', () {
+      expect(isPass(8, 10), isTrue);
+      expect(isPass(79, 100), isFalse);
+      expect(isPass(4, 5), isTrue);
+      expect(isPass(23, 29), isFalse); // 79.3 → 79
+      expect(isPass(24, 30), isTrue);
+    });
+    test('시험 기록 — 통과면 편 통과, 아니면 틀린 편 연습 다시', () {
+      final st = CurriculumState(course: Course('c', ['a', 'b'], practiced: ['a', 'b']));
+      expect(st.recordExam(7, 10, {'b'}, '2026-11-22'), isFalse);
+      expect(st.course!.practiced, ['a']);
+      expect(st.passedDialogues, isEmpty);
+      st.course!.practiced.add('b');
+      expect(st.recordExam(8, 10, {}, '2026-11-23'), isTrue);
+      expect(st.course!.passedAt, '2026-11-23');
+      expect(st.passedDialogues, ['a', 'b']);
+      expect(st.course!.examScores, [70, 80]);
+    });
+  });
+
+  group('간격 반복 날짜', () {
+    test('1일 → 3일 → 7일 → 졸업', () {
+      final st = CurriculumState();
+      st.enqueue('x#1', '2026-11-22');
+      expect(st.review.single.due, '2026-11-23');
+      st.grade('x#1', true, '2026-11-23');
+      expect(st.review.single.due, '2026-11-26');
+      st.grade('x#1', true, '2026-11-26');
+      expect(st.review.single.due, '2026-12-03');
+      st.grade('x#1', true, '2026-12-03');
+      expect(st.review, isEmpty);
+    });
+    test('틀리면 1일 뒤 처음 간격으로', () {
+      final st = CurriculumState();
+      st.enqueue('x#1', '2026-11-22');
+      st.grade('x#1', true, '2026-11-23');
+      st.grade('x#1', false, '2026-11-26');
+      expect(st.review.single.step, 0);
+      expect(st.review.single.due, '2026-11-27');
+    });
+    test('달·해 넘김', () {
+      expect(addDays('2026-12-30', 3), '2027-01-02');
+      expect(addDays('2028-02-28', 1), '2028-02-29');
+    });
+  });
+
+  group('하루 분량·연속', () {
+    test('새 편 목표를 채우고 복습이 없으면 끝, 연속 일수', () {
+      final st = CurriculumState(dailyGoal: 1, course: Course('c', ['a', 'b']));
+      expect(st.dayDone('2026-11-22'), isFalse);
+      st.markPracticed('a', [1, 2], '2026-11-22');
+      expect(st.dayDone('2026-11-22'), isTrue);
+      expect(st.streakShown('2026-11-22'), 1);
+      // 다음 날: 복습 2줄 + 새 편 1
+      expect(st.dueReview('2026-11-23').length, 2);
+      st.grade('a#1', true, '2026-11-23');
+      st.grade('a#2', true, '2026-11-23');
+      st.markPracticed('b', [1], '2026-11-23');
+      expect(st.todayReview, 2);
+      expect(st.streakShown('2026-11-23'), 2);
+      expect(st.streakShown('2026-11-25'), 0);
+    });
+    test('저장 형식 왕복', () {
+      final st = CurriculumState(level: 'R1', course: Course('c', ['a']));
+      st.markPracticed('a', [1], '2026-11-22');
+      final back = CurriculumState.fromJson(st.toJson());
+      expect(back.toJson(), st.toJson());
+      expect(st.toJson().keys, containsAll(['level', 'dailyGoal', 'course', 'passedDialogues', 'review', 'streak']));
+    });
+  });
+
+  group('문제·추천', () {
+    test('편마다 줄 수만큼, 최대 10, 보기 4개 중 정답 1', () {
+      final a = _d('a', 'friends', 12), b = _d('b', 'life', 4);
+      final qs = buildQuestions(a, limit: 10, pool: [b]);
+      expect(qs.length, 10);
+      for (final q in qs) {
+        expect(q.choices.length, 4);
+        expect(q.choices.toSet().length, 4);
+        expect(q.choices[q.answer], '뜻a${q.turn}');
+      }
+      expect(buildQuestions(b, limit: 10, pool: [a]).length, 4);
+    });
+    test('시험 문제 수: 편당 최소 3, 전체 최대 30', () {
+      expect(examPerDialogue(3), 10);
+      expect(examPerDialogue(5), 6);
+      expect(examPerDialogue(10), 3);
+    });
+    test('추천 = 안 한 편, 주제 겹치지 않게', () {
+      final list = [_d('f1', 'friends', 2), _d('f2', 'friends', 2), _d('l1', 'life', 2), _d('w1', 'work', 2)];
+      final r = recommend(list, {'l1'}, {}, 3);
+      expect(r, ['f1', 'w1', 'f2']);
+    });
+  });
+
+  testWidgets('시험 화면 — 고르고 결과까지', (t) async {
+    final a = _d('a', 'friends', 5);
+    final qs = buildQuestions(a, limit: 2);
+    await t.pumpWidget(MaterialApp(home: CurriculumQuizScreen(title: 'T', questions: qs, mode: QuizMode.exam)));
+    for (var i = 0; i < 2; i++) {
+      await t.tap(find.text(qs[i].choices[qs[i].answer]));
+      await t.pump();
+      await t.tap(find.byType(FilledButton).last);
+      await t.pump();
+    }
+    expect(find.textContaining('100'), findsOneWidget);
+  });
+
+  for (final w in [300.0, 390.0]) {
+    testWidgets('코스 고르기 줄 — 폭 $w 에서 넘치지 않음', (t) async {
+      await t.pumpWidget(MaterialApp(
+        home: Scaffold(body: Center(child: SizedBox(width: w, child: CoursePickBar(count: 5, onCount: (_) {}, onRecommend: () {})))),
+      ));
+      expect(t.takeException(), isNull);
+      expect(find.byType(ChoiceChip), findsNWidgets(3));
+    });
+  }
+
+  group('단계(§12) — 서버·묶음 JSON', () {
+    final known = {'a': _d('a', 'life', 3), 'b': _d('b', 'love', 3)};
+    test('앱에 없는 편은 건너뛰고 편이 0개인 단계는 숨김', () {
+      final st = parseStages({
+        'rev': 1,
+        'stages': [
+          {'n': 1, 'title': '1단계', 'dialogueIds': ['a', 'zz']},
+          {'n': 2, 'title': '2단계', 'dialogueIds': ['zz']},
+          {'n': 3, 'title': '3단계', 'dialogueIds': ['b']},
+        ]
+      }, (id) => known[id]);
+      expect(st.map((s) => s.key), ['1', '3']);
+      expect(st.first.ids, ['a']);
+    });
+    test('형식이 틀리면 빈 목록(→ 회화 레벨로 돌아감)', () {
+      expect(parseStages({'rev': 1}, (id) => known[id]), isEmpty);
+      expect(parseStages({'stages': 'x'}, (id) => known[id]), isEmpty);
+    });
+    test('옛 레벨 R0·R1 → 1단계, R3 → 3단계, 없으면 첫 단계', () {
+      final st = [const CurStage('1', '', '', ['a']), const CurStage('3', '', '', ['b'])];
+      expect(migrateLevel('R0', st), '1');
+      expect(migrateLevel('R1', st), '1');
+      expect(migrateLevel('R3', st), '3');
+      expect(migrateLevel('R2', st), '1');
+    });
+  });
+
+  test('단계 JSON 의 pick·pass·daily 를 읽고, 없거나 틀리면 기본값', () {
+    final a = _d('a', 'life', 3);
+    final st = parseStages({
+      'stages': [
+        {'n': 1, 'dialogueIds': ['a'], 'pick': [2, 4], 'pass': 70, 'daily': {'light': 2, 'normal': 3, 'focus': 5}},
+        {'n': 2, 'dialogueIds': ['a'], 'pick': 'x', 'pass': 0, 'daily': null},
+      ]
+    }, (id) => id == 'a' ? a : null);
+    expect(st[0].pick, [2, 4]);
+    expect(st[0].pass, 70);
+    expect(st[0].daily, {1: 2, 2: 3, 3: 5});
+    expect(st[1].pick, [3, 5, 10]);
+    expect(st[1].pass, 80);
+    expect(st[1].daily, {1: 1, 2: 2, 3: 3});
+    final s = CurriculumState(course: Course('c', ['a'], practiced: ['a']), dailyGoal: 3)..dailyMap = st[0].daily;
+    expect(s.newLeft('2026-11-23'), 5);
+    expect(s.recordExam(7, 10, {}, '2026-11-23', pass: 70), isTrue);
+  });
+}

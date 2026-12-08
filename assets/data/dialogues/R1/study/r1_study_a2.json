@@ -1,0 +1,203 @@
+{
+ "id": "r1_study_a2",
+ "free": true,
+ "island": "study",
+ "kind": "short",
+ "title": "도서관 재채기",
+ "emoji": "📚",
+ "scene": "조용한 도서관. Nadia 옆에서 참고 참던 재채기가 터졌다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "study_abroad",
+  "love"
+ ],
+ "domain": [
+  "study",
+  "love"
+ ],
+ "expressions": [
+  "Ssst",
+  "Maaf",
+  "lucu",
+  "Malu"
+ ],
+ "region": "R1",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Ssst, diem. Perpus nih.",
+   "rd": "쉿, 디음. 쁘르뿌스 니흐.",
+   "ko": "쉿, 조용히. 도서관이잖아.",
+   "note": "perpustakaan = 도서관",
+   "tags": [],
+   "art": "assets/images/scenes/r1_study_a2_1.jpg",
+   "lemmas": [
+    [
+     "diem",
+     "diem",
+     ""
+    ]
+   ],
+   "emotion": "serious"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Iya, maaf... Hah... HACIH!",
+   "rd": "이야, 마아프... 하... 하찌흐!",
+   "ko": "응, 미안... 하... 에취!",
+   "note": "maaf = 미안",
+   "tags": [],
+   "art": "assets/images/scenes/r1_study_a2_1.jpg",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "maaf",
+     "maaf",
+     ""
+    ]
+   ],
+   "emotion": "embarrassed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Wah, kita jadi tontonan deh!",
+   "rd": "와, 끼따 자디 똔또난 데흐!",
+   "ko": "와, 우리가 구경거리가 됐어!",
+   "note": "lihat = 보다",
+   "tags": [],
+   "art": "assets/images/scenes/r1_study_a2_2.jpg",
+   "lemmas": [
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "tontonan",
+     "tonton",
+     ""
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aduh, aku malu banget, pengen kabur!",
+   "rd": "아두흐, 아꾸 말루 방읏, 쁭은 까부르!",
+   "ko": "아이고, 나 진짜 창피해서 도망가고 싶어!",
+   "note": "malu = 창피하다",
+   "tags": [],
+   "art": "assets/images/scenes/r1_study_a2_2.jpg",
+   "lemmas": [
+    [
+     "malu",
+     "malu",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "pengen",
+     "ken",
+     ""
+    ],
+    [
+     "kabur",
+     "kabur",
+     ""
+    ]
+   ],
+   "emotion": "embarrassed"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Kamu lucu banget kalau malu.",
+   "rd": "까무 루쭈 방읏 깔라우 말루.",
+   "ko": "너 창피할 때 진짜 귀엽다.",
+   "note": "lucu = 귀엽다·웃기다",
+   "tags": [],
+   "art": "assets/images/scenes/r1_study_a2_3.jpg",
+   "lemmas": [
+    [
+     "lucu",
+     "lucu",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "malu",
+     "malu",
+     ""
+    ]
+   ],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Hah? Kamu bilang apa sih?",
+   "rd": "하? 까무 빌랑 아빠 시흐?",
+   "ko": "어? 뭐라고 한 거야?",
+   "note": "",
+   "tags": [],
+   "art": "assets/images/scenes/r1_study_a2_3.jpg",
+   "lemmas": [
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ],
+   "emotion": "confused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Ssst. Perpus, ingat dong.",
+   "rd": "쉿. 쁘르뿌스, 잉앗 동.",
+   "ko": "쉿. 도서관, 기억해.",
+   "note": "",
+   "tags": [],
+   "art": "assets/images/scenes/r1_study_a2_4.jpg",
+   "lemmas": [
+    [
+     "ingat",
+     "ingat",
+     ""
+    ]
+   ],
+   "emotion": "teasing"
+  }
+ ],
+ "written_by": "x"
+}

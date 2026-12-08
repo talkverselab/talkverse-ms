@@ -1,0 +1,241 @@
+{
+ "id": "r1_life_a4",
+ "island": "life",
+ "kind": "short",
+ "title": "양파 열 개",
+ "emoji": "🧅",
+ "scene": "Bu Sri 의 와룽 부엌. 아주머니가 「쉬워요」 하며 칼을 건넨다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bu Sri"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Ayo",
+  "tak bisa",
+  "Gampang, kan?",
+  "saja"
+ ],
+ "keep": [
+  "ayo",
+  "tak",
+  "kan",
+  "saja",
+  "sudah",
+  "meN-"
+ ],
+ "region": "R1",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Ayo, bantu Ibu masak dong!",
+   "rd": "아요, 반뚜 이부 마삭 동!",
+   "ko": "자, 아줌마 요리 좀 도와줘요!",
+   "note": "ayo = 자·하자",
+   "tags": [],
+   "art": "assets/images/scenes/r1_life_a4_1.jpg",
+   "lemmas": [
+    [
+     "bantu",
+     "bantu",
+     ""
+    ],
+    [
+     "masak",
+     "masak",
+     ""
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Saya tak bisa masak, Bu.",
+   "rd": "사야 딱 비사 마삭, 부.",
+   "ko": "저 요리 못 해요, 아주머니.",
+   "note": "tak = 안·못(tidak 줄임)",
+   "tags": [],
+   "art": "assets/images/scenes/r1_life_a4_1.jpg",
+   "lemmas": [
+    [
+     "tak",
+     "tak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "masak",
+     "masak",
+     ""
+    ]
+   ],
+   "emotion": "nervous"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Gampang kan? Potong bawang saja.",
+   "rd": "감빵 깐? 뽀똥 바왕 사자.",
+   "ko": "쉽잖아요? 양파만 썰어요.",
+   "note": "kan = ~잖아",
+   "tags": [],
+   "art": "assets/images/scenes/r1_life_a4_2.jpg",
+   "lemmas": [
+    [
+     "Gampang",
+     "gampang",
+     ""
+    ],
+    [
+     "bawang",
+     "bawang",
+     ""
+    ]
+   ],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Bu... mata saya menangis banget!",
+   "rd": "부... 마따 사야 므낭이스 방읏!",
+   "ko": "아주머니… 눈이 너무 울어요!",
+   "note": "meN-tangis = 울다",
+   "tags": [],
+   "art": "assets/images/scenes/r1_life_a4_2.jpg",
+   "lemmas": [
+    [
+     "mata",
+     "mata",
+     ""
+    ],
+    [
+     "menangis",
+     "menangis",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Itu bukan menangis. Itu bawang kok!",
+   "rd": "이뚜 부깐 므낭이스. 이뚜 바왕 꼭!",
+   "ko": "우는 거 아니에요. 양파 때문이지!",
+   "note": "",
+   "tags": [],
+   "art": "assets/images/scenes/r1_life_a4_3.jpg",
+   "lemmas": [
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "menangis",
+     "menangis",
+     ""
+    ],
+    [
+     "bawang",
+     "bawang",
+     ""
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Bu, bawangnya sudah habis.",
+   "rd": "부, 바왕냐 수다흐 하비스.",
+   "ko": "아주머니, 양파 다 썰었어요.",
+   "note": "habis = 다 떨어지다",
+   "tags": [],
+   "art": "assets/images/scenes/r1_life_a4_3.jpg",
+   "lemmas": [
+    [
+     "bawangnya",
+     "bawang",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "habis",
+     "habis",
+     ""
+    ]
+   ],
+   "emotion": "relieved"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bagus! Mata menangis? Potong dua puluh lagi, ya!",
+   "rd": "바구스! 마따 므낭이스? 뽀똥 두아 뿔루흐 라기, 야!",
+   "ko": "좋아요! 눈이 울어요? 스무 개 더 썰어요!",
+   "note": "",
+   "tags": [],
+   "art": "assets/images/scenes/r1_life_a4_4.jpg",
+   "lemmas": [
+    [
+     "Bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "Mata",
+     "mata",
+     ""
+    ],
+    [
+     "menangis",
+     "menangis",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ],
+   "emotion": "teasing"
+  }
+ ],
+ "written_by": "x"
+}

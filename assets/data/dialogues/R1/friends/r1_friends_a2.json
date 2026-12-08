@@ -1,0 +1,234 @@
+{
+ "id": "r1_friends_a2",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "한 곡 더",
+ "emoji": "🎤",
+ "scene": "Raka 네 원룸에서 둘이 노래방 앱을 켰다. 벽이 얇다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Ayo",
+  "lebih bagus",
+  "harus diam",
+  "satu lagi"
+ ],
+ "region": "R1",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Yuk nyanyi duet sama gue dong!",
+   "rd": "육 냐니 두읏 사마 구에 동!",
+   "ko": "자, 나랑 듀엣 노래하자!",
+   "note": "ayo = 자·하자 · dan = 그리고",
+   "tags": [],
+   "art": "assets/images/scenes/r1_friends_a2_1.jpg",
+   "lemmas": [
+    [
+     "nyanyi",
+     "nyanyi",
+     ""
+    ],
+    [
+     "duet",
+     "duet",
+     ""
+    ]
+   ],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Oke. Suara lo bagus nggak?",
+   "rd": "오께. 수아라 로 바구스 응각?",
+   "ko": "오케이. 너 목소리 좋긴 해?",
+   "note": "",
+   "tags": [],
+   "art": "assets/images/scenes/r1_friends_a2_1.jpg",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "Suara",
+     "suara",
+     ""
+    ],
+    [
+     "bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ],
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Lebih bagus dari penyanyi, hahaha!",
+   "rd": "르비흐 바구스 다리 쁘냐니, 하하하!",
+   "ko": "가수보다 낫지, 하하하!",
+   "note": "lebih = 더",
+   "tags": [],
+   "art": "assets/images/scenes/r1_friends_a2_2.jpg",
+   "lemmas": [
+    [
+     "Lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "penyanyi",
+     "nyanyi",
+     ""
+    ]
+   ],
+   "emotion": "proud"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aduh, telinga gue! Stop dulu!",
+   "rd": "아두흐, 뜰링아 구에! 스똡 둘루!",
+   "ko": "아이고 내 귀! 일단 멈춰!",
+   "note": "dulu = 먼저·일단",
+   "tags": [],
+   "art": "assets/images/scenes/r1_friends_a2_2.jpg",
+   "lemmas": [
+    [
+     "telinga",
+     "telinga",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ],
+   "emotion": "panicked"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Kenapa sih tetangga ketok terus?",
+   "rd": "끄나빠 시흐 뜨땅가 끄똑 뜨루스?",
+   "ko": "왜 이웃이 계속 두드려?",
+   "note": "",
+   "tags": [],
+   "art": "assets/images/scenes/r1_friends_a2_3.jpg",
+   "lemmas": [
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "tetangga",
+     "tetangga",
+     ""
+    ],
+    [
+     "ketok",
+     "ketok",
+     ""
+    ]
+   ],
+   "emotion": "confused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Mereka bilang kami harus diam.",
+   "rd": "므르까 빌랑 까미 하루스 디암.",
+   "ko": "우리 조용히 하래.",
+   "note": "mereka = 그들 · kami = 우리(상대 제외) · harus = ~해야 한다",
+   "tags": [],
+   "art": "assets/images/scenes/r1_friends_a2_3.jpg",
+   "lemmas": [
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "harus",
+     "harus",
+     ""
+    ],
+    [
+     "diam",
+     "diam",
+     ""
+    ]
+   ],
+   "emotion": "embarrassed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nggak bisa! Lebih kenceng lagi!",
+   "rd": "응각 비사! 르비흐 끈쯩 라기!",
+   "ko": "안 돼! 더 크게!",
+   "note": "bisa = 할 수 있다 · untuk = ~위해",
+   "tags": [],
+   "art": "assets/images/scenes/r1_friends_a2_4.jpg",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "Lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "kenceng",
+     "kenceng",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ],
+   "emotion": "teasing"
+  }
+ ],
+ "written_by": "x"
+}

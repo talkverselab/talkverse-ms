@@ -1,0 +1,242 @@
+{
+ "id": "r1_travel_a1",
+ "free": true,
+ "island": "travel",
+ "kind": "short",
+ "title": "지름길",
+ "emoji": "🛵",
+ "scene": "오토바이 택시를 탔는데 Pak Darto 가 「지름길」을 안다고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pak Darto"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Siap",
+  "Berapa menit?",
+  "Sebentar",
+  "Tenang"
+ ],
+ "region": "R1",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pak, ke stasiun, ya.",
+   "rd": "빡, 끄 스따시운, 야.",
+   "ko": "아저씨, 역 가주세요.",
+   "note": "Pak = 아저씨·선생님(Bapak 줄임)",
+   "tags": [],
+   "art": "assets/images/scenes/r1_travel_a1_1.jpg",
+   "lemmas": [
+    [
+     "stasiun",
+     "stasiun",
+     ""
+    ]
+   ],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Siap! Saya tau jalan pintas deh.",
+   "rd": "시압! 사야 따우 잘란 삔따스 데흐.",
+   "ko": "네! 저 지름길 알아요, 진짜.",
+   "note": "jalan pintas = 지름길",
+   "tags": [],
+   "art": "assets/images/scenes/r1_travel_a1_1.jpg",
+   "lemmas": [
+    [
+     "Siap",
+     "siap",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "pintas",
+     "pintas",
+     ""
+    ]
+   ],
+   "emotion": "proud"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Wah, bagus. Berapa menit?",
+   "rd": "와, 바구스. 브라빠 므닛?",
+   "ko": "와, 좋네요. 몇 분 걸려요?",
+   "note": "berapa = 얼마·몇",
+   "tags": [],
+   "art": "assets/images/scenes/r1_travel_a1_2.jpg",
+   "lemmas": [
+    [
+     "bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "Berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ],
+   "emotion": "happy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Sepuluh. Eh, rumah ibu! Masuk dong!",
+   "rd": "스뿔루흐. 에, 루마흐 이부! 마숙 동!",
+   "ko": "10분. 어, 엄마 집이야! 들어가자!",
+   "note": "eh = 어(갑자기 생각났을 때)",
+   "tags": [],
+   "art": "assets/images/scenes/r1_travel_a1_2.jpg",
+   "lemmas": [
+    [
+     "Sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "Masuk",
+     "masuk",
+     ""
+    ]
+   ],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Pak… ini jalan pintas?",
+   "rd": "빡… 이니 잘란 삔따스?",
+   "ko": "아저씨… 이게 지름길이에요?",
+   "note": "",
+   "tags": [],
+   "art": "assets/images/scenes/r1_travel_a1_3.jpg",
+   "lemmas": [
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "pintas",
+     "pintas",
+     ""
+    ]
+   ],
+   "emotion": "confused"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Sebentar! Ibu kasih kamu pisang.",
+   "rd": "스븐따르! 이부 까시흐 까무 삐상.",
+   "ko": "잠깐만! 엄마가 바나나 주신대.",
+   "note": "sebentar = 잠깐만",
+   "tags": [],
+   "art": "assets/images/scenes/r1_travel_a1_3.jpg",
+   "lemmas": [
+    [
+     "Sebentar",
+     "sebentar",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
+     ""
+    ],
+    [
+     "pisang",
+     "pisang",
+     ""
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Saya cuma mau ke stasiun…",
+   "rd": "사야 쭈마 마우 끄 스따시운…",
+   "ko": "저 그냥 역에 가고 싶은데요…",
+   "note": "cuma = 그냥·~만",
+   "tags": [],
+   "art": "assets/images/scenes/r1_travel_a1_4.jpg",
+   "lemmas": [
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "stasiun",
+     "stasiun",
+     ""
+    ]
+   ],
+   "emotion": "tired"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Udah! Sekarang kamu keluarga.",
+   "rd": "우다흐! 스까랑 까무 끌루아르가.",
+   "ko": "됐어! 이제 너 가족이야.",
+   "note": "tenang = 진정해·걱정 마",
+   "tags": [],
+   "art": "assets/images/scenes/r1_travel_a1_4.jpg",
+   "lemmas": [
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "keluarga",
+     "keluarga",
+     ""
+    ]
+   ],
+   "emotion": "warm"
+  }
+ ],
+ "written_by": "x"
+}
