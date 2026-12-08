@@ -85,3 +85,4 @@ android/.kotlin/
 # 제어 세션 전달문
 RELAY_*.md
 __pycache__/
+data/review/gemini_prompts/
