@@ -294,7 +294,7 @@ class StreakChip extends StatelessWidget {
           const Icon(Icons.local_fire_department, size: 16, color: AppColors.merah),
           const SizedBox(width: 4),
           Text(
-            '$days일',
+            days == 1 ? '1일' : '$days일',
             style: const TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w800,
