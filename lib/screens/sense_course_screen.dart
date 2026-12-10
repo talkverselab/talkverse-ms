@@ -308,13 +308,13 @@ class _Point extends StatelessWidget {
       ),
       padding: const EdgeInsets.all(14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text(point['head'] as String,
+        Text(tr(point['head'] as String),
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.ai)),
         const SizedBox(height: 8),
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(8)),
-          child: Text('💡 ${point['tip']}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
+          child: Text('💡 ${tr(point['tip'] as String)}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
         ),
         const SizedBox(height: 6),
         for (final s in sentences)
@@ -327,7 +327,7 @@ class _Point extends StatelessWidget {
                     s['id'] as String,
                     style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35),
                   ),
-                  Text(s['ko'] as String,
+                  Text(tr(s['ko'] as String),
                       style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600)),
                 ]),
               ),
@@ -388,7 +388,7 @@ class _Memorize extends StatelessWidget {
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${lesson['note'] ?? ''}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
+        child: Text('💡 ${tr('${lesson['note'] ?? ''}')}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -401,7 +401,7 @@ class _Memorize extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                if (sentences[i]['who'] != null) Text(sentences[i]['who'] as String, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+                if (sentences[i]['who'] != null) Text(tr(sentences[i]['who'] as String), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                 Text.rich(TextSpan(style: jaStyle, children: markedSpans(sentences[i]['id'] as String, jaStyle))),
                 const SizedBox(height: 4),
                 Text.rich(TextSpan(style: koStyle, children: markedSpans(tr(sentences[i]['ko'] as String), koStyle))),
@@ -421,7 +421,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
+            child: Text('· ${tr(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
           ),
       ],
       if (lesson['link'] == 'loanword') ...[
@@ -490,7 +490,18 @@ class _ServerLessonVideoState extends State<ServerLessonVideo> {
   Widget build(BuildContext context) {
     final url = _url;
     if (url == null) return const SizedBox.shrink();
-    return Padding(padding: const EdgeInsets.only(bottom: 12), child: LessonVideo(url: url));
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        LessonVideo(url: url),
+        // 영상 자막은 한국어로 박혀 있다 — 다른 화면 언어에서는 한 줄 알림(uk EN_SCREEN_CHECK 12-10, it 방식)
+        if (UiLang.code != 'ko')
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text(tr('영상 자막은 한국어예요'), style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
+          ),
+      ]),
+    );
   }
 }
 

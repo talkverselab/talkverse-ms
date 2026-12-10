@@ -122,7 +122,7 @@ class _RootCard extends StatelessWidget {
           ],
         ),
         subtitle: Text(
-          '${root.meaningKo ?? ''}${root.msForm != null ? '   ·  ≈ ${root.msForm}' : ''}',
+          '${UiLang.trWord(root.meaningKo ?? '')}${root.msForm != null ? '   ·  ≈ ${root.msForm}' : ''}',
           style: const TextStyle(fontSize: 12),
         ),
         trailing: Row(

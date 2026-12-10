@@ -139,7 +139,7 @@ class _AffixTile extends StatelessWidget {
           child: Text(affix.form,
               style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 12)),
         ),
-        title: Text(affix.meaningKo ?? '', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
+        title: Text(UiLang.trWord(affix.meaningKo ?? ''), style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
         subtitle: affix.allomorphs != null
             ? Text('변이형: ${affix.allomorphs}', style: const TextStyle(fontSize: 11))
             : null,
@@ -150,7 +150,7 @@ class _AffixTile extends StatelessWidget {
               dense: true,
               contentPadding: EdgeInsets.zero,
               title: AffixText(e['word'] as String, fontSize: 16),
-              subtitle: Text('${e['root'] ?? ''}  →  ${e['ko'] ?? ''}',
+              subtitle: Text('${e['root'] ?? ''}  →  ${UiLang.trWord('${e['ko'] ?? ''}')}',
                   style: const TextStyle(fontSize: 12)),
               trailing: IconButton(
                 icon: const Icon(Icons.volume_up, size: 18, color: AppColors.merah),

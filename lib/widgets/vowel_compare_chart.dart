@@ -23,7 +23,8 @@ class VowelCompareChart extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 6),
-        Row(children: [_dot(AppColors.beni, '말레이어'), const SizedBox(width: 12), _dot(AppColors.ai, '한국어')]),
+        // 한국어 모음 점·범례는 한국어 화면에서만(uk EN_SCREEN_CHECK 12-10)
+        Row(children: [_dot(AppColors.beni, '말레이어'), if (UiLang.code == 'ko') ...[const SizedBox(width: 12), _dot(AppColors.ai, '한국어')]]),
         const SizedBox(height: 4),
         Text(data.note, style: const TextStyle(fontSize: 11.5, color: AppColors.sumi, height: 1.45)),
       ],
@@ -74,10 +75,11 @@ class _TrapezoidPainter extends CustomPainter {
     final dash = Paint()
       ..color = AppColors.sumiLight.withValues(alpha: 0.6)
       ..strokeWidth = 1;
-    for (final k in data.ko) {
+    final ko = UiLang.code == 'ko' ? data.ko : const <VowelPoint>[];
+    for (final k in ko) {
       _dashed(canvas, id, _map(k.x, k.y, size), dash);
     }
-    for (final k in data.ko) {
+    for (final k in ko) {
       final p = _map(k.x, k.y, size);
       canvas.drawCircle(p, 5, Paint()..color = AppColors.ai);
       _label(canvas, size, p, '${k.label} [${k.ipa}]', AppColors.ai);
@@ -106,7 +108,7 @@ class _TrapezoidPainter extends CustomPainter {
 
   void _text(Canvas canvas, String s, Offset o, double fs) {
     final tp = TextPainter(
-      text: TextSpan(text: s, style: TextStyle(fontSize: fs, color: AppColors.sumiLight, fontWeight: FontWeight.w700)),
+      text: TextSpan(text: UiLang.tr(s), style: TextStyle(fontSize: fs, color: AppColors.sumiLight, fontWeight: FontWeight.w700)),
       textDirection: TextDirection.ltr,
     )..layout();
     tp.paint(canvas, o);
