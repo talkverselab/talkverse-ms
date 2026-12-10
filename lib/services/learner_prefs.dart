@@ -54,7 +54,7 @@ class LearnerPrefs {
   /// 본문의 `{name}` 치환. 이름이 없으면 Alex·Stella.
   static String fill(String text, {bool ko = false}) {
     if (!text.contains('{')) return text;
-    final n = displayName;
+    final n = ko ? tagName : displayName; // 한국어 뜻·독음 줄은 꼬리표와 같은 이름(한국어 화면 = 알렉스)
     return text.replaceAll('{name}', n).replaceAll(RegExp(r'\{(country|city|lang)\}'), '○○');
   }
 }
