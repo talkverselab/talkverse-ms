@@ -1,5 +1,11 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
+## ★ 최종(12-10) — uk 화면 통과(2차, +9), 세션 닫아도 됨
+- **최종 빌드 0.1.0+10** https://apps.talkverse.uk/osLT2/1256 (f0df205, PC `D:\OneDrive\app project\Malay Universe\` 백업) — +9 에 회화 한국어 뜻 줄 이름을 꼬리표와 같게(한국어 화면 알렉스, `LearnerPrefs.fill(ko: true)` → `tagName`).
+- 번역 누락 마지막 확인(12-10): 화면 문구 852개 × 20개 언어 — 빈 것은 한글 독음·낱글자 키(일부러 비움, 한국어 화면에서만 보임)뿐, 문장·틀 빠짐 0. 뜻풀이(회화·낱말·문법·언어감각) 7,141항목 × 20 = 각 7,140(숨김 낱말 표시 1줄만 빈 값). 커리큘럼 단계 설명도 뽑기에 들어감.
+- 화면 컷 3차 49장 + 모음판 `~/talkverse/READY/shots/ms/`(uk 리뷰 `REVIEW.md`). 못 찍은 것: 첫 실행 내려받기 화면(uk: 못 찍어도 됨).
+- **남은 일(사용자 결정 대기)**: ① 서버 자리 — 뜻풀이 묶음·원고 올리기(`pack_content.py --upload`, `script_publish.py --publish`)는 사용자 「배포해」/「올려」를 새로 받은 뒤(12-08 「올려」는 한 번 것) ② iOS/TestFlight 는 사용자가 App Store Connect 에 앱 레코드(번들 ID `com.talkverse.malayUniverse`)를 만든 뒤 ③ 원어민 검토 148줄 의심·「알파벳과 발음」 예시 검토·`assets/curriculum_id.json` 등 id 이름 파일 정리·`data/dialogue_new/` 정리는 지시 없음 ④ 복습 카드가 옛 40턴 이야기(L1 「Story」) 문장을 씀 — 숨길지 uk·사용자 판단.
+
 ## 지금 상태(12-08 오후) — 다음 세션은 여기부터
 - **12-10 빌드 0.1.0+9** https://apps.talkverse.uk/osLT2/1255 (162ff43) — 3차 확인 컷 49장(READY/shots/ms)에서 리뷰 1차 10건 확인. 커리큘럼 단계 설명·3·4단계 제목 20개 언어(be8478b, `extract_ui.py` 가 assets/curriculum_*.json 도 읽음), 「1 episode」 단수.
 - **12-10 빌드 0.1.0+8** https://apps.talkverse.uk/osLT2/1229 (39bd4f5) — 사용자 「번역작업안한거 있으면 마저 해」: 화면 문구 빈칸 101개(인도네시아어 화면 53·15개 언어 1~6개, 한글 독음 키는 일부러 비움)·뜻풀이 es 1줄(fca2593), 홈 「1 days」 → 1 day(d326fcc). uk 화면 리뷰 1차(READY/shots/ms/REVIEW.md) 10건: 한글 독음(알파벳 칸·발음 시트 「한글 표기」·예시 독음·완성 글자만의 「비슷한 소리」)은 한국어 화면에서만, 언어감각 단계·회차 제목 `tr()`·회차 꼬리표 줄바꿈 안 함, 앱 버전 = PackageInfo 「0.1.0 · 빌드 N」, 복습 카드 머리 = 단계 이름(번호 뺌), 한국어 화면 기본 이름 알렉스·스텔라(`LearnerPrefs.tagName`), 앱 소개 「모든 언어」, 어근 탭 「N단계」, 접사 예문 bahasa Melayu. NOTICES 12-10 00:55 ①(화면 언어 바꾸면 내려받기 화면이 다시 나옴)도 `SyncScreen.passed` 로 고침. 확인 컷(39·40·35c·31 en, 07·06·12·26·20·21·24 ko)은 찍기 줄에.
