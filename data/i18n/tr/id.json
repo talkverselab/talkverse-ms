@@ -857,7 +857,13 @@
 "오이": "oi seperti dalam amboi",
 "한국어 ㄴ과 같다.": "Sama dengan n dalam bahasa Indonesia.",
 "1일": "1 hari",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Level — diakumulasi menurut frekuensi, peringkat yang pertama kali mencapai 60%·70%·80% menjadi akhir L0·L1·L2. Di luar 80% adalah L3. Rasio ini merupakan standar bersama semua bahasa Talkverse."
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Level — diakumulasi menurut frekuensi, peringkat yang pertama kali mencapai 60%·70%·80% menjadi akhir L0·L1·L2. Di luar 80% adalah L3. Rasio ini merupakan standar bersama semua bahasa Talkverse.",
+"인사·자기소개·아주 쉬운 일상": "Salam · perkenalan diri · keseharian yang sangat mudah",
+"장보기·길 묻기·약속": "Belanja · bertanya arah · janji temu",
+"여행·일·감정 표현": "Perjalanan · pekerjaan · mengungkapkan perasaan",
+"의견·설명·긴 대화": "Pendapat · penjelasan · percakapan panjang",
+"3단계": "Tahap 3",
+"4단계": "Tahap 4"
 },
 "t": {
 "{0} MB 받는 중…": "Mengunduh {0} MB…",

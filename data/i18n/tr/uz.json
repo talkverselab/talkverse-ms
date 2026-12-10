@@ -860,7 +860,13 @@
 "매월 자동 갱신 · 언제든 해지": "Har oy avtomatik yangilanadi · Istalgan payt bekor qilish mumkin",
 "매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · Istalgan payt bekor qilish mumkin",
 "1일": "1 kun",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Daraja — chastota tartibida jamlab borilganda 60%·70%·80% ga ilk bor yetadigan o‘rin L0·L1·L2 ning oxiri hisoblanadi. 80% dan tashqarisi — L3. Bu nisbat Talkverse’dagi barcha tillar uchun umumiy mezon."
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Daraja — chastota tartibida jamlab borilganda 60%·70%·80% ga ilk bor yetadigan o‘rin L0·L1·L2 ning oxiri hisoblanadi. 80% dan tashqarisi — L3. Bu nisbat Talkverse’dagi barcha tillar uchun umumiy mezon.",
+"인사·자기소개·아주 쉬운 일상": "Salomlashish · o‘zini tanishtirish · juda oddiy kundalik hayot",
+"장보기·길 묻기·약속": "Xarid · yo‘l so‘rash · uchrashuv belgilash",
+"여행·일·감정 표현": "Sayohat · ish · his-tuyg‘ularni ifodalash",
+"의견·설명·긴 대화": "Fikr · tushuntirish · uzun suhbat",
+"3단계": "3-bosqich",
+"4단계": "4-bosqich"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

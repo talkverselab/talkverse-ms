@@ -860,7 +860,13 @@
 "매월 자동 갱신 · 언제든 해지": "Renews automatically every month · Cancel anytime",
 "매년 자동 갱신 · 언제든 해지": "Renews automatically every year · Cancel anytime",
 "1일": "1 day",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Levels — counting up in frequency order, the ranks where coverage first reaches 60%, 70%, and 80% mark the ends of L0, L1, and L2. Beyond 80% is L3. These ratios are the shared standard for all Talkverse languages."
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Levels — counting up in frequency order, the ranks where coverage first reaches 60%, 70%, and 80% mark the ends of L0, L1, and L2. Beyond 80% is L3. These ratios are the shared standard for all Talkverse languages.",
+"인사·자기소개·아주 쉬운 일상": "Greetings · introducing yourself · very simple daily life",
+"장보기·길 묻기·약속": "Shopping · asking directions · making plans",
+"여행·일·감정 표현": "Travel · work · expressing feelings",
+"의견·설명·긴 대화": "Opinions · explanations · long conversations",
+"3단계": "Stage 3",
+"4단계": "Stage 4"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nDiagram number: {0}",

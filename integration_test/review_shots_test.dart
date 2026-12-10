@@ -198,6 +198,7 @@ void main() {
     await open(t, '38_l0_day1_en', () => const L0DayScreen(day: 1));
     await open(t, '39_alphabet_en', () => const AlphabetScreen());
     await open(t, '40_sense_course_en', () => const SenseCourseScreen());
+    await open(t, '40b_curriculum_en', () => const CurriculumScreen());
     await tab(t, 'Study', '41_learn_en');
     await tab(t, 'Profile', '42_profile_en');
     await UiLang.set('ko');

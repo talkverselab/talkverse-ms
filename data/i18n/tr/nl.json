@@ -860,7 +860,13 @@
 "매월 자동 갱신 · 언제든 해지": "Wordt elke maand automatisch verlengd · Altijd opzegbaar",
 "매년 자동 갱신 · 언제든 해지": "Wordt elk jaar automatisch verlengd · Altijd opzegbaar",
 "1일": "1 dag",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Niveaus — tel op in volgorde van frequentie: de rang waarop voor het eerst 60%, 70% en 80% wordt bereikt, is het einde van L0, L1 en L2. Buiten de 80% is L3. Deze percentages gelden voor alle talen van Talkverse."
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Niveaus — tel op in volgorde van frequentie: de rang waarop voor het eerst 60%, 70% en 80% wordt bereikt, is het einde van L0, L1 en L2. Buiten de 80% is L3. Deze percentages gelden voor alle talen van Talkverse.",
+"인사·자기소개·아주 쉬운 일상": "Begroeten · jezelf voorstellen · heel eenvoudig dagelijks leven",
+"장보기·길 묻기·약속": "Boodschappen · de weg vragen · afspraken",
+"여행·일·감정 표현": "Reizen · werk · gevoelens uiten",
+"의견·설명·긴 대화": "Meningen · uitleg · lange gesprekken",
+"3단계": "Stap 3",
+"4단계": "Stap 4"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nBeeldnummer: {0}",
