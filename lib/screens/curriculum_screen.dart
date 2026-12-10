@@ -169,7 +169,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
                   Text(tr(_svc.stageTitle(lv)), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   if ((_svc.stageOf(lv)?.desc ?? '').isNotEmpty) Text(_svc.stageOf(lv)!.desc, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                   Text(
-                    trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
+                    _svc.levelList(lv).length == 1
+                        ? trf('1편 · 통과 {0}', [_svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length])
+                        : trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
                     style: const TextStyle(fontSize: 12, color: AppColors.muted),
                   ),
                 ]),
