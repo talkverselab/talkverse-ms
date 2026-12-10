@@ -121,7 +121,6 @@
 "고백할까 말까 상담": "To confess or not: asking for advice",
 "관용구": "Idioms",
 "교수님께 과제 연장 부탁": "Asking a professor for a deadline extension",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Levels — counting up in frequency order, the ranks where coverage first reaches 60%, 70%, and 80% mark the ends of L0, L1, and L2. Beyond 80% is L3. These ratios are the shared standard for all 19 Talkverse languages.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Cancel subscription: Google Play → Profile → Payments & subscriptions → Subscriptions → {0} → Cancel",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Cancel subscription: iPhone Settings → your name (Apple ID) → Subscriptions → {0} → Cancel Subscription",
 "구매 복원": "Restore purchases",
@@ -860,7 +859,8 @@
 "그림을 내려받는 중": "Downloading pictures",
 "매월 자동 갱신 · 언제든 해지": "Renews automatically every month · Cancel anytime",
 "매년 자동 갱신 · 언제든 해지": "Renews automatically every year · Cancel anytime",
-"1일": "1 day"
+"1일": "1 day",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Levels — counting up in frequency order, the ranks where coverage first reaches 60%, 70%, and 80% mark the ends of L0, L1, and L2. Beyond 80% is L3. These ratios are the shared standard for all Talkverse languages."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nDiagram number: {0}",

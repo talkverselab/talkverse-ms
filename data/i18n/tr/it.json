@@ -121,7 +121,6 @@
 "고백할까 말까 상담": "Dichiararsi o no? Chiedere consiglio",
 "관용구": "Modi di dire",
 "교수님께 과제 연장 부탁": "Chiedere una proroga al professore",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Livelli — sommando le parole in ordine di frequenza, le posizioni in cui si raggiungono per la prima volta il 60%, il 70% e l'80% segnano la fine di L0, L1 e L2. Oltre l'80% è L3. Queste percentuali sono il criterio comune alle 19 lingue di Talkverse.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Disdetta dell'abbonamento: Google Play → Profilo → Pagamenti e abbonamenti → Abbonamenti → {0} → Annulla abbonamento",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Disdetta dell'abbonamento: Impostazioni di iPhone → Il mio nome (ID Apple) → Abbonamenti → {0} → Annulla abbonamento",
 "구매 복원": "Ripristina acquisti",
@@ -860,7 +859,8 @@
 "그림을 내려받는 중": "Download delle immagini in corso",
 "매월 자동 갱신 · 언제든 해지": "Si rinnova automaticamente ogni mese · Annulla quando vuoi",
 "매년 자동 갱신 · 언제든 해지": "Si rinnova automaticamente ogni anno · Annulla quando vuoi",
-"1일": "1 giorno"
+"1일": "1 giorno",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Livelli — sommando le parole in ordine di frequenza, le posizioni in cui si raggiungono per la prima volta il 60%, il 70% e l'80% segnano la fine di L0, L1 e L2. Oltre l'80% è L3. Queste percentuali sono il criterio comune a tutte le lingue di Talkverse."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero immagine: {0}",

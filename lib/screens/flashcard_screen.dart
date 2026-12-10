@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../services/dialogue_service.dart';
 
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
@@ -115,7 +116,7 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      Text('${t.level} · #${t.num}',
+                      Text(UiLang.tr(DialogueService.levelKo[t.level] ?? t.level),
                           style: const TextStyle(fontSize: 11, color: AppColors.kayuLight, letterSpacing: 1)),
                       const SizedBox(height: 16),
                       Text(UiLang.trWord(t.ko ?? ''),

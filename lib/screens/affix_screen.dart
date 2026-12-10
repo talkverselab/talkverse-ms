@@ -22,8 +22,8 @@ class AffixScreen extends StatefulWidget {
 
 class _AffixScreenState extends State<AffixScreen> {
   List<AffixRow> _affixes = [];
-  final _ctrl = TextEditingController(text: 'Saya belajar bahasa Indonesia di perpustakaan.');
-  String _input = 'Saya belajar bahasa Indonesia di perpustakaan.';
+  final _ctrl = TextEditingController(text: 'Saya belajar bahasa Melayu di perpustakaan.');
+  String _input = 'Saya belajar bahasa Melayu di perpustakaan.';
 
   @override
   void initState() {

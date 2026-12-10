@@ -113,7 +113,7 @@ class Dialogue {
   /// 화자 표시 이름. `{name}` 자리는 학습자 이름(없으면 Alex·Stella).
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
-    if (raw.contains('{name}')) return LearnerPrefs.displayName;
+    if (raw.contains('{name}')) return LearnerPrefs.tagName;
     return raw.replaceAll(RegExp(r'[{}]'), '');
   }
 

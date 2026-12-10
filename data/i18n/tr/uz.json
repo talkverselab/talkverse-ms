@@ -121,7 +121,6 @@
 "고백할까 말까 상담": "Sevgi izhor qilish yoki qilmaslik haqida maslahat",
 "관용구": "Iboralar",
 "교수님께 과제 연장 부탁": "Professordan topshiriq muddatini uzaytirishni so‘rash",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Daraja — chastota tartibida jamlab borilganda 60%·70%·80% ga ilk bor yetadigan o‘rin L0·L1·L2 ning oxiri hisoblanadi. 80% dan tashqarisi — L3. Bu nisbat Talkverse’dagi 19 til uchun umumiy mezon.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Obunani bekor qilish: Google Play → Profil → To‘lovlar va obunalar → Obunalar → {0} → Bekor qilish",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Obunani bekor qilish: iPhone sozlamalari → Ismim (Apple ID) → Obunalar → {0} → Obunani bekor qilish",
 "구매 복원": "Xaridlarni tiklash",
@@ -860,7 +859,8 @@
 "그림을 내려받는 중": "Rasmlar yuklab olinmoqda",
 "매월 자동 갱신 · 언제든 해지": "Har oy avtomatik yangilanadi · Istalgan payt bekor qilish mumkin",
 "매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · Istalgan payt bekor qilish mumkin",
-"1일": "1 kun"
+"1일": "1 kun",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Daraja — chastota tartibida jamlab borilganda 60%·70%·80% ga ilk bor yetadigan o‘rin L0·L1·L2 ning oxiri hisoblanadi. 80% dan tashqarisi — L3. Bu nisbat Talkverse’dagi barcha tillar uchun umumiy mezon."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

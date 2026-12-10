@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 import '../embed.dart' show switchLanguage;
 import '../widgets/legal_links.dart';
 
@@ -85,7 +86,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   ListTile(
                     leading: _leadIcon(Icons.badge_outlined),
                     title: const Text('이름', style: TextStyle(fontWeight: FontWeight.w700)),
-                    subtitle: Text(name.isNotEmpty ? '$name — 회화 속 「나」로 나와요' : '정하지 않음 — 회화에서 「${LearnerPrefs.displayName}」로 보여요',
+                    subtitle: Text(name.isNotEmpty ? '$name — 회화 속 「나」로 나와요' : '정하지 않음 — 회화에서 「${LearnerPrefs.tagName}」로 보여요',
                         style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
                     trailing: const Icon(Icons.edit_outlined, color: AppColors.merah, size: 18),
                     onTap: () => _editName(context),
@@ -216,7 +217,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   onTap: () => showLicensePage(context: context, applicationName: AppInfo.appName),
                 ),
                 Container(height: 0.5, color: AppColors.emas.withValues(alpha: 0.3)),
-                _infoTile(Icons.info_outline, '앱 버전', '0.1.0 · scaffold'),
+                FutureBuilder<PackageInfo>(
+                  future: PackageInfo.fromPlatform(),
+                  builder: (_, snap) => _infoTile(Icons.info_outline, '앱 버전',
+                      snap.data == null ? '' : '${snap.data!.version} · 빌드 ${snap.data!.buildNumber}'),
+                ),
                 Container(height: 0.5, color: AppColors.emas.withValues(alpha: 0.3)),
                 _infoTile(Icons.copyright, '저작권', '${AppInfo.appName} · ${AppInfo.year}'),
               ],

@@ -84,7 +84,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
                   Text(s.name, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: color)),
                   const SizedBox(height: 4),
                   Text('IPA [${s.ipa}]', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi)),
-                  Text('한글 표기 ${s.rd}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                  if (UiLang.code == 'ko') Text('한글 표기 ${s.rd}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                 ]),
               ),
               IconButton(iconSize: 44, color: color, tooltip: '다시 듣기', icon: const Icon(Icons.play_circle_fill), onPressed: _say),
@@ -126,7 +126,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
               ],
             ],
             const SizedBox(height: 14),
-            _section('🇰🇷 한국어와 비교', '비슷한 소리: ${s.korSim}\n\n${s.korDiff}', color),
+            _section('🇰🇷 한국어와 비교', _compareBody(s), color),
             const SizedBox(height: 14),
             _box(color, [
               Text('🔊 예시 낱말 — 누르면 듣기', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
@@ -141,7 +141,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
                       const SizedBox(width: 8),
                       Text(w, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                       const SizedBox(width: 8),
-                      Text(rd, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                      if (UiLang.code == 'ko') Text(rd, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                       const Spacer(),
                       Flexible(child: Text(ko, textAlign: TextAlign.right, style: const TextStyle(fontSize: 13, color: AppColors.sumi))),
                     ]),
@@ -152,6 +152,13 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
         ),
       ),
     );
+  }
+
+  /// 한글 독음(아이·오이 같은 완성 글자만의 소리)은 한국어 화면에서만 — 다른 화면 언어에서는 같은 글자의 낱말 뜻(아이 = child)으로 옮겨지므로 뺀다.
+  String _compareBody(IdSound s) {
+    if (UiLang.code == 'ko') return '비슷한 소리: ${s.korSim}\n\n${s.korDiff}';
+    if (RegExp(r'^[가-힣·\s]+$').hasMatch(s.korSim)) return UiLang.tr(s.korDiff);
+    return UiLang.tr('비슷한 소리: {0}\n\n{1}').replaceAll('{0}', UiLang.tr(s.korSim)).replaceAll('{1}', UiLang.tr(s.korDiff));
   }
 
   Widget _box(Color color, List<Widget> children) => Container(

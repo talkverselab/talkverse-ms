@@ -121,7 +121,6 @@
 "고백할까 말까 상담": "Paghingi ng payo kung magtatapat ba o hindi",
 "관용구": "Mga idyoma",
 "교수님께 과제 연장 부탁": "Paghingi ng palugit sa propesor para sa takdang-aralin",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Mga level — kapag pinagsama-sama ayon sa dalas, ang ranggong unang umaabot sa 60%·70%·80% ang dulo ng L0·L1·L2. L3 ang lampas sa 80%. Ang mga bahagdang ito ay pamantayang pareho sa 19 na wika ng Talkverse.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Pagkansela ng subscription: Google Play → Profile → Mga pagbabayad at subscription → Mga subscription → {0} → Kanselahin",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Pagkansela ng subscription: Settings ng iPhone → Pangalan mo (Apple ID) → Mga Subscription → {0} → Kanselahin ang Subscription",
 "구매 복원": "Ibalik ang binili",
@@ -860,7 +859,8 @@
 "그림을 내려받는 중": "Dina-download ang mga larawan",
 "매월 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew bawat buwan · Kanselahin anumang oras",
 "매년 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew bawat taon · Kanselahin anumang oras",
-"1일": "1 araw"
+"1일": "1 araw",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Mga level — kapag pinagsama-sama ayon sa dalas, ang ranggong unang umaabot sa 60%·70%·80% ang dulo ng L0·L1·L2. L3 ang lampas sa 80%. Ang mga bahagdang ito ay pamantayang pareho sa lahat ng wika ng Talkverse."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero ng larawan: {0}",

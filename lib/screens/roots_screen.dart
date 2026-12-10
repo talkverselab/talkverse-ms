@@ -62,7 +62,7 @@ class _RootsScreenState extends State<RootsScreen> {
                 for (final p in phases) ...[
                   const SizedBox(width: 6),
                   ChoiceChip(
-                    label: Text('Phase $p'),
+                    label: Text('$p단계'),
                     selected: _phase == p,
                     onSelected: (_) => setState(() => _phase = p),
                   ),
