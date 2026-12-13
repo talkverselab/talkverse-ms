@@ -907,7 +907,15 @@
 "지금까지 푼 답은 저장되지 않아요.": "Le risposte date finora non verranno salvate.",
 "통과한 회화": "Conversazioni superate",
 "환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "I rimborsi seguono la politica dello store in cui hai acquistato (App Store · Google Play).",
-"그만둘까요?": "Uscire?"
+"그만둘까요?": "Uscire?",
+"{0} · 누적 복습": "{0} · Ripasso cumulativo",
+"{0} · 상황 {1}개": "{0} · {1} situazioni",
+"{0} · 새 문장": "{0} · Nuove frasi",
+"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} pacchetti completati · {2} frasi",
+"{0}묶음": "{0} pacchetti",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Disdetta dell'abbonamento: Impostazioni → Il mio nome (ID Apple) → Abbonamenti → {0} → Annulla abbonamento",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Gratis: tutte le frasi comuni, metà delle conversazioni per principianti assoluti e cinque ciascuna per principiante, intermedio, avanzato ed esperto, curriculum livello 1, Senso della lingua fino al livello {0}, e le basi di lettere, pronuncia, radici, affissi e parole",
+"언어감각 익히기 {0}단계 이상": "Senso della lingua dal livello {0} in su"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero immagine: {0}",
@@ -951,13 +959,6 @@
 "패턴 {0}  ·  어근 {1}": "Schema {0}  ·  radice {1}",
 "한글 표기 {0}": "Trascrizione coreana {0}",
 "회화 {0}-{1}": "Dialoghi {0}-{1}",
-"회화 단어 포함 (+{0})": "Incluse le parole dei dialoghi (+{0})",
-"{0} · 누적 복습": "{0} · Ripasso cumulativo",
-"{0} · 상황 {1}개": "{0} · {1} situazioni",
-"{0} · 새 문장": "{0} · Nuove frasi",
-"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} pacchetti completati · {2} frasi",
-"{0}묶음": "{0} pacchetti",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Disdetta dell'abbonamento: Impostazioni → Il mio nome (ID Apple) → Abbonamenti → {0} → Annulla abbonamento",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Gratis: tutte le frasi comuni, metà delle conversazioni per principianti assoluti e cinque ciascuna per principiante, intermedio, avanzato ed esperto, curriculum livello 1, Senso della lingua fino al livello {0}, e le basi di lettere, pronuncia, radici, affissi e parole"
+"회화 단어 포함 (+{0})": "Incluse le parole dei dialoghi (+{0})"
 }
 }

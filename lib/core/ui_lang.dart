@@ -48,6 +48,7 @@ class UiLang {
 
   static const _key = 'ui_lang';
   static Map<String, String> _s = const {};
+  static Map<String, String> _ui = const {}; // 화면 문구 묶음에만 있는 번역(뜻풀이에 덮이기 전) — [trUi]
   static List<(RegExp, String)> _t = const [];
   static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「저」= Low / I, 「금」= Fri / gold)
   static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
@@ -139,6 +140,7 @@ class UiLang {
   static Future<void> _load0({bool fetch = true}) async {
     _memo.clear();
     _s = const {};
+    _ui = const {};
     _t = const [];
     _c = const {};
     final cw = <String, String>{};
@@ -166,9 +168,15 @@ class UiLang {
       } catch (_) {}
     }
     _content = content;
-    for (final text in texts) {
+    final ui = <String, String>{};
+    for (final (i, text) in texts.indexed) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
+        if (i == 0) {
+          (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+            if (v is String && v.isNotEmpty) ui[k] = v;
+          });
+        }
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
           if (v is String && v.isNotEmpty) s[k] = v;
         });
@@ -191,6 +199,7 @@ class UiLang {
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
     _s = s;
+    _ui = ui;
     _t = t;
     _c = cw;
     if (fetch) {
@@ -266,6 +275,9 @@ class UiLang {
   }
 
   /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
+  /// 화면 문구 우선 — 낱말 뜻풀이(「학교」= school 같은 소문자 뜻)가 같은 한국어의 화면 문구를 덮지 않게(지도 장소 이름 등).
+  static String trUi(String ko) => code == 'ko' ? ko : (_ui[ko] ?? tr(ko));
+
   static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
 
   /// 테스트용 — 겹친 낱말 뜻 표를 넣는다.

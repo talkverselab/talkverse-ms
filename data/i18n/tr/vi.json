@@ -907,7 +907,15 @@
 "지금까지 푼 답은 저장되지 않아요.": "Các câu trả lời đã làm sẽ không được lưu.",
 "통과한 회화": "Hội thoại đã qua",
 "환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Việc hoàn tiền tuân theo chính sách của cửa hàng bạn đã mua (App Store · Google Play).",
-"그만둘까요?": "Thoát nhé?"
+"그만둘까요?": "Thoát nhé?",
+"{0} · 누적 복습": "{0} · Ôn tập tích lũy",
+"{0} · 상황 {1}개": "{0} · {1} tình huống",
+"{0} · 새 문장": "{0} · Câu mới",
+"{0}/{1}묶음 마침 · 문장 {2}개": "Đã xong {0}/{1} nhóm · {2} câu",
+"{0}묶음": "{0} nhóm",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Hủy đăng ký: Cài đặt → Tên của tôi (ID Apple) → Đăng ký → {0} → Hủy đăng ký",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Miễn phí: toàn bộ câu thường dùng, một nửa hội thoại nhập môn và mỗi cấp (sơ cấp, trung cấp, cao cấp, tối cao) năm bài, giáo trình bước 1, Cảm nhận ngôn ngữ đến bước {0}, kiến thức cơ bản về chữ cái·phát âm·gốc từ·phụ tố·từ vựng",
+"언어감각 익히기 {0}단계 이상": "Cảm nhận ngôn ngữ từ cấp {0} trở lên"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nSố hình: {0}",
@@ -951,13 +959,6 @@
 "패턴 {0}  ·  어근 {1}": "Mẫu {0}  ·  Gốc từ {1}",
 "한글 표기 {0}": "Cách ghi Hangul {0}",
 "회화 {0}-{1}": "Hội thoại {0}-{1}",
-"회화 단어 포함 (+{0})": "Gồm từ trong hội thoại (+{0})",
-"{0} · 누적 복습": "{0} · Ôn tập tích lũy",
-"{0} · 상황 {1}개": "{0} · {1} tình huống",
-"{0} · 새 문장": "{0} · Câu mới",
-"{0}/{1}묶음 마침 · 문장 {2}개": "Đã xong {0}/{1} nhóm · {2} câu",
-"{0}묶음": "{0} nhóm",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Hủy đăng ký: Cài đặt → Tên của tôi (ID Apple) → Đăng ký → {0} → Hủy đăng ký",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Miễn phí: toàn bộ câu thường dùng, một nửa hội thoại nhập môn và mỗi cấp (sơ cấp, trung cấp, cao cấp, tối cao) năm bài, giáo trình bước 1, Cảm nhận ngôn ngữ đến bước {0}, kiến thức cơ bản về chữ cái·phát âm·gốc từ·phụ tố·từ vựng"
+"회화 단어 포함 (+{0})": "Gồm từ trong hội thoại (+{0})"
 }
 }

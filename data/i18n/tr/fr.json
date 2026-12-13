@@ -907,7 +907,15 @@
 "지금까지 푼 답은 저장되지 않아요.": "Vos réponses jusqu'ici ne seront pas enregistrées.",
 "통과한 회화": "Conversations réussies",
 "환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Les remboursements suivent la politique du store où vous avez acheté (App Store · Google Play).",
-"그만둘까요?": "Quitter ?"
+"그만둘까요?": "Quitter ?",
+"{0} · 누적 복습": "{0} · Révision cumulée",
+"{0} · 상황 {1}개": "{0} · {1} situations",
+"{0} · 새 문장": "{0} · Nouvelles phrases",
+"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} lots terminés · {2} phrases",
+"{0}묶음": "{0} lots",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Résilier l'abonnement : Réglages → votre nom (identifiant Apple) → Abonnements → {0} → Annuler l'abonnement",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Gratuit : toutes les phrases courantes, la moitié des conversations pour grands débutants et cinq conversations chacun pour débutant, intermédiaire, avancé et expert, programme niveau 1, Sens de la langue jusqu'au niveau {0}, et les bases des lettres, de la prononciation, des racines, des affixes et des mots",
+"언어감각 익히기 {0}단계 이상": "Sens de la langue, niveau {0} et plus"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNuméro d'illustration : {0}",
@@ -951,13 +959,6 @@
 "패턴 {0}  ·  어근 {1}": "Schéma {0}  ·  racine {1}",
 "한글 표기 {0}": "Transcription {0}",
 "회화 {0}-{1}": "Dialogue {0}-{1}",
-"회화 단어 포함 (+{0})": "Inclure les mots des dialogues (+{0})",
-"{0} · 누적 복습": "{0} · Révision cumulée",
-"{0} · 상황 {1}개": "{0} · {1} situations",
-"{0} · 새 문장": "{0} · Nouvelles phrases",
-"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} lots terminés · {2} phrases",
-"{0}묶음": "{0} lots",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Résilier l'abonnement : Réglages → votre nom (identifiant Apple) → Abonnements → {0} → Annuler l'abonnement",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Gratuit : toutes les phrases courantes, la moitié des conversations pour grands débutants et cinq conversations chacun pour débutant, intermédiaire, avancé et expert, programme niveau 1, Sens de la langue jusqu'au niveau {0}, et les bases des lettres, de la prononciation, des racines, des affixes et des mots"
+"회화 단어 포함 (+{0})": "Inclure les mots des dialogues (+{0})"
 }
 }

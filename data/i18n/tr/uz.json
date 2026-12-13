@@ -907,7 +907,15 @@
 "지금까지 푼 답은 저장되지 않아요.": "Hozirgacha berilgan javoblar saqlanmaydi.",
 "통과한 회화": "O'tilgan suhbatlar",
 "환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Pulni qaytarish siz xarid qilgan do'kon (App Store · Google Play) siyosatiga muvofiq amalga oshiriladi.",
-"그만둘까요?": "Chiqasizmi?"
+"그만둘까요?": "Chiqasizmi?",
+"{0} · 누적 복습": "{0} · Jamlangan takrorlash",
+"{0} · 상황 {1}개": "{0} · {1} vaziyat",
+"{0} · 새 문장": "{0} · Yangi gaplar",
+"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} to‘plam tugadi · {2} gap",
+"{0}묶음": "{0} to‘plam",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Obunani bekor qilish: Sozlamalar → Ismim (Apple ID) → Obunalar → {0} → Obunani bekor qilish",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Bepul: tez-tez ishlatiladigan barcha jumlalar, suhbatning boshlang'ich darajasining yarmi va boshlang'ich·o'rta·yuqori·eng yuqori darajalardan beshtadan, o'quv dasturi 1-bosqich, til tuyg'usi {0}-bosqichgacha, harflar·talaffuz·o'zak·qo'shimcha·so'zlar asoslari",
+"언어감각 익히기 {0}단계 이상": "Til sezgisi {0}-bosqichdan yuqori"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",
@@ -951,13 +959,6 @@
 "패턴 {0}  ·  어근 {1}": "Shablon {0}  ·  ildiz so‘z {1}",
 "한글 표기 {0}": "Transkripsiya {0}",
 "회화 {0}-{1}": "Suhbat {0}-{1}",
-"회화 단어 포함 (+{0})": "Suhbat so‘zlari bilan (+{0})",
-"{0} · 누적 복습": "{0} · Jamlangan takrorlash",
-"{0} · 상황 {1}개": "{0} · {1} vaziyat",
-"{0} · 새 문장": "{0} · Yangi gaplar",
-"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} to‘plam tugadi · {2} gap",
-"{0}묶음": "{0} to‘plam",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Obunani bekor qilish: Sozlamalar → Ismim (Apple ID) → Obunalar → {0} → Obunani bekor qilish",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Bepul: tez-tez ishlatiladigan barcha jumlalar, suhbatning boshlang'ich darajasining yarmi va boshlang'ich·o'rta·yuqori·eng yuqori darajalardan beshtadan, o'quv dasturi 1-bosqich, til tuyg'usi {0}-bosqichgacha, harflar·talaffuz·o'zak·qo'shimcha·so'zlar asoslari"
+"회화 단어 포함 (+{0})": "Suhbat so‘zlari bilan (+{0})"
 }
 }

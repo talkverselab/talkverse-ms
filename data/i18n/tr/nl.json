@@ -907,7 +907,15 @@
 "지금까지 푼 답은 저장되지 않아요.": "Antwoorden tot nu toe worden niet opgeslagen.",
 "통과한 회화": "Geslaagde gesprekken",
 "환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Terugbetalingen volgen het beleid van de winkel waar je hebt gekocht (App Store · Google Play).",
-"그만둘까요?": "Stoppen?"
+"그만둘까요?": "Stoppen?",
+"{0} · 누적 복습": "{0} · Herhaalvoortgang",
+"{0} · 상황 {1}개": "{0} · {1} situaties",
+"{0} · 새 문장": "{0} · Nieuwe zinnen",
+"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} pakketten klaar · {2} zinnen",
+"{0}묶음": "{0} pakketten",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Abonnement opzeggen: Instellingen → Mijn naam (Apple ID) → Abonnementen → {0} → Zeg abonnement op",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Gratis: alle veelgebruikte zinnen, de helft van de gesprekken voor absolute beginners en vijf per niveau (beginner, gemiddeld, gevorderd, expert), curriculum stap 1, taalgevoel tot en met stap {0}, basis van letters, uitspraak, stammen, voor- en achtervoegsels en woorden",
+"언어감각 익히기 {0}단계 이상": "Taalgevoel vanaf niveau {0}"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nBeeldnummer: {0}",
@@ -951,13 +959,6 @@
 "패턴 {0}  ·  어근 {1}": "Patroon {0}  ·  stamwoord {1}",
 "한글 표기 {0}": "Koreaanse transcriptie {0}",
 "회화 {0}-{1}": "Dialogen {0}-{1}",
-"회화 단어 포함 (+{0})": "Inclusief dialoogwoorden (+{0})",
-"{0} · 누적 복습": "{0} · Herhaalvoortgang",
-"{0} · 상황 {1}개": "{0} · {1} situaties",
-"{0} · 새 문장": "{0} · Nieuwe zinnen",
-"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} pakketten klaar · {2} zinnen",
-"{0}묶음": "{0} pakketten",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Abonnement opzeggen: Instellingen → Mijn naam (Apple ID) → Abonnementen → {0} → Zeg abonnement op",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Gratis: alle veelgebruikte zinnen, de helft van de gesprekken voor absolute beginners en vijf per niveau (beginner, gemiddeld, gevorderd, expert), curriculum stap 1, taalgevoel tot en met stap {0}, basis van letters, uitspraak, stammen, voor- en achtervoegsels en woorden"
+"회화 단어 포함 (+{0})": "Inclusief dialoogwoorden (+{0})"
 }
 }

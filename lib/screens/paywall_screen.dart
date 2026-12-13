@@ -88,7 +88,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                   _row(Icons.check_circle, tr('회화 모든 편(단계마다 무료 편 말고 전부)')),
-                  _row(Icons.check_circle, trf('언어감각 익히기 S{0} 이상', [CurriculumService.instance.freeSenseLevels + 1])),
+                  _row(Icons.check_circle, trf('언어감각 익히기 {0}단계 이상', [CurriculumService.instance.freeSenseLevels + 1])),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
                   _row(Icons.check_circle_outline, trf('무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본', [CurriculumService.instance.freeSenseLevels]), muted: true),

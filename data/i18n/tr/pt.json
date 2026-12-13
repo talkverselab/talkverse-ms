@@ -907,7 +907,15 @@
 "지금까지 푼 답은 저장되지 않아요.": "As respostas dadas até agora não serão salvas.",
 "통과한 회화": "Conversas concluídas",
 "환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Reembolsos seguem a política da loja onde você comprou (App Store · Google Play).",
-"그만둘까요?": "Sair?"
+"그만둘까요?": "Sair?",
+"{0} · 누적 복습": "{0} · Revisão acumulada",
+"{0} · 상황 {1}개": "{0} · {1} situações",
+"{0} · 새 문장": "{0} · Frases novas",
+"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} pacotes concluídos · {2} frases",
+"{0}묶음": "{0} pacotes",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Cancelar assinatura: Ajustes → seu nome (Apple ID) → Assinaturas → {0} → Cancelar assinatura",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Grátis: todas as frases mais usadas, metade das conversas para iniciantes absolutos e cinco de cada nível (iniciante, intermediário, avançado, expert), currículo etapa 1, Sensibilidade Linguística até a etapa {0}, noções básicas de letras, pronúncia, raízes, afixos e palavras",
+"언어감각 익히기 {0}단계 이상": "Senso da Língua, nível {0} ou acima"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNº da ilustração: {0}",
@@ -951,13 +959,6 @@
 "패턴 {0}  ·  어근 {1}": "Padrão {0}  ·  raiz {1}",
 "한글 표기 {0}": "Transcrição em hangul {0}",
 "회화 {0}-{1}": "Diálogo {0}-{1}",
-"회화 단어 포함 (+{0})": "Incluir palavras dos diálogos (+{0})",
-"{0} · 누적 복습": "{0} · Revisão acumulada",
-"{0} · 상황 {1}개": "{0} · {1} situações",
-"{0} · 새 문장": "{0} · Frases novas",
-"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} pacotes concluídos · {2} frases",
-"{0}묶음": "{0} pacotes",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Cancelar assinatura: Ajustes → seu nome (Apple ID) → Assinaturas → {0} → Cancelar assinatura",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Grátis: todas as frases mais usadas, metade das conversas para iniciantes absolutos e cinco de cada nível (iniciante, intermediário, avançado, expert), currículo etapa 1, Sensibilidade Linguística até a etapa {0}, noções básicas de letras, pronúncia, raízes, afixos e palavras"
+"회화 단어 포함 (+{0})": "Incluir palavras dos diálogos (+{0})"
 }
 }

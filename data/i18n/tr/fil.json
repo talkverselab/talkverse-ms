@@ -907,7 +907,15 @@
 "지금까지 푼 답은 저장되지 않아요.": "Hindi mase-save ang mga sagot mo sa ngayon.",
 "통과한 회화": "Mga usapang naipasa",
 "환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Sumusunod ang refund sa patakaran ng store na pinagbilhan mo (App Store · Google Play).",
-"그만둘까요?": "Titigil na?"
+"그만둘까요?": "Titigil na?",
+"{0} · 누적 복습": "{0} · Pinagsama-samang review",
+"{0} · 상황 {1}개": "{0} · {1} sitwasyon",
+"{0} · 새 문장": "{0} · Mga bagong pangungusap",
+"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} bundle ang tapos · {2} pangungusap",
+"{0}묶음": "{0} bundle",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Pagkansela ng subscription: Settings → Pangalan mo (Apple ID) → Mga Subscription → {0} → Kanselahin ang Subscription",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Libre: lahat ng madalas gamiting pangungusap, kalahati ng mga usapan para sa ganap na baguhan at tig-limang usapan para sa baguhan, katamtaman, advanced at eksperto, kurikulum antas 1, Language Sense hanggang antas {0}, at mga batayan ng titik, bigkas, ugat, panlapi at salita",
+"언어감각 익히기 {0}단계 이상": "Language Sense antas {0} pataas"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero ng larawan: {0}",
@@ -951,13 +959,6 @@
 "패턴 {0}  ·  어근 {1}": "Pattern {0}  ·  Salitang-ugat {1}",
 "한글 표기 {0}": "Pagsulat sa Hangul {0}",
 "회화 {0}-{1}": "Usapan {0}-{1}",
-"회화 단어 포함 (+{0})": "Kasama ang mga salita sa usapan (+{0})",
-"{0} · 누적 복습": "{0} · Pinagsama-samang review",
-"{0} · 상황 {1}개": "{0} · {1} sitwasyon",
-"{0} · 새 문장": "{0} · Mga bagong pangungusap",
-"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} bundle ang tapos · {2} pangungusap",
-"{0}묶음": "{0} bundle",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Pagkansela ng subscription: Settings → Pangalan mo (Apple ID) → Mga Subscription → {0} → Kanselahin ang Subscription",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Libre: lahat ng madalas gamiting pangungusap, kalahati ng mga usapan para sa ganap na baguhan at tig-limang usapan para sa baguhan, katamtaman, advanced at eksperto, kurikulum antas 1, Language Sense hanggang antas {0}, at mga batayan ng titik, bigkas, ugat, panlapi at salita"
+"회화 단어 포함 (+{0})": "Kasama ang mga salita sa usapan (+{0})"
 }
 }

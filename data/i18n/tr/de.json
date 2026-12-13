@@ -907,7 +907,15 @@
 "지금까지 푼 답은 저장되지 않아요.": "Deine bisherigen Antworten werden nicht gespeichert.",
 "통과한 회화": "Bestandene Gespräche",
 "환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Rückerstattungen richten sich nach den Richtlinien des Stores, in dem du gekauft hast (App Store · Google Play).",
-"그만둘까요?": "Beenden?"
+"그만둘까요?": "Beenden?",
+"{0} · 누적 복습": "{0} · Gesamtwiederholung",
+"{0} · 상황 {1}개": "{0} · {1} Situationen",
+"{0} · 새 문장": "{0} · Neue Sätze",
+"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} Pakete abgeschlossen · {2} Sätze",
+"{0}묶음": "{0} Pakete",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Abo kündigen: Einstellungen → dein Name (Apple-ID) → Abonnements → {0} → Abo kündigen",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Kostenlos: alle häufigen Sätze, die Hälfte der Gespräche für absolute Anfänger sowie je fünf Gespräche für Anfänger, Mittelstufe, Fortgeschrittene und Experten, Curriculum Stufe 1, Sprachgefühl bis Stufe {0}, Grundlagen zu Schrift, Aussprache, Wortwurzeln, Affixen und Wörtern",
+"언어감각 익히기 {0}단계 이상": "Sprachgefühl ab Stufe {0}"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nBildnummer: {0}",
@@ -951,13 +959,6 @@
 "패턴 {0}  ·  어근 {1}": "Muster {0}  ·  Wurzel {1}",
 "한글 표기 {0}": "Umschrift {0}",
 "회화 {0}-{1}": "Dialog {0}-{1}",
-"회화 단어 포함 (+{0})": "Dialogwörter einbeziehen (+{0})",
-"{0} · 누적 복습": "{0} · Gesamtwiederholung",
-"{0} · 상황 {1}개": "{0} · {1} Situationen",
-"{0} · 새 문장": "{0} · Neue Sätze",
-"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} Pakete abgeschlossen · {2} Sätze",
-"{0}묶음": "{0} Pakete",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Abo kündigen: Einstellungen → dein Name (Apple-ID) → Abonnements → {0} → Abo kündigen",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Kostenlos: alle häufigen Sätze, die Hälfte der Gespräche für absolute Anfänger sowie je fünf Gespräche für Anfänger, Mittelstufe, Fortgeschrittene und Experten, Curriculum Stufe 1, Sprachgefühl bis Stufe {0}, Grundlagen zu Schrift, Aussprache, Wortwurzeln, Affixen und Wörtern"
+"회화 단어 포함 (+{0})": "Dialogwörter einbeziehen (+{0})"
 }
 }

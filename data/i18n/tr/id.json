@@ -904,7 +904,15 @@
 "병원": "Rumah sakit",
 "공원": "Taman",
 "버스 정류장": "Halte bus",
-"그만둘까요?": "Keluar?"
+"그만둘까요?": "Keluar?",
+"{0} · 누적 복습": "{0} · Ulasan kumulatif",
+"{0} · 상황 {1}개": "{0} · {1} situasi",
+"{0} · 새 문장": "{0} · Kalimat baru",
+"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} paket selesai · {2} kalimat",
+"{0}묶음": "Paket {0}",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Batalkan langganan: Setelan → nama Anda (Apple ID) → Langganan → {0} → Batalkan Langganan",
+"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Gratis: semua kalimat yang sering dipakai, separuh percakapan pemula dasar dan lima percakapan tiap level pemula·menengah·mahir·tertinggi, kurikulum tahap 1, Rasa Bahasa sampai tahap {0}, dasar huruf·pelafalan·akar kata·imbuhan·kosakata",
+"언어감각 익히기 {0}단계 이상": "Rasa Bahasa tingkat {0} ke atas"
 },
 "t": {
 "{0} MB 받는 중…": "Mengunduh {0} MB…",
@@ -948,13 +956,6 @@
 "어근 · Kata Dasar ({0}/{1})": "Akar kata · Kata Dasar ({0}/{1})",
 "정하지 않음 — 회화에서 「{0}」로 보여요": "Belum ditentukan — di percakapan tampil sebagai “{0}”",
 "패턴 {0}  ·  어근 {1}": "Pola {0}  ·  Akar kata {1}",
-"한글 표기 {0}": "Tulisan Hangeul {0}",
-"{0} · 누적 복습": "{0} · Ulasan kumulatif",
-"{0} · 상황 {1}개": "{0} · {1} situasi",
-"{0} · 새 문장": "{0} · Kalimat baru",
-"{0}/{1}묶음 마침 · 문장 {2}개": "{0}/{1} paket selesai · {2} kalimat",
-"{0}묶음": "Paket {0}",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Batalkan langganan: Setelan → nama Anda (Apple ID) → Langganan → {0} → Batalkan Langganan",
-"무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본": "Gratis: semua kalimat yang sering dipakai, separuh percakapan pemula dasar dan lima percakapan tiap level pemula·menengah·mahir·tertinggi, kurikulum tahap 1, Rasa Bahasa sampai tahap {0}, dasar huruf·pelafalan·akar kata·imbuhan·kosakata"
+"한글 표기 {0}": "Tulisan Hangeul {0}"
 }
 }

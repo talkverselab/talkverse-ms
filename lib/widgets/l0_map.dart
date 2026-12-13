@@ -4,9 +4,9 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart' hide Text;
 
 import '../core/embed_env.dart';
-import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../core/tr_text.dart';
+import '../core/ui_lang.dart';
 import '../services/script_sync.dart';
 
 /// 동네 지도의 장소 하나 — `assets/data/map_places.json`(서버 원고가 있으면 그것). 본보기 = 한국어앱 `features/l0/l0_map.dart`.
@@ -226,7 +226,7 @@ class _Pin extends StatelessWidget {
     final all = total > 0 && done >= total;
     return Semantics(
       button: true,
-      label: tr(place.name),
+      label: UiLang.trUi(place.name),
       child: GestureDetector(
         key: ValueKey('l0-pin-${place.id}'),
         behavior: HitTestBehavior.opaque,
@@ -269,7 +269,7 @@ class _Pin extends StatelessWidget {
                   key: ValueKey('l0-pin-label-${place.id}'),
                   padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
                   decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(8)),
-                  child: Text(tr(place.name), maxLines: 1, style: TextStyle(fontSize: font, height: 1.2, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  child: Text(UiLang.trUi(place.name), maxLines: 1, style: TextStyle(fontSize: font, height: 1.2, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
               ),
             ),
