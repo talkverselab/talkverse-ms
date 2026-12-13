@@ -7,6 +7,7 @@ import 'package:malay_universe/screens/paywall_screen.dart';
 import 'package:malay_universe/services/curriculum_service.dart';
 import 'package:malay_universe/services/dialogue_service.dart';
 import 'package:malay_universe/widgets/lock.dart';
+import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Dialogue _d(String region, {bool free = false}) => Dialogue(id: 'x_$region', region: region, free: free, island: 'life', title: 't', emoji: '', scene: '', speakers: const {}, genders: const {}, expressions: const [], turns: const []);
@@ -16,9 +17,9 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     Purchase.queried.value = false;
     Purchase.plans = const [
-      Plan('lang_id_1m', 1, 3900, listKrw: 5500),
-      Plan('lang_id_3m', 3, 9000, listKrw: 12900),
-      Plan('lang_id_1y', 12, 19900, listKrw: 28500),
+      Plan('lang_ms_1m', 1, 3900, listKrw: 5500),
+      Plan('lang_ms_3m', 3, 9000, listKrw: 12900),
+      Plan('lang_ms_1y', 12, 19900, listKrw: 28500),
       Plan('lang_ms_life', 0, 49000, listKrw: 69900),
       Plan('all_1y', 12, 79000, listKrw: 112900, bundle: true),
       Plan('all_life', 0, 329000, bundle: true),
@@ -30,9 +31,15 @@ void main() {
       t.view.physicalSize = Size(w, 1800);
       t.view.devicePixelRatio = 1;
       addTearDown(t.view.reset);
+      // 상품은 스토어 가격을 받은 것만 보인다 — 가짜 스토어 상품을 넣는다(가격은 스토어 표기 그대로)
+      Purchase.products.value = {
+        for (final p in Purchase.plans) p.id: ProductDetails(id: p.id, title: p.id, description: '', price: 'RM 1.00', rawPrice: 1, currencyCode: 'MYR'),
+      };
+      addTearDown(() => Purchase.products.value = {});
       await t.pumpWidget(const MaterialApp(home: Scaffold(body: PaywallScreen())));
       await t.pump();
       expect(t.takeException(), isNull);
+      expect(find.byKey(const ValueKey('paywall-close')), findsOneWidget); // 닫기(X) 항상
       for (final v in ['1개월', '3개월', '1년', '평생 이용권(서비스 운영 기간 동안)', '종합 패키지 1년 — 모든 언어']) {
         expect(find.text(v), findsOneWidget, reason: v);
       }
@@ -54,6 +61,9 @@ void main() {
     await t.pump();
     expect(find.byKey(const ValueKey('paywall-nostore')), findsOneWidget);
     expect(find.text('닫기'), findsOneWidget);
+    expect(find.text('1개월'), findsNothing); // 상품을 못 받으면 상품 줄·묶음 제목·구매 단추를 숨긴다
+    expect(find.text('종합 패키지 — Talkverse 모든 언어 앱'), findsNothing);
+    expect(find.text('이전 구매 복원'), findsOneWidget);
   });
 
   testWidgets('정규과정에서 연 편도 free 가 없으면 자물쇠 안내', (t) async {

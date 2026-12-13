@@ -423,7 +423,7 @@ class _ControlBar extends StatelessWidget {
     final subs = Row(mainAxisSize: MainAxisSize.min, children: [
       Text(tr('자막'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       const SizedBox(width: 4),
-      chip('Indonesia', true, null, fixed: true),
+      chip('Melayu', true, null, fixed: true),
       chip('단어 뜻', showGloss, onGloss),
       if (hasRd) chip('독음', showRd, onRd),
       chip(UiLang.code == 'ko' ? '한국어' : '한국어 뜻', showKo, onKo),

@@ -306,7 +306,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       builder: (c) => AlertDialog(
         title: const Text('계정을 삭제할까요?'),
         content: const Text(
-            'Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다.'),
+            'Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다. 구독은 계정을 삭제해도 해지되지 않으니 App Store · Google Play 에서 따로 해지해 주세요.'),
         actions: [
           TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('취소')),
           TextButton(onPressed: () => Navigator.pop(c, true), child: const Text('삭제', style: TextStyle(color: Colors.redAccent))),

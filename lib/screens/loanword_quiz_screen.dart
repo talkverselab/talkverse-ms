@@ -7,6 +7,7 @@ import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
+import '../widgets/quit_guard.dart';
 import '../services/tts_service.dart';
 
 /// 외국어에서 온 말(kata serapan) 퀴즈 복습 — 일본어앱 빌드 110 `gairaigo_quiz_screen.dart` 와 같은 꼴(2026-11-18 이식).
@@ -129,7 +130,7 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final qs = _qs;
-    return Scaffold(
+    return QuitGuard(active: qs != null && _i > 0 && _i < qs.length, child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(tr('퀴즈 복습'))),
       body: qs == null
@@ -137,7 +138,7 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
           : _i >= qs.length
               ? _summary(qs.length)
               : _question(qs[_i], qs.length),
-    );
+    ));
   }
 
   Widget _summary(int n) => Center(

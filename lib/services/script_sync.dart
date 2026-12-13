@@ -89,12 +89,16 @@ class ScriptSync {
     }
   }
 
+  /// 받은 원고 파일 자리 — `files/<경로>@<해시>`.
+  String _file(String rel, String hash) => '${_dir!.path}/files/$rel@$hash';
+
   /// 원고 한 파일 — 덮어쓴 것이 있으면 그것, 없으면 앱 안 것. [rel] = `assets/data/` 아래 경로.
   Future<String> load(String rel) async {
     await init();
     if (_over.containsKey(rel) && _dir != null) {
       try {
-        return await File('${_dir!.path}/files/$rel').readAsString();
+        final h = File(_file(rel, _over[rel]!));
+        return await (h.existsSync() ? h : File('${_dir!.path}/files/$rel')).readAsString(); // 옛 판(해시 없는 이름)도 읽는다
       } catch (_) {}
     }
     return utf8.decode((await rootBundle.load(assetPath('assets/data/$rel'))).buffer.asUint8List());
@@ -125,7 +129,7 @@ class ScriptSync {
       final need = <MapEntry<String, String>>[];
       for (final e in files.entries) {
         if (_base[e.key] == e.value) continue; // 앱 안 것과 같다
-        if (_over[e.key] == e.value && await File('${_dir!.path}/files/${e.key}').exists()) {
+        if (_over[e.key] == e.value && (await File(_file(e.key, e.value)).exists() || await File('${_dir!.path}/files/${e.key}').exists())) {
           over[e.key] = e.value; // 이미 받은 판
         } else {
           need.add(e);
@@ -135,7 +139,7 @@ class ScriptSync {
         final text = await (_fetch ?? _get)('$root/${e.key}?v=${e.value}');
         if (text == null || !sha1.convert(utf8.encode(text)).toString().startsWith(e.value)) return false;
         json.decode(text);
-        final f = File('${_dir!.path}/files/${e.key}');
+        final f = File(_file(e.key, e.value)); // 판마다 다른 이름 — 받는 도중 앱이 꺼져도 옛 목록이 가리키는 옛 파일은 그대로(외부 리뷰 12-13)
         await f.parent.create(recursive: true);
         final tmp = File('${f.path}.tmp');
         await tmp.writeAsString(text, flush: true);
@@ -152,10 +156,13 @@ class ScriptSync {
       }
       final removed = {for (final p in _base.keys) if (!files.containsKey(p)) p};
       await File('${_dir!.path}/state.json').writeAsString(json.encode({'rev': r, 'files': over, 'removed': removed.toList()}), flush: true);
-      for (final p in _over.keys.where((p) => !over.containsKey(p))) {
-        try {
-          await File('${_dir!.path}/files/$p').delete();
-        } catch (_) {}
+      // 새 목록을 쓴 뒤에만 옛 판을 지운다(바뀐 파일의 옛 해시 이름·해시 없는 옛 이름 포함)
+      for (final e in _over.entries.where((e) => over[e.key] != e.value)) {
+        for (final f in [_file(e.key, e.value), '${_dir!.path}/files/${e.key}']) {
+          try {
+            await File(f).delete();
+          } catch (_) {}
+        }
       }
       rev = r;
       _over = over;
@@ -172,7 +179,7 @@ class ScriptSync {
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
     try {
       final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-id/0.1');
+      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-ms/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
       return await res.transform(utf8.decoder).join();

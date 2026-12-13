@@ -6,6 +6,7 @@ import '../core/constants.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/curriculum_service.dart';
 import '../services/dialogue_service.dart';
 import '../widgets/indo_decor.dart';
 import 'about_screen.dart';
@@ -168,7 +169,15 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                     ),
-                    const StreakChip(days: 1),
+                    // 연속 학습 일수 — 커리큘럼 기록(외부 리뷰 12-13: 늘 1 이던 것). 0 이면 칩을 숨긴다.
+                    ValueListenableBuilder<int>(
+                      valueListenable: CurriculumService.instance.changed,
+                      builder: (_, _, _) {
+                        final cs = CurriculumService.instance;
+                        final n = cs.state.streakShown(cs.today);
+                        return n > 0 ? StreakChip(days: n) : const SizedBox.shrink();
+                      },
+                    ),
                     const SizedBox(width: 8),
                     Container(
                       width: 36,
@@ -397,6 +406,7 @@ class _HomeTodayCutState extends State<_HomeTodayCut> {
   void initState() {
     super.initState();
     DialogueService.instance.ensureLoaded().then((_) => mounted ? setState(() => _loaded = true) : null);
+    CurriculumService.instance.ensureLoaded().then((_) => CurriculumService.instance.changed.value++); // 홈 연속 학습 칩이 저장된 기록을 읽게
   }
 
   // const 로 두면 불러온 뒤에도 다시 그려지지 않는다 → 불러온 상태를 키로

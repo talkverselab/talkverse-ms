@@ -5,6 +5,7 @@ import 'screens/sense_course_screen.dart';
 
 import 'core/constants.dart';
 import 'core/embed_env.dart';
+import 'core/platform.dart';
 import 'core/theme.dart';
 import 'core/ui_lang.dart';
 import 'screens/ui_lang_select_screen.dart';
@@ -22,6 +23,9 @@ import 'services/content_sync.dart';
 import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
 import 'services/usage.dart';
+import 'services/audio_service.dart';
+import 'services/tts_service.dart';
+import 'services/dialogue_audio.dart';
 
 export 'core/embed_env.dart' show embedded;
 
@@ -52,6 +56,7 @@ Future<void> embedInit({bool standalone = false}) async {
   await Entitlement.load();
   await LearnerPrefs.load();
   await AchievementService.instance.load();
+  WidgetsBinding.instance.addObserver(_StopSoundOnPause()); // 앱이 뒤로 가면 소리를 멈춘다(외부 리뷰 12-13, 영상은 video_player 가 스스로 멈춤)
   Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Purchase.ownStream = standalone; // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다
@@ -77,7 +82,12 @@ Future<void> embedInit({bool standalone = false}) async {
   // 그림(단어 그림·장면 컷)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final view = WidgetsBinding.instance.platformDispatcher.views.first;
   final large = view.physicalSize.shortestSide / view.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: large, female: LearnerPrefs.isFemale);
+  // 그림 목록은 10초까지만 기다리고, 오류가 나도 앱을 연다(외부 리뷰 12-13 — 느린 망에서 시작 화면에 멈추던 것). 못 받으면 다음에 켤 때 다시.
+  try {
+    _syncFirst = await ContentSync.instance.init(large: large, female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 10));
+  } catch (_) {
+    _syncFirst = false;
+  }
 }
 
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 → 설정 맨 위에 「다른 언어 배우기」.
@@ -102,6 +112,7 @@ class IndoUniverseApp extends StatelessWidget {
         theme: AppTheme.light(),
         darkTheme: AppTheme.dark(),
         themeMode: ThemeMode.light,
+        builder: (c, child) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink()), // 듀오 옆 상태 표시줄·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
         home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
       ),
     );
@@ -118,4 +129,15 @@ class _FirstLang extends StatefulWidget {
 class _FirstLangState extends State<_FirstLang> {
   @override
   Widget build(BuildContext context) => UiLang.chosen ? const MainScreen() : UiLangSelectScreen(onDone: () => setState(() {}));
+}
+
+/// 앱이 뒤로 갈 때(홈 버튼·다른 앱) 회화 음성·TTS·효과음을 멈춘다.
+class _StopSoundOnPause with WidgetsBindingObserver {
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.paused && state != AppLifecycleState.hidden) return;
+    DialogueAudio.instance.stop().ignore();
+    TtsService.instance.stop().ignore();
+    AudioService.instance.stop().ignore();
+  }
 }

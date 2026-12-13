@@ -96,6 +96,13 @@ def main():
             for k in ('title', 'desc'):
                 v = st.get(k)
                 if isinstance(v, str) and HAN.search(v): S.setdefault(v, Path(p).name)
+    # L0 상황 묶음 제목·동네 지도 장소 이름 — 코드 밖 문구(uk L0_MAP_GUIDE 12-13, 장소 이름은 화면 언어로)
+    for rel, arr, k in (('assets/data/sentences/id_l0_bundles.json', 'sets', 'title'), ('assets/data/map_places.json', 'places', 'name')):
+        f = ROOT / rel
+        if f.exists():
+            for it in json.loads(f.read_text(encoding='utf-8')).get(arr, []):
+                v = it.get(k)
+                if isinstance(v, str) and HAN.search(v): S.setdefault(v, f.name)
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

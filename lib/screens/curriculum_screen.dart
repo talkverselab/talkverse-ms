@@ -9,6 +9,7 @@ import '../services/curriculum_service.dart';
 import '../services/usage.dart';
 import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
+import '../widgets/quit_guard.dart';
 import '../widgets/indo_decor.dart';
 import '../widgets/lock.dart';
 
@@ -646,7 +647,7 @@ class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final done = _i >= qs.length;
-    return Scaffold(
+    return QuitGuard(active: _i > 0 && !done, child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(widget.title, style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15))),
       body: Padding(
@@ -657,7 +658,7 @@ class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
                 ? _end(trf('{0}문제 중 {1}개 맞힘 · {2}점', [qs.length, _correct, scorePercent(_correct, qs.length)]))
                 : _question(qs[_i]),
       ),
-    );
+    ));
   }
 
   Widget _end(String msg) => Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.stretch, children: [

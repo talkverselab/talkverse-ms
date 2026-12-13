@@ -1,5 +1,10 @@
+import 'dart:io';
+
 import 'package:drift/drift.dart';
 import 'package:drift_flutter/drift_flutter.dart';
+import 'package:path_provider/path_provider.dart';
+
+import '../../core/embed_env.dart';
 
 part 'app_database.g.dart';
 
@@ -131,6 +136,24 @@ class AppDatabase extends _$AppDatabase {
   int get schemaVersion => 1;
 
   static QueryExecutor _openConnection() {
-    return driftDatabase(name: 'indo_universe');
+    // 인도네시아어앱과 DB 이름이 같았다(indo_universe) — 통합 앱에서 서로 덮지 않게 malay_universe 로(외부 리뷰 12-13).
+    return driftDatabase(name: 'malay_universe', native: DriftNativeOptions(databaseDirectory: _dbDir));
+  }
+
+  /// 단독 앱에 남은 옛 파일(indo_universe.sqlite·-wal·-shm)을 새 이름으로 옮긴다. 통합 앱의 옛 파일은 인도네시아어 것일 수 있어 건드리지 않는다.
+  static Future<Directory> _dbDir() async {
+    final d = await getApplicationDocumentsDirectory();
+    if (embedded) return d;
+    try {
+      final neu = File('${d.path}/malay_universe.sqlite');
+      final old = File('${d.path}/indo_universe.sqlite');
+      if (!neu.existsSync() && old.existsSync()) {
+        for (final ext in const ['', '-wal', '-shm']) {
+          final f = File('${d.path}/indo_universe.sqlite$ext');
+          if (f.existsSync()) f.renameSync('${d.path}/malay_universe.sqlite$ext');
+        }
+      }
+    } catch (_) {}
+    return d;
   }
 }
