@@ -17,7 +17,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parents[2]
 I = R / 'data/i18n'
-CODES = ['en', 'ja', 'zh-Hant', 'es', 'th', 'vi', 'id', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'pt', 'de', 'fr', 'it', 'nl']
+CODES = ['en', 'ja', 'zh-Hant', 'es', 'th', 'vi', 'id', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'pt', 'de', 'fr', 'it', 'nl', 'zh-Hans', 'ru', 'tr', 'pl', 'hu', 'el', 'ar', 'fa']
 N = 400
 SHARED = Path.home() / 'talkverse/_shared/menu/shared'
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')

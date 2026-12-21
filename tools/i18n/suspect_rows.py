@@ -14,7 +14,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parents[2]
 I = R / 'data/i18n'
-CODES = ['en', 'ja', 'zh-Hant', 'es', 'th', 'vi', 'id', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'pt', 'de', 'fr', 'it', 'nl']
+CODES = ['en', 'ja', 'zh-Hant', 'es', 'th', 'vi', 'id', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'pt', 'de', 'fr', 'it', 'nl', 'zh-Hans', 'ru', 'tr', 'pl', 'hu', 'el', 'ar', 'fa']
 NEW_UI = ['그림을 내려받는 중', '매월 자동 갱신 · 언제든 해지', '매년 자동 갱신 · 언제든 해지']
 Q = '「」『』“”"\'‘’«»„‹›《》 '
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
