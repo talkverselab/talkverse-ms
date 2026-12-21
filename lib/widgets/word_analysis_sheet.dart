@@ -58,7 +58,7 @@ class WordAnalysisSheet extends StatelessWidget {
                   style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: segs[i].isRoot ? AppColors.ai : AppColors.beni),
                 ),
               ],
-              const Text('→', style: TextStyle(fontSize: 20, color: AppColors.muted)),
+              Text(arrowFwd, style: const TextStyle(fontSize: 20, color: AppColors.muted)), // RTL 화면에서는 줄 차례가 거꾸로라 ←(12-21)
             ],
             Text(word, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi)),
             if (meaning != null && meaning.isNotEmpty) Text('($meaning)', style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
