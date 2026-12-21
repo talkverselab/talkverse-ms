@@ -1,0 +1,80 @@
+{
+ "ep": "l1_11",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Nadia, katanya kau tengah sakit?",
+     "Nadia, katanya kau tengah sakit?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Ya, demam aku naik dari malam tadi.",
+     "Ya, demam aku naik dari malam tadi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Dah makan ubat? Berehat tau.",
+     "Dah makan ubat? Berehat tau."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Dah, tapi kerja aku masih banyak.",
+     "Dah, tapi kerja aku masih banyak."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Kerja tu nanti je, supaya cepat sembuh.",
+     "Kerja tu nanti je, supaya cepat sembuh."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Aku gembira kau ingat aku.",
+     "Aku gembira kau ingat aku."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mestilah. Eh, kenapa kau masih online?",
+     "Mestilah. Eh, kenapa kau masih online?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Kantoi lah. Ya, aku tidur.",
+     "Kantoi lah. Ya, aku tidur."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_31",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Amir, tolong semak ayat aku ni.",
+     "Amir, tolong semak ayat aku ni."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Boleh. Ayat tu pasal apa?",
+     "Boleh. Ayat tu pasal apa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Pasal pagi aku. Aku bangun rumah setiap pagi.",
+     "Pasal pagi aku. Aku bangun rumah setiap pagi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Hebat! Setiap pagi bina rumah baru?",
+     "Hebat! Setiap pagi bina rumah baru?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Hah? Maksud aku bangun tidur di rumah.",
+     "Hah? Maksud aku bangun tidur di rumah."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Oh, sepatutnya bangun di rumah.",
+     "Oh, sepatutnya bangun di rumah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, malu sangat aku.",
+     "Aduh, malu sangat aku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Padahal aku nak beli rumah tu, tau.",
+     "Padahal aku nak beli rumah tu, tau."
+    ]
+   ]
+  }
+ }
+}

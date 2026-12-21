@@ -1,0 +1,80 @@
+{
+ "ep": "l1_12",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu, makan tengah hari apa ni?",
+     "Ayu, makan tengah hari apa ni?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Kopi je. Dompet aku tertinggal kat rumah.",
+     "Kopi je. Dompet aku tertinggal kat rumah."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, macam mana boleh lupa dompet?",
+     "Eh, macam mana boleh lupa dompet?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Tadi pagi kelam-kabut. Kau makan apa?",
+     "Tadi pagi kelam-kabut. Kau makan apa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Mi goreng. Rasanya sedap gila.",
+     "Mi goreng. Rasanya sedap gila."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jangan cerita, aku makin lapar.",
+     "Jangan cerita, aku makin lapar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Eh, akhirnya kawan aku belanja mi bebola!",
+     "Eh, akhirnya kawan aku belanja mi bebola!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Esok lupa dompet lagi lah.",
+     "Esok lupa dompet lagi lah."
+    ]
+   ]
+  }
+ }
+}

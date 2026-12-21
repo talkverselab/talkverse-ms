@@ -1,0 +1,143 @@
+{
+ "ep": "l3_32",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Mak Cik, alas meja batik ni berapa harganya?",
+     "Mak Cik, alas meja batik ni berapa harganya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Yang besar tu tujuh puluh lima ringgit, Kak.",
+     "Yang besar tu tujuh puluh lima ringgit, Kak."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Wah, mahal, Mak Cik. Boleh kurang tak?",
+     "Wah, mahal, Mak Cik. Boleh kurang tak?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Ni batik tulis, Kak, bukan cetakan kilang.",
+     "Ni batik tulis, Kak, bukan cetakan kilang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Empat puluh lima ringgit, ya, Mak Cik? Saya masih pelajar.",
+     "Empat puluh lima ringgit, ya, Mak Cik? Saya masih pelajar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Aduh, belum balik modal tu, Kak.",
+     "Aduh, belum balik modal tu, Kak."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Lima puluh ringgit lah, Mak Cik, saya tak tawar lagi.",
+     "Lima puluh ringgit lah, Mak Cik, saya tak tawar lagi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kakak ni pembeli pertama yang datang hari ni, tau.",
+     "Kakak ni pembeli pertama yang datang hari ni, tau."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Habis, Mak Cik? Jadi tak boleh, ya?",
+     "Habis, Mak Cik? Jadi tak boleh, ya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Sebab itulah, buat penglaris Mak Cik bagi empat puluh ringgit.",
+     "Sebab itulah, buat penglaris Mak Cik bagi empat puluh ringgit."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kenapa pula lebih murah daripada tawaran saya?",
+     "Eh, kenapa pula lebih murah daripada tawaran saya?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Kakak tawar dengan sopan, Mak Cik jadi gembira.",
+     "Kakak tawar dengan sopan, Mak Cik jadi gembira."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Kalau macam tu saya ambil dua, Mak Cik, satu untuk kawan.",
+     "Kalau macam tu saya ambil dua, Mak Cik, satu untuk kawan."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Nah, intipatinya memang itu, Kak.",
+     "Nah, intipatinya memang itu, Kak."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Wah, rupa-rupanya saya yang kena jurus Mak Cik.",
+     "Wah, rupa-rupanya saya yang kena jurus Mak Cik."
+    ]
+   ]
+  }
+ }
+}

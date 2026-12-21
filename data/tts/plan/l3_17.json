@@ -1,0 +1,152 @@
+{
+ "ep": "l3_17",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Cuti umum minggu depan kita pergi pantai je, jom.",
+     "Cuti umum minggu depan kita pergi pantai je, jom."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Pantai lagi? Gunung lah. Udara sejuk, pemandangan pun hebat.",
+     "Pantai lagi? Gunung lah. Udara sejuk, pemandangan pun hebat."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Gunung penat, Amir. Kat pantai tinggal duduk, minum kelapa muda.",
+     "Gunung penat, Amir. Kat pantai tinggal duduk, minum kelapa muda."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Kat pantai panas, pasir masuk merata-rata.",
+     "Kat pantai panas, pasir masuk merata-rata."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Sejarah membuktikan, kali terakhir naik gunung kau panik tengok kabus.",
+     "Sejarah membuktikan, kali terakhir naik gunung kau panik tengok kabus."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu bukan panik, tu berwaspada. Jangan marah lah.",
+     "Tu bukan panik, tu berwaspada. Jangan marah lah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Siapa yang marah? Aku cuma cakap fakta.",
+     "Siapa yang marah? Aku cuma cakap fakta."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Okey, jujur je. Kenapa kau sampai tak nak ke gunung?",
+     "Okey, jujur je. Kenapa kau sampai tak nak ke gunung?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Sebenarnya, aku takut ketinggian.",
+     "Sebenarnya, aku takut ketinggian."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, serius? Kenapa baru cakap sekarang?",
+     "Eh, serius? Kenapa baru cakap sekarang?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Malu. Sekarang giliran kau, kenapa anti sangat dengan pantai?",
+     "Malu. Sekarang giliran kau, kenapa anti sangat dengan pantai?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aku tak reti berenang.",
+     "Aku tak reti berenang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Alamak. Jadi dari tadi kita bergaduh gara-gara sama-sama takut?",
+     "Alamak. Jadi dari tadi kita bergaduh gara-gara sama-sama takut?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Rasanya ya. Okeylah, kita cari tasik je.",
+     "Rasanya ya. Okeylah, kita cari tasik je."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tasik? Ada air, dan biasanya kat gunung, Amir.",
+     "Tasik? Ada air, dan biasanya kat gunung, Amir."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh. Duduk rumah je lah.",
+     "Aduh. Duduk rumah je lah."
+    ]
+   ]
+  }
+ }
+}

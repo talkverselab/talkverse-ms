@@ -1,0 +1,152 @@
+{
+ "ep": "l3_26",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu, malam Sabtu kau ada program tak?",
+     "Ayu, malam Sabtu kau ada program tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Kosong je, kenapa, ada apa?",
+     "Kosong je, kenapa, ada apa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku baru pindah, nak buat kenduri kecil-kecilan.",
+     "Aku baru pindah, nak buat kenduri kecil-kecilan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Wah, tahniah! Aku bawa apa, ni?",
+     "Wah, tahniah! Aku bawa apa, ni?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Tak payah susah-susah, bawa diri je dah cukup.",
+     "Tak payah susah-susah, bawa diri je dah cukup."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Mana boleh, sekurang-kurangnya aku bawa bunga untuk ruang tamu.",
+     "Mana boleh, sekurang-kurangnya aku bawa bunga untuk ruang tamu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Makanannya resipi ciptaan aku sendiri, jangan terkejut, tau.",
+     "Makanannya resipi ciptaan aku sendiri, jangan terkejut, tau."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Aduh, kau kan bermusuh dengan dapur.",
+     "Aduh, kau kan bermusuh dengan dapur."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Sekarang dah berbaik, jangan risau.",
+     "Sekarang dah berbaik, jangan risau."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Majlis bubar pukul berapa? Aku tak boleh balik lewat malam.",
+     "Majlis bubar pukul berapa? Aku tak boleh balik lewat malam."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Pukul sembilan pun dah habis.",
+     "Pukul sembilan pun dah habis."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Okey, lepas tu alamatnya kat mana?",
+     "Okey, lepas tu alamatnya kat mana?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Dari kedai serbaneka terus je, rumah pagar hijau nombor tujuh.",
+     "Dari kedai serbaneka terus je, rumah pagar hijau nombor tujuh."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Pagar hijau nombor tujuh? Tu betul-betul sebelah rumah aku!",
+     "Pagar hijau nombor tujuh? Tu betul-betul sebelah rumah aku!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Jadi kita jiran sekarang?",
+     "Serius? Jadi kita jiran sekarang?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Ya, bunganya aku hulur je lalu pagar.",
+     "Ya, bunganya aku hulur je lalu pagar."
+    ]
+   ]
+  }
+ }
+}

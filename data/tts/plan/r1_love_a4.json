@@ -8,7 +8,8 @@
    "segs": [
     [
      "neutral",
-     "Kamu nonton dengan siapa sih?"
+     "Kau tengok dengan siapa?",
+     "Kau tengok dengan siapa?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Sendiri saja. Kamu?"
+     "Sorang je. Kau?",
+     "Sorang je. Kau?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "shy",
-     "Aku juga. Ayo nonton bareng dong."
+     "Aku pun. Jom tengok sama-sama.",
+     "Aku pun. Jom tengok sama-sama."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "surprised",
-     "Hai, kalian! Raka, Nadia, Dimas?"
+     "Hai, korang! Amir, Nadia, Hafiz?",
+     "Hai, korang! Amir, Nadia, Hafiz?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Kenapa mereka semua di sini sih? Gila banget!"
+     "Kenapa diorang semua ada kat sini? Gila betul!",
+     "Kenapa diorang semua ada kat sini? Gila betul!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "amused",
-     "Kebetulan sekali, ya."
+     "Kebetulan sangat, kan.",
+     "Kebetulan sangat, kan."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "annoyed",
-     "Aku tak mau nonton dengan lima orang."
+     "Aku tak nak tengok dengan lima orang.",
+     "Aku tak nak tengok dengan lima orang."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "shy",
-     "Jadi aku dan kamu saja?"
+     "Jadi aku dan kau je?",
+     "Jadi aku dan kau je?"
     ]
    ]
   }

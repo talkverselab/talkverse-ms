@@ -1,0 +1,116 @@
+{
+ "ep": "l2_25",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ayu, tunggu! Jangan jalan laju-laju lah.",
+     "Ayu, tunggu! Jangan jalan laju-laju lah."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Awak sendiri yang cakap aku lambat tadi.",
+     "Awak sendiri yang cakap aku lambat tadi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Tu gurauan je! Otak aku memang suka lambat berfikir.",
+     "Tu gurauan je! Otak aku memang suka lambat berfikir."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Gurauan awak teruk. Aku tengah penat, tau.",
+     "Gurauan awak teruk. Aku tengah penat, tau."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Maaf. Awak baru lepas mesyuarat lapan jam tadi ya?",
+     "Maaf. Awak baru lepas mesyuarat lapan jam tadi ya?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Ya. Lepas tu pasangan aku kata aku lambat. Lengkaplah hari ni.",
+     "Ya. Lepas tu pasangan aku kata aku lambat. Lengkaplah hari ni."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Aku salah. Mari, beg tu aku yang bawa.",
+     "Aku salah. Mari, beg tu aku yang bawa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Tak payah kejar aku. Aku boleh buat sendiri.",
+     "Tak payah kejar aku. Aku boleh buat sendiri."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Aku akan kejar terus, sampai awak senyum.",
+     "Aku akan kejar terus, sampai awak senyum."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jiwang karat. Usaha awak gagal, aku masih geram.",
+     "Jiwang karat. Usaha awak gagal, aku masih geram."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau aiskrim coklat, masih gagal juga?",
+     "Kalau aiskrim coklat, masih gagal juga?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Dua mangkuk ya. Baru aku fikir-fikir semula.",
+     "Dua mangkuk ya. Baru aku fikir-fikir semula."
+    ]
+   ]
+  }
+ }
+}

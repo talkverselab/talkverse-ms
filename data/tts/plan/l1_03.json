@@ -1,0 +1,80 @@
+{
+ "ep": "l1_03",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Nadia sekarang tinggal di mana?",
+     "Nadia sekarang tinggal di mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Di Kuala Lumpur. Tengah dalam perjalanan ni.",
+     "Di Kuala Lumpur. Tengah dalam perjalanan ni."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sekarang kat sana pukul berapa?",
+     "Sekarang kat sana pukul berapa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Pukul tujuh malam, baru balik dari pejabat.",
+     "Pukul tujuh malam, baru balik dari pejabat."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Balik seorang? Hati-hati ya.",
+     "Balik seorang? Hati-hati ya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Ya, terima kasih. Eh, tunggu sebentar!",
+     "Ya, terima kasih. Eh, tunggu sebentar!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Alamak, saya terlepas perhentian bas!",
+     "Alamak, saya terlepas perhentian bas!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Jom, turun dulu je, nanti sembang lagi.",
+     "Jom, turun dulu je, nanti sembang lagi."
+    ]
+   ]
+  }
+ }
+}

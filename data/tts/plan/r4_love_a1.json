@@ -1,14 +1,15 @@
 {
  "ep": "r4_love_a1",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Besok kita resmi jadi suami istri, masih nggak percaya."
+     "Esok kita rasmi jadi suami isteri, masih tak percaya.",
+     "Esok kita rasmi jadi suami isteri, masih tak percaya."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Amplop tua itu apa?"
+     "Sampul surat lama tu apa?",
+     "Sampul surat lama tu apa?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "shy",
-     "Surat yang aku tulis hari pertama ketemu."
+     "Surat yang aku tulis hari pertama kita jumpa.",
+     "Surat yang aku tulis hari pertama kita jumpa."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "surprised",
-     "Hari itu cuma ngobrol lima menit di halte."
+     "Hari tu cuma sembang lima minit kat perhentian bas.",
+     "Hari tu cuma sembang lima minit kat perhentian bas."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "shy",
-     "Lima menit cukup buat nulis tiga lembar."
+     "Lima minit cukup untuk tulis tiga helai.",
+     "Lima minit cukup untuk tulis tiga helai."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "gentle",
-     "Kenapa nggak pernah dikasih?"
+     "Kenapa tak pernah bagi?",
+     "Kenapa tak pernah bagi?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "flustered",
-     "Terlalu jujur, takut kamu kabur."
+     "Terlalu jujur, takut awak lari.",
+     "Terlalu jujur, takut awak lari."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "teasing",
-     "Sekarang nggak bisa kabur lagi."
+     "Sekarang dah tak boleh lari lagi.",
+     "Sekarang dah tak boleh lari lagi."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "worried",
-     "Malam ini aku bacain yang terakhir."
+     "Malam ni aku bacakan yang terakhir.",
+     "Malam ni aku bacakan yang terakhir."
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "gentle",
-     "Aku dengerin."
+     "Aku dengar.",
+     "Aku dengar."
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "gentle",
-     "Seandainya besok naik bus yang sama, aku nikah."
+     "Seandainya esok naik bas yang sama, aku kahwin.",
+     "Seandainya esok naik bas yang sama, aku kahwin."
     ]
    ]
   },
@@ -96,6 +107,7 @@
    "segs": [
     [
      "gentle",
+     "Tak pernah kusangka aku benar-benar naik lagi.",
      "Tak pernah kusangka aku benar-benar naik lagi."
     ]
    ]
@@ -104,7 +116,8 @@
    "segs": [
     [
      "gentle",
-     "Aku nunggu di halte dari subuh."
+     "Aku tunggu kat perhentian bas dari subuh.",
+     "Aku tunggu kat perhentian bas dari subuh."
     ]
    ]
   },
@@ -112,7 +125,8 @@
    "segs": [
     [
      "surprised",
-     "Bukan kebetulan ya?"
+     "Bukan kebetulan kan?",
+     "Bukan kebetulan kan?"
     ]
    ]
   },
@@ -120,7 +134,8 @@
    "segs": [
     [
      "gentle",
-     "Besok aku nunggu lagi di ujung lorong."
+     "Esok aku tunggu lagi kat hujung lorong.",
+     "Esok aku tunggu lagi kat hujung lorong."
     ]
    ]
   }

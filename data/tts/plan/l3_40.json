@@ -1,0 +1,152 @@
+{
+ "ep": "l3_40",
+ "cast": {
+  "B": "rosnah"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, {name}, baru balik pukul segini?",
+     "Eh, {name}, baru balik pukul segini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, Mak Cik Rosnah! Maaf, Mak Cik, saya naik tangga perlahan-lahan.",
+     "Eh, Mak Cik Rosnah! Maaf, Mak Cik, saya naik tangga perlahan-lahan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Dah pukul satu pagi, awak dari mana je?",
+     "Dah pukul satu pagi, awak dari mana je?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Kerja lebih masa, Mak Cik, lepas tu terlepas bas terakhir.",
+     "Kerja lebih masa, Mak Cik, lepas tu terlepas bas terakhir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Kenapa tak beri khabar? Mak Cik kan risau.",
+     "Kenapa tak beri khabar? Mak Cik kan risau."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Bateri saya habis, Mak Cik, saya pun bengang dengan diri sendiri.",
+     "Bateri saya habis, Mak Cik, saya pun bengang dengan diri sendiri."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Tak apalah, yang penting awak selamat sampai rumah.",
+     "Tak apalah, yang penting awak selamat sampai rumah."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tapi Mak Cik sendiri pun belum tidur?",
+     "Tapi Mak Cik sendiri pun belum tidur?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Mak Cik… baru lepas tengok drama, yang suami dia curang tu.",
+     "Mak Cik, baru lepas tengok drama, yang suami dia curang tu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Lepas tu yang dalam tangan Mak Cik tu murtabak manis, kan?",
+     "Lepas tu yang dalam tangan Mak Cik tu murtabak manis, kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Shh, jangan kuat-kuat, doktor larang Mak Cik makan manis.",
+     "Shh, jangan kuat-kuat, doktor larang Mak Cik makan manis."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Wah, jadi kita sama-sama kantoi, ni.",
+     "Wah, jadi kita sama-sama kantoi, ni."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Macam ni je, kita berdamai, awak tak nampak apa-apa.",
+     "Macam ni je, kita berdamai, awak tak nampak apa-apa."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Damai ada syaratnya, Mak Cik, saya lapar gila.",
+     "Damai ada syaratnya, Mak Cik, saya lapar gila."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Pandai awak. Ambil dua potong, lepas tu tidur.",
+     "Pandai awak. Ambil dua potong, lepas tu tidur."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Tiga, Mak Cik, supaya damai ni tahan lama.",
+     "Tiga, Mak Cik, supaya damai ni tahan lama."
+    ]
+   ]
+  }
+ }
+}

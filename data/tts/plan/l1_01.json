@@ -1,0 +1,80 @@
+{
+ "ep": "l1_01",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hai {name}, salam perkenalan!",
+     "Hai {name}, salam perkenalan!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Helo Ayu, gembira berkenalan dengan awak juga.",
+     "Helo Ayu, gembira berkenalan dengan awak juga."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Bahasa Melayu awak dah bagus sangat!",
+     "Bahasa Melayu awak dah bagus sangat!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Terima kasih, tapi banyak lagi saya tak faham.",
+     "Terima kasih, tapi banyak lagi saya tak faham."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Tak apa, belajar perlahan-lahan je.",
+     "Tak apa, belajar perlahan-lahan je."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Eh ya, Ayu tu maksudnya cantik, kan?",
+     "Eh ya, Ayu tu maksudnya cantik, kan?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Macam mana awak tahu? Saya makin malu.",
+     "Macam mana awak tahu? Saya makin malu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Rupa-rupanya isi kamus tu betul.",
+     "Rupa-rupanya isi kamus tu betul."
+    ]
+   ]
+  }
+ }
+}

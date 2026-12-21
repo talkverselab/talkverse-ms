@@ -1,0 +1,80 @@
+{
+ "ep": "l1_41",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat tengah hari, saya ingin mengubah pesanan saya.",
+     "Selamat tengah hari, saya ingin mengubah pesanan saya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Baik. Adakah anda ingin mengubah alamatnya?",
+     "Baik. Adakah anda ingin mengubah alamatnya?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Betul. Bagaimana caranya, jika boleh tahu?",
+     "Betul. Bagaimana caranya, jika boleh tahu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Sila tunggu, saya sedang menyemak pesanan anda.",
+     "Sila tunggu, saya sedang menyemak pesanan anda."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Itu hadiah, mohon hantar kepada ibu saya.",
+     "Itu hadiah, mohon hantar kepada ibu saya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Maaf, bungkusan anda sedang dihantar oleh kurier sekarang.",
+     "Maaf, bungkusan anda sedang dihantar oleh kurier sekarang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Aduh! Dihantar ke alamat yang mana?",
+     "Aduh! Dihantar ke alamat yang mana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ke alamat ibu anda.",
+     "Ke alamat ibu anda."
+    ]
+   ]
+  }
+ }
+}

@@ -8,7 +8,8 @@
    "segs": [
     [
      "excited",
-     "Eh, dia bilang \"Kau milikku!\""
+     "Eh, dia kata \"Kau milikku!\"",
+     "Eh, dia kata Kau milikku!"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "amused",
-     "Seperti drama saja sih."
+     "Macam dalam drama je lah.",
+     "Macam dalam drama je lah."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "teasing",
-     "Coba kamu bilang gitu dong."
+     "Cuba kau cakap macam tu.",
+     "Cuba kau cakap macam tu."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "shy",
-     "Kau milikku... gitu?"
+     "Kau milikku... macam tu?",
+     "Kau milikku, macam tu?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "excited",
-     "Aduh, jantungku meledak banget!"
+     "Aduh, jantung aku nak meletup!",
+     "Aduh, jantung aku nak meletup!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Meledak? Mau ke dokter?"
+     "Meletup? Nak jumpa doktor?",
+     "Meletup? Nak jumpa doktor?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "annoyed",
-     "Bukan sakit, bodoh. Diamlah, nonton saja!"
+     "Bukan sakit, bodoh. Diamlah, tengok je!",
+     "Bukan sakit, bodoh. Diamlah, tengok je!"
     ]
    ]
   }

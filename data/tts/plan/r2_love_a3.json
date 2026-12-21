@@ -1,14 +1,15 @@
 {
  "ep": "r2_love_a3",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "cheerful",
-     "Soto di sini paling enak di Jakarta"
+     "Soto di sini paling sedap di Kuala Lumpur",
+     "Soto di sini paling sedap di Kuala Lumpur."
     ]
    ]
   },
@@ -16,6 +17,7 @@
    "segs": [
     [
      "neutral",
+     "Sering ke sini ya?",
      "Sering ke sini ya?"
     ]
    ]
@@ -24,7 +26,8 @@
    "segs": [
     [
      "worried",
-     "Pesan apa? Mau saya pilih?"
+     "Nak pesan apa? Mahu saya pilihkan?",
+     "Nak pesan apa? Mahu saya pilihkan?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "shy",
-     "Rekomendasi kamu aja"
+     "Cadangan awak je",
+     "Cadangan awak je."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "neutral",
-     "Yang ini tanpa seledri ya"
+     "Yang ni tanpa daun sup ya",
+     "Yang ni tanpa daun sup ya."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Kok tahu saya nggak suka seledri?"
+     "Macam mana tahu saya tak suka daun sup?",
+     "Macam mana tahu saya tak suka daun sup?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "shy",
-     "Lihat di kantin, selalu dipisah"
+     "Nampak kat kantin, awak selalu asingkan",
+     "Nampak kat kantin, awak selalu asingkan."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "neutral",
-     "Ibu di sana terus lihat kita"
+     "Mak cik kat sana asyik tengok kita",
+     "Mak cik kat sana asyik tengok kita."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "flustered",
-     "Itu mama saya, ini warungnya"
+     "Itu mak saya, ini kedai makan kami",
+     "Itu mak saya, ini kedai makan kami."
     ]
    ]
   }

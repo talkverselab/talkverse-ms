@@ -1,0 +1,152 @@
+{
+ "ep": "l3_43",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Rilek je. Keluarga aku keluarga Islam biasa, semua mesra.",
+     "Rilek je. Keluarga aku keluarga Islam biasa, semua mesra."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Aku berdebar-debar. Aku nak panggil orang tua kau apa?",
+     "Aku berdebar-debar. Aku nak panggil orang tua kau apa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Panggil Abi dan Ummi je, macam aku.",
+     "Panggil Abi dan Ummi je, macam aku."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Abi dan Ummi. Ingatkan kau cakap bapak dengan mak.",
+     "Abi dan Ummi. Ingatkan kau cakap bapak dengan mak."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Tu kalau dengan kawan. Kat rumah, bapak aku jadi Abi.",
+     "Tu kalau dengan kawan. Kat rumah, bapak aku jadi Abi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Rumah kau nyaman, ya. Halaman luas gila.",
+     "Rumah kau nyaman, ya. Halaman luas gila."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Abi suka tanaman. Dulu dia kerja di kapal, jadi rindu tanah.",
+     "Abi suka tanaman. Dulu dia kerja di kapal, jadi rindu tanah."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Kerja di kapal? Jadi kapten?",
+     "Kerja di kapal? Jadi kapten?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Bukan, jaga bar jus di kapal persiaran. Sebab tu jusnya sedap.",
+     "Bukan, jaga bar jus di kapal persiaran. Sebab tu jusnya sedap."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Hebat. Lepas tu Ummi macam mana, katanya baru lepas pembedahan?",
+     "Hebat. Lepas tu Ummi macam mana, katanya baru lepas pembedahan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Dah sihat. Sebulan ni aku yang jaga Ummi kat rumah.",
+     "Dah sihat. Sebulan ni aku yang jaga Ummi kat rumah."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Patutlah Ummi cakap kat telefon, anak dia baik dan kacak.",
+     "Patutlah Ummi cakap kat telefon, anak dia baik dan kacak."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Tu Ummi je yang cakap. Ni, minum dulu jus ni.",
+     "Tu Ummi je yang cakap. Ni, minum dulu jus ni."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Terima kasih. Eh, pak cik yang pakai songkok tu siapa?",
+     "Terima kasih. Eh, pak cik yang pakai songkok tu siapa?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Tu Ustaz Hasan, guru mengaji adik aku. Tu, adik aku nak keluar sambil lambai kat kau.",
+     "Tu Ustaz Hasan, guru mengaji adik aku. Tu, adik aku nak keluar sambil lambai kat kau."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "flustered",
+     "Babai, dik! Eh, kenapa dia panggil aku kakak ipar?",
+     "Babai, dik! Eh, kenapa dia panggil aku kakak ipar?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_18",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "{name}, aku nak cakap sesuatu, tapi susah.",
+     "{name}, aku nak cakap sesuatu, tapi susah."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Cakap je. Aku dengar ni.",
+     "Cakap je. Aku dengar ni."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, awak dah makan? Tadi aku masak ikan.",
+     "Eh, awak dah makan? Tadi aku masak ikan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Amir, bukan tu kan yang awak nak cakap?",
+     "Amir, bukan tu kan yang awak nak cakap?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Betul juga. Kejap, aku tarik nafas dulu.",
+     "Betul juga. Kejap, aku tarik nafas dulu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Semangat! Aku tak akan paksa awak pun.",
+     "Semangat! Aku tak akan paksa awak pun."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Okey. Jadi macam ni... eh, nasi tadi pun sedap, tau.",
+     "Okey. Jadi macam ni, eh, nasi tadi pun sedap, tau."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Amir! Kalau macam tu aku blah dulu ya, mengantuk ni.",
+     "Amir! Kalau macam tu aku blah dulu ya, mengantuk ni."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Jangan! Okey, okey. Aku rindu awak, tiap-tiap hari.",
+     "Jangan! Okey, okey. Aku rindu awak, tiap-tiap hari."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Tu je? Dari tadi berpusing-pusing sebab tu je?",
+     "Tu je? Dari tadi berpusing-pusing sebab tu je?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Belum habis. Aku suka kat awak, {name}.",
+     "Belum habis. Aku suka kat awak, {name}."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Akhirnya... Aku menang pertaruhan dengan diri aku sendiri.",
+     "Akhirnya, Aku menang pertaruhan dengan diri aku sendiri."
+    ]
+   ]
+  }
+ }
+}

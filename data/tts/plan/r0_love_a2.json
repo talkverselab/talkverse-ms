@@ -8,7 +8,8 @@
    "segs": [
     [
      "neutral",
-     "Kamu suka kopi?"
+     "Awak suka kopi?",
+     "Awak suka kopi?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Aku suka banget"
+     "Aku suka sangat",
+     "Aku suka sangat."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Aku suka teh manis"
+     "Aku suka teh manis",
+     "Aku suka teh manis."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "flustered",
-     "Aku juga suka kamu"
+     "Aku pun suka awak",
+     "Aku pun suka awak."
     ]
    ]
   },
@@ -40,6 +44,7 @@
    "segs": [
     [
      "surprised",
+     "Suka aku?",
      "Suka aku?"
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Maksudnya teh! Mau?"
+     "Maksudnya teh! Nak?",
+     "Maksudnya teh! Nak?"
     ]
    ]
   }

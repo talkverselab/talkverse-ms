@@ -1,0 +1,116 @@
+{
+ "ep": "l2_38",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Helo, aku baru balik solat Jumaat. Awak tengah buat apa?",
+     "Helo, aku baru balik solat Jumaat. Awak tengah buat apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Baru habis kelas. Tadi khutbah tentang apa?",
+     "Baru habis kelas. Tadi khutbah tentang apa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Tentang ikhlas. Katanya ilmu tanpa hati tu sia-sia.",
+     "Tentang ikhlas. Katanya ilmu tanpa hati tu sia-sia."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Dalam betul. Awak tengah lalui sesuatu ke?",
+     "Dalam betul. Awak tengah lalui sesuatu ke?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Bisnes kopi aku rugi. Rasanya tak seperti yang diharapkan.",
+     "Bisnes kopi aku rugi. Rasanya tak seperti yang diharapkan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Aduh. Ikhlas tu tak mudah, tapi awak mesti boleh.",
+     "Aduh. Ikhlas tu tak mudah, tapi awak mesti boleh."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Sebab tu tadi aku berdoa, ya Tuhan, kepada-Mu aku berserah.",
+     "Sebab tu tadi aku berdoa, ya Tuhan, kepada-Mu aku berserah."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Bagus. Dalam agama mana pun, asyik mengeluh cuma buang masa.",
+     "Bagus. Dalam agama mana pun, asyik mengeluh cuma buang masa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Tadi pun aku hampir marah. Ada motosikal tak nak bagi laluan.",
+     "Tadi pun aku hampir marah. Ada motosikal tak nak bagi laluan."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Lepas tu? Jangan cakap awak pukul orang tu.",
+     "Lepas tu? Jangan cakap awak pukul orang tu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Tak lah, berdosa. Aku senyum pula sebab teringat awak.",
+     "Tak lah, berdosa. Aku senyum pula sebab teringat awak."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Teringat aku masa jem? Romantik juga awak.",
+     "Teringat aku masa jem? Romantik juga awak."
+    ]
+   ]
+  }
+ }
+}

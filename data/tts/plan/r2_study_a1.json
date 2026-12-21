@@ -8,7 +8,8 @@
    "segs": [
     [
      "neutral",
-     "Maaf, ini tempat saya. Aku cuma ke toilet sebentar."
+     "Maaf, ini tempat saya. Aku cuma ke tandas sekejap.",
+     "Maaf, ini tempat saya. Aku cuma ke tandas sekejap."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "surprised",
-     "Hah? Aku kira tasnya ditinggal orang, sih."
+     "Hah? Aku ingat beg ni ditinggalkan orang.",
+     "Hah? Aku ingat beg ni ditinggalkan orang."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "annoyed",
-     "Lima menit doang, kok. Kenapa kamu duduk di situ?"
+     "Lima minit je pun. Kenapa awak duduk kat situ?",
+     "Lima minit je pun. Kenapa awak duduk kat situ?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "surprised",
-     "Dari tadi aku di sini, udah hampir sejam."
+     "Dari tadi aku kat sini, dah hampir sejam.",
+     "Dari tadi aku kat sini, dah hampir sejam."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Sejam? Nggak mungkin, aku lima menit aja."
+     "Sejam? Tak mungkin, aku lima minit je.",
+     "Sejam? Tak mungkin, aku lima minit je."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "teasing",
-     "Tas kamu getar-getar mulu, alarm ujian kali?"
+     "Beg awak bergetar je dari tadi, alarm ujian kot?",
+     "Beg awak bergetar je dari tadi, alarm ujian kot?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "flustered",
-     "Alarm? Kalau begitu ujian jam sepuluh!"
+     "Alarm? Kalau begitu ujian pukul sepuluh!",
+     "Alarm? Kalau begitu ujian pukul sepuluh!"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "worried",
-     "Sekarang udah lewat sepuluh, loh."
+     "Sekarang dah lepas pukul sepuluh, tau.",
+     "Sekarang dah lepas pukul sepuluh, tau."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "flustered",
-     "Hah? Aku telat banget!"
+     "Hah? Aku dah lambat sangat!",
+     "Hah? Aku dah lambat sangat!"
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "flustered",
-     "Lari sekarang juga! Cepetan!"
+     "Lari sekarang juga! Cepat!",
+     "Lari sekarang juga! Cepat!"
     ]
    ]
   }

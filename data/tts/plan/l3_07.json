@@ -1,0 +1,143 @@
+{
+ "ep": "l3_07",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, mari sini kejap. Aku nak kenalkan kau dengan kawan aku.",
+     "{name}, mari sini kejap. Aku nak kenalkan kau dengan kawan aku."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Kawan yang mana? Yang pakai baju putih tu?",
+     "Kawan yang mana? Yang pakai baju putih tu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ha'ah, tu lah. Dia kawan istimewa, orangnya baik sangat.",
+     "Ha'ah, tu lah. Dia kawan istimewa, orangnya baik sangat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Kawan istimewa? Wah, bakal Puan Amir ke ni?",
+     "Kawan istimewa? Wah, bakal Puan Amir ke ni?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Shh, bukan. Kawan sejak kecil. Dia jururawat di klinik dekat sini.",
+     "Shh, bukan. Kawan sejak kecil. Dia jururawat di klinik dekat sini."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Jururawat? Klinik sebelah farmasi tu?",
+     "Jururawat? Klinik sebelah farmasi tu?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Ha'ah. Kenapa muka kau tiba-tiba pucat ni?",
+     "Ha'ah. Kenapa muka kau tiba-tiba pucat ni?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Minggu lepas aku kena suntik kat sana, dan aku menjerit kuat gila.",
+     "Minggu lepas aku kena suntik kat sana, dan aku menjerit kuat gila."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Tunggu, tunggu. Jadi pesakit yang menjerit tu kau?",
+     "Tunggu, tunggu. Jadi pesakit yang menjerit tu kau?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, dia cerita kat kau? Aduh, malu gila aku.",
+     "Eh, dia cerita kat kau? Aduh, malu gila aku."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Cerita lah. Katanya satu klinik terkejut.",
+     "Cerita lah. Katanya satu klinik terkejut."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Aku nak balik je lah. Cakap je aku sakit perut.",
+     "Aku nak balik je lah. Cakap je aku sakit perut."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Eh, jangan. Rilek sikit, makanan pun percuma.",
+     "Eh, jangan. Rilek sikit, makanan pun percuma."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "worried",
+     "Okey, tapi jangan sebut-sebut pasal suntikan, ya.",
+     "Okey, tapi jangan sebut-sebut pasal suntikan, ya."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Lambat. Dia dah nampak kau, tu.",
+     "Lambat. Dia dah nampak kau, tu."
+    ]
+   ]
+  }
+ }
+}

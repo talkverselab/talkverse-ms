@@ -1,0 +1,152 @@
+{
+ "ep": "l3_31",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Maaf, Kak, saya nak tukar saiz baju ni.",
+     "Maaf, Kak, saya nak tukar saiz baju ni."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boleh, Kak, terlalu kecil ke terlalu besar?",
+     "Boleh, Kak, terlalu kecil ke terlalu besar?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Terlalu kecil, Kak, nak bernafas pun susah.",
+     "Terlalu kecil, Kak, nak bernafas pun susah."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Ada resit, Kak? Syaratnya mesti ada resit.",
+     "Ada resit, Kak? Syaratnya mesti ada resit."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Ada, ni. Saya pusing mal dari tengah hari sampai senja cari kedainya.",
+     "Ada, ni. Saya pusing mal dari tengah hari sampai senja cari kedainya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Sekejap, ya, Kak, saya semak dulu.",
+     "Sekejap, ya, Kak, saya semak dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Tadi pengawal keselamatan asyik pandang saya, macam tengok pencuri.",
+     "Tadi pengawal keselamatan asyik pandang saya, macam tengok pencuri."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, Kak, tapi baju ni bukan dari kedai kami.",
+     "Maaf, Kak, tapi baju ni bukan dari kedai kami."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Biar betul? Warnanya sama persis.",
+     "Biar betul? Warnanya sama persis."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Dalam resit tertulis nama kedai sebelah, Kak.",
+     "Dalam resit tertulis nama kedai sebelah, Kak."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, patutlah dari tadi saya tak jumpa model dia.",
+     "Aduh, patutlah dari tadi saya tak jumpa model dia."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Tak apa, Kak, selalu je ada yang tersalah masuk.",
+     "Tak apa, Kak, selalu je ada yang tersalah masuk."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Kakak jangan ketawa lah, saya malu sangat.",
+     "Kakak jangan ketawa lah, saya malu sangat."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Maaf, Kak. Tapi kat sini modelnya serupa dan lebih murah.",
+     "Maaf, Kak. Tapi kat sini modelnya serupa dan lebih murah."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Jangan goyahkan saya, Kak, yang ni pun dah mahal.",
+     "Jangan goyahkan saya, Kak, yang ni pun dah mahal."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Tukar kat sebelah, beli-belah kat sini.",
+     "Tukar kat sebelah, beli-belah kat sini."
+    ]
+   ]
+  }
+ }
+}

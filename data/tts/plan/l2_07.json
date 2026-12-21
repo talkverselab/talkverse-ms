@@ -1,0 +1,116 @@
+{
+ "ep": "l2_07",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}? Wah, akhirnya kita berjumpa juga ya!",
+     "{name}? Wah, akhirnya kita berjumpa juga ya!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Nadia! Maaf lambat, tadi hujan lebat sangat.",
+     "Nadia! Maaf lambat, tadi hujan lebat sangat."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Tak apa. Aku ingat awak tak jadi datang.",
+     "Tak apa. Aku ingat awak tak jadi datang."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Mana mungkin! Aku dah berlatih bercakap empat hari.",
+     "Mana mungkin! Aku dah berlatih bercakap empat hari."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Berlatih? Padahal kat chat awak lancar sangat.",
+     "Berlatih? Padahal kat chat awak lancar sangat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Kat chat je. Sekarang mulut aku kaku sangat.",
+     "Kat chat je. Sekarang mulut aku kaku sangat."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Bahasa awak bagus lah. Pandai, cepat belajar.",
+     "Bahasa awak bagus lah. Pandai, cepat belajar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Terima kasih. Oh ya, ni ada hadiah kecil untuk awak.",
+     "Terima kasih. Oh ya, ni ada hadiah kecil untuk awak."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Wah, rantai kunci! Aku simpan elok-elok ya.",
+     "Wah, rantai kunci! Aku simpan elok-elok ya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Syukurlah awak suka. Aku berdebar-debar dari tadi.",
+     "Syukurlah awak suka. Aku berdebar-debar dari tadi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Sama. Aku malah datang sejam lebih awal.",
+     "Sama. Aku malah datang sejam lebih awal."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Patutlah, kopi awak dah habis dua gelas!",
+     "Patutlah, kopi awak dah habis dua gelas!"
+    ]
+   ]
+  }
+ }
+}

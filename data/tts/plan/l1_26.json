@@ -1,0 +1,80 @@
+{
+ "ep": "l1_26",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Ayu, gambar pantai tu cantik gila!",
+     "Ayu, gambar pantai tu cantik gila!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Terima kasih! Laut tu biru sangat, kan?",
+     "Terima kasih! Laut tu biru sangat, kan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ya. Kau tengah bercuti kat sana?",
+     "Ya. Kau tengah bercuti kat sana?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Tak. Tu gambar tahun lepas.",
+     "Tak. Tu gambar tahun lepas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, sekarang kau kat mana?",
+     "Eh, sekarang kau kat mana?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Kat bilik. Kipas pun rosak.",
+     "Kat bilik. Kipas pun rosak."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Nak aku telefon supaya kau tak bosan?",
+     "Nak aku telefon supaya kau tak bosan?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Suka hati kau lah, tapi aku belum mandi.",
+     "Suka hati kau lah, tapi aku belum mandi."
+    ]
+   ]
+  }
+ }
+}

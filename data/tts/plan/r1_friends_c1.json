@@ -1,14 +1,15 @@
 {
  "ep": "r1_friends_c1",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "excited",
-     "Bro, nanti malem jadi dong?"
+     "Bro, malam ni jadi tak?",
+     "Bro, malam ni jadi tak?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Jadi! Gue kirim pesan suara ya."
+     "Jadi! Aku hantar mesej suara ya.",
+     "Jadi! Aku hantar mesej suara ya."
     ]
    ]
   },
@@ -24,7 +26,7 @@
    "segs": [
     [
      "neutral",
-     "🎤 (pesan suara 0:42)",
+     "🎤 (mesej suara 0:42)",
      ""
     ]
    ]
@@ -33,8 +35,8 @@
    "segs": [
     [
      "amused",
-     "Gila, itu masuk grup kantor!! Semua denger wkwk 😂",
-     "Gila, itu masuk grup kantor!! Semua denger wkwk"
+     "Gila, tu masuk group pejabat!! Semua dengar hahaha 😂",
+     "Gila, tu masuk group pejabat!! Semua dengar hahaha."
     ]
    ]
   },
@@ -42,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "HAH?! Gue nyanyi buat lo!"
+     "HAH?! Aku nyanyi untuk kau!",
+     "HAH?! Aku nyanyi untuk kau!"
     ]
    ]
   },
@@ -50,7 +53,8 @@
    "segs": [
     [
      "amused",
-     "Bos lo udah balas \"Suaranya bagus\" wkwk"
+     "Bos kau dah balas \"Sedap suara tu\" hahaha",
+     "Bos kau dah balas Sedap suara tu hahaha."
     ]
    ]
   },
@@ -58,7 +62,8 @@
    "segs": [
     [
      "flustered",
-     "Gue mau pindah negara deh."
+     "Aku nak pindah negara lah.",
+     "Aku nak pindah negara lah."
     ]
    ]
   }

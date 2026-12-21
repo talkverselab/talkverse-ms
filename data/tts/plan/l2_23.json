@@ -1,0 +1,116 @@
+{
+ "ep": "l2_23",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Nadia, maaf sangat. Aku betul-betul terlupa tadi.",
+     "Nadia, maaf sangat. Aku betul-betul terlupa tadi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Aku tunggu sejam, sampai langit gelap.",
+     "Aku tunggu sejam, sampai langit gelap."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Aku salah. Janji tu aku dah tulis, tapi terlupa nak tengok.",
+     "Aku salah. Janji tu aku dah tulis, tapi terlupa nak tengok."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Aku bukan marah. Aku risau, awak tak dapat dihubungi.",
+     "Aku bukan marah. Aku risau, awak tak dapat dihubungi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Telefon aku mati. Mesej awak baru je aku baca tadi.",
+     "Telefon aku mati. Mesej awak baru je aku baca tadi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Habis sekarang macam mana? Nak bagi alasan apa lagi?",
+     "Habis sekarang macam mana? Nak bagi alasan apa lagi?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Tak ada alasan lagi. Awak boleh pegang kata-kata aku.",
+     "Tak ada alasan lagi. Awak boleh pegang kata-kata aku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Hari tu pun macam tu, dan berjaya buat aku menunggu.",
+     "Hari tu pun macam tu, dan berjaya buat aku menunggu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Kali ni lain. Awak yang paling utama bagi aku.",
+     "Kali ni lain. Awak yang paling utama bagi aku."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Hmm... Buat masa ni aku belum maafkan lagi.",
+     "Hmm, Buat masa ni aku belum maafkan lagi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Habis aku kena buat apa supaya dimaafkan?",
+     "Habis aku kena buat apa supaya dimaafkan?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Telefon aku tiap-tiap malam. Seminggu, jangan lupa lagi.",
+     "Telefon aku tiap-tiap malam. Seminggu, jangan lupa lagi."
+    ]
+   ]
+  }
+ }
+}

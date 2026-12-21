@@ -1,0 +1,80 @@
+{
+ "ep": "l1_08",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "{name}, kat sini hujan lebat sangat.",
+     "{name}, kat sini hujan lebat sangat."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Best lah, boleh tidur tengah hari.",
+     "Best lah, boleh tidur tengah hari."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Best apa, bunyi guruh kuat gila.",
+     "Best apa, bunyi guruh kuat gila."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Jangan buka tingkap dulu, tau.",
+     "Jangan buka tingkap dulu, tau."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, tunggu. Aku lupa sesuatu.",
+     "Eh, tunggu. Aku lupa sesuatu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Lupa apa? Payung kau?",
+     "Lupa apa? Payung kau?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Kain jemuran aku masih kat luar!",
+     "Kain jemuran aku masih kat luar!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Habislah, mesti basah semua.",
+     "Habislah, mesti basah semua."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "ep": "l3_41",
+ "cast": {
+  "B": "hamid"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Malam macam ni memang sesuai cerita seram. Nak dengar cerita dari kampung saya?",
+     "Malam macam ni memang sesuai cerita seram. Nak dengar cerita dari kampung saya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Nak, Pak Cik! Tapi jangan terlalu seram ye, saya penakut.",
+     "Nak, Pak Cik! Tapi jangan terlalu seram ye, saya penakut."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Dulu di kampung ada bomoh tua, namanya Tok Jamil.",
+     "Dulu di kampung ada bomoh tua, namanya Tok Jamil."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Bomoh? Dia boleh sembuhkan orang sakit, Pak Cik?",
+     "Bomoh? Dia boleh sembuhkan orang sakit, Pak Cik?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Katanya macam tu. Pak Long saya pernah dirawat dia masa demam lama.",
+     "Katanya macam tu. Pak Long saya pernah dirawat dia masa demam lama."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Lepas tu sembuh? Atau cuma khabar yang disebarkan orang kampung?",
+     "Lepas tu sembuh? Atau cuma khabar yang disebarkan orang kampung?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Sembuh. Tapi Mak saya kata, itu sebab Pak Long rajin minum jamu.",
+     "Sembuh. Tapi Mak saya kata, itu sebab Pak Long rajin minum jamu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Mak Pak Cik bijak. Lepas tu cerita seramnya kat mana?",
+     "Mak Pak Cik bijak. Lepas tu cerita seramnya kat mana?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Kata orang, ada jin penunggu pokok beringin di tanah pusaka keluarga kami.",
+     "Kata orang, ada jin penunggu pokok beringin di tanah pusaka keluarga kami."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Aduh. Rupanya macam mana? Pak Cik pernah nampak roh atau jin tu?",
+     "Aduh. Rupanya macam mana? Pak Cik pernah nampak roh atau jin tu?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Pernah dengar suaranya. Hai, anak kecil, baliklah sebelum maghrib!",
+     "Pernah dengar suaranya. Hai, anak kecil, baliklah sebelum maghrib!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Seram gila! Lepas tu Pak Cik lari balik rumah?",
+     "Seram gila! Lepas tu Pak Cik lari balik rumah?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Lari laju-laju. Sampai rumah saya menjerit, Atuk, Nenek, ada jin kat pokok!",
+     "Lari laju-laju. Sampai rumah saya menjerit, Atuk, Nenek, ada jin kat pokok!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Lepas tu atuk dan nenek Pak Cik cakap apa?",
+     "Lepas tu atuk dan nenek Pak Cik cakap apa?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Nenek ketawa. Rupa-rupanya Atuk ikat kain putih kat pokok, lepas tu menyorok.",
+     "Nenek ketawa. Rupa-rupanya Atuk ikat kain putih kat pokok, lepas tu menyorok."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jadi jin tu atuk Pak Cik sendiri!",
+     "Jadi jin tu atuk Pak Cik sendiri!"
+    ]
+   ]
+  }
+ }
+}

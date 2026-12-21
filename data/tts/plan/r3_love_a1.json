@@ -1,14 +1,15 @@
 {
  "ep": "r3_love_a1",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "flustered",
-     "Sudah lama nggak ketemu. Kamu kelihatan bahagia."
+     "Dah lama tak jumpa. Awak nampak bahagia.",
+     "Dah lama tak jumpa. Awak nampak bahagia."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "gentle",
-     "Kamu juga. Apa kabar?"
+     "Awak pun. Apa khabar?",
+     "Awak pun. Apa khabar?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Bulan depan aku pindah kerja ke Surabaya."
+     "Bulan depan aku pindah kerja ke Johor Bahru.",
+     "Bulan depan aku pindah kerja ke Johor Bahru."
     ]
    ]
   },
@@ -32,6 +35,7 @@
    "segs": [
     [
      "surprised",
+     "Kenapa tiba-tiba?",
      "Kenapa tiba-tiba?"
     ]
    ]
@@ -40,7 +44,8 @@
    "segs": [
     [
      "stiff",
-     "Sebelum pergi, aku mau jelasin soal hari itu."
+     "Sebelum pergi, aku nak jelaskan pasal hari tu.",
+     "Sebelum pergi, aku nak jelaskan pasal hari tu."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "sad",
-     "Hari di stasiun yang kamu nggak datang?"
+     "Hari kat stesen yang awak tak datang tu?",
+     "Hari kat stesen yang awak tak datang tu?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "sad",
-     "Sebenarnya waktu itu aku ada di sana."
+     "Sebenarnya masa tu aku ada kat sana.",
+     "Sebenarnya masa tu aku ada kat sana."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "shout",
-     "Di mana? Kenapa nggak nyamperin?"
+     "Kat mana? Kenapa tak datang dekat?",
+     "Kat mana? Kenapa tak datang dekat?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "sad",
-     "Aku lihat kamu dari seberang peron."
+     "Aku nampak awak dari seberang platform.",
+     "Aku nampak awak dari seberang platform."
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "gentle",
-     "Terus kenapa diam aja?"
+     "Lepas tu kenapa diam je?",
+     "Lepas tu kenapa diam je?"
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "sad",
-     "Seandainya aku datang, kamu nggak jadi pergi."
+     "Kalaulah aku datang, awak tak jadi pergi.",
+     "Kalaulah aku datang, awak tak jadi pergi."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "stiff",
-     "Itu harusnya aku yang putusin."
+     "Itu sepatutnya aku yang putuskan.",
+     "Itu sepatutnya aku yang putuskan."
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "sad",
-     "Kamu benar. Maaf, terlambat setahun."
+     "Awak betul. Maaf, lewat setahun.",
+     "Awak betul. Maaf, lewat setahun."
     ]
    ]
   }

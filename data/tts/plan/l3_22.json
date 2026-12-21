@@ -1,0 +1,143 @@
+{
+ "ep": "l3_22",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nadia, kau dah sampai bab berapa?",
+     "Nadia, kau dah sampai bab berapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Baru bab dua, bahagian ciri-ciri benda hidup.",
+     "Baru bab dua, bahagian ciri-ciri benda hidup."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, masih ada enam bab lagi, tau.",
+     "Aduh, masih ada enam bab lagi, tau."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Rilek, aku rela berjaga malam sampai pagi.",
+     "Rilek, aku rela berjaga malam sampai pagi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Lima minit lepas kau pura-pura baca sambil pejam mata.",
+     "Lima minit lepas kau pura-pura baca sambil pejam mata."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jangan main tuduh, itu namanya menghafal dalam hati.",
+     "Jangan main tuduh, itu namanya menghafal dalam hati."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Okeylah, cuba sebut ciri benda hidup.",
+     "Okeylah, cuba sebut ciri benda hidup."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Bernafas, makan, lepas tu… perlukan kopi.",
+     "Bernafas, makan, lepas tu, perlukan kopi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu sebenarnya ciri-ciri kau, bukan benda hidup.",
+     "Tu sebenarnya ciri-ciri kau, bukan benda hidup."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Eh, tunggu, aku semak jadual peperiksaan dulu.",
+     "Eh, tunggu, aku semak jadual peperiksaan dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Kenapa? Dewannya pindah ke bangunan baru?",
+     "Kenapa? Dewannya pindah ke bangunan baru?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Bukan, esok rupa-rupanya peperiksaan sejarah, bukan biologi.",
+     "Bukan, esok rupa-rupanya peperiksaan sejarah, bukan biologi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Serius? Jadi dari tadi kita belajar apa?",
+     "Serius? Jadi dari tadi kita belajar apa?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Anggap je pemanasan, sekarang buka buku sejarah.",
+     "Anggap je pemanasan, sekarang buka buku sejarah."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "annoyed",
+     "Kopi dua gelas, ye, sekarang juga.",
+     "Kopi dua gelas, ye, sekarang juga."
+    ]
+   ]
+  }
+ }
+}

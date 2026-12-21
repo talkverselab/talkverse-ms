@@ -1,0 +1,116 @@
+{
+ "ep": "l2_27",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Esok penerbangan awak pukul berapa?",
+     "Esok penerbangan awak pukul berapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Awal pagi. Lebih kurang pukul empat aku kena ke lapangan terbang.",
+     "Awal pagi. Lebih kurang pukul empat aku kena ke lapangan terbang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Awalnya. Aku hantar ya, jangan ditolak.",
+     "Awalnya. Aku hantar ya, jangan ditolak."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Tak payah, awak kan ada majlis kat rumah nenek esok.",
+     "Tak payah, awak kan ada majlis kat rumah nenek esok."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Majlis boleh ditangguhkan. Bandar ni akan sunyi tanpa awak.",
+     "Majlis boleh ditangguhkan. Bandar ni akan sunyi tanpa awak."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Nadia... Jangan macam tu, nanti berat hati aku nak pergi.",
+     "Nadia, Jangan macam tu, nanti berat hati aku nak pergi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Oh ya, aku nak bagi sesuatu untuk awak bawa.",
+     "Oh ya, aku nak bagi sesuatu untuk awak bawa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Bagi apa? Beg aku dah penuh, tau.",
+     "Bagi apa? Beg aku dah penuh, tau."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Kecil je. Surat. Bukalah nanti dalam kapal terbang ya.",
+     "Kecil je. Surat. Bukalah nanti dalam kapal terbang ya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau aku buka sekarang, apa jadi?",
+     "Kalau aku buka sekarang, apa jadi?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Stop! Nanti aku menangis depan awak.",
+     "Stop! Nanti aku menangis depan awak."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Moga-moga isinya suruh aku balik cepat.",
+     "Moga-moga isinya suruh aku balik cepat."
+    ]
+   ]
+  }
+ }
+}

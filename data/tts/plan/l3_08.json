@@ -1,0 +1,152 @@
+{
+ "ep": "l3_08",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Helo, Ayu. Tengah buat apa? Aku bosan gila ni.",
+     "Helo, Ayu. Tengah buat apa? Aku bosan gila ni."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Helo, {name}. Kejap, aku tengah semput.",
+     "Helo, {name}. Kejap, aku tengah semput."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Semput? Kau tengah bersenam? Tak pernah-pernah.",
+     "Semput? Kau tengah bersenam? Tak pernah-pernah."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku tengah bertanding futsal dengan anak-anak rumah anak yatim.",
+     "Aku tengah bertanding futsal dengan anak-anak rumah anak yatim."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Rumah anak yatim? Sejak bila kau pergi sana?",
+     "Rumah anak yatim? Sejak bila kau pergi sana?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Setiap Sabtu aku mengajar kat sini. Murid-murid aku comel gila.",
+     "Setiap Sabtu aku mengajar kat sini. Murid-murid aku comel gila."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Wah, aku baru tahu. Jadi, siapa yang menang?",
+     "Wah, aku baru tahu. Jadi, siapa yang menang?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Jangan tanya. Lima kosong, masa tinggal tiga minit.",
+     "Jangan tanya. Lima kosong, masa tinggal tiga minit."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Lima kosong? Kau kalah dengan budak sekolah rendah?",
+     "Lima kosong? Kau kalah dengan budak sekolah rendah?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Diorang lari laju gila, dari tadi aku asyik kena langgar.",
+     "Diorang lari laju gila, dari tadi aku asyik kena langgar."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kesian. Nak aku tolong? Aku tak ada kerja pun sekarang.",
+     "Kesian. Nak aku tolong? Aku tak ada kerja pun sekarang."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Nak sangat. Mari sini, kami perlukan seorang penjaga gol lagi.",
+     "Nak sangat. Mari sini, kami perlukan seorang penjaga gol lagi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Okey, aku gerak sekarang. Dua puluh minit sampai.",
+     "Okey, aku gerak sekarang. Dua puluh minit sampai."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Sekali belikan aiskrim, ya. Aku kalah pertaruhan.",
+     "Sekali belikan aiskrim, ya. Aku kalah pertaruhan."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Aiskrim tu berapa bungkus, Cikgu?",
+     "Aiskrim tu berapa bungkus, Cikgu?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Cuma tiga puluh dua bungkus je.",
+     "Cuma tiga puluh dua bungkus je."
+    ]
+   ]
+  }
+ }
+}

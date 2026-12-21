@@ -1,14 +1,15 @@
 {
  "ep": "r1_friends_a1",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "cheerful",
-     "Yuk foto! Senyum lebar dong!"
+     "Jom bergambar! Senyum lebar-lebar lah!",
+     "Jom bergambar! Senyum lebar-lebar lah!"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Oke, satu dua tiga."
+     "Okey, satu dua tiga.",
+     "Okey, satu dua tiga."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "surprised",
-     "Eh, bapak di belakang ikutan."
+     "Eh, pak cik kat belakang ikut sekali.",
+     "Eh, pak cik kat belakang ikut sekali."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Siapa sih orang itu?"
+     "Siapa orang tu?",
+     "Siapa orang tu?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "excited",
-     "Nggak tau! Anjing sama seratus orang!"
+     "Entah! Anjing pun ada, seratus orang!",
+     "Entah! Anjing pun ada, seratus orang!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Kok semua orang datang?"
+     "Kenapa semua orang datang?",
+     "Kenapa semua orang datang?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Kita jadi seleb deh!"
+     "Kita dah jadi seleb!",
+     "Kita dah jadi seleb!"
     ]
    ]
   }

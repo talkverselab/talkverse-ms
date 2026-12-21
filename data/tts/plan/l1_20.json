@@ -1,0 +1,80 @@
+{
+ "ep": "l1_20",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Nadia suka lagu yang macam mana?",
+     "Nadia suka lagu yang macam mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku suka lagu jiwang, yang sedih-sedih.",
+     "Aku suka lagu jiwang, yang sedih-sedih."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Eh, kau baru putus dengan teman lelaki?",
+     "Eh, kau baru putus dengan teman lelaki?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Teman lelaki pun aku tak ada.",
+     "Teman lelaki pun aku tak ada."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Habis tu kenapa dengar lagu sedih?",
+     "Habis tu kenapa dengar lagu sedih?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Best dengar sambil minum teh panas.",
+     "Best dengar sambil minum teh panas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku pun nak cuba.",
+     "Aku pun nak cuba."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Sediakan tisu dulu ya.",
+     "Sediakan tisu dulu ya."
+    ]
+   ]
+  }
+ }
+}

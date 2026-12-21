@@ -1,0 +1,80 @@
+{
+ "ep": "l1_05",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Itu kucing awak dalam gambar profil?",
+     "Itu kucing awak dalam gambar profil?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Betul, namanya Mochi. Comel, kan?",
+     "Betul, namanya Mochi. Comel, kan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Comel sangat! Macam mana boleh atas kepala?",
+     "Comel sangat! Macam mana boleh atas kepala?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dia tak nak turun-turun dari situ.",
+     "Dia tak nak turun-turun dari situ."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Habis tu, bila dia nak turun?",
+     "Habis tu, bila dia nak turun?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kalau dah bagi makan, baru turun.",
+     "Kalau dah bagi makan, baru turun."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Sekarang kucing tu kat mana?",
+     "Sekarang kucing tu kat mana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Masih atas kepala saya ni.",
+     "Masih atas kepala saya ni."
+    ]
+   ]
+  }
+ }
+}

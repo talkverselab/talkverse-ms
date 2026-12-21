@@ -8,7 +8,8 @@
    "segs": [
     [
      "cheerful",
-     "Tolong fotokan aku dong"
+     "Tolong ambil gambar aku",
+     "Tolong ambil gambar aku."
     ]
    ]
   },
@@ -16,6 +17,7 @@
    "segs": [
     [
      "neutral",
+     "Satu, dua, tiga!",
      "Satu, dua, tiga!"
     ]
    ]
@@ -24,7 +26,8 @@
    "segs": [
     [
      "excited",
-     "Lagi, ekspresi jelek"
+     "Lagi, muka tak best",
+     "Lagi, muka tak best."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "sad",
-     "Udah capek nih"
+     "Dah penat ni",
+     "Dah penat ni."
     ]
    ]
   },
@@ -40,6 +44,7 @@
    "segs": [
     [
      "teasing",
+     "Lagi! Dua puluh lagi!",
      "Lagi! Dua puluh lagi!"
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "annoyed",
-     "Tangan aku sakit"
+     "Tangan aku sakit",
+     "Tangan aku sakit."
     ]
    ]
   }

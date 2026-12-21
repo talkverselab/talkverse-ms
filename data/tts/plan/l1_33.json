@@ -1,0 +1,80 @@
+{
+ "ep": "l1_33",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Maaf, cikgu! Ajar aku salam dalam bahasa kau.",
+     "Maaf, cikgu! Ajar aku salam dalam bahasa kau."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Boleh. Dengar mesej suara aku ya.",
+     "Boleh. Dengar mesej suara aku ya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Dah. Susah! Berapa kali kena berlatih?",
+     "Dah. Susah! Berapa kali kena berlatih?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Sepuluh kali. Cuba cakap perlahan-lahan.",
+     "Sepuluh kali. Cuba cakap perlahan-lahan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Nah, aku yakin ini dah betul.",
+     "Nah, aku yakin ini dah betul."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Hmm, tu maksudnya aku lapar.",
+     "Hmm, tu maksudnya aku lapar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tak salah juga, aku memang lapar.",
+     "Tak salah juga, aku memang lapar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dah lah, pergi makan dulu.",
+     "Dah lah, pergi makan dulu."
+    ]
+   ]
+  }
+ }
+}

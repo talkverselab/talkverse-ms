@@ -1,0 +1,80 @@
+{
+ "ep": "l1_15",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu, esok malam jumpa kat mana?",
+     "Ayu, esok malam jumpa kat mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Kat kafe dekat stesen, tingkat tiga.",
+     "Kat kafe dekat stesen, tingkat tiga."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Yang atas kedai buku tu?",
+     "Yang atas kedai buku tu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Ya. Kopinya paling sedap sedunia.",
+     "Ya. Kopinya paling sedap sedunia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan tipu, kau pernah pergi sana?",
+     "Jangan tipu, kau pernah pergi sana?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Belum lagi, tengok gambar je.",
+     "Belum lagi, tengok gambar je."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Kalau kopinya tak sedap, macam mana?",
+     "Kalau kopinya tak sedap, macam mana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Tak penting. Yang penting ada kau.",
+     "Tak penting. Yang penting ada kau."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_30",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, jadi kita jumpa tarikh berapa?",
+     "{name}, jadi kita jumpa tarikh berapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku boleh hujung bulan depan. Awak sesuai tak?",
+     "Aku boleh hujung bulan depan. Awak sesuai tak?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Sesuai! Nyaris je aku ada tugasan ke luar bandar.",
+     "Sesuai! Nyaris je aku ada tugasan ke luar bandar."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Kalau susah, ditangguhkan pun tak apa.",
+     "Kalau susah, ditangguhkan pun tak apa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Jangan! Aku sengaja kerja keras supaya dapat cuti seminggu.",
+     "Jangan! Aku sengaja kerja keras supaya dapat cuti seminggu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Seminggu? Kita nak buat apa je?",
+     "Seminggu? Kita nak buat apa je?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Banyak. Aku dah tulis dalam buku nota.",
+     "Banyak. Aku dah tulis dalam buku nota."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sampai tulis? Cuba bacakan satu je.",
+     "Sampai tulis? Cuba bacakan satu je."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Nombor satu, peluk awak perlahan-lahan kat lapangan terbang.",
+     "Nombor satu, peluk awak perlahan-lahan kat lapangan terbang."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh... Lepas tu nombor dua apa?",
+     "Aduh, Lepas tu nombor dua apa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Bergambar sama-sama. Kamera dah aku beli semalam.",
+     "Bergambar sama-sama. Kamera dah aku beli semalam."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Yang lain rahsia je, supaya aku terkejut nanti.",
+     "Yang lain rahsia je, supaya aku terkejut nanti."
+    ]
+   ]
+  }
+ }
+}

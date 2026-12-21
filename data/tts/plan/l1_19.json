@@ -1,0 +1,80 @@
+{
+ "ep": "l1_19",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, malam nanti boleh video call?",
+     "{name}, malam nanti boleh video call?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Boleh. Pukul berapa sesuai?",
+     "Boleh. Pukul berapa sesuai?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pukul lapan, aku baru balik pejabat.",
+     "Pukul lapan, aku baru balik pejabat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Okey. Aku bersiap dulu ya.",
+     "Okey. Aku bersiap dulu ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Tak payah bersolek, rilek je.",
+     "Tak payah bersolek, rilek je."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Siapa nak bersolek? Aku kemas bilik.",
+     "Siapa nak bersolek? Aku kemas bilik."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Bagus, sebab aku telefon sekarang.",
+     "Bagus, sebab aku telefon sekarang."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Jangan! Bilik aku masih bersepah!",
+     "Jangan! Bilik aku masih bersepah!"
+    ]
+   ]
+  }
+ }
+}

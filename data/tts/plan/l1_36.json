@@ -1,0 +1,80 @@
+{
+ "ep": "l1_36",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Nadia, esok ada ujian ya? Semangat!",
+     "Nadia, esok ada ujian ya? Semangat!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Terima kasih. Aku gementar gila ni.",
+     "Terima kasih. Aku gementar gila ni."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Kau kan pandai, mestilah lulus.",
+     "Kau kan pandai, mestilah lulus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Kalau gagal lagi, aku malu.",
+     "Kalau gagal lagi, aku malu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Lagi? Dah berapa kali?",
+     "Lagi? Dah berapa kali?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Tiga kali, gara-gara tiang kecil.",
+     "Tiga kali, gara-gara tiang kecil."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu, ni ujian apa sebenarnya?",
+     "Tunggu, ni ujian apa sebenarnya?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ujian lesen motosikal. Kau tak tahu?",
+     "Ujian lesen motosikal. Kau tak tahu?"
+    ]
+   ]
+  }
+ }
+}

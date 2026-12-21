@@ -1,14 +1,15 @@
 {
  "ep": "r2_life_a1",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Paket Anda salah alamat, ini saya bawa"
+     "Parsel awak salah alamat, ni mak cik bawa",
+     "Parsel awak salah alamat, ni mak cik bawa."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Terima kasih, sudah tiga hari nunggu"
+     "Terima kasih, dah tiga hari tunggu",
+     "Terima kasih, dah tiga hari tunggu."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "flustered",
-     "Maaf, saya kira punya saya, sudah dibuka"
+     "Maaf, mak cik ingat ini parsel mak cik, dah dibuka",
+     "Maaf, mak cik ingat ini parsel mak cik, dah dibuka."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Nggak apa-apa, cuma buku"
+     "Tak apa, buku je",
+     "Tak apa, buku je."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "cheerful",
-     "Buku masak bagus, sudah saya baca semua"
+     "Buku masakan bagus, dah mak cik baca semua",
+     "Buku masakan bagus, dah mak cik baca semua."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Sudah dibaca semuanya?"
+     "Dah dibaca semuanya?",
+     "Dah dibaca semuanya?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "cheerful",
-     "Bahkan sudah coba satu resep"
+     "Malah dah cuba satu resipi",
+     "Malah dah cuba satu resipi."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "surprised",
-     "Cepat sekali, Bu"
+     "Cepat betul, Mak Cik",
+     "Cepat betul, Mak Cik."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "gentle",
-     "Ini hasilnya, ganti buku yang kotor"
+     "Ni hasilnya, ganti buku yang kotor",
+     "Ni hasilnya, ganti buku yang kotor."
     ]
    ]
   }

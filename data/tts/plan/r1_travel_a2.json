@@ -1,14 +1,15 @@
 {
  "ep": "r1_travel_a2",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "surprised",
-     "Aduh, hujan deras banget!"
+     "Aduh, hujan lebat sangat!",
+     "Aduh, hujan lebat sangat!"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "worried",
-     "Pak, saya lupa bawa payung."
+     "Pak Cik, saya lupa bawa payung.",
+     "Pak Cik, saya lupa bawa payung."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Ini, pakai jas hujan saya."
+     "Nah, pakai baju hujan pak cik ni.",
+     "Nah, pakai baju hujan pak cik ni."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "worried",
-     "Terus Pak pakai apa dong?"
+     "Habis tu pak cik pakai apa?",
+     "Habis tu pak cik pakai apa?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "amused",
-     "Bapak kayak bebek, biasa basah! Hehe."
+     "Pak cik macam itik, dah biasa basah! Hehe.",
+     "Pak cik macam itik, dah biasa basah! Hehe."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "gentle",
-     "Pak… makasih banyak banget."
+     "Pak Cik… terima kasih banyak-banyak.",
+     "Pak Cik, terima kasih banyak-banyak."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "teasing",
-     "Nggak usah. Bayar dua kali, ya!"
+     "Tak payah. Bayar dua kali ganda, ya!",
+     "Tak payah. Bayar dua kali ganda, ya!"
     ]
    ]
   }

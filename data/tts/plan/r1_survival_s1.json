@@ -1,14 +1,15 @@
 {
  "ep": "r1_survival_s1",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Kak, mau pesan apa?"
+     "Kak, nak pesan apa?",
+     "Kak, nak pesan apa?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Nasi goreng satu ya, Bu."
+     "Nasi goreng satu ya, Mak Cik.",
+     "Nasi goreng satu ya, Mak Cik."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Pedas atau nggak, Kak?"
+     "Nak pedas atau tak, Kak?",
+     "Nak pedas atau tak, Kak?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Sedikit aja deh, Bu."
+     "Sikit je, Mak Cik.",
+     "Sikit je, Mak Cik."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "flustered",
-     "Siap! Sedikit banget ya… eh, kebanyakan!"
+     "Baik! Sikit je ya… eh, terlebih banyak!",
+     "Baik! Sikit je ya, eh, terlebih banyak!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Bu! Itu bukan sedikit!"
+     "Mak Cik! Itu bukan sikit!",
+     "Mak Cik! Itu bukan sikit!"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Lho, ini sedikit buat orang sini."
+     "Eh, ni sikit untuk orang sini.",
+     "Eh, ni sikit untuk orang sini."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "sad",
-     "Es teh manis tiga dong."
+     "Teh ais tiga, tolong.",
+     "Teh ais tiga, tolong."
     ]
    ]
   }

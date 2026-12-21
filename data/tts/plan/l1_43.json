@@ -1,0 +1,80 @@
+{
+ "ep": "l1_43",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "amused",
+     "Group keluarga aku riuh gila pagi ni.",
+     "Group keluarga aku riuh gila pagi ni."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa? Papa kau hantar gambar lagi?",
+     "Kenapa? Papa kau hantar gambar lagi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Bukan. Pak Su aku beli kereta baru!",
+     "Bukan. Pak Su aku beli kereta baru!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, betul ke? Abang kau mesti nak pinjam.",
+     "Wah, betul ke? Abang kau mesti nak pinjam."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Ya! Aku pun tulis, ajak aku, Abang!",
+     "Ya! Aku pun tulis, ajak aku, Abang!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Lepas tu Papa jawab apa dalam group?",
+     "Lepas tu Papa jawab apa dalam group?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Tuhan memberi rezeki, Nak, bukan kereta percuma.",
+     "Tuhan memberi rezeki, Nak, bukan kereta percuma."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Alah, maknanya kita kena jalan kaki lagi!",
+     "Alah, maknanya kita kena jalan kaki lagi!"
+    ]
+   ]
+  }
+ }
+}

@@ -8,7 +8,8 @@
    "segs": [
     [
      "excited",
-     "Lo dari {country}? Bahasa Indonesia lo bagus banget!"
+     "Kau dari {country}? Bahasa Melayu kau bagus sangat!",
+     "Kau dari {country}? Bahasa Melayu kau bagus sangat!"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Makasih! Gue belajar tiap hari."
+     "Terima kasih! Aku belajar setiap hari.",
+     "Terima kasih! Aku belajar setiap hari."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "cheerful",
-     "Mau minum apa? Gue traktir dong."
+     "Nak minum apa? Aku belanja lah.",
+     "Nak minum apa? Aku belanja lah."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "cheerful",
-     "Gue mau es kepala muda deh!"
+     "Aku nak air kepala muda!",
+     "Aku nak air kepala muda!"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "amused",
-     "Kepala?! Hahaha! Kelapa dong!"
+     "Kepala?! Hahaha! Kelapa lah!",
+     "Kepala?! Hahaha! Kelapa lah!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Iya, kelapa! Bukan kepala kok!"
+     "Ya, kelapa! Bukan kepala lah!",
+     "Ya, kelapa! Bukan kepala lah!"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "teasing",
-     "Oke, buat lo es kelapa muda... tanpa kepala."
+     "Okey, untuk kau air kelapa muda... tanpa kepala.",
+     "Okey, untuk kau air kelapa muda, tanpa kepala."
     ]
    ]
   }

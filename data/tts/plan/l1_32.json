@@ -1,0 +1,80 @@
+{
+ "ep": "l1_32",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nadia, rindu tu maksudnya apa?",
+     "Nadia, rindu tu maksudnya apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Maksudnya miss. Dari mana kau dapat perkataan tu?",
+     "Maksudnya miss. Dari mana kau dapat perkataan tu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Dari mesej kau semalam.",
+     "Dari mesej kau semalam."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ya Allah, tu salah hantar!",
+     "Ya Allah, tu salah hantar!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Sebenarnya patutnya untuk siapa?",
+     "Sebenarnya patutnya untuk siapa?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Untuk kucing aku. Eh, maksud aku kawan aku!",
+     "Untuk kucing aku. Eh, maksud aku kawan aku!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan risau, mesej tu aku dah simpan.",
+     "Jangan risau, mesej tu aku dah simpan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Jangan simpan! Padam sekarang!",
+     "Jangan simpan! Padam sekarang!"
+    ]
+   ]
+  }
+ }
+}

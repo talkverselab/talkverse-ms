@@ -1,0 +1,143 @@
+{
+ "ep": "l3_37",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Bang, kenapa dari tadi tak bergerak langsung?",
+     "Bang, kenapa dari tadi tak bergerak langsung?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Jem teruk, Kak, lampu merah kat depan lama gila.",
+     "Jem teruk, Kak, lampu merah kat depan lama gila."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, saya ada temu duga kerja setengah jam lagi.",
+     "Aduh, saya ada temu duga kerja setengah jam lagi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenang, Kak, saya tahu jalan tikus kat hujung sana.",
+     "Tenang, Kak, saya tahu jalan tikus kat hujung sana."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Selamat tak, Bang? Lorongnya nampak sempit sangat.",
+     "Selamat tak, Bang? Lorongnya nampak sempit sangat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Selamat, pegang kuat-kuat je, ya.",
+     "Selamat, pegang kuat-kuat je, ya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Bang, perlahan-lahan! Tu ada gerai mi bebola!",
+     "Bang, perlahan-lahan! Tu ada gerai mi bebola!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jangan menjerit kat telinga saya, Kak, terkejut saya.",
+     "Jangan menjerit kat telinga saya, Kak, terkejut saya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, Bang, jantung saya hampir luruh tadi.",
+     "Maaf, Bang, jantung saya hampir luruh tadi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, dah keluar lorong. Cepat, kan?",
+     "Nah, dah keluar lorong. Cepat, kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, Bang, ni kan lampu merah yang tadi?",
+     "Eh, Bang, ni kan lampu merah yang tadi?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Betul, tapi sekarang kita kat barisan paling depan.",
+     "Betul, tapi sekarang kita kat barisan paling depan."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jadi kita pusing-pusing cuma untuk maju lima meter?",
+     "Jadi kita pusing-pusing cuma untuk maju lima meter?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Lima meter tu berharga, Kak, kalau waktu macam ni.",
+     "Lima meter tu berharga, Kak, kalau waktu macam ni."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Baiklah, bila hijau terus pecut, Bang!",
+     "Baiklah, bila hijau terus pecut, Bang!"
+    ]
+   ]
+  }
+ }
+}

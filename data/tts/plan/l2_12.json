@@ -1,0 +1,116 @@
+{
+ "ep": "l2_12",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, {name}? Macam mana awak boleh sampai sini?",
+     "Eh, {name}? Macam mana awak boleh sampai sini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Dengar kata awak tak sihat. Ni aku bawa bubur ayam.",
+     "Dengar kata awak tak sihat. Ni aku bawa bubur ayam."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, susah-susah je. Padahal aku okey je.",
+     "Aduh, susah-susah je. Padahal aku okey je."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Jangan berlagak kuat. Demam dibiarkan tu bahaya, tau.",
+     "Jangan berlagak kuat. Demam dibiarkan tu bahaya, tau."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Demam sikit je. Masuklah dulu, ruang tamu bersepah.",
+     "Demam sikit je. Masuklah dulu, ruang tamu bersepah."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Tak apa. Awak pakai baju nipis macam tu, patutlah sakit.",
+     "Tak apa. Awak pakai baju nipis macam tu, patutlah sakit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Awak beli bubur kat mana? Wangi sangat.",
+     "Awak beli bubur kat mana? Wangi sangat."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kat pasar dekat sini. Barisnya panjang, tau.",
+     "Kat pasar dekat sini. Barisnya panjang, tau."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Awak beratur sebab aku? Kepala aku yang berat terus ringan.",
+     "Awak beratur sebab aku? Kepala aku yang berat terus ringan."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Tu kesan bubur, bukan kesan aku.",
+     "Tu kesan bubur, bukan kesan aku."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Kesan awaklah. Bubur tu pun aku belum makan lagi.",
+     "Kesan awaklah. Bubur tu pun aku belum makan lagi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Yalah, makan dulu... aku temankan.",
+     "Yalah, makan dulu, aku temankan."
+    ]
+   ]
+  }
+ }
+}

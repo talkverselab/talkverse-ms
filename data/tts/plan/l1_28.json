@@ -1,0 +1,80 @@
+{
+ "ep": "l1_28",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Selamat hari jadi, Nadia!",
+     "Selamat hari jadi, Nadia!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Terima kasih! Tapi aku takut makin tua.",
+     "Terima kasih! Tapi aku takut makin tua."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Rilek, kau masih nampak muda.",
+     "Rilek, kau masih nampak muda."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Adik aku cakap aku macam makcik-makcik.",
+     "Adik aku cakap aku macam makcik-makcik."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Jahat betul! Dah tiup lilin?",
+     "Jahat betul! Dah tiup lilin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Dah. Kek tu adik aku yang pilih.",
+     "Dah. Kek tu adik aku yang pilih."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Tengok, adik kau pun baik, kan.",
+     "Tengok, adik kau pun baik, kan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Lilinnya nombor lima puluh, tau.",
+     "Lilinnya nombor lima puluh, tau."
+    ]
+   ]
+  }
+ }
+}

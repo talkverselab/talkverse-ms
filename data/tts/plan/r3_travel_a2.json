@@ -1,14 +1,15 @@
 {
  "ep": "r3_travel_a2",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "cheerful",
-     "Kalau mau gudeg yang asli, jangan ke toko besar."
+     "Kalau nak asam pedas yang asli, jangan pergi kedai besar.",
+     "Kalau nak asam pedas yang asli, jangan pergi kedai besar."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Kenapa, Pak?"
+     "Kenapa, Pak Cik?",
+     "Kenapa, Pak Cik?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Itu rasa untuk turis, kurang enak."
+     "Itu rasa untuk pelancong, kurang sedap.",
+     "Itu rasa untuk pelancong, kurang sedap."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "excited",
-     "Bawa saya ke langganan Bapak dong."
+     "Bawalah saya ke kedai langganan Pak Cik.",
+     "Bawalah saya ke kedai langganan Pak Cik."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "neutral",
-     "Tempatnya di dalam gang, Nak."
+     "Tempatnya di dalam lorong, Nak.",
+     "Tempatnya di dalam lorong, Nak."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "neutral",
-     "Masih jauh, Pak?"
+     "Masih jauh, Pak Cik?",
+     "Masih jauh, Pak Cik?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "flustered",
-     "Sedikit lagi, kita lewat masjid ini lagi."
+     "Sikit lagi, kita lalu masjid ini lagi.",
+     "Sikit lagi, kita lalu masjid ini lagi."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "annoyed",
-     "Tarifnya sudah lumayan tinggi."
+     "Tambangnya dah agak tinggi.",
+     "Tambangnya dah agak tinggi."
     ]
    ]
   },
@@ -72,6 +80,7 @@
    "segs": [
     [
      "cheerful",
+     "Ini warung langganan saya dari dulu.",
      "Ini warung langganan saya dari dulu."
     ]
    ]
@@ -80,7 +89,8 @@
    "segs": [
     [
      "neutral",
-     "Pemiliknya kenal Bapak?"
+     "Tauke kedai kenal Pak Cik?",
+     "Tauke kedai kenal Pak Cik?"
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "flustered",
-     "Iya, itu istri saya."
+     "Ya, itu isteri saya.",
+     "Ya, itu isteri saya."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "amused",
-     "Kalau enak, saya bayar penuh."
+     "Kalau sedap, saya bayar penuh.",
+     "Kalau sedap, saya bayar penuh."
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "cheerful",
-     "Kalau nggak enak, makanannya gratis."
+     "Kalau tak sedap, makanannya percuma.",
+     "Kalau tak sedap, makanannya percuma."
     ]
    ]
   }

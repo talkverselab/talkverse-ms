@@ -1,0 +1,116 @@
+{
+ "ep": "l2_33",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Eh, ada gosip! Kawan aku nak luah perasaan kat parti nanti.",
+     "Eh, ada gosip! Kawan aku nak luah perasaan kat parti nanti."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Kawan awak tu perempuan ke lelaki?",
+     "Serius? Kawan awak tu perempuan ke lelaki?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Perempuan. Dulu gadis pemalu, sekarang nekad sangat.",
+     "Perempuan. Dulu gadis pemalu, sekarang nekad sangat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Biasanya lelaki yang luah perasaan kat perempuan, kan. Dia suka siapa?",
+     "Biasanya lelaki yang luah perasaan kat perempuan, kan. Dia suka siapa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Rahsia. Yang pasti bukan lelaki kacak kat pejabat dia.",
+     "Rahsia. Yang pasti bukan lelaki kacak kat pejabat dia."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Habis kenapa korang bincang pasal ni sampai malam?",
+     "Habis kenapa korang bincang pasal ni sampai malam?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Sebab dia takut. Kawan dia kata, rilek, Bro, kau pasti diterima!",
+     "Sebab dia takut. Kawan dia kata, rilek, Bro, kau pasti diterima!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Dia dah jemput orang tu ke majlisnya?",
+     "Dia dah jemput orang tu ke majlisnya?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Dah. Dia orang pun berbalas mesej tiap-tiap malam.",
+     "Dah. Dia orang pun berbalas mesej tiap-tiap malam."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu. Awak pun jemput aku dan hantar mesej tiap-tiap malam.",
+     "Tunggu. Awak pun jemput aku dan hantar mesej tiap-tiap malam."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, kantoi. Padahal aku dah habis duit beli baju baru.",
+     "Aduh, kantoi. Padahal aku dah habis duit beli baju baru."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Pakai je baju tu. Aku pasti datang.",
+     "Pakai je baju tu. Aku pasti datang."
+    ]
+   ]
+  }
+ }
+}

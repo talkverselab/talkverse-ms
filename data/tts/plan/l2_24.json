@@ -1,0 +1,116 @@
+{
+ "ep": "l2_24",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Hafiz, gambar yang awak pos tadi tu siapa?",
+     "Hafiz, gambar yang awak pos tadi tu siapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Gambar yang mana? Yang kat pantai?",
+     "Gambar yang mana? Yang kat pantai?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ya. Yang senyum lebar kat sebelah awak tu.",
+     "Ya. Yang senyum lebar kat sebelah awak tu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Oh, tu. Kenapa, awak panas hati ke tengok?",
+     "Oh, tu. Kenapa, awak panas hati ke tengok?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Tak panas pun. Cuma tanya, daripada tertanya-tanya.",
+     "Tak panas pun. Cuma tanya, daripada tertanya-tanya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Jangan terburu-buru cemburu dulu lah.",
+     "Jangan terburu-buru cemburu dulu lah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Siapa yang cemburu? Aku cuma tak fokus kerja.",
+     "Siapa yang cemburu? Aku cuma tak fokus kerja."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Tu sepupu aku. Baru potong rambut, sebab tu nampak lain.",
+     "Tu sepupu aku. Baru potong rambut, sebab tu nampak lain."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sepupu? Betul ke? Kenapa tak pernah cerita?",
+     "Sepupu? Betul ke? Kenapa tak pernah cerita?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Pernah. Dia yang tolong aku pilih kasut untuk awak.",
+     "Pernah. Dia yang tolong aku pilih kasut untuk awak."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Kasut untuk aku? Kasut apa?",
+     "Kasut untuk aku? Kasut apa?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, terlepas cakap! Jangan lupa pura-pura terkejut ya nanti.",
+     "Aduh, terlepas cakap! Jangan lupa pura-pura terkejut ya nanti."
+    ]
+   ]
+  }
+ }
+}

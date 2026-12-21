@@ -1,0 +1,116 @@
+{
+ "ep": "l2_29",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ayu, kenapa diam je? Selesema belum sembuh?",
+     "Ayu, kenapa diam je? Selesema belum sembuh?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Bukan. Aku tengah perhatikan muka awak.",
+     "Bukan. Aku tengah perhatikan muka awak."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Kenapa? Ada benda pelik kat muka aku?",
+     "Kenapa? Ada benda pelik kat muka aku?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Tak. Tengok lewat skrin lain dengan yang sebenar ya.",
+     "Tak. Tengok lewat skrin lain dengan yang sebenar ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Memanglah. Dah tiga bulan kita tak jumpa.",
+     "Memanglah. Dah tiga bulan kita tak jumpa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Tadi aku dengar muzik yang biasa kita pasang.",
+     "Tadi aku dengar muzik yang biasa kita pasang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Lepas tu? Awak teringat aku?",
+     "Lepas tu? Awak teringat aku?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Baru perasan, aku... rindu sangat kat awak.",
+     "Baru perasan, aku, rindu sangat kat awak."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, aku terkejut. Awak tak pernah cakap macam tu.",
+     "Wah, aku terkejut. Awak tak pernah cakap macam tu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Tak sangka aku boleh cakap macam ni.",
+     "Tak sangka aku boleh cakap macam ni."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Cakap sekali lagi lah, aku nak rakam.",
+     "Cakap sekali lagi lah, aku nak rakam."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Tak nak! Sekali je dah buat muka aku panas.",
+     "Tak nak! Sekali je dah buat muka aku panas."
+    ]
+   ]
+  }
+ }
+}

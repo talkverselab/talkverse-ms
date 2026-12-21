@@ -1,0 +1,80 @@
+{
+ "ep": "l1_06",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Amir, maaf ya, baru balas sekarang.",
+     "Amir, maaf ya, baru balas sekarang."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Wah, akhirnya! Tiga hari kau senyap.",
+     "Wah, akhirnya! Tiga hari kau senyap."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Maaf, beberapa hari ni aku tak ada masa.",
+     "Maaf, beberapa hari ni aku tak ada masa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Serius? Aku sangka kau marah.",
+     "Serius? Aku sangka kau marah."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Taklah! Kau tunggu aku ke?",
+     "Taklah! Kau tunggu aku ke?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Tak juga lah, cuma berharap sikit.",
+     "Tak juga lah, cuma berharap sikit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Sikit tu berapa banyak?",
+     "Sikit tu berapa banyak?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Tengok chat setiap lima minit.",
+     "Tengok chat setiap lima minit."
+    ]
+   ]
+  }
+ }
+}

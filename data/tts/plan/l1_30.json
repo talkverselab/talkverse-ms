@@ -1,0 +1,80 @@
+{
+ "ep": "l1_30",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "amused",
+     "Ayu, video tu kelakar gila! Perut aku sakit.",
+     "Ayu, video tu kelakar gila! Perut aku sakit."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Kan! Yang jatuh dalam kolam tu.",
+     "Kan! Yang jatuh dalam kolam tu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Ya! Siapa sebenarnya orang tu?",
+     "Ya! Siapa sebenarnya orang tu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Hmm, cuba tengok baju dia betul-betul.",
+     "Hmm, cuba tengok baju dia betul-betul."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu. Tu kau sendiri?",
+     "Tunggu. Tu kau sendiri?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ya. Kasut aku sampai sekarang tak balik.",
+     "Ya. Kasut aku sampai sekarang tak balik."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Berani betul kau hantar kat aku.",
+     "Berani betul kau hantar kat aku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Sebab tu, simpan rahsia ni ya.",
+     "Sebab tu, simpan rahsia ni ya."
+    ]
+   ]
+  }
+ }
+}

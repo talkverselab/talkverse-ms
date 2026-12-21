@@ -1,0 +1,152 @@
+{
+ "ep": "l3_24",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Maaf, Kak, saya pekerja baru, tempat duduk saya kat sini.",
+     "Maaf, Kak, saya pekerja baru, tempat duduk saya kat sini."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Oh, {name}, kan? Selamat datang, jemput duduk.",
+     "Oh, {name}, kan? Selamat datang, jemput duduk."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Terima kasih, Kak, mejanya kemas sangat.",
+     "Terima kasih, Kak, mejanya kemas sangat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Itu meja lama saya dulu, masih elok dipakai.",
+     "Itu meja lama saya dulu, masih elok dipakai."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Terus terang, saya berdebar-debar gila hari ini.",
+     "Terus terang, saya berdebar-debar gila hari ini."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Rilek je, orang kat sini baik-baik je.",
+     "Rilek je, orang kat sini baik-baik je."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Tapi katanya bos besar tu garang sangat, ya, Kak?",
+     "Tapi katanya bos besar tu garang sangat, ya, Kak?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Oh ya? Siapa yang cakap macam tu?",
+     "Oh ya? Siapa yang cakap macam tu?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Pak guard kat bawah, katanya lewat seminit terus kena tegur.",
+     "Pak guard kat bawah, katanya lewat seminit terus kena tegur."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Hmm, lepas tu macam mana rupa dia katanya?",
+     "Hmm, lepas tu macam mana rupa dia katanya?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Rambut pendek, pakai cermin mata, suka baju biru.",
+     "Rambut pendek, pakai cermin mata, suka baju biru."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Macam saya lah, kalau macam tu?",
+     "Macam saya lah, kalau macam tu?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Eh… entah-entah Kak ni bosnya?",
+     "Eh, entah-entah Kak ni bosnya?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Betul, selamat menyertai pasukan saya.",
+     "Betul, selamat menyertai pasukan saya."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, maaf, Puan, saya tak tahu!",
+     "Aduh, maaf, Puan, saya tak tahu!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Rilek, saya cuma garang dengan yang lewat.",
+     "Rilek, saya cuma garang dengan yang lewat."
+    ]
+   ]
+  }
+ }
+}

@@ -8,7 +8,8 @@
    "segs": [
     [
      "worried",
-     "Jangan lupa, ayah dipanggil Pak."
+     "Jangan lupa, panggil ayah aku Pak Cik.",
+     "Jangan lupa, panggil ayah aku Pak Cik."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "worried",
-     "Ada lagi yang harus hati-hati?"
+     "Ada lagi yang kena berhati-hati?",
+     "Ada lagi yang kena berhati-hati?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "stiff",
-     "Kalau ditanya kerjaan, jawab tenang dan jelas."
+     "Kalau ditanya pasal kerja, jawab dengan tenang dan jelas.",
+     "Kalau ditanya pasal kerja, jawab dengan tenang dan jelas."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "worried",
-     "Kalau ditanya gaji?"
+     "Kalau ditanya pasal gaji?",
+     "Kalau ditanya pasal gaji?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "stiff",
-     "Senyum aja, terus puji masakan ibu."
+     "Senyum je, lepas tu puji masakan mak.",
+     "Senyum je, lepas tu puji masakan mak."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "worried",
-     "Kalau masakannya pedas banget gimana?"
+     "Kalau masakannya pedas gila macam mana?",
+     "Kalau masakannya pedas gila macam mana?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "stiff",
-     "Pokoknya habiskan semua, itu tes pertama."
+     "Pendek kata habiskan semua, itu ujian pertama.",
+     "Pendek kata habiskan semua, itu ujian pertama."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "flustered",
-     "Tesnya ada berapa?"
+     "Ada berapa ujian?",
+     "Ada berapa ujian?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "neutral",
-     "Tiga. Makan, catur sama ayah, karaoke sama nenek."
+     "Tiga. Makan, main catur dengan ayah, karaoke dengan nenek.",
+     "Tiga. Makan, main catur dengan ayah, karaoke dengan nenek."
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "flustered",
-     "Aku nggak bisa main catur."
+     "Aku tak reti main catur.",
+     "Aku tak reti main catur."
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "teasing",
-     "Ayah juga selalu kalah."
+     "Ayah pun selalu kalah.",
+     "Ayah pun selalu kalah."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "neutral",
-     "Terus siapa yang menang?"
+     "Habis tu siapa yang menang?",
+     "Habis tu siapa yang menang?"
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "amused",
-     "Nenek. Lagunya juga bagus banget."
+     "Nenek. Nyanyian dia pun hebat gila.",
+     "Nenek. Nyanyian dia pun hebat gila."
     ]
    ]
   }

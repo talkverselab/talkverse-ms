@@ -1,0 +1,116 @@
+{
+ "ep": "l2_09",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Filem tu hebat kan! Aku sampai menangis tadi.",
+     "Filem tu hebat kan! Aku sampai menangis tadi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Jujur cakap, aku keliru dengan jalan cerita dari awal.",
+     "Jujur cakap, aku keliru dengan jalan cerita dari awal."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Keliru? Awak tak faham bahasanya ke?",
+     "Keliru? Awak tak faham bahasanya ke?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Bukan. Aku lebih kerap tengok sebelah daripada skrin.",
+     "Bukan. Aku lebih kerap tengok sebelah daripada skrin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Sebelah awak kan aku. Ada apa pula?",
+     "Sebelah awak kan aku. Ada apa pula?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Cara awak menangis comel, aku jadi tak fokus.",
+     "Cara awak menangis comel, aku jadi tak fokus."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Ish, bodoh! Aku benci muka aku bila menangis.",
+     "Ish, bodoh! Aku benci muka aku bila menangis."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tak adalah. Eh, popcorn tadi awak yang bayar kan?",
+     "Tak adalah. Eh, popcorn tadi awak yang bayar kan?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ya, jadi awak berhutang dengan aku.",
+     "Ya, jadi awak berhutang dengan aku."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Okey, nanti aku belanja makan. Nak makan kat mana?",
+     "Okey, nanti aku belanja makan. Nak makan kat mana?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Tak payah. Bayarnya kena tengok wayang lagi minggu depan.",
+     "Tak payah. Bayarnya kena tengok wayang lagi minggu depan."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Wah, hutang macam ni aku suka.",
+     "Wah, hutang macam ni aku suka."
+    ]
+   ]
+  }
+ }
+}

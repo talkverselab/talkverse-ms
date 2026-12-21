@@ -1,0 +1,152 @@
+{
+ "ep": "l3_16",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Ayu, Sabtu ni awak ada rancangan tak?",
+     "Ayu, Sabtu ni awak ada rancangan tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sabtu? Tengah hari aku hantar bahan masakan ke rumah nenek. Kenapa?",
+     "Sabtu? Tengah hari aku hantar bahan masakan ke rumah nenek. Kenapa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada filem baru, ceritanya pasal chef muda. Katanya best.",
+     "Ada filem baru, ceritanya pasal chef muda. Katanya best."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Oh, filem tu. Awak nak ajak aku tengok?",
+     "Oh, filem tu. Awak nak ajak aku tengok?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ya, kalau awak nak. Aku yang beli tiketnya.",
+     "Ya, kalau awak nak. Aku yang beli tiketnya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Aduh, sayang betul. Rasanya tak boleh lah.",
+     "Aduh, sayang betul. Rasanya tak boleh lah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Oh, macam tu. Tak apa lah, tak apa.",
+     "Oh, macam tu. Tak apa lah, tak apa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Sebab aku dah beli tiketnya. Dua.",
+     "Sebab aku dah beli tiketnya. Dua."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Dua? Awak nak tengok dengan siapa?",
+     "Dua? Awak nak tengok dengan siapa?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Dengan awak lah. Aku baru nak ajak, eh, awak dulu pula.",
+     "Dengan awak lah. Aku baru nak ajak, eh, awak dulu pula."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Alamak, Ayu. Aku dah lemah lutut tadi.",
+     "Alamak, Ayu. Aku dah lemah lutut tadi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Maaf, maaf. Muka awak comel sangat masa tegang.",
+     "Maaf, maaf. Muka awak comel sangat masa tegang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Jahat. Jadi Sabtu pukul berapa? Kita naik teksi je, ya.",
+     "Jahat. Jadi Sabtu pukul berapa? Kita naik teksi je, ya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Pukul tujuh. Nanti aku hantar alamat rumah nenek, ambil kat sana.",
+     "Pukul tujuh. Nanti aku hantar alamat rumah nenek, ambil kat sana."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Okey. Sekali gus aku berkenalan dengan nenek awak, ya.",
+     "Okey. Sekali gus aku berkenalan dengan nenek awak, ya."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, tapi bersedia disuruh makan tiga pinggan.",
+     "Boleh, tapi bersedia disuruh makan tiga pinggan."
+    ]
+   ]
+  }
+ }
+}

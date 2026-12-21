@@ -8,7 +8,8 @@
    "segs": [
     [
      "gentle",
-     "Keluhannya apa, Kak? Di mana yang sakit?"
+     "Apa simptomnya? Mana yang sakit?",
+     "Apa simptomnya? Mana yang sakit?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "sad",
-     "Perut sakit dan demam, Kak."
+     "Sakit perut dan demam, Kak.",
+     "Sakit perut dan demam, Kak."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Sejak kapan mulai terasa?"
+     "Sejak bila mula rasa?",
+     "Sejak bila mula rasa?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "sad",
-     "Sejak makan jajanan pinggir jalan sore tadi."
+     "Sejak makan makanan tepi jalan petang tadi.",
+     "Sejak makan makanan tepi jalan petang tadi."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "neutral",
-     "Coba sebutkan semua yang dimakan."
+     "Cuba sebut semua yang awak makan.",
+     "Cuba sebut semua yang awak makan."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Sate, bakso, martabak, es kelapa, dan siomay."
+     "Satay, mi bebola, murtabak, ais kelapa, dan siomai.",
+     "Satay, mi bebola, murtabak, ais kelapa, dan siomai."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "surprised",
-     "Semua itu dimakan dalam setengah hari?"
+     "Semua tu dimakan dalam separuh hari?",
+     "Semua tu dimakan dalam separuh hari?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "flustered",
-     "Iya Kak, lagi tur makan, waktunya mepet."
+     "Ya Kak, tengah buat jelajah makan, masa terhad.",
+     "Ya Kak, tengah buat jelajah makan, masa terhad."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "neutral",
-     "Ada alergi obat atau makanan?"
+     "Ada alergi ubat atau makanan?",
+     "Ada alergi ubat atau makanan?"
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "worried",
-     "Nggak ada, Kak. Perlu rawat inap?"
+     "Tak ada, Kak. Perlu dimasukkan ke wad?",
+     "Tak ada, Kak. Perlu dimasukkan ke wad?"
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "gentle",
-     "Mungkin tidak, dokter segera datang."
+     "Mungkin tidak, doktor akan datang sekejap lagi.",
+     "Mungkin tidak, doktor akan datang sekejap lagi."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "sad",
-     "Boleh minta air putih, Kak?"
+     "Boleh minta air kosong, Kak?",
+     "Boleh minta air kosong, Kak?"
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "teasing",
-     "Boleh, tapi es kelapa sudah cukup ya."
+     "Boleh, tapi ais kelapa dah cukup ye.",
+     "Boleh, tapi ais kelapa dah cukup ye."
     ]
    ]
   }

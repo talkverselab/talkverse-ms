@@ -1,14 +1,15 @@
 {
  "ep": "r1_work_a1",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Besok rapat jam sembilan ya."
+     "Esok ada mesyuarat pukul sembilan, ya.",
+     "Esok ada mesyuarat pukul sembilan, ya."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Siap, Pak Dimas."
+     "Baik, Encik Hafiz.",
+     "Baik, Encik Hafiz."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "excited",
-     "Malam Pak! Saya udah siap."
+     "Selamat malam, Encik! Saya dah siap.",
+     "Selamat malam, Encik! Saya dah siap."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "surprised",
-     "Lho? Kamu di kantor jam sembilan malam?"
+     "Eh? Awak ada kat pejabat pukul sembilan malam?",
+     "Eh? Awak ada kat pejabat pukul sembilan malam?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "cheerful",
-     "Kok rapatnya bukan sekarang, Pak? Saya siap banget!"
+     "Kenapa tak mesyuarat sekarang, Encik? Saya dah siap!",
+     "Kenapa tak mesyuarat sekarang, Encik? Saya dah siap!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "annoyed",
-     "Jam sembilan pagi! Pulang tidur!"
+     "Pukul sembilan pagi! Balik tidur!",
+     "Pukul sembilan pagi! Balik tidur!"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "shy",
-     "Oke tapi saya bawa kopi dua."
+     "Okey tapi saya bawa dua kopi.",
+     "Okey tapi saya bawa dua kopi."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "gentle",
-     "Nggak apa-apa. Saya temani lima menit."
+     "Tak apa. Saya temankan awak lima minit.",
+     "Tak apa. Saya temankan awak lima minit."
     ]
    ]
   }

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_35",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Terima kasih sebab datang ke pameran lukisan aku.",
+     "Terima kasih sebab datang ke pameran lukisan aku."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku mesti sokong awak. Lukisan yang ni bentuknya unik.",
+     "Aku mesti sokong awak. Lukisan yang ni bentuknya unik."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Tu tarian dari kampung aku, aku lukis guna warna hitam je.",
+     "Tu tarian dari kampung aku, aku lukis guna warna hitam je."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Hebat. Rupa-rupanya awak mampu buat hitam jadi hidup.",
+     "Hebat. Rupa-rupanya awak mampu buat hitam jadi hidup."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Janganlah macam tu, aku malu. Lepas ni band aku main.",
+     "Janganlah macam tu, aku malu. Lepas ni band aku main."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Awak main band juga? Aku bangga sangat dengan awak.",
+     "Awak main band juga? Aku bangga sangat dengan awak."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Nikmati je muziknya, jangan tengok aku je.",
+     "Nikmati je muziknya, jangan tengok aku je."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Susah. Eh, kenapa lukisan kat penjuru tu ditutup kain?",
+     "Susah. Eh, kenapa lukisan kat penjuru tu ditutup kain?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Jangan tunjuk! Tu belum boleh dilihat sesiapa pun.",
+     "Jangan tunjuk! Tu belum boleh dilihat sesiapa pun."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa? Rupa orang tu macam seseorang ke?",
+     "Kenapa? Rupa orang tu macam seseorang ke?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Tu muka awak. Aku belum berani luahkan perasaan aku.",
+     "Tu muka awak. Aku belum berani luahkan perasaan aku."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Tak perlu diucapkan. Lukisan tu dah bercakap.",
+     "Tak perlu diucapkan. Lukisan tu dah bercakap."
+    ]
+   ]
+  }
+ }
+}

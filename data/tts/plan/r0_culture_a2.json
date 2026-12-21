@@ -1,14 +1,15 @@
 {
  "ep": "r0_culture_a2",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "cheerful",
-     "Bagus banget! Beli di mana?"
+     "Bagus sangat! Beli di mana?",
+     "Bagus sangat! Beli di mana?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Ini batik, Hari Jumat"
+     "Ini batik, Hari Jumaat",
+     "Ini batik, Hari Jumaat."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Kenapa Hari Jumat?"
+     "Kenapa Hari Jumaat?",
+     "Kenapa Hari Jumaat?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Semua pakai batik hari Jumat"
+     "Semua pakai batik hari Jumaat",
+     "Semua pakai batik hari Jumaat."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "worried",
-     "Aku nggak punya batik"
+     "Aku tak ada batik",
+     "Aku tak ada batik."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "shy",
-     "Ini buat kamu, ambil deh"
+     "Ini untuk kau, ambil lah",
+     "Ini untuk kau, ambil lah."
     ]
    ]
   }

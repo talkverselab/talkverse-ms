@@ -1,0 +1,80 @@
+{
+ "ep": "l1_04",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat malam, {name}. Kerja apa?",
+     "Selamat malam, {name}. Kerja apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Saya masih pelajar universiti. Hafiz pula?",
+     "Saya masih pelajar universiti. Hafiz pula?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Saya jurugambar, selalunya ambil gambar kahwin.",
+     "Saya jurugambar, selalunya ambil gambar kahwin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Wah, hebat! Kerja tu macam mana?",
+     "Wah, hebat! Kerja tu macam mana?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Penat hilang kalau dah tengok hasilnya.",
+     "Penat hilang kalau dah tengok hasilnya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Nanti tolong ambil gambar kahwin saya ya!",
+     "Nanti tolong ambil gambar kahwin saya ya!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Boleh sangat. Dah ada bakal pasangan?",
+     "Boleh sangat. Dah ada bakal pasangan?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Belum ada, itu nanti saya uruskan.",
+     "Belum ada, itu nanti saya uruskan."
+    ]
+   ]
+  }
+ }
+}

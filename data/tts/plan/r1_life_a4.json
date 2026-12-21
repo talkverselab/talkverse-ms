@@ -1,14 +1,15 @@
 {
  "ep": "r1_life_a4",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "cheerful",
-     "Ayo, bantu Ibu masak dong!"
+     "Jom, tolong Mak Cik masak!",
+     "Jom, tolong Mak Cik masak!"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "worried",
-     "Saya tak bisa masak, Bu."
+     "Saya tak pandai masak, Mak Cik.",
+     "Saya tak pandai masak, Mak Cik."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "teasing",
-     "Gampang kan? Potong bawang saja."
+     "Senang kan? Potong bawang saja.",
+     "Senang kan? Potong bawang saja."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "sad",
-     "Bu... mata saya menangis banget!"
+     "Mak Cik... mata saya menangis sangat!",
+     "Mak Cik, mata saya menangis sangat!"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "amused",
-     "Itu bukan menangis. Itu bawang kok!"
+     "Itu bukan menangis. Itu bawang!",
+     "Itu bukan menangis. Itu bawang!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "gentle",
-     "Bu, bawangnya sudah habis."
+     "Mak Cik, bawangnya sudah habis.",
+     "Mak Cik, bawangnya sudah habis."
     ]
    ]
   },
@@ -56,6 +62,7 @@
    "segs": [
     [
      "teasing",
+     "Bagus! Mata menangis? Potong dua puluh lagi, ya!",
      "Bagus! Mata menangis? Potong dua puluh lagi, ya!"
     ]
    ]

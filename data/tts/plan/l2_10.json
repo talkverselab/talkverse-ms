@@ -1,0 +1,116 @@
+{
+ "ep": "l2_10",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Amir, payung ni kecil sangat, bahu awak basah tu.",
+     "Amir, payung ni kecil sangat, bahu awak basah tu."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak apa, aku dah biasa lah kena hujan.",
+     "Tak apa, aku dah biasa lah kena hujan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Tak adil lah, takkan aku je yang kering.",
+     "Tak adil lah, takkan aku je yang kering."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau macam tu, mari dekat sikit, jangan malu-malu.",
+     "Kalau macam tu, mari dekat sikit, jangan malu-malu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Aduh, angin kuat, pokok pun sampai bergoyang!",
+     "Aduh, angin kuat, pokok pun sampai bergoyang!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Pegang payung tu! Kita berteduh dulu kat depan pintu kedai tu.",
+     "Pegang payung tu! Kita berteduh dulu kat depan pintu kedai tu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Kira sampai tiga, lepas tu kita lari.",
+     "Kira sampai tiga, lepas tu kita lari."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Satu, dua... eh, kenapa awak lari dulu? Jahat!",
+     "Satu, dua, eh, kenapa awak lari dulu? Jahat!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Sebab awak lambat! Aduh, kita basah semua.",
+     "Sebab awak lambat! Aduh, kita basah semua."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Hujan macam ni, satu payung... orang kata ni jodoh, tau.",
+     "Hujan macam ni, satu payung, orang kata ni jodoh, tau."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Siapa kata? Awak reka-reka ke?",
+     "Siapa kata? Awak reka-reka ke?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Aku sendiri yang kata, baru je tadi.",
+     "Aku sendiri yang kata, baru je tadi."
+    ]
+   ]
+  }
+ }
+}

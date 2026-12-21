@@ -1,14 +1,15 @@
 {
  "ep": "r2_work_a1",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Perkenalkan, saya Dimas. Selamat datang di kantor, Kak."
+     "Perkenalkan, saya Hafiz. Selamat datang ke pejabat.",
+     "Perkenalkan, saya Hafiz. Selamat datang ke pejabat."
     ]
    ]
   },
@@ -16,6 +17,7 @@
    "segs": [
     [
      "worried",
+     "Terima kasih. Saya baru mulai kerja hari ini.",
      "Terima kasih. Saya baru mulai kerja hari ini."
     ]
    ]
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Ini meja Kak, komputernya sudah siap dipakai."
+     "Ini meja anda, komputernya dah sedia digunakan.",
+     "Ini meja anda, komputernya dah sedia digunakan."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Kak, siapa yang jadi kepala tim di sini?"
+     "Siapa yang jadi ketua pasukan di sini?",
+     "Siapa yang jadi ketua pasukan di sini?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "neutral",
-     "Yang pakai baju kuning di sana, Kak."
+     "Yang pakai baju kuning kat sana.",
+     "Yang pakai baju kuning kat sana."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Tadi pagi saya kira beliau petugas parkir."
+     "Pagi tadi saya ingat beliau pekerja parkir.",
+     "Pagi tadi saya ingat beliau pekerja parkir."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "worried",
-     "Kak sempat kasih uang parkir ke beliau?"
+     "Anda sempat bagi duit parkir kat beliau?",
+     "Anda sempat bagi duit parkir kat beliau?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "flustered",
-     "Iya Kak, saya kasih untuk parkir motor."
+     "Ya, saya bagi untuk parkir motosikal.",
+     "Ya, saya bagi untuk parkir motosikal."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "amused",
-     "Kalau ada apa-apa, tanya saya dulu. Jangan sungkan, Kak."
+     "Kalau ada apa-apa, tanya saya dulu. Jangan segan.",
+     "Kalau ada apa-apa, tanya saya dulu. Jangan segan."
     ]
    ]
   }

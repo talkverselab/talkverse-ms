@@ -1,14 +1,15 @@
 {
  "ep": "r1_friends_a2",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "excited",
-     "Yuk nyanyi duet sama gue dong!"
+     "Jom nyanyi duet dengan aku!",
+     "Jom nyanyi duet dengan aku!"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "teasing",
-     "Oke. Suara lo bagus nggak?"
+     "Okey. Suara kau sedap ke?",
+     "Okey. Suara kau sedap ke?"
     ]
    ]
   },
@@ -24,6 +26,7 @@
    "segs": [
     [
      "cheerful",
+     "Lebih bagus dari penyanyi, hahaha!",
      "Lebih bagus dari penyanyi, hahaha!"
     ]
    ]
@@ -32,7 +35,8 @@
    "segs": [
     [
      "flustered",
-     "Aduh, telinga gue! Stop dulu!"
+     "Aduh, telinga aku! Stop dulu!",
+     "Aduh, telinga aku! Stop dulu!"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Kenapa sih tetangga ketok terus?"
+     "Kenapa jiran asyik ketuk?",
+     "Kenapa jiran asyik ketuk?"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Mereka bilang kami harus diam."
+     "Diorang kata kami mesti diam.",
+     "Diorang kata kami mesti diam."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "teasing",
-     "Nggak bisa! Lebih kenceng lagi!"
+     "Tak boleh! Lagi kuat!",
+     "Tak boleh! Lagi kuat!"
     ]
    ]
   }

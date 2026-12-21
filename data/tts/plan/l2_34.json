@@ -1,0 +1,116 @@
+{
+ "ep": "l2_34",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Tengok berita ni, ada pencuri motosikal yang ditangkap penduduk kampung.",
+     "Tengok berita ni, ada pencuri motosikal yang ditangkap penduduk kampung."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Mangsa macam mana? Dia okey tak?",
+     "Mangsa macam mana? Dia okey tak?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Selamat. Pencuri tu tak bawa senjata, cuma kunci palsu.",
+     "Selamat. Pencuri tu tak bawa senjata, cuma kunci palsu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Syukurlah. Dia mesti dihukum, masuk penjara.",
+     "Syukurlah. Dia mesti dihukum, masuk penjara."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ada saksi juga, penjual mi bebola yang tengah lalu.",
+     "Ada saksi juga, penjual mi bebola yang tengah lalu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Lepas ni jangan berita perang lagi tau, aku penat.",
+     "Lepas ni jangan berita perang lagi tau, aku penat."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Jangan sembarangan tukar saluran, aku tengah serius tengok!",
+     "Jangan sembarangan tukar saluran, aku tengah serius tengok!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Awak serius gila, macam nak diserang pencuri.",
+     "Awak serius gila, macam nak diserang pencuri."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Semalam dompet aku hilang, macam kena curi. Sebab itulah aku berhati-hati.",
+     "Semalam dompet aku hilang, macam kena curi. Sebab itulah aku berhati-hati."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Dompet hitam? Ada dalam beg aku sejak semalam.",
+     "Dompet hitam? Ada dalam beg aku sejak semalam."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Hah? Jadi pencurinya awak? Aku terkejut, betul-betul!",
+     "Hah? Jadi pencurinya awak? Aku terkejut, betul-betul!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Awak sendiri yang suruh simpan, Encik Saksi!",
+     "Awak sendiri yang suruh simpan, Encik Saksi!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_17",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ayu, kalau dapat hadiah, awak suka apa?",
+     "Ayu, kalau dapat hadiah, awak suka apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Kenapa tiba-tiba? Ada apa ni?",
+     "Kenapa tiba-tiba? Ada apa ni?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Tak ada apa-apa. Cuma ingin tahu je.",
+     "Tak ada apa-apa. Cuma ingin tahu je."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Hmm, ayam goreng memang tak pernah aku tolak.",
+     "Hmm, ayam goreng memang tak pernah aku tolak."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Serius lah! Takkan hadiahnya ayam goreng?",
+     "Serius lah! Takkan hadiahnya ayam goreng?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Kadang-kadang hadiah kecil pun aku dah gembira.",
+     "Kadang-kadang hadiah kecil pun aku dah gembira."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Kalau gelang macam mana? Atau beg? Atau bunga?",
+     "Kalau gelang macam mana? Atau beg? Atau bunga?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Wah, banyak betul idea. Untuk siapa ni?",
+     "Wah, banyak betul idea. Untuk siapa ni?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Untuk... kawan aku. Hari jadi dia dua puluh Mei.",
+     "Untuk, kawan aku. Hari jadi dia dua puluh Mei."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Eh, kenapa sama macam hari jadi aku?",
+     "Eh, kenapa sama macam hari jadi aku?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Kebetulan je! Demi kawan, aku kena serius.",
+     "Kebetulan je! Demi kawan, aku kena serius."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Cakap kat kawan awak, hadiahnya awak je. Tambah ayam goreng.",
+     "Cakap kat kawan awak, hadiahnya awak je. Tambah ayam goreng."
+    ]
+   ]
+  }
+ }
+}

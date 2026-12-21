@@ -1,0 +1,143 @@
+{
+ "ep": "l3_36",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat malam, Kak, nak pesan apa?",
+     "Selamat malam, Kak, nak pesan apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Nasi goreng satu, Kak, yang paling pedas, ya.",
+     "Nasi goreng satu, Kak, yang paling pedas, ya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Betul ke, Kak? Tahap pedasnya ada satu sampai lima.",
+     "Betul ke, Kak? Tahap pedasnya ada satu sampai lima."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tahap lima lah, saya kan kuat makan pedas.",
+     "Tahap lima lah, saya kan kuat makan pedas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Tahap satu kat sini pun guna sepuluh biji cili padi, Kak.",
+     "Tahap satu kat sini pun guna sepuluh biji cili padi, Kak."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Sepuluh? Habis tahap lima berapa biji cilinya?",
+     "Sepuluh? Habis tahap lima berapa biji cilinya?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Lima puluh, Kak, itu menu utama warung ni.",
+     "Lima puluh, Kak, itu menu utama warung ni."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Eh… kalau macam tu tahap tiga je lah.",
+     "Eh, kalau macam tu tahap tiga je lah."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Semalam ada yang pesan tahap tiga, perutnya memulas sampai pagi.",
+     "Semalam ada yang pesan tahap tiga, perutnya memulas sampai pagi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Tahap satu, Kak, saya tak nak berlagak lagi.",
+     "Tahap satu, Kak, saya tak nak berlagak lagi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Baik, Kak. Minumnya teh ais, nak ais banyak?",
+     "Baik, Kak. Minumnya teh ais, nak ais banyak?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Ya, ais banyak, untuk berjaga-jaga.",
+     "Ya, ais banyak, untuk berjaga-jaga."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau habis, gambar Kakak layak digantung di dinding juara.",
+     "Kalau habis, gambar Kakak layak digantung di dinding juara."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Tahap satu je boleh masuk dinding juara?",
+     "Tahap satu je boleh masuk dinding juara?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, Kak, sampai sekarang dindingnya masih kosong.",
+     "Boleh, Kak, sampai sekarang dindingnya masih kosong."
+    ]
+   ]
+  }
+ }
+}

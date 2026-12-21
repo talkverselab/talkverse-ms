@@ -1,0 +1,152 @@
+{
+ "ep": "l3_04",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Hafiz? Ya Allah, betul-betul kau ke ni?",
+     "Hafiz? Ya Allah, betul-betul kau ke ni?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "{name}! Dah berapa tahun kita tak jumpa ni?",
+     "{name}! Dah berapa tahun kita tak jumpa ni?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Lama gila. Eh, kenapa kulit kau gelap sangat ni?",
+     "Lama gila. Eh, kenapa kulit kau gelap sangat ni?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku sekarang tinggal di kawasan pantai, hari-hari kena matahari.",
+     "Aku sekarang tinggal di kawasan pantai, hari-hari kena matahari."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Di pantai? Kau kerja apa kat sana?",
+     "Di pantai? Kau kerja apa kat sana?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Cuba teka. Dulu aku paling lemah dalam subjek apa?",
+     "Cuba teka. Dulu aku paling lemah dalam subjek apa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Sukan. Lari satu pusingan je muka kau dah pucat.",
+     "Sukan. Lari satu pusingan je muka kau dah pucat."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, sekarang aku jadi jurulatih selancar.",
+     "Nah, sekarang aku jadi jurulatih selancar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Serius? Kau yang dulu takut air tu?",
+     "Serius? Kau yang dulu takut air tu?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Serius. Aku kerja sambil belajar, perlahan-lahan akhirnya boleh.",
+     "Serius. Aku kerja sambil belajar, perlahan-lahan akhirnya boleh."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Gila, hebatlah. Dengar macam seronok hidup kau sekarang.",
+     "Gila, hebatlah. Dengar macam seronok hidup kau sekarang."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Seronok jugak. Tapi ada satu benda yang belum tercapai.",
+     "Seronok jugak. Tapi ada satu benda yang belum tercapai."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Apa tu? Nak buka sekolah selancar sendiri?",
+     "Apa tu? Nak buka sekolah selancar sendiri?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Ajar kau berenang. Kau dulu pun takut air, kan?",
+     "Ajar kau berenang. Kau dulu pun takut air, kan?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "flustered",
+     "Alamak, masih ingat lagi kau.",
+     "Alamak, masih ingat lagi kau."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "gentle",
+     "Mana mungkin aku lupa.",
+     "Mana mungkin aku lupa."
+    ]
+   ]
+  }
+ }
+}

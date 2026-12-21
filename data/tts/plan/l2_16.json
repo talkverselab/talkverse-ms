@@ -1,0 +1,116 @@
+{
+ "ep": "l2_16",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Dah siap? Topi keledar tu aku periksa dulu ya.",
+     "Dah siap? Topi keledar tu aku periksa dulu ya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Jujur cakap, aku tak pernah naik motosikal. Takut jatuh.",
+     "Jujur cakap, aku tak pernah naik motosikal. Takut jatuh."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Senang je. Duduk je, lepas tu berpegang.",
+     "Senang je. Duduk je, lepas tu berpegang."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Pegang kat mana? Kat belakang ni?",
+     "Pegang kat mana? Kat belakang ni?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Kat pinggang aku je, supaya selamat.",
+     "Kat pinggang aku je, supaya selamat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, malu... Jangan bawa laju-laju, jangan lawan arus ya.",
+     "Aduh, malu, Jangan bawa laju-laju, jangan lawan arus ya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Rilek, ni motosikal, bukan kapal terbang. Nasib baik jalan lengang.",
+     "Rilek, ni motosikal, bukan kapal terbang. Nasib baik jalan lengang."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, angin sejuk gila kat belakang ni!",
+     "Wah, angin sejuk gila kat belakang ni!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Sebab tu pegang kuat-kuat, supaya hangat.",
+     "Sebab tu pegang kuat-kuat, supaya hangat."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu alasan awak je kan?",
+     "Tu alasan awak je kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Kantoi ya? Tapi jantung aku berdebar-debar teruk, tau.",
+     "Kantoi ya? Tapi jantung aku berdebar-debar teruk, tau."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Terasa... dari belakang ni.",
+     "Terasa, dari belakang ni."
+    ]
+   ]
+  }
+ }
+}

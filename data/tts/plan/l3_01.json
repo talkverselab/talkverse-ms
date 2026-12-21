@@ -1,0 +1,134 @@
+{
+ "ep": "l3_01",
+ "cast": {
+  "B": "rosnah"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, Mak Cik. Wah, kemas sangat, nak ke mana, Mak Cik?",
+     "Pagi, Mak Cik. Wah, kemas sangat, nak ke mana, Mak Cik?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, {name}. Nak ke pasar, Mak Cik kan sekarang jual kuih.",
+     "Pagi, {name}. Nak ke pasar, Mak Cik kan sekarang jual kuih."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Oh ya? Saya ingat Mak Cik nak jumpa Perdana Menteri.",
+     "Oh ya? Saya ingat Mak Cik nak jumpa Perdana Menteri."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah, awak ni pandai je. Eh, awak ada nampak mangga kat kebun belakang?",
+     "Ah, awak ni pandai je. Eh, awak ada nampak mangga kat kebun belakang?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Nampak, Mak Cik. Dah kuning semua, nampak manis sangat.",
+     "Nampak, Mak Cik. Dah kuning semua, nampak manis sangat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Ha, tu dia. Jangan sentuh dulu, ya. Mak Cik dah larang semua penyewa.",
+     "Ha, tu dia. Jangan sentuh dulu, ya. Mak Cik dah larang semua penyewa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Baik, Mak Cik. Saya tak berani lah. Nak dijual, ya?",
+     "Baik, Mak Cik. Saya tak berani lah. Nak dijual, ya?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Dijual? Kat pasar mangga tengah murah, rugi lah.",
+     "Dijual? Kat pasar mangga tengah murah, rugi lah."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Habis tu, mangga tu untuk apa, Mak Cik?",
+     "Habis tu, mangga tu untuk apa, Mak Cik?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Untuk awak. Awak kan belum pernah cuba mangga dari kebun ni.",
+     "Untuk awak. Awak kan belum pernah cuba mangga dari kebun ni."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, untuk saya? Aduh, saya rasa segan, Mak Cik.",
+     "Eh, untuk saya? Aduh, saya rasa segan, Mak Cik."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Tak apa. Tapi nanti awak yang panjat pokoknya, ya.",
+     "Tak apa. Tapi nanti awak yang panjat pokoknya, ya."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Alamak, rupa-rupanya ada udang sebalik batu juga, Mak Cik.",
+     "Alamak, rupa-rupanya ada udang sebalik batu juga, Mak Cik."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Namanya pun tuan rumah sewa.",
+     "Namanya pun tuan rumah sewa."
+    ]
+   ]
+  }
+ }
+}

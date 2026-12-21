@@ -1,0 +1,116 @@
+{
+ "ep": "l2_20",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "{name}, aku nak tanya, tapi jangan gelak ya.",
+     "{name}, aku nak tanya, tapi jangan gelak ya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Tanya apa? Kenapa serius sangat?",
+     "Tanya apa? Kenapa serius sangat?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Kita ni sebenarnya apa? Kawan je?",
+     "Kita ni sebenarnya apa? Kawan je?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, kenapa tiba-tiba? Awak tengah bergurau ke?",
+     "Eh, kenapa tiba-tiba? Awak tengah bergurau ke?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Tak bergurau. Aku sampai tak lapar fikir pasal ni.",
+     "Tak bergurau. Aku sampai tak lapar fikir pasal ni."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa tak tanya terus masa jumpa semalam?",
+     "Kenapa tak tanya terus masa jumpa semalam?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Depan awak, aku tak berani. Sebab tu lewat chat.",
+     "Depan awak, aku tak berani. Sebab tu lewat chat."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Lepas tu, kalau jawapannya tak elok macam mana?",
+     "Lepas tu, kalau jawapannya tak elok macam mana?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Tak kisah. Yang penting aku dah tanya.",
+     "Tak kisah. Yang penting aku dah tanya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Hmm... pada pendapat aku, kita dah lebih daripada kawan.",
+     "Hmm, pada pendapat aku, kita dah lebih daripada kawan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Setuju! Maknanya hal ni selesai ya, pasangan aku?",
+     "Setuju! Maknanya hal ni selesai ya, pasangan aku?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Laju betul! Entah-entah esok awak ajak kahwin.",
+     "Laju betul! Entah-entah esok awak ajak kahwin."
+    ]
+   ]
+  }
+ }
+}

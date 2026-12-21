@@ -1,0 +1,116 @@
+{
+ "ep": "l2_08",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Macam mana, pasar malam ni best kan?",
+     "Macam mana, pasar malam ni best kan?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Best sangat! Tapi ramai, aku takut kita terpisah.",
+     "Best sangat! Tapi ramai, aku takut kita terpisah."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Sebab tu jalan dekat dengan aku. Eh, kejap, hati-hati motosikal!",
+     "Sebab tu jalan dekat dengan aku. Eh, kejap, hati-hati motosikal!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Aduh, hampir kena. Terima kasih, Hafiz.",
+     "Aduh, hampir kena. Terima kasih, Hafiz."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Sama-sama. Awak penat tak? Nak duduk dulu?",
+     "Sama-sama. Awak penat tak? Nak duduk dulu?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Belum penat pun. Jalan dengan awak selesa.",
+     "Belum penat pun. Jalan dengan awak selesa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Selesa? Wah, aku jadi salah tingkah ni.",
+     "Selesa? Wah, aku jadi salah tingkah ni."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Eh, satay dah habis ke? Padahal aku nak cuba.",
+     "Eh, satay dah habis ke? Padahal aku nak cuba."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Kat sana masih ada, jom pergi sana.",
+     "Kat sana masih ada, jom pergi sana."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Hafiz, yang awak pegang tu tangan aku, tau.",
+     "Hafiz, yang awak pegang tu tangan aku, tau."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Awak kata takut terpisah. Ya lah, aku pegang je.",
+     "Awak kata takut terpisah. Ya lah, aku pegang je."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ya lah... jangan lepaskan tau.",
+     "Ya lah, jangan lepaskan tau."
+    ]
+   ]
+  }
+ }
+}

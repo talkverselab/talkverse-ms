@@ -8,7 +8,8 @@
    "segs": [
     [
      "flustered",
-     "Saya kehilangan paspor, pesawat tinggal dua jam."
+     "Saya kehilangan pasport, kapal terbang tinggal dua jam.",
+     "Saya kehilangan pasport, kapal terbang tinggal dua jam."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "gentle",
-     "Tenang, Kak. Terakhir kali lihat di mana?"
+     "Bertenang. Kali terakhir nampak kat mana?",
+     "Bertenang. Kali terakhir nampak kat mana?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "worried",
-     "Di atas koper, di konter check-in."
+     "Atas beg, kat kaunter daftar masuk.",
+     "Atas beg, kat kaunter daftar masuk."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Kopernya sudah dititipkan?"
+     "Begnya dah diserahkan?",
+     "Begnya dah diserahkan?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "flustered",
-     "Sudah, Kak. Mungkin paspor ikut masuk."
+     "Dah, Cik. Mungkin pasport masuk sekali.",
+     "Dah, Cik. Mungkin pasport masuk sekali."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "gentle",
-     "Saya hubungi bagian bagasi sekarang."
+     "Saya hubungi bahagian bagasi sekarang.",
+     "Saya hubungi bahagian bagasi sekarang."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "worried",
-     "Kalau nggak ketemu gimana, Kak?"
+     "Kalau tak jumpa macam mana, Cik?",
+     "Kalau tak jumpa macam mana, Cik?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "stiff",
-     "Perlu laporan polisi dan surat darurat kedutaan."
+     "Perlu laporan polis dan surat kecemasan kedutaan.",
+     "Perlu laporan polis dan surat kecemasan kedutaan."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "sad",
-     "Itu bisa makan waktu berapa hari?"
+     "Itu boleh ambil masa berapa hari?",
+     "Itu boleh ambil masa berapa hari?"
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "gentle",
-     "Ada telepon dari bagasi."
+     "Ada telefon dari bahagian bagasi.",
+     "Ada telefon dari bahagian bagasi."
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "gentle",
-     "Ketemu paspornya, Kak?"
+     "Pasport dah jumpa, Cik?",
+     "Pasport dah jumpa, Cik?"
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "flustered",
-     "Ketemu, tapi koper naik pesawat ke pulau lain."
+     "Jumpa, tapi beg naik kapal terbang ke pulau lain.",
+     "Jumpa, tapi beg naik kapal terbang ke pulau lain."
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "surprised",
-     "Saya mau ke Seoul!"
+     "Saya nak ke Seoul!",
+     "Saya nak ke Seoul!"
     ]
    ]
   }

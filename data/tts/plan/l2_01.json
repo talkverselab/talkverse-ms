@@ -1,0 +1,107 @@
+{
+ "ep": "l2_01",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, petang ni awak free tak?",
+     "{name}, petang ni awak free tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Free je. Kenapa, ada apa?",
+     "Free je. Kenapa, ada apa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Aku nak dengar suara awak, jom telefon.",
+     "Aku nak dengar suara awak, jom telefon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Telefon? Tanpa video kan? Aku belum bersedia.",
+     "Telefon? Tanpa video kan? Aku belum bersedia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Tanpa video dulu lah, aku pun malu.",
+     "Tanpa video dulu lah, aku pun malu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Bahasa Melayu aku masih bercampur-campur, jangan gelak ya.",
+     "Bahasa Melayu aku masih bercampur-campur, jangan gelak ya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tak apa, kat sini pun bising, ada bapa saudara aku.",
+     "Tak apa, kat sini pun bising, ada bapa saudara aku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, aku berdebar-debar, rasa nak lari je.",
+     "Aduh, aku berdebar-debar, rasa nak lari je."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan tarik diri lah, aku dah terlanjur seronok.",
+     "Jangan tarik diri lah, aku dah terlanjur seronok."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Okey, okey. Lima minit lagi aku telefon ya.",
+     "Okey, okey. Lima minit lagi aku telefon ya."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Sebenarnya dari tadi jari aku dah kat butang telefon.",
+     "Sebenarnya dari tadi jari aku dah kat butang telefon."
+    ]
+   ]
+  }
+ }
+}

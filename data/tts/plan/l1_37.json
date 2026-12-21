@@ -1,0 +1,80 @@
+{
+ "ep": "l1_37",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, aku diterima kerja! Tak percaya!",
+     "{name}, aku diterima kerja! Tak percaya!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Wah, tahniah! Hebat sangat!",
+     "Wah, tahniah! Hebat sangat!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Malam tadi aku sampai tak boleh tidur.",
+     "Malam tadi aku sampai tak boleh tidur."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Jadi, mula kerja bila?",
+     "Jadi, mula kerja bila?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Isnin depan. Tapi aku panik ni.",
+     "Isnin depan. Tapi aku panik ni."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Panik kenapa? Ni kan berita baik.",
+     "Panik kenapa? Ni kan berita baik."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Baju aku yang kemas cuma pijama.",
+     "Baju aku yang kemas cuma pijama."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Jom jumpa, kita jalan-jalan kat mall.",
+     "Jom jumpa, kita jalan-jalan kat mall."
+    ]
+   ]
+  }
+ }
+}

@@ -1,14 +1,15 @@
 {
  "ep": "r3_work_a2",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "worried",
-     "Sudah lihat email dari klien?"
+     "Dah tengok e-mel daripada klien?",
+     "Dah tengok e-mel daripada klien?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "worried",
-     "Belum, Pak. Ada apa?"
+     "Belum, Encik. Ada apa?",
+     "Belum, Encik. Ada apa?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "stiff",
-     "Harga di penawaran tertulis sepuluh kali lipat."
+     "Harga dalam sebut harga tertulis sepuluh kali ganda.",
+     "Harga dalam sebut harga tertulis sepuluh kali ganda."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "flustered",
-     "Itu kesalahan saya. Segera saya perbaiki."
+     "Itu kesilapan saya. Segera saya baiki.",
+     "Itu kesilapan saya. Segera saya baiki."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "gentle",
-     "Baca balasannya sampai selesai dulu."
+     "Baca dulu balasannya sampai habis.",
+     "Baca dulu balasannya sampai habis."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Mereka setuju dengan harga itu?"
+     "Mereka setuju dengan harga tu?",
+     "Mereka setuju dengan harga tu?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "surprised",
-     "Iya, mereka terima penawaran sepuluh kali."
+     "Ya, mereka terima sebut harga sepuluh kali ganda.",
+     "Ya, mereka terima sebut harga sepuluh kali ganda."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "stiff",
-     "Tetap harus kita beritahu yang benar."
+     "Tetap kita kena beritahu yang betul.",
+     "Tetap kita kena beritahu yang betul."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "neutral",
-     "Setuju. Kak yang bertanggung jawab telepon."
+     "Setuju. Awak yang bertanggungjawab telefon.",
+     "Setuju. Awak yang bertanggungjawab telefon."
     ]
    ]
   },
@@ -80,6 +89,7 @@
    "segs": [
     [
      "stiff",
+     "Baik, saya hubungi sekarang.",
      "Baik, saya hubungi sekarang."
     ]
    ]
@@ -88,6 +98,7 @@
    "segs": [
     [
      "worried",
+     "Mereka marah?",
      "Mereka marah?"
     ]
    ]
@@ -96,7 +107,8 @@
    "segs": [
     [
      "surprised",
-     "Tidak, malah pesan dua kali lebih banyak."
+     "Tidak, malah tempah dua kali lebih banyak.",
+     "Tidak, malah tempah dua kali lebih banyak."
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "cheerful",
-     "Karena jujur. Kopi hari ini saya yang bayar."
+     "Sebab jujur. Kopi hari ni saya belanja.",
+     "Sebab jujur. Kopi hari ni saya belanja."
     ]
    ]
   }

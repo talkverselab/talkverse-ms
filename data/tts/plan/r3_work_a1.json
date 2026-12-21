@@ -1,14 +1,15 @@
 {
  "ep": "r3_work_a1",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Penilaian kinerja tahun ini sangat baik."
+     "Penilaian prestasi tahun ini sangat baik.",
+     "Penilaian prestasi tahun ini sangat baik."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Terima kasih, Pak Dimas."
+     "Terima kasih, Encik Hafiz.",
+     "Terima kasih, Encik Hafiz."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Kita bicara soal kenaikan gaji."
+     "Kita bincang pasal kenaikan gaji.",
+     "Kita bincang pasal kenaikan gaji."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "worried",
-     "Saya berharap naik sepuluh persen."
+     "Saya berharap naik sepuluh peratus.",
+     "Saya berharap naik sepuluh peratus."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "stiff",
-     "Alasan spesifiknya apa?"
+     "Apa sebab khususnya?",
+     "Apa sebab khususnya?"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "cheerful",
-     "Proyek ekspor yang saya pegang jadi dua kali lipat."
+     "Projek eksport yang saya kendalikan jadi dua kali ganda.",
+     "Projek eksport yang saya kendalikan jadi dua kali ganda."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "neutral",
-     "Lembur juga sering ya?"
+     "Kerja lebih masa pun kerap ye?",
+     "Kerja lebih masa pun kerap ye?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "sad",
-     "Iya Pak, hampir setiap minggu."
+     "Ya Encik, hampir setiap minggu.",
+     "Ya Encik, hampir setiap minggu."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "stiff",
-     "Justru lembur itu masalahnya."
+     "Kerja lebih masa itulah masalahnya.",
+     "Kerja lebih masa itulah masalahnya."
     ]
    ]
   },
@@ -80,6 +89,7 @@
    "segs": [
     [
      "sad",
+     "Maksudnya permintaan saya ditolak?",
      "Maksudnya permintaan saya ditolak?"
     ]
    ]
@@ -88,7 +98,8 @@
    "segs": [
     [
      "gentle",
-     "Saya naikkan lima belas persen, plus rekrut satu orang."
+     "Saya naikkan lima belas peratus, tambah ambil seorang pekerja.",
+     "Saya naikkan lima belas peratus, tambah ambil seorang pekerja."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "surprised",
-     "Saya dengar benar, Pak?"
+     "Saya tak salah dengar, Encik?",
+     "Saya tak salah dengar, Encik?"
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "teasing",
-     "Benar, tapi besok pulang jam enam."
+     "Betul, tapi esok balik pukul enam.",
+     "Betul, tapi esok balik pukul enam."
     ]
    ]
   }

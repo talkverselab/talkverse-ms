@@ -1,14 +1,15 @@
 {
  "ep": "r1_work_a4",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Tolong kirim laporan ini dengan satu foto."
+     "Tolong hantar laporan ini dengan satu foto.",
+     "Tolong hantar laporan ini dengan satu foto."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Baik, Pak. Foto yang mana sih?"
+     "Baik, Encik. Foto yang mana?",
+     "Baik, Encik. Foto yang mana?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "stiff",
-     "Foto kantor kami aja dong. Jangan yang lain."
+     "Foto pejabat kami je. Jangan yang lain.",
+     "Foto pejabat kami je. Jangan yang lain."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Sudah terkirim, Pak."
+     "Dah dihantar, Encik.",
+     "Dah dihantar, Encik."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Kenapa Bapak Bos tertawa sampai pegang perut?"
+     "Kenapa bos tertawa sampai pegang perut?",
+     "Kenapa bos tertawa sampai pegang perut?"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "worried",
-     "Saya tidak tahu. Coba lihat dong."
+     "Saya tak tahu. Cuba tengok.",
+     "Saya tak tahu. Cuba tengok."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "surprised",
-     "Ini foto kamu tidur di meja! Kok?"
+     "Ini foto awak tidur di meja! Kenapa?",
+     "Ini foto awak tidur di meja! Kenapa?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "teasing",
-     "Itu foto kantor kami juga, kan?"
+     "Itu foto pejabat kami juga, kan?",
+     "Itu foto pejabat kami juga, kan?"
     ]
    ]
   }

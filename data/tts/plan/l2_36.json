@@ -1,0 +1,116 @@
+{
+ "ep": "l2_36",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Merdeka! Jom, pertandingan tarik tali dah nak mula.",
+     "Merdeka! Jom, pertandingan tarik tali dah nak mula."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Wah, orang satu kampung turun semua ke?",
+     "Wah, orang satu kampung turun semua ke?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ha'ah. Pak cik-pak cik main bola pakai kain pelikat kat sana.",
+     "Ha'ah. Pak cik-pak cik main bola pakai kain pelikat kat sana."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Kelakar! Lepas tu siapa pimpin pasukan tarik tali kita?",
+     "Kelakar! Lepas tu siapa pimpin pasukan tarik tali kita?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Aku kapten. Awak berdiri belakang aku, tarik kuat-kuat.",
+     "Aku kapten. Awak berdiri belakang aku, tarik kuat-kuat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Baik, Kapten! Tapi aku nak tabik bendera dulu.",
+     "Baik, Kapten! Tapi aku nak tabik bendera dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Bagus. Zaman dulu datuk aku ikut mempertahankan negara ni.",
+     "Bagus. Zaman dulu datuk aku ikut mempertahankan negara ni."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Patutlah awak bangga sangat dengan bangsa awak.",
+     "Patutlah awak bangga sangat dengan bangsa awak."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Sekarang giliran kita. Kalau menang, hadiahnya sekaleng keropok.",
+     "Sekarang giliran kita. Kalau menang, hadiahnya sekaleng keropok."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Kalau kalah? Aku tak nak jatuh dalam lumpur.",
+     "Kalau kalah? Aku tak nak jatuh dalam lumpur."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau kalah, kita jatuh sama-sama. Dah jatuh, kotor pula.",
+     "Kalau kalah, kita jatuh sama-sama. Dah jatuh, kotor pula."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Jatuh sama-sama dengan awak? Boleh juga, Kapten.",
+     "Jatuh sama-sama dengan awak? Boleh juga, Kapten."
+    ]
+   ]
+  }
+ }
+}

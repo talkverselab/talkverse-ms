@@ -8,7 +8,8 @@
    "segs": [
     [
      "neutral",
-     "Untuk siapa pesan itu?"
+     "Untuk siapa mesej tu?",
+     "Untuk siapa mesej tu?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "surprised",
-     "Aku nggak kirim apa-apa"
+     "Aku tak hantar apa-apa",
+     "Aku tak hantar apa-apa."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "teasing",
-     "\"Kangen\" plus hati, lho"
+     "\"Rindu\" plus hati, tau",
+     "Rindu plus hati, tau."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "flustered",
-     "Salah kirim, hapus dong"
+     "Salah hantar, padamlah",
+     "Salah hantar, padamlah."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "teasing",
-     "Sudah terlanjur dibaca. Untuk siapa?"
+     "Dah terlanjur dibaca. Untuk siapa?",
+     "Dah terlanjur dibaca. Untuk siapa?"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Untuk kucing nenek"
+     "Untuk kucing nenek",
+     "Untuk kucing nenek."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Kucing punya HP? wkwk"
+     "Kucing ada telefon? hahaha",
+     "Kucing ada telefon? hahaha."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "shy",
-     "Bukan kucing, maaf"
+     "Bukan kucing, maaf",
+     "Bukan kucing, maaf."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "neutral",
-     "Terus untuk siapa?"
+     "Lepas tu untuk siapa?",
+     "Lepas tu untuk siapa?"
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "shy",
-     "Baca lagi namanya"
+     "Baca lagi namanya",
+     "Baca lagi namanya."
     ]
    ]
   }

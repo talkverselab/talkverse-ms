@@ -1,0 +1,116 @@
+{
+ "ep": "l2_22",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Akhirnya dibalas juga. Enam jam, tau.",
+     "Akhirnya dibalas juga. Enam jam, tau."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, Amir. Tadi aku ada kuliah, lepas tu tertidur.",
+     "Maaf, Amir. Tadi aku ada kuliah, lepas tu tertidur."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Oh, tak apa. Aku bukan tunggu pun.",
+     "Oh, tak apa. Aku bukan tunggu pun."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Betul ke? Kenapa nada awak lain sikit?",
+     "Betul ke? Kenapa nada awak lain sikit?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Jujur cakap, aku tengok telefon setiap beberapa minit.",
+     "Jujur cakap, aku tengok telefon setiap beberapa minit."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Tu kan, awak merajuk. Maaf ya lambat balas.",
+     "Tu kan, awak merajuk. Maaf ya lambat balas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Tak merajuk. Cuma hari tanpa awak agak sunyi.",
+     "Tak merajuk. Cuma hari tanpa awak agak sunyi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Esok kita makan sama-sama, aku belanja.",
+     "Esok kita makan sama-sama, aku belanja."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Tak payah nak pujuk aku. Lagi-lagi dengan makanan.",
+     "Tak payah nak pujuk aku. Lagi-lagi dengan makanan."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Okey lah, kalau macam tu tak jadi?",
+     "Okey lah, kalau macam tu tak jadi?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Jadi! Siapa kata aku tolak makanan?",
+     "Jadi! Siapa kata aku tolak makanan?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Rajuk awak rupanya kalah dengan makanan ya.",
+     "Rajuk awak rupanya kalah dengan makanan ya."
+    ]
+   ]
+  }
+ }
+}

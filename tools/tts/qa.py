@@ -1,15 +1,39 @@
 #!/usr/bin/env python3
-"""생성된 문장 조각을 받아쓰기로 검사하고, 나쁜 조각의 재생성 작업을 만든다(mlx-whisper 필요).
-  python qa.py <wav폴더> <편id>... [--jobs <moss_jobs.json>]   결과는 <wav폴더>/qa.json 에 쌓인다(조각 → sim·dur·tries·ok)
-소문자로 바꿔 글자·숫자만 남겨 견준다(띄어쓰기·문장부호 무시). 나쁨 = 비슷함 0.72 미만 또는 길이가 글자 수에 견줘 지나치게 길거나 짧음.
-재생성본은 PC 의 out/id/retake/<편>/<조각>.t<N>.wav — 받아 온 뒤 다시 돌리면 가장 잘 나온 판을 본 파일로 고른다. 세 번 해도 나쁘면 가장 나은 판을 쓰고 qa.json 에 ok=false 로 남긴다."""
+"""생성된 문장 조각을 받아쓰기로 검사하고, 나쁜 조각의 재생성 작업을 만든다(mlx-whisper 필요, 12-21 문법 세션 — 폴란드어앱 qa.py 구조).
+  python qa.py <wav폴더> <편id>... [--jobs <작업.json>]   결과는 <wav폴더>/qa.json 에 쌓인다(조각 → sim·dur·tries·ok)
+cfg.KEEP 글자만 남겨 견준다(띄어쓰기·문장부호 무시). 나쁨 = 비슷함 cfg.PASS 미만 또는 길이가 글자 수에 견줘 지나치게 길거나 짧음, 거의 무음.
+cfg.ASR = 'mms:<iso3>' 인 언어(whisper 가 못 읽는 lo·km)는 Meta MMS(~/.venvs/mms, mms_asr.py)로 받아쓴다. cfg.WHISPER = False 면 길이·무음·소리 크기만 본다.
+받아쓰기의 숫자는 numread.py 가 있으면 읽기 후보로 바꿔 가장 가까운 것으로 견준다(id cefa0c9 와 같은 방식).
+재생성본은 PC 의 out/<언어>/retake/<편>/<조각>.t<N>.wav — 받아 온 뒤 다시 돌리면 가장 잘 나온 판을 본 파일로 고른다. 세 번 해도 나쁘면 가장 나은 판을 쓰고 qa.json 에 ok=false 로 남긴다."""
 import difflib, glob, json, os, re, shutil, subprocess, sys
 import mlx_whisper
 import ttslib as L
+import cfg as C
+try:
+    import numread
+except ImportError:
+    numread = None
 M = 'mlx-community/whisper-large-v3-turbo'
-TRIES = int(os.environ.get('TTS_TRIES', '3'))
-HYP = {}   # 파일 → 받아쓴 글(군말 판정용)
-norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())   # 인도네시아어: 소문자화 뒤 공백·문장부호 제거
+def norm(s):
+    for a, b in getattr(C, 'NORM', {}).items():
+        s = s.replace(a, b)
+    return re.sub(C.KEEP, '', s.lower())
+
+
+ASR = getattr(C, 'ASR', 'whisper'); HYP = {}
+MMS_PY = os.path.expanduser('~/.venvs/mms/bin/python')
+
+
+def mms_batch(files):
+    """MMS 받아쓰기를 한 번에(모델 읽기 9초) — 결과는 HYP 에."""
+    files = [f for f in files if f not in HYP and os.path.exists(f)]
+    if not files:
+        return
+    import tempfile
+    o = tempfile.mktemp(suffix='.json')
+    subprocess.run([MMS_PY, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mms_asr.py'), ASR.split(':')[1], o, *files], capture_output=True)
+    if os.path.exists(o):
+        HYP.update(json.load(open(o))); os.remove(o)
 
 
 def dur(f):
@@ -23,21 +47,19 @@ def peak(f):
 
 
 def score(f, text):
-    w = norm(text); d = dur(f)
+    w = norm(text); d = dur(f); n = len(w) * C.CHW   # CHW = 글자 하나의 무게(음절 문자는 1보다 큼)
     if d <= 0 or peak(f) < -30:            # 거의 무음으로 나온 조각(생성 실패)
         return 0.0, d
-    if d > 2.2 + 0.17 * len(w) or d < 0.025 * len(w):   # 라틴 글자 하나 ≈ 0.07초
+    if d > 2.0 + 0.17 * n or d < 0.025 * n:
         return 0.0, d
-    if len(w) <= 4:                       # 아주 짧은 말은 받아쓰기를 믿을 수 없다 — 길이만 본다
-        return (1.0 if d <= 2.0 else 0.0), d
-    g = norm(mlx_whisper.transcribe(f, path_or_hf_repo=M, language='id', condition_on_previous_text=False)['text'])
-    HYP[f] = g
-    return difflib.SequenceMatcher(None, w, g).ratio(), d
-
-
-def _sig(f, text):
-    import hashlib
-    return hashlib.sha1(open(f, 'rb').read() + text.encode('utf-8')).hexdigest()[:16]
+    if not C.WHISPER or len(w) <= 3:      # 받아쓰기를 믿을 수 없는 언어·아주 짧은 말 — 길이만 본다
+        return (1.0 if d <= 2.0 + 0.12 * n else 0.0), d
+    if ASR.startswith('mms'):
+        mms_batch([f]); raw = HYP.get(f, '')
+    else:
+        raw = mlx_whisper.transcribe(f, path_or_hf_repo=M, language=C.WL, condition_on_previous_text=False)['text']
+    vs = numread.variants(raw) if numread else [raw]
+    return max(difflib.SequenceMatcher(None, w, norm(g)).ratio() for g in vs), d
 
 
 def main():
@@ -47,27 +69,26 @@ def main():
     wav, eps = a[0], a[1:]
     qf = f'{wav}/qa.json'; Q = json.load(open(qf, encoding='utf-8')) if os.path.exists(qf) else {}
     jobs = []; bad = 0
+    if ASR.startswith('mms'):   # 이 편들의 본 조각·재생성본을 한 번에 받아쓴다
+        mms_batch([f'{wav}/{ep}/{n}' for ep in eps for n, *_ in L.seg_files(ep)] + [c for ep in eps for c in glob.glob(f'{wav}/retake/{ep}/*.wav')])
     for ep in eps:
         for name, voice, emo, text in L.seg_files(ep):
             k = f'{ep}/{name}'; f = f'{wav}/{k}'; q = Q.setdefault(k, {'tries': 0})
             if not os.path.exists(f):
                 q.update(sim=0.0, ok=False); bad += 1; continue
-            sig = _sig(f, text)  # 캐시 키 = 파일 내용 + 대사(같은 이름으로 다시 만든 조각에 옛 점수가 남던 문제, 한국어앱 c6433c4 와 같은 수정 2026-11-23)
-            if 'sim' not in q or q.get('sig') != sig:
-                q['sim'], q['dur'] = score(f, text); q['sig'] = sig; q['hyp'] = HYP.get(f, '')
+            if 'sim' not in q:
+                q['sim'], q['dur'] = score(f, text)
             for c in sorted(glob.glob(f'{wav}/retake/{k[:-4]}.t*.wav')):          # 받아 온 재생성본 중 더 나은 것을 본 파일로
                 s, d = score(c, text)
                 if s > q['sim']:
-                    shutil.copy(c, f); q['sim'], q['dur'] = s, d; q['sig'] = _sig(f, text); q['hyp'] = HYP.get(c, '')
+                    shutil.copy(c, f); q['sim'], q['dur'] = s, d
                 os.remove(c)
-            q['ok'] = q['sim'] >= 0.72
-            w = norm(text)   # 군말 = 받아쓴 글이 대사보다 눈에 띄게 길거나, 길이 규칙에 걸림(sim 0) — pack --drop-extra 가 그 줄을 뺀다
-            q['extra'] = (not q['ok']) and (q['sim'] == 0.0 or len(q.get('hyp', '')) > len(w) + max(3, len(w) // 5))
+            q['ok'] = q['sim'] >= C.PASS
             if not q['ok']:
                 bad += 1
-                if q['tries'] < TRIES:
+                if q['tries'] < 3:
                     q['tries'] += 1
-                    jobs.append({**L.job(ep, name, voice, emo, text, out=f"id/retake/{k[:-4]}.t{q['tries']}.wav"), 'seed': 42 + 97 * q['tries']})
+                    jobs.append({'out': f"{C.LC}/retake/{k[:-4]}.t{q['tries']}.wav", 'text': text, **L.lang(), 'reference': f'out/ref_{C.LC}/{voice}_{emo}.wav', 'seed': 42 + 97 * q['tries']})
     json.dump(Q, open(qf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     if jobs_out:
         json.dump(jobs, open(jobs_out, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

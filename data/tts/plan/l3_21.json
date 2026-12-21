@@ -1,0 +1,143 @@
+{
+ "ep": "l3_21",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Amir, perlahan sikit lah, ini bukan litar lumba!",
+     "Amir, perlahan sikit lah, ini bukan litar lumba!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Rilek je, aku jamin kita sampai dengan selamat.",
+     "Rilek je, aku jamin kita sampai dengan selamat."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kau bawa kereta macam dikejar api, tahu tak?",
+     "Kau bawa kereta macam dikejar api, tahu tak?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ini namanya pantas, bukan bawa laju.",
+     "Ini namanya pantas, bukan bawa laju."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Aku mula curiga, kau betul-betul ada lesen ke tak?",
+     "Aku mula curiga, kau betul-betul ada lesen ke tak?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada lah, baru dapat minggu lepas.",
+     "Ada lah, baru dapat minggu lepas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Minggu lepas? Patutlah penggantung kat cermin tu asyik berpusing dari tadi.",
+     "Minggu lepas? Patutlah penggantung kat cermin tu asyik berpusing dari tadi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Sebenarnya aku tergesa-gesa sebab kedai tu tutup pukul lima.",
+     "Sebenarnya aku tergesa-gesa sebab kedai tu tutup pukul lima."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Kedai apa sampai kena bawa laju macam ni?",
+     "Kedai apa sampai kena bawa laju macam ni?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Kedai barang kemas, aku nak ambil cincin untuk Sofea.",
+     "Kedai barang kemas, aku nak ambil cincin untuk Sofea."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu, kau nak meminang dia malam ni?",
+     "Tunggu, kau nak meminang dia malam ni?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ya, sebab tu jangan beritahu sesiapa dulu.",
+     "Ya, sebab tu jangan beritahu sesiapa dulu."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Tahniah! Tapi bakal pengantin kena sampai hidup-hidup.",
+     "Tahniah! Tapi bakal pengantin kena sampai hidup-hidup."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Okey, okey, demi Sofea aku perlahan.",
+     "Okey, okey, demi Sofea aku perlahan."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Nah, macam tu lah, Encik Pemandu.",
+     "Nah, macam tu lah, Encik Pemandu."
+    ]
+   ]
+  }
+ }
+}

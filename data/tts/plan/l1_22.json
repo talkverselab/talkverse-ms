@@ -1,0 +1,80 @@
+{
+ "ep": "l1_22",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name} paling suka makanan apa?",
+     "{name} paling suka makanan apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Satay ayam. Aku suka gila!",
+     "Satay ayam. Aku suka gila!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kalau yang tak boleh makan?",
+     "Kalau yang tak boleh makan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Yang pedas. Aku tak tahan.",
+     "Yang pedas. Aku tak tahan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Biar betul? Sambal biasa pun tak boleh?",
+     "Biar betul? Sambal biasa pun tak boleh?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tak boleh. Mulut aku terus terbakar.",
+     "Tak boleh. Mulut aku terus terbakar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Mula latihan dari sekarang, jom.",
+     "Mula latihan dari sekarang, jom."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, tapi kau sediakan susu ya.",
+     "Boleh, tapi kau sediakan susu ya."
+    ]
+   ]
+  }
+ }
+}

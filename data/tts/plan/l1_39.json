@@ -1,0 +1,80 @@
+{
+ "ep": "l1_39",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Amir, apa khabar? Dah lama gila!",
+     "Amir, apa khabar? Dah lama gila!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Baik! Semalam aku baru nak tanya khabar kau.",
+     "Baik! Semalam aku baru nak tanya khabar kau."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Serius? Kat sana tengah sibuk?",
+     "Serius? Kat sana tengah sibuk?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Boleh tahan. Kau masih belajar bahasa Melayu?",
+     "Boleh tahan. Kau masih belajar bahasa Melayu?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Masih lah, setiap hari lagi.",
+     "Masih lah, setiap hari lagi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Patutlah makin lancar. Siapa cikgu kau?",
+     "Patutlah makin lancar. Siapa cikgu kau?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Ramai. Tapi yang pertama kan kau.",
+     "Ramai. Tapi yang pertama kan kau."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, aku jadi nak belanja minum.",
+     "Aduh, aku jadi nak belanja minum."
+    ]
+   ]
+  }
+ }
+}

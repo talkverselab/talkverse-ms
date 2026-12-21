@@ -1,14 +1,15 @@
 {
  "ep": "r1_survival_s2",
  "cast": {
-  "B": "man_m"
+  "B": "man_y"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Halo Kak, ada yang bisa dibantu?"
+     "Helo, ada yang boleh saya bantu?",
+     "Helo, ada yang boleh saya bantu?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "flustered",
-     "Paspor saya tidak ada! Hilang!"
+     "Pasport saya tak ada! Hilang!",
+     "Pasport saya tak ada! Hilang!"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Tenang, Kak. Sudah cari dan cek tas?"
+     "Bertenang, cik. Dah cari dan periksa beg?",
+     "Bertenang, cik. Dah cari dan periksa beg?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "worried",
-     "Sudah. Tas saya kosong banget."
+     "Dah. Beg saya kosong sangat.",
+     "Dah. Beg saya kosong sangat."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "amused",
-     "Waduh, Kak! Paspornya di tangan Kakak!"
+     "Alamak, cik! Pasportnya di tangan cik!",
+     "Alamak, cik! Pasportnya di tangan cik!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Oh iya, ini paspor saya. Terima kasih!"
+     "Oh ya, ini pasport saya. Terima kasih!",
+     "Oh ya, ini pasport saya. Terima kasih!"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Lain kali cek tangan dulu dong."
+     "Lain kali periksa tangan dulu lah.",
+     "Lain kali periksa tangan dulu lah."
     ]
    ]
   }

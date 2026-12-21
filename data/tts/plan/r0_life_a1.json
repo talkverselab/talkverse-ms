@@ -1,14 +1,15 @@
 {
  "ep": "r0_life_a1",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Berapa harganya, Bu?"
+     "Berapa harganya, Mak Cik?",
+     "Berapa harganya, Mak Cik?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Dua puluh ribu"
+     "Dua puluh ringgit",
+     "Dua puluh ringgit."
     ]
    ]
   },
@@ -24,6 +26,7 @@
    "segs": [
     [
      "worried",
+     "Mahal, boleh kurang?",
      "Mahal, boleh kurang?"
     ]
    ]
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Lima belas ribu ya"
+     "Lima belas ringgit ya",
+     "Lima belas ringgit ya."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "gentle",
-     "Sepuluh ribu, Bu"
+     "Sepuluh ringgit, Mak Cik",
+     "Sepuluh ringgit, Mak Cik."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "teasing",
-     "Setengah mangga aja"
+     "Separuh mangga je",
+     "Separuh mangga je."
     ]
    ]
   }

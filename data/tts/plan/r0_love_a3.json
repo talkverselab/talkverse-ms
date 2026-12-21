@@ -1,14 +1,15 @@
 {
  "ep": "r0_love_a3",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "shy",
-     "Besok ada waktu?"
+     "Esok ada masa?",
+     "Esok ada masa?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Kenapa sih?"
+     "Kenapa, ada apa?",
+     "Kenapa, ada apa?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Nonton film bareng"
+     "Jom tengok filem sama-sama",
+     "Jom tengok filem sama-sama."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "cheerful",
-     "Jam berapa? Boleh"
+     "Pukul berapa? Boleh",
+     "Pukul berapa? Boleh."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "neutral",
-     "Jam lima pagi"
+     "Pukul lima pagi",
+     "Pukul lima pagi."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Film jam lima pagi?"
+     "Filem pukul lima pagi?",
+     "Filem pukul lima pagi?"
     ]
    ]
   }

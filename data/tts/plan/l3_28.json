@@ -1,0 +1,152 @@
+{
+ "ep": "l3_28",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Maaf, Encik, kat sini masih ada kekosongan kerja ke?",
+     "Maaf, Encik, kat sini masih ada kekosongan kerja ke?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ada, untuk separuh masa. Awak pernah kerja kat kafe?",
+     "Ada, untuk separuh masa. Awak pernah kerja kat kafe?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Belum, Encik, tapi saya rajin dan cepat belajar.",
+     "Belum, Encik, tapi saya rajin dan cepat belajar."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Kerjanya bukan setakat buat kopi, tandas pun kena dibersihkan.",
+     "Kerjanya bukan setakat buat kopi, tandas pun kena dibersihkan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak apa, Encik, saya tak memilih kerja.",
+     "Tak apa, Encik, saya tak memilih kerja."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kalau tengah lengang, pekerja baru biasanya cepat bosan, tau.",
+     "Kalau tengah lengang, pekerja baru biasanya cepat bosan, tau."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Saya boleh hafal menu sambil tu, Encik.",
+     "Saya boleh hafal menu sambil tu, Encik."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Hmm, sebenarnya saya masih agak ragu.",
+     "Hmm, sebenarnya saya masih agak ragu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Bagi saya cuba seminggu dulu, Encik.",
+     "Bagi saya cuba seminggu dulu, Encik."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sekejap, awak nampak burung bayan kat sudut tu?",
+     "Sekejap, awak nampak burung bayan kat sudut tu?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ya, Encik, dari tadi dia diam je tengok saya.",
+     "Ya, Encik, dari tadi dia diam je tengok saya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Biasanya dia menjerit pada semua orang asing.",
+     "Biasanya dia menjerit pada semua orang asing."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Wah, maknanya saya lulus temu duga dengan burung tu?",
+     "Wah, maknanya saya lulus temu duga dengan burung tu?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Betul, dialah bos yang sebenar kat sini.",
+     "Betul, dialah bos yang sebenar kat sini."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Jadi saya mula bila, Encik?",
+     "Jadi saya mula bila, Encik?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Esok pagi, jangan lupa bawa kacang untuk bos.",
+     "Esok pagi, jangan lupa bawa kacang untuk bos."
+    ]
+   ]
+  }
+ }
+}

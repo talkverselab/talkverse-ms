@@ -1,0 +1,116 @@
+{
+ "ep": "l2_37",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Jahat betul! Raja nak ceraikan Permaisuri demi kuasa.",
+     "Jahat betul! Raja nak ceraikan Permaisuri demi kuasa."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Walhal Permaisuri tengah mengandung. Aku amat benci raja ni.",
+     "Walhal Permaisuri tengah mengandung. Aku amat benci raja ni."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Tunggu je, nanti Permaisuri balas dendam perlahan-perlahan.",
+     "Tunggu je, nanti Permaisuri balas dendam perlahan-perlahan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Jangan bocorkan! Bukan ke awak janji tak cerita dulu?",
+     "Jangan bocorkan! Bukan ke awak janji tak cerita dulu?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Sikit je. Nanti ada perintah mengebumikan mayat palsu, tau.",
+     "Sikit je. Nanti ada perintah mengebumikan mayat palsu, tau."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Nadia! Sekarang aku dah tahu semua ceritanya.",
+     "Nadia! Sekarang aku dah tahu semua ceritanya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Maaf. Tapi jiwa Raja tak tenang, tubuhnya makin lemah, lepas tu…",
+     "Maaf. Tapi jiwa Raja tak tenang, tubuhnya makin lemah, lepas tu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Cukup! Aku tengok sendiri je dalam bilik.",
+     "Cukup! Aku tengok sendiri je dalam bilik."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Janganlah marah. Aku menyesal, betul-betul.",
+     "Janganlah marah. Aku menyesal, betul-betul."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Menyesal? Awak dah tengok ni dulu tanpa aku, kan?",
+     "Menyesal? Awak dah tengok ni dulu tanpa aku, kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Ya, tapi aku tengok lagi supaya boleh sama-sama dengan awak.",
+     "Ya, tapi aku tengok lagi supaya boleh sama-sama dengan awak."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Yalah. Tapi mulut awak aku kunci.",
+     "Yalah. Tapi mulut awak aku kunci."
+    ]
+   ]
+  }
+ }
+}

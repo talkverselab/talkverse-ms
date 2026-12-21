@@ -1,14 +1,15 @@
 {
  "ep": "r1_life_a5",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Pak, ini berapa ya?"
+     "Pak Cik, ini berapa ya?",
+     "Pak Cik, ini berapa ya?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "surprised",
-     "Hah? Saya tidak dengar kok."
+     "Hah? Saya tak dengar lah.",
+     "Hah? Saya tak dengar lah."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "flustered",
-     "Maaf, Bu! Ini berapa, Bu?"
+     "Maaf, Mak Cik! Ini berapa, Mak Cik?",
+     "Maaf, Mak Cik! Ini berapa, Mak Cik?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "amused",
-     "Nah, sekarang saya dengar. Lima ribu!"
+     "Nah, sekarang saya dengar. Lima ringgit!",
+     "Nah, sekarang saya dengar. Lima ringgit!"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "neutral",
-     "Bagaimana saya harus bayar, Bu?"
+     "Macam mana saya perlu bayar, Mak Cik?",
+     "Macam mana saya perlu bayar, Mak Cik?"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "teasing",
-     "Bayar dengan senyum dulu deh."
+     "Bayar dengan senyum dulu lah.",
+     "Bayar dengan senyum dulu lah."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "shy",
-     "Baik, Bu, begini ya?"
+     "Baik, Mak Cik, macam ni ya?",
+     "Baik, Mak Cik, macam ni ya?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "teasing",
-     "Ditambahi lima ribu lagi. Baru bagus."
+     "Tambah lima ringgit lagi. Baru bagus.",
+     "Tambah lima ringgit lagi. Baru bagus."
     ]
    ]
   }

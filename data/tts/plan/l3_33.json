@@ -1,0 +1,152 @@
+{
+ "ep": "l3_33",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Pak Cik, saya cari buah tangan, tapi tren saya setengah jam lagi.",
+     "Pak Cik, saya cari buah tangan, tapi tren saya setengah jam lagi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Tenang, Kak, stesennya dekat. Untuk siapa buah tangannya?",
+     "Tenang, Kak, stesennya dekat. Untuk siapa buah tangannya?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Untuk ibu saya, Pak Cik, yang tak terlalu berat.",
+     "Untuk ibu saya, Pak Cik, yang tak terlalu berat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Kalau macam tu, selendang ni, tenunan tangan asli sini.",
+     "Kalau macam tu, selendang ni, tenunan tangan asli sini."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Cantik, Pak Cik. Harganya masuk akal tak?",
+     "Cantik, Pak Cik. Harganya masuk akal tak?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Lapan puluh ringgit, tu dah harga pelanggan tetap.",
+     "Lapan puluh ringgit, tu dah harga pelanggan tetap."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Saya kan baru pertama kali ke sini, Pak Cik.",
+     "Saya kan baru pertama kali ke sini, Pak Cik."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sebab tulah saya bagi harga pelanggan tetap, supaya datang lagi.",
+     "Sebab tulah saya bagi harga pelanggan tetap, supaya datang lagi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Pak Cik pandai betul berniaga. Baiklah, saya ambil.",
+     "Pak Cik pandai betul berniaga. Baiklah, saya ambil."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Nak dibungkus hadiah sekali? Lima minit je.",
+     "Nak dibungkus hadiah sekali? Lima minit je."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, Pak Cik, nanti saya ketinggalan tren.",
+     "Aduh, Pak Cik, nanti saya ketinggalan tren."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau ketinggalan, homestay anak saya ada di sebelah.",
+     "Kalau ketinggalan, homestay anak saya ada di sebelah."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Eh, Pak Cik ni banyak akal, ya!",
+     "Eh, Pak Cik ni banyak akal, ya!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Kafe di depan tu pun kepunyaan menantu saya.",
+     "Kafe di depan tu pun kepunyaan menantu saya."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Entah-entah stesen pun milik keluarga Pak Cik?",
+     "Entah-entah stesen pun milik keluarga Pak Cik?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Belum, Kak, tu masih bayar ansuran.",
+     "Belum, Kak, tu masih bayar ansuran."
+    ]
+   ]
+  }
+ }
+}

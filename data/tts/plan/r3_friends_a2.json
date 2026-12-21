@@ -1,14 +1,15 @@
 {
  "ep": "r3_friends_a2",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "excited",
-     "Kali ini serius, ayo kita buka kafe bareng."
+     "Kali ini serius, jom kita buka kafe sama-sama.",
+     "Kali ini serius, jom kita buka kafe sama-sama."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Kamu bilang gitu tiap tahun sih."
+     "Kau cakap macam tu setiap tahun lah.",
+     "Kau cakap macam tu setiap tahun lah."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "cheerful",
-     "Kali ini beda, aku bawa proposal bisnis."
+     "Kali ini lain, aku bawa proposal perniagaan.",
+     "Kali ini lain, aku bawa proposal perniagaan."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Modal awalnya berapa?"
+     "Modal awal berapa?",
+     "Modal awal berapa?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "gentle",
-     "Kita bagi dua, tiga bulan udah balik modal."
+     "Kita bahagi dua, tiga bulan dah balik modal.",
+     "Kita bahagi dua, tiga bulan dah balik modal."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "neutral",
-     "Untungnya kapan sih? Terlalu optimis."
+     "Untungnya bila? Terlalu optimis.",
+     "Untungnya bila? Terlalu optimis."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "cheerful",
-     "Modalnya nggak banyak, sewa juga gratis."
+     "Modalnya tak banyak, sewa pun percuma.",
+     "Modalnya tak banyak, sewa pun percuma."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "neutral",
-     "Gratis? Di mana tempatnya?"
+     "Percuma? Di mana tempatnya?",
+     "Percuma? Di mana tempatnya?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "cheerful",
-     "Di garasi rumah kamu."
+     "Di garaj rumah kau.",
+     "Di garaj rumah kau."
     ]
    ]
   },
@@ -80,6 +89,7 @@
    "segs": [
     [
      "neutral",
+     "Rumah aku? Serius?",
      "Rumah aku? Serius?"
     ]
    ]
@@ -88,7 +98,8 @@
    "segs": [
     [
      "teasing",
-     "Ibu kamu udah setuju, bahkan mau jadi barista."
+     "Mak kau dah setuju, siap nak jadi barista.",
+     "Mak kau dah setuju, siap nak jadi barista."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "surprised",
-     "Kamu tanya ibu dulu sebelum aku?"
+     "Kau tanya mak dulu sebelum aku?",
+     "Kau tanya mak dulu sebelum aku?"
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "amused",
-     "Iya dong, pikir-pikir dulu ya."
+     "Ya lah, fikir-fikir dulu ya.",
+     "Ya lah, fikir-fikir dulu ya."
     ]
    ]
   }

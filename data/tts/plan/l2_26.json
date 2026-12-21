@@ -1,0 +1,116 @@
+{
+ "ep": "l2_26",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, awak masih marah kat aku?",
+     "{name}, awak masih marah kat aku?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Pada pendapat awak sendiri macam mana, Amir?",
+     "Pada pendapat awak sendiri macam mana, Amir?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Aku tahu aku salah. Aku memang tak sempurna.",
+     "Aku tahu aku salah. Aku memang tak sempurna."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Semalam awak sampai hati cakap macam tu.",
+     "Semalam awak sampai hati cakap macam tu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Maaf. Malam tadi aku macam hantu, mundar-mandir tak tidur.",
+     "Maaf. Malam tadi aku macam hantu, mundar-mandir tak tidur."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Aku pun. Tapi aku malas nak tengok muka awak dulu.",
+     "Aku pun. Tapi aku malas nak tengok muka awak dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Alamak, maknanya aku kena alih dari depan pintu awak?",
+     "Alamak, maknanya aku kena alih dari depan pintu awak?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Hah? Jangan main-main! Biar aku periksa dulu.",
+     "Hah? Jangan main-main! Biar aku periksa dulu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Aku bawa murtabak. Dengan kunci awak yang tertinggal.",
+     "Aku bawa murtabak. Dengan kunci awak yang tertinggal."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Kunci aku? Patutlah dari tadi aku cari!",
+     "Kunci aku? Patutlah dari tadi aku cari!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Bukakan lah. Kat luar ada anjing garang ni.",
+     "Bukakan lah. Kat luar ada anjing garang ni."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Masuk cepat! Tapi murtabak masuk dulu ya.",
+     "Masuk cepat! Tapi murtabak masuk dulu ya."
+    ]
+   ]
+  }
+ }
+}

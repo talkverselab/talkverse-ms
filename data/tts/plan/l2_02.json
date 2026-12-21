@@ -1,0 +1,116 @@
+{
+ "ep": "l2_02",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "{name}, aku ganggu tak? Tengah sibuk ke?",
+     "{name}, aku ganggu tak? Tengah sibuk ke?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak ganggu pun. Ada apa, Amir?",
+     "Tak ganggu pun. Ada apa, Amir?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Sabtu ni awak free tak? Jom minum kopi.",
+     "Sabtu ni awak free tak? Jom minum kopi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Boleh je. Tapi kafe jangan yang mahal ya.",
+     "Boleh je. Tapi kafe jangan yang mahal ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Rilek, aku tahu tempat rahsia, kopinya sedap sangat.",
+     "Rilek, aku tahu tempat rahsia, kopinya sedap sangat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Tempat rahsia? Kenapa tiba-tiba ajak aku?",
+     "Tempat rahsia? Kenapa tiba-tiba ajak aku?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Sebab senyuman barista tu mirip awak, aku asyik teringat.",
+     "Sebab senyuman barista tu mirip awak, aku asyik teringat."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Hah? Jadi awak kerap ke sana demi barista tu?",
+     "Hah? Jadi awak kerap ke sana demi barista tu?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan macam tu! Aku cuma nak tengok senyuman yang asli.",
+     "Bukan macam tu! Aku cuma nak tengok senyuman yang asli."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Baiklah, aku ikut. Hantar alamat ke nombor aku ya.",
+     "Baiklah, aku ikut. Hantar alamat ke nombor aku ya."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Okey! Oh ya, barista tu pak cik berkumis, tau.",
+     "Okey! Oh ya, barista tu pak cik berkumis, tau."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jadi senyuman aku macam pak cik berkumis?",
+     "Jadi senyuman aku macam pak cik berkumis?"
+    ]
+   ]
+  }
+ }
+}

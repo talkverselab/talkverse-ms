@@ -1,0 +1,80 @@
+{
+ "ep": "l1_38",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Hafiz, hari ni aku malang gila.",
+     "Hafiz, hari ni aku malang gila."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Kenapa? Meh, cerita kat aku.",
+     "Kenapa? Meh, cerita kat aku."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Aku tertinggal bas, lepas tu lambat.",
+     "Aku tertinggal bas, lepas tu lambat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Aduh. Lepas tu bos kau marah?",
+     "Aduh. Lepas tu bos kau marah?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Dua kali! Aku tak dapat jawab.",
+     "Dua kali! Aku tak dapat jawab."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Rilek, hari aku lagi teruk, tau.",
+     "Rilek, hari aku lagi teruk, tau."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Ye ke? Kenapa dengan kau?",
+     "Ye ke? Kenapa dengan kau?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Seluar aku koyak, tak tukar lagi sampai sekarang.",
+     "Seluar aku koyak, tak tukar lagi sampai sekarang."
+    ]
+   ]
+  }
+ }
+}

@@ -1,14 +1,15 @@
 {
  "ep": "r1_survival_s3",
  "cast": {
-  "B": "man_m"
+  "B": "man_y"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Pak, angkot ini ke mana?"
+     "Pak Cik, bas mini ni pergi ke mana?",
+     "Pak Cik, bas mini ni pergi ke mana?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Ke terminal. Duduk aja deh."
+     "Ke terminal. Duduk je lah.",
+     "Ke terminal. Duduk je lah."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "flustered",
-     "Saya harus ke kampus, bukan terminal!"
+     "Saya kena ke kampus, bukan terminal!",
+     "Saya kena ke kampus, bukan terminal!"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Tidak bisa berhenti di sini, Mas."
+     "Tak boleh berhenti kat sini, dik.",
+     "Tak boleh berhenti kat sini, dik."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "flustered",
-     "Kiri dong, Pak! Berhenti kiri!"
+     "Kiri, Pak Cik! Berhenti kat kiri!",
+     "Kiri, Pak Cik! Berhenti kat kiri!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "teasing",
-     "Kalian mau turun? Ayo turun sekali!"
+     "Korang nak turun? Jom turun sekali!",
+     "Korang nak turun? Jom turun sekali!"
     ]
    ]
   },
@@ -56,6 +62,7 @@
    "segs": [
     [
      "surprised",
+     "Kenapa semua ikut turun?",
      "Kenapa semua ikut turun?"
     ]
    ]
@@ -64,7 +71,8 @@
    "segs": [
     [
      "amused",
-     "Mereka juga salah angkot, dan saya juga."
+     "Mereka pun salah naik bas, saya pun.",
+     "Mereka pun salah naik bas, saya pun."
     ]
    ]
   }

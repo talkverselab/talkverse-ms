@@ -1,123 +1,114 @@
 {
- "_meta": "인도네시아어 회화 음성 — 목소리·감정·자리 채움. 일본어앱 data/tts/voices.json 과 같은 짜임. 참고 음성은 VoxCPM2(설명 instruct 는 영어).",
- "base_text": "Sore ini saya ada rapat, jadi semua bahan sudah saya siapkan dari tadi pagi. Nanti kalau sudah selesai, kita makan malam bersama, ya?",
+ "_meta": "12-21 문법 세션 — VoxCPM2 첫 음성. 감정 참고 문장은 ms 회화 본문에서 골랐다(build_voices.py). 목소리 설명은 영어(VoxCPM2 목소리 설계).",
+ "base_text": "Bulan depan aku pindah kerja ke Johor Bahru. Tapi kenapa nama kucing tu Bos Besar? Apa sebabnya anda memilih universiti di Korea?",
  "voices": {
   "am": {
-   "desc": "A young Indonesian man in his twenties, clear and gentle voice"
+   "desc": "A young Malaysian Malay man in his twenties, clear and gentle voice"
   },
   "af": {
-   "desc": "A young Indonesian woman in her twenties, clear and soft voice"
-  },
-  "ayu": {
-   "desc": "An Indonesian woman in her early twenties, bright, sweet and playful voice"
-  },
-  "raka": {
-   "desc": "An Indonesian man in his mid twenties, relaxed, friendly and slightly deep voice"
-  },
-  "nadia": {
-   "desc": "An Indonesian woman in her twenties, quick, lively and clever voice"
-  },
-  "dimas": {
-   "desc": "An Indonesian man in his early thirties, steady, polite and slightly dry voice"
-  },
-  "busri": {
-   "desc": "An Indonesian woman in her forties, warm, brisk and motherly voice"
-  },
-  "darto": {
-   "desc": "An Indonesian man in his fifties, cheerful, slightly husky and talkative voice"
+   "desc": "A young Malaysian Malay woman in her twenties, clear and soft voice"
   },
   "man_y": {
-   "desc": "An Indonesian man around twenty, natural and clear voice"
+   "desc": "A Malaysian Malay man around twenty, natural and clear voice"
   },
   "man_m": {
-   "desc": "An Indonesian man in his forties, steady and calm voice"
+   "desc": "A Malaysian Malay man in his forties, steady and calm voice"
   },
   "man_o": {
-   "desc": "An Indonesian man in his seventies, aged and gentle voice"
+   "desc": "A Malaysian Malay man in his seventies, aged and gentle voice"
   },
   "woman_y": {
-   "desc": "An Indonesian woman around twenty, natural and clear voice"
+   "desc": "A Malaysian Malay woman around twenty, natural and clear voice"
   },
   "woman_m": {
-   "desc": "An Indonesian woman in her forties, composed and kind voice"
+   "desc": "A Malaysian Malay woman in her forties, composed and kind voice"
   },
   "woman_o": {
-   "desc": "An Indonesian woman in her seventies, aged and warm voice"
+   "desc": "A Malaysian Malay woman in her seventies, aged and warm voice"
   },
-  "kid": {
-   "desc": "An Indonesian child around eight years old, small and bright voice"
+  "ayu": {
+   "desc": "A Malaysian woman in her early twenties, bright, sweet and playful voice"
   },
-  "announce": {
-   "desc": "A clear, even female announcer voice, like a station or airport announcement"
+  "hafiz": {
+   "desc": "A Malaysian man in his mid twenties, relaxed, friendly and slightly deep voice"
   },
-  "robot": {
-   "desc": "A flat synthetic machine voice, like a kiosk or payment terminal"
+  "nadia": {
+   "desc": "A Malaysian woman in her twenties, quick, lively and clever voice"
+  },
+  "amir": {
+   "desc": "A Malaysian man in his early twenties, warm, easygoing and clear voice"
+  },
+  "rosnah": {
+   "desc": "A Malaysian woman in her fifties, warm, brisk and motherly voice"
+  },
+  "hamid": {
+   "desc": "A Malaysian man in his sixties, cheerful, slightly husky and kind voice"
   }
  },
  "emotions": {
   "neutral": {
    "instruct": "calm and natural, everyday tone",
-   "ref": "Sore ini saya ada rapat, jadi bahan-bahannya saya siapkan dulu."
+   "ref": "Bulan depan aku pindah kerja ke Johor Bahru."
   },
   "polite": {
    "instruct": "polite and professional, like a clerk or station staff",
-   "ref": "Selamat siang, Bu. Pesanan Ibu sudah siap. Silakan dinikmati."
+   "ref": "Sila tunggu, saya sedang menyemak pesanan anda."
   },
   "stiff": {
    "instruct": "very nervous and stiff, formal and overly polite",
-   "ref": "Terima kasih banyak atas waktunya. Saya akan berusaha sebaik mungkin. Mohon bimbingannya."
+   "ref": "Selamat pagi, Ayu. Eh... tidur nyenyak?"
   },
   "cheerful": {
    "instruct": "cheerful, bright and friendly",
-   "ref": "Eh, kamu sudah datang! Cuacanya bagus sekali, hari ini pasti menyenangkan."
+   "ref": "Aku tengah bertanding futsal dengan anak-anak rumah anak yatim."
   },
   "amused": {
    "instruct": "amused, laughing warmly, relaxed",
-   "ref": "Haha, lucu sekali! Bagus, teruskan saja seperti itu."
+   "ref": "Pak cik macam itik, dah biasa basah! Hehe."
   },
   "teasing": {
    "instruct": "teasing, playful and mischievous",
-   "ref": "Kenapa mukamu begitu? Ayo, jujur saja. Saya tidak akan bilang siapa-siapa."
+   "ref": "Jangan tarik diri lah, aku dah terlanjur seronok."
   },
   "excited": {
    "instruct": "excited, bursting with energy, bright and loud",
-   "ref": "Berhasil, saya berhasil! Saya sendiri sampai kaget. Terima kasih banyak!"
+   "ref": "Wah, best. Kalau nak urus duit poket?"
   },
   "surprised": {
    "instruct": "surprised, caught off guard, voice jumps",
-   "ref": "Hah? Serius? Tunggu sebentar, apa maksudnya?"
+   "ref": "Sepuluh? Habis tahap lima berapa biji cilinya?"
   },
   "shout": {
    "instruct": "surprised and loud, an exaggerated comic retort",
-   "ref": "Apa? Sekarang? Kalau mendadak begini, saya harus bagaimana!"
+   "ref": "Bang, perlahan-lahan! Tu ada gerai mi bebola!"
   },
   "tsukkomi": {
    "instruct": "a quick sharp comic retort, exasperated but fond",
-   "ref": "Bukan begitu! Kenapa malah di situ, sih? Aduh, kamu ini."
+   "ref": "Laju betul! Entah-entah esok awak ajak kahwin."
   },
   "annoyed": {
    "instruct": "annoyed, irritated, sighing",
-   "ref": "Aduh, itu lagi? Sudah cukup, jangan dibahas terus."
+   "ref": "Sebaliknya. Mak terlalu suka, aku pula yang kalah."
   },
   "sad": {
    "instruct": "sad, quiet, voice slightly trembling",
-   "ref": "Saya cuma agak capek. Tidak apa-apa. Jangan dipikirkan."
+   "ref": "Aku selalu sesat kalau naik pengangkutan awam."
   },
   "worried": {
    "instruct": "worried and anxious, hesitant",
-   "ref": "Kamu tidak apa-apa? Sakit, ya? Apa tidak sebaiknya ke dokter?"
+   "ref": "Dari awak cakap mesyuarat ni membosankan."
   },
   "flustered": {
    "instruct": "flustered and embarrassed, stammering, unsure",
-   "ref": "Eh, anu, itu, sebentar... saya tidak tahu harus bilang apa..."
+   "ref": "Ish, bodoh! Aku benci muka aku bila menangis."
   },
   "shy": {
    "instruct": "shy, soft, slightly trailing off",
-   "ref": "Ah... itu... saya juga suka. Jadi... ayo pergi bersama."
+   "ref": "Sama. Aku malah datang sejam lebih awal."
   },
   "gentle": {
    "instruct": "gentle, warm and tender, quiet",
-   "ref": "Tidak apa-apa. Pelan-pelan saja. Saya ada di sini."
+   "ref": "Peraturannya ada beberapa, dengar ni"
   }
  },
  "fill": {
@@ -128,9 +119,9 @@
     "ko": "알렉스"
    },
    "f": {
-    "text": "Emma",
-    "rd": "에마",
-    "ko": "에마"
+    "text": "Stella",
+    "rd": "스텔라",
+    "ko": "스텔라"
    }
   },
   "{country}": {
@@ -144,7 +135,7 @@
    "ko": "토론토"
   },
   "{lang}": {
-   "text": "bahasa Inggris",
+   "text": "bahasa Inggeris",
    "rd": "바하사 잉그리스",
    "ko": "영어"
   }

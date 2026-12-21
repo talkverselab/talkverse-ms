@@ -1,14 +1,15 @@
 {
  "ep": "r1_travel_a4",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "sad",
-     "Pak, besok saya pulang, ini terakhir sih."
+     "Pak Cik, esok saya balik, ni yang terakhir.",
+     "Pak Cik, esok saya balik, ni yang terakhir."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "surprised",
-     "Lho, besok udah pulang Korea?"
+     "Eh, esok dah balik Korea?",
+     "Eh, esok dah balik Korea?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Iya besok. Terima kasih untuk semuanya."
+     "Ya, esok. Terima kasih untuk segalanya.",
+     "Ya, esok. Terima kasih untuk segalanya."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "gentle",
-     "Kamu sudah seperti anak Bapak."
+     "Awak dah macam anak pak cik.",
+     "Awak dah macam anak pak cik."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "gentle",
-     "Pak, jangan bikin saya menangis dong."
+     "Pak Cik, jangan buat saya menangis lah.",
+     "Pak Cik, jangan buat saya menangis lah."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "gentle",
-     "Ambil helm kesayangan Bapak untuk kamu."
+     "Ambil topi keledar kesayangan pak cik ni.",
+     "Ambil topi keledar kesayangan pak cik ni."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "gentle",
-     "Pak, ini satu-satunya! Nanti Bapak gimana?"
+     "Ni satu je! Pak cik nanti pakai apa?",
+     "Ni satu je! Pak cik nanti pakai apa?"
     ]
    ]
   }

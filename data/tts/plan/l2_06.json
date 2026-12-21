@@ -1,0 +1,116 @@
+{
+ "ep": "l2_06",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "{name}, awak suka orang yang macam mana?",
+     "{name}, awak suka orang yang macam mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm, yang penting sikapnya baik dengan semua orang.",
+     "Hmm, yang penting sikapnya baik dengan semua orang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Itu je? Mudah sangat syaratnya.",
+     "Itu je? Mudah sangat syaratnya."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Lepas tu yang sudi ambil aku masa hujan.",
+     "Lepas tu yang sudi ambil aku masa hujan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Okey, ambil masa hujan. Aku catat ya.",
+     "Okey, ambil masa hujan. Aku catat ya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kenapa catat? Lepas tu, yang tak bau rokok.",
+     "Eh, kenapa catat? Lepas tu, yang tak bau rokok."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Lulus, aku tak merokok. Apa lagi?",
+     "Lulus, aku tak merokok. Apa lagi?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Yang sudi bawakan beg aku bila berat.",
+     "Yang sudi bawakan beg aku bila berat."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Angkat beg, ambil, sikap baik. Kenapa macam aku ya?",
+     "Angkat beg, ambil, sikap baik. Kenapa macam aku ya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Eee, perasan betul! Baik awak tengok cermin dulu.",
+     "Eee, perasan betul! Baik awak tengok cermin dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Dah. Dalam cermin ada manusia yang tengah suka awak.",
+     "Dah. Dalam cermin ada manusia yang tengah suka awak."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Amir... awak cakap apa tadi?",
+     "Amir, awak cakap apa tadi?"
+    ]
+   ]
+  }
+ }
+}

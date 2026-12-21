@@ -1,0 +1,152 @@
+{
+ "ep": "l3_27",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, perlawanan akhir malam ni kau sokong pasukan mana?",
+     "{name}, perlawanan akhir malam ni kau sokong pasukan mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Pasukan merah lah, diorang jarang kalah musim ni.",
+     "Pasukan merah lah, diorang jarang kalah musim ni."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, pasukan biru lebih kuat, terutama di sayap kiri.",
+     "Ah, pasukan biru lebih kuat, terutama di sayap kiri."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Tapi penyerang merah selalu muncul di minit akhir.",
+     "Tapi penyerang merah selalu muncul di minit akhir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Kalau biru kalah, jurulatihnya mesti dipecat esok pagi.",
+     "Kalau biru kalah, jurulatihnya mesti dipecat esok pagi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Yakin gila kau, berani bertaruh tak?",
+     "Yakin gila kau, berani bertaruh tak?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Berani! Yang kalah belanja mi bebola seminggu.",
+     "Berani! Yang kalah belanja mi bebola seminggu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Seminggu penuh, ye? Jangan menyesal, tau.",
+     "Seminggu penuh, ye? Jangan menyesal, tau."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak akan, aku sokong biru, kau merah.",
+     "Tak akan, aku sokong biru, kau merah."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Okey, setuju, kita bersalam dulu.",
+     "Okey, setuju, kita bersalam dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Kenapa kau senyum-senyum sendiri dari tadi?",
+     "Kenapa kau senyum-senyum sendiri dari tadi?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Sebab perlawanan akhir tu dah main malam tadi, ni siaran ulangan.",
+     "Sebab perlawanan akhir tu dah main malam tadi, ni siaran ulangan."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Hah? Lepas tu siapa yang menang?",
+     "Hah? Lepas tu siapa yang menang?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Merah, dua kosong, gol di minit akhir.",
+     "Merah, dua kosong, gol di minit akhir."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shout",
+     "Kau curang! Ni namanya penipuan!",
+     "Kau curang! Ni namanya penipuan!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Mi bebola mulai esok tengah hari, ye.",
+     "Mi bebola mulai esok tengah hari, ye."
+    ]
+   ]
+  }
+ }
+}

@@ -1,14 +1,15 @@
 {
  "ep": "r0_life_a2",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "worried",
-     "Di mana toilet, Pak?"
+     "Di mana tandas, Encik?",
+     "Di mana tandas, Encik?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Belok kiri, lalu kanan"
+     "Belok kiri, kemudian kanan",
+     "Belok kiri, kemudian kanan."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Terima kasih"
+     "Terima kasih",
+     "Terima kasih."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "flustered",
-     "Maaf, kanan bukan kiri"
+     "Maaf, kanan bukan kiri",
+     "Maaf, kanan bukan kiri."
     ]
    ]
   },
@@ -40,6 +44,7 @@
    "segs": [
     [
      "annoyed",
+     "Kiri atau kanan?",
      "Kiri atau kanan?"
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "excited",
-     "Ikut saya aja"
+     "Ikut saya je",
+     "Ikut saya je."
     ]
    ]
   }

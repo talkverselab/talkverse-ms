@@ -1,0 +1,80 @@
+{
+ "ep": "l1_16",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Nadia, maaf, aku lambat sepuluh minit.",
+     "Nadia, maaf, aku lambat sepuluh minit."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Tak ada masalah. Kau dah sampai mana?",
+     "Tak ada masalah. Kau dah sampai mana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Baru turun bas, lepas tu jalan kaki.",
+     "Baru turun bas, lepas tu jalan kaki."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Okey, tunggu depan kafe ya.",
+     "Okey, tunggu depan kafe ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kau pun belum sampai lagi?",
+     "Eh, kau pun belum sampai lagi?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Belum. Aku baru nak mandi.",
+     "Belum. Aku baru nak mandi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Hah? Tadi kau tulis dah bertolak!",
+     "Hah? Tadi kau tulis dah bertolak!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Maksud aku, hati aku dah bertolak.",
+     "Maksud aku, hati aku dah bertolak."
+    ]
+   ]
+  }
+ }
+}

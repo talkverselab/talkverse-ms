@@ -1,0 +1,116 @@
+{
+ "ep": "l2_13",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, mari sini! Kawan-kawan kampung aku dah tunggu dari tadi.",
+     "{name}, mari sini! Kawan-kawan kampung aku dah tunggu dari tadi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, aku gementar. Ramai betul diorang.",
+     "Aduh, aku gementar. Ramai betul diorang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Rilek je. Diorang cuma nak tahu pasal awak.",
+     "Rilek je. Diorang cuma nak tahu pasal awak."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Awak cerita apa je kat diorang?",
+     "Awak cerita apa je kat diorang?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Cakap awak tinggi, baik, lepas tu kelakar.",
+     "Cakap awak tinggi, baik, lepas tu kelakar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Tu buktinya, semua orang pandang aku.",
+     "Tu buktinya, semua orang pandang aku."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Biarkan je. Kalau diorang mengusik, aku lindungi awak.",
+     "Biarkan je. Kalau diorang mengusik, aku lindungi awak."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tadi kawan awak tanya, antara kita ada apa-apa ke.",
+     "Tadi kawan awak tanya, antara kita ada apa-apa ke."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Lepas tu? Awak jawab apa kat dia?",
+     "Lepas tu? Awak jawab apa kat dia?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Aku cakap kawan. Betul kan?",
+     "Aku cakap kawan. Betul kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Itu hak awak lah... tapi aku agak kecewa.",
+     "Itu hak awak lah, tapi aku agak kecewa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Kecewa? Ayu, maksudnya apa, jelaskan lah!",
+     "Kecewa? Ayu, maksudnya apa, jelaskan lah!"
+    ]
+   ]
+  }
+ }
+}

@@ -8,7 +8,8 @@
    "segs": [
     [
      "neutral",
-     "Kamu punya pacar nggak?"
+     "Kau ada pasangan tak?",
+     "Kau ada pasangan tak?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Nggak punya. Kenapa sih?"
+     "Tak ada. Kenapa?",
+     "Tak ada. Kenapa?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "flustered",
-     "Nggak apa-apa. Tanya aja."
+     "Tak ada apa-apa. Tanya je.",
+     "Tak ada apa-apa. Tanya je."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Kamu sendiri punya?"
+     "Kau sendiri ada?",
+     "Kau sendiri ada?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "shy",
-     "Belum. Aku nungguin kamu banget... eh, kopiku!"
+     "Belum. Aku tunggu kau sangat-sangat... eh, kopi aku!",
+     "Belum. Aku tunggu kau sangat-sangat, eh, kopi aku!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "amused",
-     "Kopimu udah datang dari tadi."
+     "Kopi kau dah sampai dari tadi.",
+     "Kopi kau dah sampai dari tadi."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "flustered",
-     "Ya udah deh. Jangan lihat aku gitu!"
+     "Dah lah. Jangan tengok aku macam tu!",
+     "Dah lah. Jangan tengok aku macam tu!"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "teasing",
-     "Aku lihat kopimu aja kok."
+     "Aku tengok kopi kau je lah.",
+     "Aku tengok kopi kau je lah."
     ]
    ]
   }

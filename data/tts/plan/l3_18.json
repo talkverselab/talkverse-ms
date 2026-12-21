@@ -1,0 +1,152 @@
+{
+ "ep": "l3_18",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, Nadia? Sejak bila kau jadi ahli kat sini?",
+     "Eh, Nadia? Sejak bila kau jadi ahli kat sini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Dah tiga bulan lah. Jangan terkejut macam tu.",
+     "Dah tiga bulan lah. Jangan terkejut macam tu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Tiga bulan? Kenapa aku tak pernah nampak kau?",
+     "Tiga bulan? Kenapa aku tak pernah nampak kau?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Yalah, sebab aku baru datang dua kali.",
+     "Yalah, sebab aku baru datang dua kali."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dua kali dalam tiga bulan? Sia-sia bayar mahal-mahal.",
+     "Dua kali dalam tiga bulan? Sia-sia bayar mahal-mahal."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Sebab tu sekarang aku serius. Bulan depan aku nak ke pantai.",
+     "Sebab tu sekarang aku serius. Bulan depan aku nak ke pantai."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Oh, patutlah. Nak nampak macam artis, ya?",
+     "Oh, patutlah. Nak nampak macam artis, ya?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ya lah. Gambarnya mesti cantik dari semua sudut.",
+     "Ya lah. Gambarnya mesti cantik dari semua sudut."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Okeylah, jom mula. Lari sepuluh minit dulu.",
+     "Okeylah, jom mula. Lari sepuluh minit dulu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Kejap, aku ambil gambar depan cermin dulu.",
+     "Kejap, aku ambil gambar depan cermin dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nadia, kau belum berpeluh langsung.",
+     "Nadia, kau belum berpeluh langsung."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Sebab itulah. Kalau dah berpeluh, baju aku kotor, gambar pun hodoh.",
+     "Sebab itulah. Kalau dah berpeluh, baju aku kotor, gambar pun hodoh."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Jadi kau datang sini nak bersenam ke nak ambil gambar?",
+     "Jadi kau datang sini nak bersenam ke nak ambil gambar?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Kedua-duanya. Tapi ambil gambar dulu, bersenam kemudian.",
+     "Kedua-duanya. Tapi ambil gambar dulu, bersenam kemudian."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Kemudian bila? Tiga bulan lagi?",
+     "Kemudian bila? Tiga bulan lagi?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Sst, senyum. Kau ikut masuk gambar ni.",
+     "Sst, senyum. Kau ikut masuk gambar ni."
+    ]
+   ]
+  }
+ }
+}

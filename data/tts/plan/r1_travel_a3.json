@@ -1,14 +1,15 @@
 {
  "ep": "r1_travel_a3",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "flustered",
-     "Pak, ke stasiun. Saya telat banget!"
+     "Pak Cik, ke stesen. Saya lambat sangat!",
+     "Pak Cik, ke stesen. Saya lambat sangat!"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "excited",
-     "Siap! Pegangan kuat dong!"
+     "Okey! Pegang kuat-kuat lah!",
+     "Okey! Pegang kuat-kuat lah!"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "worried",
-     "Pak, kok kita masuk gang?"
+     "Pak Cik, kenapa kita masuk lorong?",
+     "Pak Cik, kenapa kita masuk lorong?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "cheerful",
-     "Jalan pintas. Saya tahu semua!"
+     "Jalan pintas. Pak cik tahu semua!",
+     "Jalan pintas. Pak cik tahu semua!"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Pak, ini rumah Bapak ya?"
+     "Pak Cik, ni rumah pak cik ke?",
+     "Pak Cik, ni rumah pak cik ke?"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "excited",
-     "Iya! Rumah saya! Mampir, istri masak seember!"
+     "Ya! Rumah pak cik! Singgahlah, isteri masak banyak!",
+     "Ya! Rumah pak cik! Singgahlah, isteri masak banyak!"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "flustered",
-     "Pak! Kereta saya bagaimana?"
+     "Pak Cik! Tren saya macam mana?",
+     "Pak Cik! Tren saya macam mana?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "cheerful",
-     "Makan dulu deh, kereta masih ada!"
+     "Makan dulu lah, tren masih ada!",
+     "Makan dulu lah, tren masih ada!"
     ]
    ]
   }

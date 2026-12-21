@@ -1,0 +1,80 @@
+{
+ "ep": "l1_09",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hafiz, dah balik kerja ke belum?",
+     "Hafiz, dah balik kerja ke belum?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Baru naik LRT. Penat gila hari ini.",
+     "Baru naik LRT. Penat gila hari ini."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Kenapa? Tadi tengah hari sibuk ke?",
+     "Kenapa? Tadi tengah hari sibuk ke?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Ya, makan tengah hari pun tak sempat.",
+     "Ya, makan tengah hari pun tak sempat."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Kau perlu makan sedap-sedap tu.",
+     "Kau perlu makan sedap-sedap tu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Sebab tu tadi aku beli murtabak dua.",
+     "Sebab tu tadi aku beli murtabak dua."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, dua? Satu lagi untuk siapa?",
+     "Eh, dua? Satu lagi untuk siapa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Untuk aku juga. Sekejap lagi habis.",
+     "Untuk aku juga. Sekejap lagi habis."
+    ]
+   ]
+  }
+ }
+}

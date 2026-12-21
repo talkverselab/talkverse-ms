@@ -1,0 +1,80 @@
+{
+ "ep": "l1_44",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pak Su aku jual buah, sekarang kaya gila.",
+     "Pak Su aku jual buah, sekarang kaya gila."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Hidupnya mesti macam tuan besar kan.",
+     "Serius? Hidupnya mesti macam tuan besar kan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Ya, pembeli lelaki, perempuan, semua beratur panjang.",
+     "Ya, pembeli lelaki, perempuan, semua beratur panjang."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Apa rahsianya? Buahnya manis sangat ke?",
+     "Apa rahsianya? Buahnya manis sangat ke?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pendek kata dia tahan berdiri dari subuh.",
+     "Pendek kata dia tahan berdiri dari subuh."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Hebat. Aku tak tahan bangun pagi.",
+     "Hebat. Aku tak tahan bangun pagi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Mari, Kak, mari! Tiap hari dia jerit.",
+     "Mari, Kak, mari! Tiap hari dia jerit."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Esok aku beli, asalkan kau temankan.",
+     "Esok aku beli, asalkan kau temankan."
+    ]
+   ]
+  }
+ }
+}

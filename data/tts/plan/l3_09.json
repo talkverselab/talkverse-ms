@@ -1,0 +1,152 @@
+{
+ "ep": "l3_09",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Amir! Akhirnya muncul juga. Pergi mana je kau tiga minggu ni?",
+     "Amir! Akhirnya muncul juga. Pergi mana je kau tiga minggu ni?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, {name}. Sori, sori. Keadaan agak rumit sejak kebelakangan ni.",
+     "Eh, {name}. Sori, sori. Keadaan agak rumit sejak kebelakangan ni."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Rumit konon? Mesej tak dibalas, media sosial pun senyap.",
+     "Rumit konon? Mesej tak dibalas, media sosial pun senyap."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Telefon aku jatuh dalam parit, mati terus.",
+     "Telefon aku jatuh dalam parit, mati terus."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Ya Allah. Habis kenapa tak terus hantar baiki?",
+     "Ya Allah. Habis kenapa tak terus hantar baiki?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Kos baiki mahal gila, aku kena simpan duit dulu.",
+     "Kos baiki mahal gila, aku kena simpan duit dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kan boleh pinjam telefon orang, bagi khabar sikit.",
+     "Kan boleh pinjam telefon orang, bagi khabar sikit."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Masalahnya, nombor yang aku hafal cuma satu.",
+     "Masalahnya, nombor yang aku hafal cuma satu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Nombor siapa? Nombor mak kau?",
+     "Nombor siapa? Nombor mak kau?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Bukan. Cuma nombor kau, {name}.",
+     "Bukan. Cuma nombor kau, {name}."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kalau hafal, kenapa tak telefon aku?",
+     "Eh, kalau hafal, kenapa tak telefon aku?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Walaupun hafal, aku malu. Takut kau marah.",
+     "Walaupun hafal, aku malu. Takut kau marah."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Mestilah marah. Tapi lagi marah kalau kau hilang macam tu je.",
+     "Mestilah marah. Tapi lagi marah kalau kau hilang macam tu je."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Ya, maaf. Lain kali aku lebih matang, lah.",
+     "Ya, maaf. Lain kali aku lebih matang, lah."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Janji? Kalau hilang lagi, aku lapor polis.",
+     "Janji? Kalau hilang lagi, aku lapor polis."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Lapor je lah. Nombor aku pun kau tak hafal, kan?",
+     "Lapor je lah. Nombor aku pun kau tak hafal, kan?"
+    ]
+   ]
+  }
+ }
+}

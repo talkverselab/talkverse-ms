@@ -1,14 +1,15 @@
 {
  "ep": "r0_love_a1",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "shy",
-     "Siapa nama kamu?"
+     "Siapa nama awak?",
+     "Siapa nama awak?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Nama saya {name}"
+     "Nama saya {name}",
+     "Nama saya {name}."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "cheerful",
-     "Nama kamu cantik banget"
+     "Nama awak cantik sangat",
+     "Nama awak cantik sangat."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "shy",
-     "Senang kenalan. Kamu siapa?"
+     "Seronok kenal awak. Awak siapa?",
+     "Seronok kenal awak. Awak siapa?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "teasing",
-     "Raka, tetangga sebelah"
+     "Amir, jiran sebelah",
+     "Amir, jiran sebelah."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Yang nyanyi tiap malam?"
+     "Yang menyanyi setiap malam?",
+     "Yang menyanyi setiap malam?"
     ]
    ]
   }

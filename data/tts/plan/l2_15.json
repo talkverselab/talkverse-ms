@@ -1,0 +1,116 @@
+{
+ "ep": "l2_15",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, ini dia. Aku letak kat sini.",
+     "Nah, ini dia. Aku letak kat sini."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Wah, awak masak sendiri? Bau pun dah sedap.",
+     "Wah, awak masak sendiri? Bau pun dah sedap."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Resipi nenek aku. Tapi mula-mula teruk betul.",
+     "Resipi nenek aku. Tapi mula-mula teruk betul."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Teruk macam mana? Ini nampak elok je.",
+     "Teruk macam mana? Ini nampak elok je."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Itu percubaan ketiga. Jari aku sampai berdarah.",
+     "Itu percubaan ketiga. Jari aku sampai berdarah."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Kesian... Sini, cuba aku tengok jari awak.",
+     "Kesian, Sini, cuba aku tengok jari awak."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Dah tak apa. Cuba dulu, aku berdebar-debar.",
+     "Dah tak apa. Cuba dulu, aku berdebar-debar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Hmm... Aduh, pedas! Ini sambal setan ke?",
+     "Hmm, Aduh, pedas! Ini sambal setan ke?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Maaf! Terlalu pedas ke? Sekejap, aku ambilkan air!",
+     "Maaf! Terlalu pedas ke? Sekejap, aku ambilkan air!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Tapi sedap tau. Masinnya tepat, aku suka.",
+     "Tapi sedap tau. Masinnya tepat, aku suka."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Betul ke? Aku belum pernah masak untuk orang lain.",
+     "Betul ke? Aku belum pernah masak untuk orang lain."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Maknanya aku yang pertama? Aku habiskan semua!",
+     "Maknanya aku yang pertama? Aku habiskan semua!"
+    ]
+   ]
+  }
+ }
+}

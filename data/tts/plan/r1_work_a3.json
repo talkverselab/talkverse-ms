@@ -1,14 +1,15 @@
 {
  "ep": "r1_work_a3",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Besok kita akan bertemu dengan klien."
+     "Esok kita akan bertemu dengan klien.",
+     "Esok kita akan bertemu dengan klien."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Siap. Saya sudah menyiapkan semua, deh."
+     "Baik. Saya sudah menyiapkan semuanya.",
+     "Baik. Saya sudah menyiapkan semuanya."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Terima kasih. Bahasamu sudah bagus sekali."
+     "Terima kasih. Bahasa Melayu awak sudah bagus sekali.",
+     "Terima kasih. Bahasa Melayu awak sudah bagus sekali."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "worried",
-     "Terima kasih. Saya terlalu deg-degan."
+     "Terima kasih. Saya terlalu gementar.",
+     "Terima kasih. Saya terlalu gementar."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "gentle",
-     "Coba latihan salam sekarang, dong."
+     "Cuba berlatih salam sekarang.",
+     "Cuba berlatih salam sekarang."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Selamat tidur, Pak! Eh, selamat datang!"
+     "Selamat tidur, Encik! Eh, selamat datang!",
+     "Selamat tidur, Encik! Eh, selamat datang!"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Klien pasti tidak akan tidur, deh."
+     "Klien pasti tidak akan tidur.",
+     "Klien pasti tidak akan tidur."
     ]
    ]
   }

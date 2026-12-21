@@ -1,14 +1,15 @@
 {
  "ep": "r3_study_a2",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Ceritakan tentang diri Anda."
+     "Ceritakan tentang diri anda.",
+     "Ceritakan tentang diri anda."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "worried",
-     "Nama saya {name}, mahasiswa tahun ketiga."
+     "Nama saya {name}, pelajar universiti tahun ketiga.",
+     "Nama saya {name}, pelajar universiti tahun ketiga."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Alasannya memilih universitas di Korea?"
+     "Apa sebabnya anda memilih universiti di Korea?",
+     "Apa sebabnya anda memilih universiti di Korea?"
     ]
    ]
   },
@@ -32,6 +35,7 @@
    "segs": [
     [
      "neutral",
+     "Saya ingin belajar budaya dan bahasa secara langsung.",
      "Saya ingin belajar budaya dan bahasa secara langsung."
     ]
    ]
@@ -40,7 +44,8 @@
    "segs": [
     [
      "teasing",
-     "Pertanyaan berikutnya jawab dalam bahasa Korea."
+     "Soalan seterusnya jawab dalam bahasa Korea.",
+     "Soalan seterusnya jawab dalam bahasa Korea."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Saya belum siap sama sekali, Pak."
+     "Saya belum bersedia sama sekali, Encik.",
+     "Saya belum bersedia sama sekali, Encik."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "gentle",
-     "Mudah saja, makanan favorit Anda apa?"
+     "Mudah sahaja, apa makanan kegemaran anda?",
+     "Mudah sahaja, apa makanan kegemaran anda?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "flustered",
-     "Saya suka kantor... maksudnya kantor?"
+     "Saya suka pejabat... maksudnya pejabat?",
+     "Saya suka pejabat, maksudnya pejabat?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "amused",
-     "Tadi Anda bilang suka kantor."
+     "Tadi anda kata suka pejabat.",
+     "Tadi anda kata suka pejabat."
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "teasing",
-     "Mungkin itu tanda cocok kerja di kantor."
+     "Mungkin itu tanda sesuai kerja di pejabat.",
+     "Mungkin itu tanda sesuai kerja di pejabat."
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "amused",
-     "Jawaban kreatif, saya catat."
+     "Jawapan kreatif, saya catat.",
+     "Jawapan kreatif, saya catat."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "worried",
-     "Itu nilai plus atau minus, Pak?"
+     "Itu markah tambah atau tolak, Encik?",
+     "Itu markah tambah atau tolak, Encik?"
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "gentle",
-     "Hasilnya minggu depan. Terus belajar ya."
+     "Keputusannya minggu depan. Teruskan belajar ye.",
+     "Keputusannya minggu depan. Teruskan belajar ye."
     ]
    ]
   }

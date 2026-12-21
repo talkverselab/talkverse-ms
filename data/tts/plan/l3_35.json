@@ -1,0 +1,152 @@
+{
+ "ep": "l3_35",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, makan tengah hari kat mana kita hari ni?",
+     "{name}, makan tengah hari kat mana kita hari ni?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Terpulang kau je, aku ikut.",
+     "Terpulang kau je, aku ikut."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Jangan terpulang lah, semalam pun kau cakap macam tu.",
+     "Jangan terpulang lah, semalam pun kau cakap macam tu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Okey, mi bebola kat hujung jalan macam mana?",
+     "Okey, mi bebola kat hujung jalan macam mana?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Waktu macam ni mesti ramai gila, beratur panjang.",
+     "Waktu macam ni mesti ramai gila, beratur panjang."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Kalau restoran sushi yang baru dibuka?",
+     "Kalau restoran sushi yang baru dibuka?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Belum dapat gaji, dompet aku tengah nipis.",
+     "Belum dapat gaji, dompet aku tengah nipis."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Nasi campur? Murah, cepat, kenyang.",
+     "Nasi campur? Murah, cepat, kenyang."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Semalam dah makan, takkan nasi campur lagi?",
+     "Semalam dah makan, takkan nasi campur lagi?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Aku sampai buat senarai, tau, semua kau tolak.",
+     "Aku sampai buat senarai, tau, semua kau tolak."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Sebabnya aku keliru, semua nak makan.",
+     "Sebabnya aku keliru, semua nak makan."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Okey, sekarang aku culik kau ke tempat pilihan aku.",
+     "Okey, sekarang aku culik kau ke tempat pilihan aku."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, asalkan bukan mi segera kat pantri.",
+     "Boleh, asalkan bukan mi segera kat pantri."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, tengok jam lah, rehat tinggal sepuluh minit.",
+     "Eh, tengok jam lah, rehat tinggal sepuluh minit."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "worried",
+     "Ya Allah, jadi kita makan apa?",
+     "Ya Allah, jadi kita makan apa?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mi segera kat pantri, jom cepat.",
+     "Mi segera kat pantri, jom cepat."
+    ]
+   ]
+  }
+ }
+}

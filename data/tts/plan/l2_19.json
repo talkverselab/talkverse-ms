@@ -1,0 +1,116 @@
+{
+ "ep": "l2_19",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Nadia, aku... nak minta izin cakap sesuatu, boleh?",
+     "Nadia, aku, nak minta izin cakap sesuatu, boleh?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Kenapa minta izin segala? Cakap je.",
+     "Kenapa minta izin segala? Cakap je."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Jadi, dah seminggu ni aku asyik pening.",
+     "Jadi, dah seminggu ni aku asyik pening."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Pening? Awak sakit? Dah makan ubat?",
+     "Pening? Awak sakit? Dah makan ubat?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Bukan sakit. Peningnya sebab asyik fikir pasal seorang.",
+     "Bukan sakit. Peningnya sebab asyik fikir pasal seorang."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Oh... Siapa orangnya? Aku kenal tak?",
+     "Oh, Siapa orangnya? Aku kenal tak?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Kenal sangat. Aku suka... kamus. Eh, bukan kamus!",
+     "Kenal sangat. Aku suka, kamus. Eh, bukan kamus!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Kamus? Awak nak pinjam kamus aku?",
+     "Kamus? Awak nak pinjam kamus aku?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan! Aduh, sejuta kali berlatih, tetap salah.",
+     "Bukan! Aduh, sejuta kali berlatih, tetap salah."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Perlahan-lahan je. Nak aku rakam supaya tak lupa?",
+     "Perlahan-lahan je. Nak aku rakam supaya tak lupa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Jangan rakam! Aku suka kamu, Nadia. Kamu.",
+     "Jangan rakam! Aku suka kamu, Nadia. Kamu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Syukurlah... Aku sangka tanda-tanda tu cuma perasaan aku je.",
+     "Syukurlah, Aku sangka tanda-tanda tu cuma perasaan aku je."
+    ]
+   ]
+  }
+ }
+}

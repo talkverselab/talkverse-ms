@@ -1,14 +1,15 @@
 {
  "ep": "r2_work_a2",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "worried",
-     "Kak, mikrofonnya masih nyala dari tadi."
+     "Mikrofonnya masih terbuka dari tadi.",
+     "Mikrofonnya masih terbuka dari tadi."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "flustered",
-     "Dari kapan, Kak? Bisa didengar semua?"
+     "Dari bila? Boleh didengar semua?",
+     "Dari bila? Boleh didengar semua?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "worried",
-     "Dari Kak bilang rapatnya membosankan."
+     "Dari awak cakap mesyuarat ni membosankan.",
+     "Dari awak cakap mesyuarat ni membosankan."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "flustered",
-     "Semua orang dengar ya, Kak?"
+     "Semua orang dengar ke?",
+     "Semua orang dengar ke?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "teasing",
-     "Pak bos juga dengar, lalu ketawa."
+     "Bos pun dengar, lepas tu ketawa.",
+     "Bos pun dengar, lepas tu ketawa."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Maaf, Pak! Saya harus minta maaf sekarang."
+     "Maaf, Encik! Saya kena minta maaf sekarang.",
+     "Maaf, Encik! Saya kena minta maaf sekarang."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "surprised",
-     "Tapi Pak bos setuju dengan kata Kak."
+     "Tapi bos setuju dengan kata awak.",
+     "Tapi bos setuju dengan kata awak."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "surprised",
-     "Setuju? Benarkah, Kak?"
+     "Setuju? Betul ke?",
+     "Setuju? Betul ke?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "cheerful",
-     "Iya, mulai minggu depan rapat cuma lima belas menit."
+     "Ya, mulai minggu depan mesyuarat cuma lima belas minit.",
+     "Ya, mulai minggu depan mesyuarat cuma lima belas minit."
     ]
    ]
   }

@@ -1,14 +1,15 @@
 {
  "ep": "r0_life_a3",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "cheerful",
-     "Selamat ulang tahun, Bu"
+     "Selamat hari jadi, Mak Cik",
+     "Selamat hari jadi, Mak Cik."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Terima kasih, sayang"
+     "Terima kasih, sayang",
+     "Terima kasih, sayang."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Umur berapa, Bu?"
+     "Umur berapa, Mak Cik?",
+     "Umur berapa, Mak Cik?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "teasing",
-     "Rahasia, hehe"
+     "Rahsia, hehe",
+     "Rahsia, hehe."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Lilinnya banyak sekali"
+     "Lilin banyak sangat",
+     "Lilin banyak sangat."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "amused",
-     "Itu lilin cucu-cucu"
+     "Itu lilin cucu-cucu",
+     "Itu lilin cucu-cucu."
     ]
    ]
   }

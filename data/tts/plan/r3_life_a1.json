@@ -1,14 +1,15 @@
 {
  "ep": "r3_life_a1",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Kontraknya habis akhir bulan ini, Nak."
+     "Kontraknya tamat hujung bulan ini, Nak.",
+     "Kontraknya tamat hujung bulan ini, Nak."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Saya mau perpanjang satu tahun, Pak."
+     "Saya nak lanjutkan setahun lagi, Pak Cik.",
+     "Saya nak lanjutkan setahun lagi, Pak Cik."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "stiff",
-     "Sewanya naik dua puluh persen ya."
+     "Sewanya naik dua puluh peratus ye.",
+     "Sewanya naik dua puluh peratus ye."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "surprised",
-     "Naik berapa? Itu terlalu tinggi, Pak."
+     "Naik berapa? Itu terlalu tinggi, Pak Cik.",
+     "Naik berapa? Itu terlalu tinggi, Pak Cik."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "neutral",
-     "Biaya listrik dan air juga naik semua."
+     "Kos elektrik dan air pun semua naik.",
+     "Kos elektrik dan air pun semua naik."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "gentle",
-     "Bisa dinegosiasikan, Pak?"
+     "Boleh dirunding, Pak Cik?",
+     "Boleh dirunding, Pak Cik?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "neutral",
-     "Nak, bisa masak nggak?"
+     "Nak, pandai masak tak?",
+     "Nak, pandai masak tak?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "surprised",
-     "Masak? Kenapa tiba-tiba, Pak?"
+     "Masak? Kenapa tiba-tiba, Pak Cik?",
+     "Masak? Kenapa tiba-tiba, Pak Cik?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "flustered",
-     "Istri saya pulang kampung tiga bulan."
+     "Isteri saya balik kampung tiga bulan.",
+     "Isteri saya balik kampung tiga bulan."
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "amused",
-     "Pak butuh makan malam ya?"
+     "Pak Cik perlukan makan malam ye?",
+     "Pak Cik perlukan makan malam ye?"
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "gentle",
-     "Tiga kali seminggu, sewa nggak naik."
+     "Tiga kali seminggu, sewa tak naik.",
+     "Tiga kali seminggu, sewa tak naik."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "cheerful",
-     "Menu saya yang tentukan ya, Pak."
+     "Menu saya yang tentukan ye, Pak Cik.",
+     "Menu saya yang tentukan ye, Pak Cik."
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "amused",
-     "Asal bukan mi instan setiap hari."
+     "Asalkan bukan mi segera setiap hari.",
+     "Asalkan bukan mi segera setiap hari."
     ]
    ]
   }

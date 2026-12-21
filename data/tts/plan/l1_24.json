@@ -1,0 +1,80 @@
+{
+ "ep": "l1_24",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Nadia, kalau cuti selalunya buat apa?",
+     "Nadia, kalau cuti selalunya buat apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Baring je, remote di tangan.",
+     "Baring je, remote di tangan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Tak keluar rumah langsung?",
+     "Tak keluar rumah langsung?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Jarang. Bulan ni baru sekali.",
+     "Jarang. Bulan ni baru sekali."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Dah dari tahun lepas macam ni?",
+     "Dah dari tahun lepas macam ni?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ya. Tapi esok aku nak keluar.",
+     "Ya. Tapi esok aku nak keluar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, jarang betul! Nak ke mana?",
+     "Wah, jarang betul! Nak ke mana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ke depan pintu, ambil parcel.",
+     "Ke depan pintu, ambil parcel."
+    ]
+   ]
+  }
+ }
+}

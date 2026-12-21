@@ -1,0 +1,152 @@
+{
+ "ep": "l3_12",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ayu, tolong aku lah. Ini kecemasan sangat.",
+     "Ayu, tolong aku lah. Ini kecemasan sangat."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Kenapa? Muka kau seram sangat, macam baru nampak hantu.",
+     "Kenapa? Muka kau seram sangat, macam baru nampak hantu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Kad ATM aku tertelan dalam mesin, dompet aku kosong.",
+     "Kad ATM aku tertelan dalam mesin, dompet aku kosong."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, kesian. Habis kau perlu berapa?",
+     "Aduh, kesian. Habis kau perlu berapa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Lima puluh ringgit je, esok terus aku bayar balik.",
+     "Lima puluh ringgit je, esok terus aku bayar balik."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Hmm, lima puluh ringgit. Faedahnya berapa peratus, ni?",
+     "Hmm, lima puluh ringgit. Faedahnya berapa peratus, ni?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ya Allah, Ayu. Tergamak kau buat kawan sendiri macam ni.",
+     "Ya Allah, Ayu. Tergamak kau buat kawan sendiri macam ni."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Gurau je. Tapi supaya sah, kita ambil gambar dulu sebagai bukti.",
+     "Gurau je. Tapi supaya sah, kita ambil gambar dulu sebagai bukti."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Yalah, yalah, terpulang pada kau. Kau penyelamat aku, mesti masuk syurga.",
+     "Yalah, yalah, terpulang pada kau. Kau penyelamat aku, mesti masuk syurga."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Amin. Kejap, aku ambil dompet dulu.",
+     "Amin. Kejap, aku ambil dompet dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Terima kasih banyak, ya. Aku belum makan dari pagi.",
+     "Terima kasih banyak, ya. Aku belum makan dari pagi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, tunggu. Kenapa dompet aku ada sepuluh ringgit je?",
+     "Eh, tunggu. Kenapa dompet aku ada sepuluh ringgit je?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Hah? Jangan cakap kau pun tengah pokai.",
+     "Hah? Jangan cakap kau pun tengah pokai."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Sebenarnya, tadi aku pun nak pinjam kat kau.",
+     "Sebenarnya, tadi aku pun nak pinjam kat kau."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Tak apalah, sepuluh ringgit cukup untuk semangkuk mi ayam.",
+     "Tak apalah, sepuluh ringgit cukup untuk semangkuk mi ayam."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Semangkuk berdua. Sah, ya?",
+     "Semangkuk berdua. Sah, ya?"
+    ]
+   ]
+  }
+ }
+}

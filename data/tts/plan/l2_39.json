@@ -1,0 +1,116 @@
+{
+ "ep": "l2_39",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Ni Pak Ngah, bapa saudara aku. Salam tangan dulu ya.",
+     "Ni Pak Ngah, bapa saudara aku. Salam tangan dulu ya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Selamat petang, Pak Ngah. Yang tu Kak Long atau Mak Ngah?",
+     "Selamat petang, Pak Ngah. Yang tu Kak Long atau Mak Ngah?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Kak Mariam, sepupu aku. Mak Ngah tu untuk mak saudara.",
+     "Kak Mariam, sepupu aku. Mak Ngah tu untuk mak saudara."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, salah lagi. Kalau suaminya, aku panggil Tuan?",
+     "Aduh, salah lagi. Kalau suaminya, aku panggil Tuan?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jangan Tuan, tu zaman dulu! Panggil je Abang Asri.",
+     "Jangan Tuan, tu zaman dulu! Panggil je Abang Asri."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Abang Asri. Lepas tu mengapa adik awak dipanggil Cik Adik?",
+     "Abang Asri. Lepas tu mengapa adik awak dipanggil Cik Adik?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Mengapa? Awak macam buku teks. Cik Adik tu untuk budak perempuan.",
+     "Mengapa? Awak macam buku teks. Cik Adik tu untuk budak perempuan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Okey. Yang pakai kot putih tu Cik siapa?",
+     "Okey. Yang pakai kot putih tu Cik siapa?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Tu bukan Cik, tu doktor. Panggil Doktor je.",
+     "Tu bukan Cik, tu doktor. Panggil Doktor je."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Susah gila, bro! Eh, bro tu boleh kan?",
+     "Susah gila, bro! Eh, bro tu boleh kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, tapi tu slang sangat. Belajar di dunia maya ke?",
+     "Boleh, tapi tu slang sangat. Belajar di dunia maya ke?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ya. Supaya keluarga awak cepat sukakan aku.",
+     "Ya. Supaya keluarga awak cepat sukakan aku."
+    ]
+   ]
+  }
+ }
+}

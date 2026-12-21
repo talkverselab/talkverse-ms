@@ -1,0 +1,152 @@
+{
+ "ep": "l3_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Tumpang tanya, Kak. Kerusi ini kosong?",
+     "Tumpang tanya, Kak. Kerusi ini kosong?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Kosong, jemputlah duduk. Baru sampai di Melaka, ya?",
+     "Kosong, jemputlah duduk. Baru sampai di Melaka, ya?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Ya, baru pagi tadi. Kakak dah lama di sini?",
+     "Ya, baru pagi tadi. Kakak dah lama di sini?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Rancangannya dua hari, eh, sekarang dah dua minggu.",
+     "Rancangannya dua hari, eh, sekarang dah dua minggu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, macam mana boleh sampai selama itu, Kak?",
+     "Eh, macam mana boleh sampai selama itu, Kak?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Saya terperangkap. Asam pedas kat sini memang juara, orangnya pun mesra-mesra.",
+     "Saya terperangkap. Asam pedas kat sini memang juara, orangnya pun mesra-mesra."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Wah, saya pun takut terperangkap sekali.",
+     "Wah, saya pun takut terperangkap sekali."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Hati-hati, ya. Esok baru saya sambung perjalanan ke timur.",
+     "Hati-hati, ya. Esok baru saya sambung perjalanan ke timur."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ke timur? Sampai mana, Kak?",
+     "Ke timur? Sampai mana, Kak?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Naik bas pagi ke Cameron Highlands, terus sampai Kuantan.",
+     "Naik bas pagi ke Cameron Highlands, terus sampai Kuantan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, saya pun naik bas pagi ke Cameron Highlands esok.",
+     "Eh, saya pun naik bas pagi ke Cameron Highlands esok."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Betul ke? Maknanya kita satu bas, lah.",
+     "Betul ke? Maknanya kita satu bas, lah."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Rasanya ya. Eh, Kakak tengah catat apa dari tadi?",
+     "Rasanya ya. Eh, Kakak tengah catat apa dari tadi?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Nama orang yang saya nak jumpa lagi. Siapa nama awak?",
+     "Nama orang yang saya nak jumpa lagi. Siapa nama awak?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shy",
+     "Saya {name}. Wah, saya terus masuk catatan ke ni?",
+     "Saya {name}. Wah, saya terus masuk catatan ke ni?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Masuklah. Nombor satu hari ini.",
+     "Masuklah. Nombor satu hari ini."
+    ]
+   ]
+  }
+ }
+}

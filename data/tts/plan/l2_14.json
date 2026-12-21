@@ -1,0 +1,116 @@
+{
+ "ep": "l2_14",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Dah dua jam kita berbual, awak tak mengantuk?",
+     "Dah dua jam kita berbual, awak tak mengantuk?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Belum lagi. Cerita lagi lah, masa awak kecil macam mana?",
+     "Belum lagi. Cerita lagi lah, masa awak kecil macam mana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Badan aku kecil, tapi pandai panjat pokok, tau.",
+     "Badan aku kecil, tapi pandai panjat pokok, tau."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Pernah jatuh tak?",
+     "Serius? Pernah jatuh tak?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pernah. Suatu hari aku jatuh, parutnya masih ada.",
+     "Pernah. Suatu hari aku jatuh, parutnya masih ada."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Aduh, kasihan. Aku dulu pandai ponteng tuisyen pula.",
+     "Aduh, kasihan. Aku dulu pandai ponteng tuisyen pula."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Nakal betul! Lepas tu kantoi tak?",
+     "Nakal betul! Lepas tu kantoi tak?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Kantoi. Aku menyorok kat restoran bapa saudara aku, eh tertidur.",
+     "Kantoi. Aku menyorok kat restoran bapa saudara aku, eh tertidur."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Comel jugak awak masa kecil ya.",
+     "Comel jugak awak masa kecil ya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Kalau dulu kita satu sekolah, agak-agak macam mana ya?",
+     "Kalau dulu kita satu sekolah, agak-agak macam mana ya?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Mesti aku yang bertanggungjawab jaga awak.",
+     "Mesti aku yang bertanggungjawab jaga awak."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Sekarang pun boleh... eh, lupakan je!",
+     "Sekarang pun boleh, eh, lupakan je!"
+    ]
+   ]
+  }
+ }
+}

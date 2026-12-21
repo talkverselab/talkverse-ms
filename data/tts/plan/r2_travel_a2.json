@@ -1,14 +1,15 @@
 {
  "ep": "r2_travel_a2",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Sebentar lagi sampai, Kak. Hati-hati, di sini licin."
+     "Sebentar lagi sampai. Hati-hati, di sini licin.",
+     "Sebentar lagi sampai. Hati-hati, di sini licin."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "sad",
-     "Kak, kaki saya udah nggak terasa sama sekali."
+     "Abang, kaki saya dah tak terasa langsung.",
+     "Abang, kaki saya dah tak terasa langsung."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Pegang tangan saya, Kak. Lima menit lagi saja."
+     "Pegang tangan saya. Lima minit lagi sahaja.",
+     "Pegang tangan saya. Lima minit lagi sahaja."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "annoyed",
-     "Tadi juga bilang lima menit, tiga puluh menit lalu."
+     "Tadi pun Abang cakap lima minit, tiga puluh minit lepas.",
+     "Tadi pun Abang cakap lima minit, tiga puluh minit lepas."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "excited",
-     "Kali ini benar, Kak. Lihat langitnya yang memerah."
+     "Kali ini betul. Lihat langit yang memerah.",
+     "Kali ini betul. Lihat langit yang memerah."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "gentle",
-     "Indah sekali... Saya sampai kehilangan kata-kata."
+     "Indah sekali... Saya sampai kehilangan kata-kata.",
+     "Indah sekali, Saya sampai kehilangan kata-kata."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "gentle",
-     "Saya naik ke sini hampir setiap hari, Kak."
+     "Saya naik ke sini hampir setiap hari.",
+     "Saya naik ke sini hampir setiap hari."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "neutral",
-     "Kak, nggak bosan naik setiap hari begini?"
+     "Abang, tak bosan ke naik setiap hari macam ni?",
+     "Abang, tak bosan ke naik setiap hari macam ni?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "gentle",
-     "Nggak, karena senyum tamu setiap pagi berbeda."
+     "Tak, sebab senyuman pelancong setiap pagi berbeza.",
+     "Tak, sebab senyuman pelancong setiap pagi berbeza."
     ]
    ]
   }

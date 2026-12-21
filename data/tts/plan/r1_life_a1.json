@@ -8,7 +8,8 @@
    "segs": [
     [
      "neutral",
-     "Mau kantong nggak, Kak?"
+     "Nak guna beg tak, Kak?",
+     "Nak guna beg tak, Kak?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Iya, Kak."
+     "Ya, Kak.",
+     "Ya, Kak."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Struknya mau diambil?"
+     "Resitnya nak diambil, Kak?",
+     "Resitnya nak diambil, Kak?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Iya, Kak."
+     "Ya, Kak.",
+     "Ya, Kak."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "cheerful",
-     "Ada promo, beli satu gratis satu. Mau?"
+     "Ada promosi, beli satu percuma satu. Nak?",
+     "Ada promosi, beli satu percuma satu. Nak?"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "excited",
-     "Iya! Gratis banyak banget! Eh?"
+     "Ya! Percuma banyak sangat! Eh?",
+     "Ya! Percuma banyak sangat! Eh?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "neutral",
-     "Totalnya dua ratus ribu, Kak."
+     "Jumlahnya lima puluh ringgit, Kak.",
+     "Jumlahnya lima puluh ringgit, Kak."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "surprised",
-     "Kok mahal? Air doang, Kak!"
+     "Kenapa mahal? Air mineral je, Kak!",
+     "Kenapa mahal? Air mineral je, Kak!"
     ]
    ]
   }

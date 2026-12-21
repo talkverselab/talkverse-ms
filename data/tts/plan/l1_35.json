@@ -1,0 +1,80 @@
+{
+ "ep": "l1_35",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Amir, mesej suara kau laju sangat.",
+     "Amir, mesej suara kau laju sangat."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Ye ke? Padahal aku cakap macam biasa.",
+     "Ye ke? Padahal aku cakap macam biasa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Suaranya pun putus-putus. Kau kat luar?",
+     "Suaranya pun putus-putus. Kau kat luar?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Ya, tempat ni bising. Aku ulang ya.",
+     "Ya, tempat ni bising. Aku ulang ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Tolong hantar lagi, yang perlahan.",
+     "Tolong hantar lagi, yang perlahan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Dah. Sekarang dengar jelas?",
+     "Dah. Sekarang dengar jelas?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jelas. Jadi kau cuma tanya tengah buat apa?",
+     "Jelas. Jadi kau cuma tanya tengah buat apa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Ya. Tu penting untuk aku.",
+     "Ya. Tu penting untuk aku."
+    ]
+   ]
+  }
+ }
+}

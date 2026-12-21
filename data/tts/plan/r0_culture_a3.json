@@ -1,14 +1,15 @@
 {
  "ep": "r0_culture_a3",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Silakan minum teh"
+     "Jemput minum teh",
+     "Jemput minum teh."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Terima kasih, Pak"
+     "Terima kasih, Pak Cik",
+     "Terima kasih, Pak Cik."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Pakai tangan kanan ya"
+     "Guna tangan kanan, ya",
+     "Guna tangan kanan, ya."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "flustered",
-     "Maaf, tangan kiri lagi"
+     "Maaf, tangan kiri lagi",
+     "Maaf, tangan kiri lagi."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "amused",
-     "Masih salah ya, hehe"
+     "Masih salah ya, hehe",
+     "Masih salah ya, hehe."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Saya kidal, Pak"
+     "Saya kidal, Pak Cik",
+     "Saya kidal, Pak Cik."
     ]
    ]
   }

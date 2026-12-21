@@ -1,0 +1,80 @@
+{
+ "ep": "l1_42",
+ "cast": {
+  "B": "rosnah"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Anak-anak, mohon kasut disimpan supaya beranda kemas.",
+     "Anak-anak, mohon kasut disimpan supaya beranda kemas."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Baik, Mak Cik. Saya faham dan mohon maaf.",
+     "Baik, Mak Cik. Saya faham dan mohon maaf."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Mak Cik tahu bahawa kamu semua sangat sibuk.",
+     "Mak Cik tahu bahawa kamu semua sangat sibuk."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Tapi kasut merah tu bukan saya punya, Cik.",
+     "Tapi kasut merah tu bukan saya punya, Cik."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Tapi kasut tu selalu ada depan bilik kamu.",
+     "Tapi kasut tu selalu ada depan bilik kamu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Mohon diperiksa dahulu agar tidak salah, Mak Cik.",
+     "Mohon diperiksa dahulu agar tidak salah, Mak Cik."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, maaf! Rupa-rupanya itu milik Mak Cik sendiri.",
+     "Aduh, maaf! Rupa-rupanya itu milik Mak Cik sendiri."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Patutlah kasutnya cantik sangat, Mak Cik!",
+     "Patutlah kasutnya cantik sangat, Mak Cik!"
+    ]
+   ]
+  }
+ }
+}

@@ -8,7 +8,8 @@
    "segs": [
     [
      "cheerful",
-     "Mau ke mana?"
+     "Nak ke mana?",
+     "Nak ke mana?"
     ]
    ]
   },
@@ -16,6 +17,7 @@
    "segs": [
     [
      "neutral",
+     "Ke pasar.",
      "Ke pasar."
     ]
    ]
@@ -24,7 +26,8 @@
    "segs": [
     [
      "excited",
-     "Aku juga. Ikut, dong."
+     "Aku pun. Ikut lah.",
+     "Aku pun. Ikut lah."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Ada helm?"
+     "Ada topi keledar?",
+     "Ada topi keledar?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "flustered",
-     "Lupa helm."
+     "Lupa topi keledar.",
+     "Lupa topi keledar."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "annoyed",
-     "Ayo jalan aja."
+     "Jom jalan kaki je.",
+     "Jom jalan kaki je."
     ]
    ]
   }

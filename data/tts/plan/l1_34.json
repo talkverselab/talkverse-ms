@@ -1,0 +1,80 @@
+{
+ "ep": "l1_34",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu, kat Kuala Lumpur makan apa yang sedap?",
+     "Ayu, kat Kuala Lumpur makan apa yang sedap?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Banyak! Nasi lemak, roti canai, laksa.",
+     "Banyak! Nasi lemak, roti canai, laksa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Maksud aku, yang kau paling suka?",
+     "Maksud aku, yang kau paling suka?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Nasi lemak. Aku makan setiap pagi.",
+     "Nasi lemak. Aku makan setiap pagi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Setiap pagi? Tak bosan?",
+     "Setiap pagi? Tak bosan?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tak. Tengok gambarnya pun dah lapar mata.",
+     "Tak. Tengok gambarnya pun dah lapar mata."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Cuba hantar gambar tu kat aku.",
+     "Cuba hantar gambar tu kat aku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Lima menit ya, aku beli dulu.",
+     "Lima menit ya, aku beli dulu."
+    ]
+   ]
+  }
+ }
+}

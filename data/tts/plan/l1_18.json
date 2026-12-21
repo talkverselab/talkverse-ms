@@ -1,0 +1,80 @@
+{
+ "ep": "l1_18",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Ayu, maaf, hari ni aku tak boleh.",
+     "Ayu, maaf, hari ni aku tak boleh."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kenapa? Kita kan dah janji.",
+     "Eh, kenapa? Kita kan dah janji."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Tiba-tiba ada kerja. Jumpa esok je, boleh?",
+     "Tiba-tiba ada kerja. Jumpa esok je, boleh?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Hmm, pelik. Kenapa aku rasa lega pula?",
+     "Hmm, pelik. Kenapa aku rasa lega pula?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Lega? Kau tak nak jumpa aku?",
+     "Lega? Kau tak nak jumpa aku?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan macam tu! Aku baru bangun tidur.",
+     "Bukan macam tu! Aku baru bangun tidur."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Alamak. Esok jangan lambat, tau.",
+     "Alamak. Esok jangan lambat, tau."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Baik! Esok aku yang bayar.",
+     "Baik! Esok aku yang bayar."
+    ]
+   ]
+  }
+ }
+}

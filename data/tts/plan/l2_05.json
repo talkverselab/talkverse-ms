@@ -1,0 +1,116 @@
+{
+ "ep": "l2_05",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "{name}, kenapa foto aku cuma dibaca je?",
+     "{name}, kenapa foto aku cuma dibaca je?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, aku tak tahu nak balas apa.",
+     "Maaf, aku tak tahu nak balas apa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Kenapa tak tahu? Foto tu hodoh ke?",
+     "Kenapa tak tahu? Foto tu hodoh ke?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan! Aku dah menaip tujuh kali, lepas tu aku padam balik.",
+     "Bukan! Aku dah menaip tujuh kali, lepas tu aku padam balik."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Tujuh kali? Memang mesejnya panjang sangat ke?",
+     "Tujuh kali? Memang mesejnya panjang sangat ke?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Entah lah... Mula-mula aku cuma nak cakap comel.",
+     "Entah lah, Mula-mula aku cuma nak cakap comel."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Comel je? Padahal rambut aku dah lama aku kemas, tau.",
+     "Comel je? Padahal rambut aku dah lama aku kemas, tau."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Lepas tu aku menaip cantik, tapi takut awak terkejut.",
+     "Lepas tu aku menaip cantik, tapi takut awak terkejut."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan banyak alasan. Laporkan dengan jujur, sekarang!",
+     "Jangan banyak alasan. Laporkan dengan jujur, sekarang!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Alamak... Okey. Awak cantik sangat, macam bintang.",
+     "Alamak, Okey. Awak cantik sangat, macam bintang."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Hah, macam tu lah. Mesej ni aku simpan ya.",
+     "Hah, macam tu lah. Mesej ni aku simpan ya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, jangan simpan lah, aku malu!",
+     "Aduh, jangan simpan lah, aku malu!"
+    ]
+   ]
+  }
+ }
+}

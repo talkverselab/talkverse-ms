@@ -1,0 +1,152 @@
+{
+ "ep": "l3_13",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Amir, kotak ni berat gila. Isinya apa?",
+     "Amir, kotak ni berat gila. Isinya apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Sori, sori. Itu buku semua. Angkat perlahan-lahan je.",
+     "Sori, sori. Itu buku semua. Angkat perlahan-lahan je."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Katanya barang kau sikit. Ni dah kotak kedua belas.",
+     "Katanya barang kau sikit. Ni dah kotak kedua belas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tinggal sikit lagi. Nanti aku belanja teh ais.",
+     "Tinggal sikit lagi. Nanti aku belanja teh ais."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Teh ais je? Sekurang-kurangnya dengan mi bebola lah.",
+     "Teh ais je? Sekurang-kurangnya dengan mi bebola lah."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Okey, mi bebola pun. Yang penting kau jangan lari.",
+     "Okey, mi bebola pun. Yang penting kau jangan lari."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nak lari macam mana, nak balik pun aku kena tumpang motosikal kau.",
+     "Nak lari macam mana, nak balik pun aku kena tumpang motosikal kau."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Hah, sebab tulah. Eh, kotak yang tu jangan buka, ya.",
+     "Hah, sebab tulah. Eh, kotak yang tu jangan buka, ya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa? Wah, aku jadi tertanya-tanya. Aku buka, ya.",
+     "Kenapa? Wah, aku jadi tertanya-tanya. Aku buka, ya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shout",
+     "Jangan, {name}! Itu barang peribadi!",
+     "Jangan, {name}! Itu barang peribadi!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, ini kan komik aku yang hilang tiga tahun lepas?",
+     "Eh, ini kan komik aku yang hilang tiga tahun lepas?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, tu, aku cuma pinjam. Lupa pulangkan je.",
+     "Eh, tu, aku cuma pinjam. Lupa pulangkan je."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Tiga tahun, Amir. Pengkhianat betul.",
+     "Tiga tahun, Amir. Pengkhianat betul."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, maaf. Aku tambah mi bebola jadi dua mangkuk, lah.",
+     "Maaf, maaf. Aku tambah mi bebola jadi dua mangkuk, lah."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "Tiga mangkuk, tambah teh ais yang sejuk.",
+     "Tiga mangkuk, tambah teh ais yang sejuk."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Baik, Bos. Komik tu boleh aku pinjam lagi?",
+     "Baik, Bos. Komik tu boleh aku pinjam lagi?"
+    ]
+   ]
+  }
+ }
+}

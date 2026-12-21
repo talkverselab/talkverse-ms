@@ -1,14 +1,15 @@
 {
  "ep": "r2_life_a3",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Aturannya ada beberapa, dengarkan"
+     "Peraturannya ada beberapa, dengar ni",
+     "Peraturannya ada beberapa, dengar ni."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Apa saja, Bu?"
+     "Apa je, Mak Cik?",
+     "Apa je, Mak Cik?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Pintu dikunci jam sepuluh malam"
+     "Pintu dikunci pukul sepuluh malam",
+     "Pintu dikunci pukul sepuluh malam."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "worried",
-     "Kalau pulang terlambat gimana?"
+     "Kalau balik lewat macam mana?",
+     "Kalau balik lewat macam mana?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "stiff",
-     "Telepon saja. Tidak boleh masak durian"
+     "Telefon je. Tak boleh masak durian",
+     "Telefon je. Tak boleh masak durian."
     ]
    ]
   },
@@ -48,6 +53,7 @@
    "segs": [
     [
      "surprised",
+     "Siapa yang masak durian?",
      "Siapa yang masak durian?"
     ]
    ]
@@ -56,7 +62,8 @@
    "segs": [
     [
      "annoyed",
-     "Anak kamar tiga, baunya seminggu"
+     "Pelajar bilik tiga, baunya seminggu",
+     "Pelajar bilik tiga, baunya seminggu."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "neutral",
-     "Saya janji nggak akan"
+     "Saya janji tak akan",
+     "Saya janji tak akan."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "teasing",
-     "Jangan dekat-dekat dia juga"
+     "Jangan dekat-dekat dengan dia juga",
+     "Jangan dekat-dekat dengan dia juga."
     ]
    ]
   }

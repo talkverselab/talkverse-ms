@@ -1,14 +1,15 @@
 {
  "ep": "r1_travel_a1",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Pak, ke stasiun, ya."
+     "Pak Cik, ke stesen, ya.",
+     "Pak Cik, ke stesen, ya."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Siap! Saya tau jalan pintas deh."
+     "Okey! Pak cik tahu jalan pintas, betul!",
+     "Okey! Pak cik tahu jalan pintas, betul!"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "cheerful",
-     "Wah, bagus. Berapa menit?"
+     "Wah, bagus. Berapa minit?",
+     "Wah, bagus. Berapa minit?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "excited",
-     "Sepuluh. Eh, rumah ibu! Masuk dong!"
+     "Sepuluh. Eh, rumah mak! Jom masuk!",
+     "Sepuluh. Eh, rumah mak! Jom masuk!"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Pak… ini jalan pintas?"
+     "Pak Cik… ni jalan pintas?",
+     "Pak Cik, ni jalan pintas?"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "cheerful",
-     "Sebentar! Ibu kasih kamu pisang."
+     "Sekejap! Mak bagi awak pisang.",
+     "Sekejap! Mak bagi awak pisang."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "sad",
-     "Saya cuma mau ke stasiun…"
+     "Saya nak ke stesen je…",
+     "Saya nak ke stesen je."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "gentle",
-     "Udah! Sekarang kamu keluarga."
+     "Dah! Sekarang awak keluarga kami.",
+     "Dah! Sekarang awak keluarga kami."
     ]
    ]
   }

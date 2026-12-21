@@ -1,14 +1,15 @@
 {
  "ep": "r0_travel_a1",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Bus ini ke mana?"
+     "Bas ini ke mana?",
+     "Bas ini ke mana?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Naik ojek saja"
+     "Naik motosikal je",
+     "Naik motosikal je."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Saya naik bus"
+     "Saya naik bas",
+     "Saya naik bas."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "teasing",
-     "Ojek lebih cepat"
+     "Motosikal lebih laju",
+     "Motosikal lebih laju."
     ]
    ]
   },
@@ -40,6 +44,7 @@
    "segs": [
     [
      "neutral",
+     "Berapa harganya?",
      "Berapa harganya?"
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "excited",
-     "Gratis untuk tamu"
+     "Percuma untuk tetamu",
+     "Percuma untuk tetamu."
     ]
    ]
   }

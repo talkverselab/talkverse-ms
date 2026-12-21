@@ -1,14 +1,15 @@
 {
  "ep": "r1_life_a3",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Nak, mau makan apa hari ini?"
+     "Dik, nak makan apa hari ini?",
+     "Dik, nak makan apa hari ini?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Nasi goreng pedas satu, Bu."
+     "Nasi goreng pedas satu, Mak Cik.",
+     "Nasi goreng pedas satu, Mak Cik."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Nih, makan banyak-banyak ya."
+     "Nah, makan banyak-banyak ya.",
+     "Nah, makan banyak-banyak ya."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "cheerful",
-     "Makasih, Bu. Berapa harganya?"
+     "Terima kasih, Mak Cik. Berapa harganya?",
+     "Terima kasih, Mak Cik. Berapa harganya?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "gentle",
-     "Nggak usah bayar. Kayak anak sendiri."
+     "Tak payah bayar. Seperti anak sendiri.",
+     "Tak payah bayar. Seperti anak sendiri."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "gentle",
-     "Wah, Bu baik banget sih!"
+     "Wah, Mak Cik baik sekali!",
+     "Wah, Mak Cik baik sekali!"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "teasing",
-     "Eh, tapi kemarin belum bayar lho!"
+     "Eh, tapi semalam belum bayar lagi tau!",
+     "Eh, tapi semalam belum bayar lagi tau!"
     ]
    ]
   }

@@ -1,0 +1,152 @@
+{
+ "ep": "l3_30",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nadia, seluar ni okey tak kat aku?",
+     "Nadia, seluar ni okey tak kat aku?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Cantik sangat, kaki kau nampak panjang.",
+     "Cantik sangat, kaki kau nampak panjang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Tapi harganya buat stres, seratus ringgit.",
+     "Tapi harganya buat stres, seratus ringgit."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Mahal memang mahal, tapi kau dah tiga kali datang balik sini.",
+     "Mahal memang mahal, tapi kau dah tiga kali datang balik sini."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Kalau koyak-koyak macam ni, sesuai tak untuk pergi kuliah?",
+     "Kalau koyak-koyak macam ni, sesuai tak untuk pergi kuliah?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Sesuailah, cuma jangan pakai ke rumah aku.",
+     "Sesuailah, cuma jangan pakai ke rumah aku."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kenapa tak boleh?",
+     "Eh, kenapa tak boleh?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Umi aku garang sangat pasal seluar koyak, boleh dijahit paksa.",
+     "Umi aku garang sangat pasal seluar koyak, boleh dijahit paksa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, beli ke tak, ya? Aku keliru sangat.",
+     "Aduh, beli ke tak, ya? Aku keliru sangat."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Ya lah, letak dulu, kita pergi makan je.",
+     "Ya lah, letak dulu, kita pergi makan je."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Ya lah, mungkin memang bukan jodoh aku.",
+     "Ya lah, mungkin memang bukan jodoh aku."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Eh, tunggu, akak juruwang tu kakak kandung aku, tau.",
+     "Eh, tunggu, akak juruwang tu kakak kandung aku, tau."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Hah? Habis kenapa baru cakap sekarang?",
+     "Hah? Habis kenapa baru cakap sekarang?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Diskaun pekerja lima puluh peratus, tapi untuk yang yakin je.",
+     "Diskaun pekerja lima puluh peratus, tapi untuk yang yakin je."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Aku yakin! Dari tadi aku yakin sangat!",
+     "Aku yakin! Dari tadi aku yakin sangat!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tadi katanya bukan jodoh.",
+     "Tadi katanya bukan jodoh."
+    ]
+   ]
+  }
+ }
+}

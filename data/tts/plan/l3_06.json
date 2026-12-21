@@ -1,0 +1,143 @@
+{
+ "ep": "l3_06",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Maaf, Kak. Tumpang tanya, stesen ke arah mana, ya?",
+     "Maaf, Kak. Tumpang tanya, stesen ke arah mana, ya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Oh, stesen. Pak Cik jalan terus saja, nanti lalu kampus, kemudian belok kiri.",
+     "Oh, stesen. Pak Cik jalan terus saja, nanti lalu kampus, kemudian belok kiri."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Kira-kira jauh tak, Kak? Saya agak tergesa-gesa.",
+     "Kira-kira jauh tak, Kak? Saya agak tergesa-gesa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Jalan kaki dalam lima belas minit, Pak Cik.",
+     "Jalan kaki dalam lima belas minit, Pak Cik."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Alamak, lima belas minit. Tren isteri saya sekejap lagi sampai.",
+     "Alamak, lima belas minit. Tren isteri saya sekejap lagi sampai."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Oh, nak ambil isteri. Patutlah Pak Cik bawa bunga.",
+     "Oh, nak ambil isteri. Patutlah Pak Cik bawa bunga."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Ya, hari ini hari istimewa. Dulu kami berkenalan di stesen itu.",
+     "Ya, hari ini hari istimewa. Dulu kami berkenalan di stesen itu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Wah, kisahnya romantik sangat, Pak Cik.",
+     "Wah, kisahnya romantik sangat, Pak Cik."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Romantik konon. Dulu saya tersalah duduk kerusi dia, lepas tu kena marah.",
+     "Romantik konon. Dulu saya tersalah duduk kerusi dia, lepas tu kena marah."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kena marah tapi boleh jadi suami isteri, Pak Cik?",
+     "Eh, kena marah tapi boleh jadi suami isteri, Pak Cik?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Begitulah jodoh, Kak. Aduh, saya kena cepat.",
+     "Begitulah jodoh, Kak. Aduh, saya kena cepat."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Jom, Pak Cik, saya hantar je. Saya tahu jalan pintas.",
+     "Jom, Pak Cik, saya hantar je. Saya tahu jalan pintas."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Wah, terima kasih banyak. Kakak baik sangat.",
+     "Wah, terima kasih banyak. Kakak baik sangat."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Sama-sama, Pak Cik. Yang penting Pak Cik jangan tersalah kerusi lagi.",
+     "Sama-sama, Pak Cik. Yang penting Pak Cik jangan tersalah kerusi lagi."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Kali ini cukuplah saya tersalah jalan saja.",
+     "Kali ini cukuplah saya tersalah jalan saja."
+    ]
+   ]
+  }
+ }
+}

@@ -1,14 +1,15 @@
 {
  "ep": "r1_life_a2",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "gentle",
-     "Hari ini mau makan apa, Kak?"
+     "Hari ini nak makan apa, Kak?",
+     "Hari ini nak makan apa, Kak?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Apa aja, Bu. Semuanya enak kok."
+     "Apa-apa je, Mak Cik. Semuanya sedap.",
+     "Apa-apa je, Mak Cik. Semuanya sedap."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Oke deh, apa aja ya."
+     "Okey lah, apa-apa je ya.",
+     "Okey lah, apa-apa je ya."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "excited",
-     "Nih! Ayam ikan tahu tempe sayur telur semua!"
+     "Nah! Ayam ikan tauhu tempe sayur telur semua!",
+     "Nah! Ayam ikan tauhu tempe sayur telur semua!"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Bu! Ini buat sepuluh orang!"
+     "Mak Cik! Ini untuk sepuluh orang!",
+     "Mak Cik! Ini untuk sepuluh orang!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "teasing",
-     "Kamu bilang apa aja. Habisin dong!"
+     "Kamu kata apa-apa je. Habiskan lah!",
+     "Kamu kata apa-apa je. Habiskan lah!"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "sad",
-     "Saya udah kenyang liat doang."
+     "Saya dah kenyang tengok je.",
+     "Saya dah kenyang tengok je."
     ]
    ]
   }

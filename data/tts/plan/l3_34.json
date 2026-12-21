@@ -1,0 +1,143 @@
+{
+ "ep": "l3_34",
+ "cast": {
+  "B": "rosnah"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Mak Cik Rosnah, di sekitar sini ada tempat makan sedap tak?",
+     "Mak Cik Rosnah, di sekitar sini ada tempat makan sedap tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Ada, {name}. Awak suka makanan yang macam mana?",
+     "Ada, {name}. Awak suka makanan yang macam mana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Yang berkuah, Mak Cik, saya dah bosan asyik makan mi segera.",
+     "Yang berkuah, Mak Cik, saya dah bosan asyik makan mi segera."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Kesian, nasib penyewa bilik memang macam tu, ya.",
+     "Kesian, nasib penyewa bilik memang macam tu, ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Sebab tulah, Mak Cik, saya perlukan cadangan.",
+     "Sebab tulah, Mak Cik, saya perlukan cadangan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada soto ayam, rasanya tiada tandingan.",
+     "Ada soto ayam, rasanya tiada tandingan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Wah, saya jadi teringin nak tahu. Tempatnya jauh, Mak Cik?",
+     "Wah, saya jadi teringin nak tahu. Tempatnya jauh, Mak Cik?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Dekat sangat, jalan kaki satu minit pun sampai.",
+     "Dekat sangat, jalan kaki satu minit pun sampai."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kenapa saya tak pernah nampak warung tu?",
+     "Eh, kenapa saya tak pernah nampak warung tu?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Memang tak ada papan tanda, tapi umurnya dah tiga puluh tahun.",
+     "Memang tak ada papan tanda, tapi umurnya dah tiga puluh tahun."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Harganya mahal tak, Mak Cik?",
+     "Harganya mahal tak, Mak Cik?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Percuma, asalkan lepas makan awak basuh sendiri pinggan tu.",
+     "Percuma, asalkan lepas makan awak basuh sendiri pinggan tu."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Percuma? Tunggu, tu warung siapa, Mak Cik?",
+     "Percuma? Tunggu, tu warung siapa, Mak Cik?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Dapur Mak Cik sendiri, sotonya baru masak.",
+     "Dapur Mak Cik sendiri, sotonya baru masak."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Mak Cik Rosnah, saya ambil pinggan sekarang juga!",
+     "Mak Cik Rosnah, saya ambil pinggan sekarang juga!"
+    ]
+   ]
+  }
+ }
+}

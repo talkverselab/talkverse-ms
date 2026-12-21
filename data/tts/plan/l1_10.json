@@ -1,0 +1,80 @@
+{
+ "ep": "l1_10",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Amir, hujung minggu lepas buat apa je?",
+     "Amir, hujung minggu lepas buat apa je?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku tolong keluarga masak rendang.",
+     "Aku tolong keluarga masak rendang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, kau reti masak? Susah tak?",
+     "Wah, kau reti masak? Susah tak?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Susah gila. Masakan aku terlalu masin.",
+     "Susah gila. Masakan aku terlalu masin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Lepas tu, tetap makan juga?",
+     "Lepas tu, tetap makan juga?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tak. Akhirnya kami order ayam goreng.",
+     "Tak. Akhirnya kami order ayam goreng."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Jadi kau tolong apa, sebenarnya?",
+     "Jadi kau tolong apa, sebenarnya?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Tolong habiskan ayam tu.",
+     "Tolong habiskan ayam tu."
+    ]
+   ]
+  }
+ }
+}

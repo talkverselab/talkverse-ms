@@ -1,0 +1,80 @@
+{
+ "ep": "l1_25",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hafiz paling nak bercuti ke mana?",
+     "Hafiz paling nak bercuti ke mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Ke pantai yang sunyi, buat hati tenang.",
+     "Ke pantai yang sunyi, buat hati tenang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kau selalu ke pantai, ya?",
+     "Kau selalu ke pantai, ya?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Jarang. Perlu cuti, perlu duit juga.",
+     "Jarang. Perlu cuti, perlu duit juga."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Sama. Aku pun nak tengok laut.",
+     "Sama. Aku pun nak tengok laut."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Kalau macam tu, kita pergi sama-sama.",
+     "Kalau macam tu, kita pergi sama-sama."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Boleh! Simpanan kau dah cukup?",
+     "Boleh! Simpanan kau dah cukup?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Cukup untuk beli air kelapa.",
+     "Cukup untuk beli air kelapa."
+    ]
+   ]
+  }
+ }
+}

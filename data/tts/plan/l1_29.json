@@ -1,0 +1,80 @@
+{
+ "ep": "l1_29",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, gambar tu cantik. Nampak gembira sangat.",
+     "{name}, gambar tu cantik. Nampak gembira sangat."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Terima kasih! Tu bilik baru aku.",
+     "Terima kasih! Tu bilik baru aku."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Bilik kau kemas, aku cemburu.",
+     "Bilik kau kemas, aku cemburu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Sebab kemas dalam gambar je.",
+     "Sebab kemas dalam gambar je."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Maksudnya? Sebenarnya bersepah?",
+     "Maksudnya? Sebenarnya bersepah?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Semua barang aku tolak ke belakang kamera.",
+     "Semua barang aku tolak ke belakang kamera."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Patutlah, longgokan baju nampak kat cermin.",
+     "Patutlah, longgokan baju nampak kat cermin."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh! Gambar tu aku padam sekarang!",
+     "Aduh! Gambar tu aku padam sekarang!"
+    ]
+   ]
+  }
+ }
+}

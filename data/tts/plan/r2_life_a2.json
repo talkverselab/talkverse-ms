@@ -1,14 +1,15 @@
 {
  "ep": "r2_life_a2",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "annoyed",
-     "Kenapa AC-nya nggak nyala?"
+     "Kenapa aircond ni tak hidup?",
+     "Kenapa aircond ni tak hidup?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Baterai remot habis, harus diganti"
+     "Bateri remote dah habis, kena diganti",
+     "Bateri remote dah habis, kena diganti."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "flustered",
-     "Maaf, cuma baterai, jauh-jauh"
+     "Maaf, bateri je, jauh-jauh",
+     "Maaf, bateri je, jauh-jauh."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Filternya juga kotor sekali, harus dicuci"
+     "Filternya pun kotor sangat, kena dicuci",
+     "Filternya pun kotor sangat, kena dicuci."
     ]
    ]
   },
@@ -40,6 +44,7 @@
    "segs": [
     [
      "worried",
+     "Berapa lama? Satu jam?",
      "Berapa lama? Satu jam?"
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "cheerful",
-     "Sambil nunggu, ada es teh?"
+     "Sambil tunggu, ada teh ais?",
+     "Sambil tunggu, ada teh ais?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "gentle",
-     "Mau gula?"
+     "Nak gula?",
+     "Nak gula?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "sad",
-     "Banyak, saya juga kepanasan"
+     "Banyak, saya pun kepanasan",
+     "Banyak, saya pun kepanasan."
     ]
    ]
   }

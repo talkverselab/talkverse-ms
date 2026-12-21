@@ -1,0 +1,80 @@
+{
+ "ep": "l1_27",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Amir, tu makan kat mana? Nampak sedap.",
+     "Amir, tu makan kat mana? Nampak sedap."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Kat kedai mi bebola dekat rumah aku.",
+     "Kat kedai mi bebola dekat rumah aku."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Mahal tak? Duit aku tengah kering.",
+     "Mahal tak? Duit aku tengah kering."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Rilek, untuk kau percuma.",
+     "Rilek, untuk kau percuma."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Percuma? Macam mana boleh?",
+     "Percuma? Macam mana boleh?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Tu perniagaan keluarga aku sendiri.",
+     "Tu perniagaan keluarga aku sendiri."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Wah! Mulai sekarang aku panggil Bos Mi Bebola.",
+     "Wah! Mulai sekarang aku panggil Bos Mi Bebola."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Baik. Bos tengah cuci mangkuk ni.",
+     "Baik. Bos tengah cuci mangkuk ni."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "ep": "l3_11",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Hafiz, senyum sorang-sorang tengok langit. Tengah jatuh cinta ke?",
+     "Hafiz, senyum sorang-sorang tengok langit. Tengah jatuh cinta ke?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Apa kau ni. Langit memang tengah cantik.",
+     "Apa kau ni. Langit memang tengah cantik."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Alah, alasan. Seluar tu baru juga, kan? Kemas gila.",
+     "Alah, alasan. Seluar tu baru juga, kan? Kemas gila."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ni dia pilihkan. Katanya seluar lama aku macam guni.",
+     "Ni dia pilihkan. Katanya seluar lama aku macam guni."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Amboi, dah kena atur dengan teman wanita. Dah kenalkan kat mak belum?",
+     "Amboi, dah kena atur dengan teman wanita. Dah kenalkan kat mak belum?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Dah, minggu lepas. Dan sekarang aku menyesal.",
+     "Dah, minggu lepas. Dan sekarang aku menyesal."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Eh, kenapa? Mak kau tak suka?",
+     "Eh, kenapa? Mak kau tak suka?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Sebaliknya. Mak terlalu suka, aku pula yang kalah.",
+     "Sebaliknya. Mak terlalu suka, aku pula yang kalah."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Kalah macam mana maksudnya, Hafiz?",
+     "Kalah macam mana maksudnya, Hafiz?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Dia diberi gelang emas, katanya untuk kenang-kenangan.",
+     "Dia diberi gelang emas, katanya untuk kenang-kenangan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Wah, hebat. Habis kau dapat apa?",
+     "Wah, hebat. Habis kau dapat apa?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Aku? Aku kena suruh basuh pinggan.",
+     "Aku? Aku kena suruh basuh pinggan."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Kesian betul. Kedudukan kau dah kena ganti, tu.",
+     "Kesian betul. Kedudukan kau dah kena ganti, tu."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "annoyed",
+     "Semalam mak telefon, yang ditanya dia, bukan aku.",
+     "Semalam mak telefon, yang ditanya dia, bukan aku."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Sabar, ya. Anak kandung memang kalah dengan bakal menantu.",
+     "Sabar, ya. Anak kandung memang kalah dengan bakal menantu."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dah, jangan tambah luka lagi lah.",
+     "Dah, jangan tambah luka lagi lah."
+    ]
+   ]
+  }
+ }
+}

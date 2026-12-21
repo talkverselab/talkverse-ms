@@ -8,7 +8,8 @@
    "segs": [
     [
      "cheerful",
-     "Ini undangan kakak, datang ya"
+     "Ni kad jemputan kakak aku, datang ya",
+     "Ni kad jemputan kakak aku, datang ya."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Tamunya berapa orang?"
+     "Tetamunya berapa orang?",
+     "Tetamunya berapa orang?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Sekitar seribu lima ratus"
+     "Lebih kurang seribu lima ratus",
+     "Lebih kurang seribu lima ratus."
     ]
    ]
   },
@@ -32,6 +35,7 @@
    "segs": [
     [
      "surprised",
+     "Kakak kenal semuanya?",
      "Kakak kenal semuanya?"
     ]
    ]
@@ -40,7 +44,8 @@
    "segs": [
     [
      "neutral",
-     "Nggak, kebanyakan teman orang tua"
+     "Tak, kebanyakan kawan ibu bapa",
+     "Tak, kebanyakan kawan ibu bapa."
     ]
    ]
   },
@@ -48,6 +53,7 @@
    "segs": [
     [
      "worried",
+     "Pakai baju apa?",
      "Pakai baju apa?"
     ]
    ]
@@ -56,7 +62,8 @@
    "segs": [
     [
      "neutral",
-     "Bebas, asal jangan putih"
+     "Bebas, asalkan jangan putih",
+     "Bebas, asalkan jangan putih."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "worried",
-     "Kado apa yang bagus?"
+     "Hadiah apa yang bagus?",
+     "Hadiah apa yang bagus?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "amused",
-     "Datang dan makan banyak, makanan tiga ribu"
+     "Datang dan makan banyak, makanan untuk tiga ribu orang",
+     "Datang dan makan banyak, makanan untuk tiga ribu orang."
     ]
    ]
   }

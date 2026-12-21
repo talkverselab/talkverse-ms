@@ -1,0 +1,116 @@
+{
+ "ep": "l2_04",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hafiz, aku boleh tanya sesuatu tak?",
+     "Hafiz, aku boleh tanya sesuatu tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Boleh lah. Asalkan jangan pasal ex ya.",
+     "Boleh lah. Asalkan jangan pasal ex ya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bukan. Kenapa setiap pagi awak hantar mesej kat aku?",
+     "Bukan. Kenapa setiap pagi awak hantar mesej kat aku?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Eh, awak rasa terganggu? Kalau macam tu aku minta diri lah.",
+     "Eh, awak rasa terganggu? Kalau macam tu aku minta diri lah."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan macam tu! Aku cuma ingin tahu apa niat awak.",
+     "Bukan macam tu! Aku cuma ingin tahu apa niat awak."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mula-mula saja-saja. Biasanya aku malas nak balas mesej orang.",
+     "Mula-mula saja-saja. Biasanya aku malas nak balas mesej orang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Habis tu kenapa mesej aku dibalas dalam satu minit?",
+     "Habis tu kenapa mesej aku dibalas dalam satu minit?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Alamak, kantoi. Memang aku tunggu mesej awak.",
+     "Alamak, kantoi. Memang aku tunggu mesej awak."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Jadi setiap pagi awak tunggu aku bangun?",
+     "Jadi setiap pagi awak tunggu aku bangun?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Ya. Pagi tanpa khabar awak rasa macam belum makan ubat.",
+     "Ya. Pagi tanpa khabar awak rasa macam belum makan ubat."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Aduh... Sekarang aku yang tak boleh balas apa-apa.",
+     "Aduh, Sekarang aku yang tak boleh balas apa-apa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Tak payah balas. Esok pagi aku hantar lagi.",
+     "Tak payah balas. Esok pagi aku hantar lagi."
+    ]
+   ]
+  }
+ }
+}

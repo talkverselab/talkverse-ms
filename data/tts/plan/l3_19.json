@@ -1,0 +1,152 @@
+{
+ "ep": "l3_19",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Aduh, pesanan aku dibatalkan lagi. Dah tiga kali malam ni.",
+     "Aduh, pesanan aku dibatalkan lagi. Dah tiga kali malam ni."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sebab tu jangan asyik beli. Sini, aku masakkan je.",
+     "Sebab tu jangan asyik beli. Sini, aku masakkan je."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Tak payah, nanti kau susah.",
+     "Tak payah, nanti kau susah."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Susah apa pula? Nasi goreng je, sepuluh minit siap.",
+     "Susah apa pula? Nasi goreng je, sepuluh minit siap."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Sepuluh minit? Aku masak mi segera pun lebih lama.",
+     "Sepuluh minit? Aku masak mi segera pun lebih lama."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Tu sebab kau masak sambil main telefon.",
+     "Tu sebab kau masak sambil main telefon."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Wah, sedapnya bau. Resipi ni dari mana?",
+     "Wah, sedapnya bau. Resipi ni dari mana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Resipi mak aku. Dari kecil aku selalu tolong kat dapur.",
+     "Resipi mak aku. Dari kecil aku selalu tolong kat dapur."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Hmm, sedap gila! Aku puas hati, lebih sedap daripada yang biasa aku beli.",
+     "Hmm, sedap gila! Aku puas hati, lebih sedap daripada yang biasa aku beli."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Tengok, kan. Nak aku ajar? Senang je.",
+     "Tengok, kan. Nak aku ajar? Senang je."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Nak. Tapi tunjuk cara dulu, aku tengok dari jauh.",
+     "Nak. Tapi tunjuk cara dulu, aku tengok dari jauh."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dari jauh macam mana? Sini, potong bawang tu.",
+     "Dari jauh macam mana? Sini, potong bawang tu."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "sad",
+     "Aduh, mata aku pedih. Aku menangis betul-betul ni.",
+     "Aduh, mata aku pedih. Aku menangis betul-betul ni."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Baru satu bawang, {name}. Masih ada sembilan lagi.",
+     "Baru satu bawang, {name}. Masih ada sembilan lagi."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Hafiz, macam mana kalau kau je yang masak setiap hari?",
+     "Hafiz, macam mana kalau kau je yang masak setiap hari?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Tu pinangan ke? Aku fikir dulu, ya.",
+     "Tu pinangan ke? Aku fikir dulu, ya."
+    ]
+   ]
+  }
+ }
+}

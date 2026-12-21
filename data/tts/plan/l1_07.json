@@ -1,0 +1,80 @@
+{
+ "ep": "l1_07",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, Nadia! Tidur nyenyak malam tadi?",
+     "Pagi, Nadia! Tidur nyenyak malam tadi?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi! Nyenyak sangat, macam bayi.",
+     "Pagi! Nyenyak sangat, macam bayi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Hari ni ada program apa?",
+     "Hari ni ada program apa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ada mesyuarat besar pukul sembilan.",
+     "Ada mesyuarat besar pukul sembilan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kat sana kan dah pukul sembilan.",
+     "Eh, kat sana kan dah pukul sembilan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Alamak, aku masih atas katil!",
+     "Alamak, aku masih atas katil!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tengok tu, kau memang selalu macam ni.",
+     "Tengok tu, kau memang selalu macam ni."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Dahlah, aku lari dulu ya!",
+     "Dahlah, aku lari dulu ya!"
+    ]
+   ]
+  }
+ }
+}

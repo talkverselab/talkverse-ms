@@ -1,14 +1,15 @@
 {
  "ep": "r2_friends_a2",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "flustered",
-     "Utang bulan lalu belum dibayar"
+     "Hutang bulan lepas belum bayar lagi",
+     "Hutang bulan lepas belum bayar lagi."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "surprised",
-     "Utang apa? Aku lupa"
+     "Hutang apa? Aku lupa",
+     "Hutang apa? Aku lupa."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Waktu konser, dua ratus ribu"
+     "Masa konsert, lima puluh ringgit",
+     "Masa konsert, lima puluh ringgit."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "gentle",
-     "Santai aja, nggak usah dibayar"
+     "Rilek je, tak payah bayar",
+     "Rilek je, tak payah bayar."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "stiff",
-     "Nggak, aku harus bayar sekarang"
+     "Tak, aku kena bayar sekarang",
+     "Tak, aku kena bayar sekarang."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "neutral",
-     "Kenapa tiba-tiba begitu?"
+     "Kenapa tiba-tiba macam tu?",
+     "Kenapa tiba-tiba macam tu?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "shy",
-     "Sebenarnya mau pinjam dua kali lipat"
+     "Sebenarnya nak pinjam dua kali ganda",
+     "Sebenarnya nak pinjam dua kali ganda."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "amused",
-     "Jadi total enam ratus ribu ya"
+     "Jadi jumlahnya seratus lima puluh ringgit ya",
+     "Jadi jumlahnya seratus lima puluh ringgit ya."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "teasing",
-     "Hitungannya tepat, makasih wkwk"
+     "Kiraan tepat, terima kasih haha",
+     "Kiraan tepat, terima kasih haha."
     ]
    ]
   }

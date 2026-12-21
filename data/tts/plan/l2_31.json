@@ -1,0 +1,116 @@
+{
+ "ep": "l2_31",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Setiap Hari Raya, semua saudara aku berkumpul kat rumah Nenek.",
+     "Setiap Hari Raya, semua saudara aku berkumpul kat rumah Nenek."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Ramainya! Yang duduk kat kerusi tu atuk awak?",
+     "Ramainya! Yang duduk kat kerusi tu atuk awak?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Ya, tu Atuk. Cucu dia dua puluh orang, tau.",
+     "Ya, tu Atuk. Cucu dia dua puluh orang, tau."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Dua puluh? Lepas tu yang pakai baju hijau siapa?",
+     "Dua puluh? Lepas tu yang pakai baju hijau siapa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Tu Mak Cik Rina, adik Mama yang lahir di Kuching.",
+     "Tu Mak Cik Rina, adik Mama yang lahir di Kuching."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Awak panggil ibu awak Mama? Ingatkan Mak atau Ibu.",
+     "Awak panggil ibu awak Mama? Ingatkan Mak atau Ibu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Mama dengan Papa. Kalau Mak Ijah tu yang masak rendang.",
+     "Mama dengan Papa. Kalau Mak Ijah tu yang masak rendang."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Lepas tu budak kecil yang dari tadi tengok aku?",
+     "Lepas tu budak kecil yang dari tadi tengok aku?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Tu anak bongsu Mak Cik. Mari sini, Dik, berkenalan dulu!",
+     "Tu anak bongsu Mak Cik. Mari sini, Dik, berkenalan dulu!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Helo, Dik. Aku {name}, kawan baik Kak Ayu.",
+     "Helo, Dik. Aku {name}, kawan baik Kak Ayu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kawan baik? Tadi Nenek tanya, tu calon cucu baru ke?",
+     "Kawan baik? Tadi Nenek tanya, tu calon cucu baru ke?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, lepas tu awak jawab apa?",
+     "Aduh, lepas tu awak jawab apa?"
+    ]
+   ]
+  }
+ }
+}

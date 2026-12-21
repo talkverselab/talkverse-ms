@@ -8,7 +8,8 @@
    "segs": [
     [
      "neutral",
-     "Kalian mau ke mana sih malem ini?"
+     "Korang nak pergi mana malam ni?",
+     "Korang nak pergi mana malam ni?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "cheerful",
-     "Ke pasar malam. Mau ikut yuk?"
+     "Ke pasar malam. Nak ikut tak?",
+     "Ke pasar malam. Nak ikut tak?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "excited",
-     "Mau banget! Tapi aku gak punya duit."
+     "Nak sangat! Tapi aku tak ada duit.",
+     "Nak sangat! Tapi aku tak ada duit."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "gentle",
-     "Enggak apa-apa. Aku traktir deh."
+     "Tak apa. Aku belanja lah.",
+     "Tak apa. Aku belanja lah."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "excited",
-     "Benar? Aku makan sate sepuluh, es teh dua!"
+     "Betul ke? Satay sepuluh cucuk, teh ais dua!",
+     "Betul ke? Satay sepuluh cucuk, teh ais dua!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Sepuluh? Untuk kamu sendiri?"
+     "Sepuluh? Untuk kau sorang?",
+     "Sepuluh? Untuk kau sorang?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "teasing",
-     "Untuk aku sendiri. Kamu makan nasi saja."
+     "Untuk aku sorang. Kau makan nasi je.",
+     "Untuk aku sorang. Kau makan nasi je."
     ]
    ]
   }

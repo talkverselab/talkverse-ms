@@ -1,0 +1,152 @@
+{
+ "ep": "l3_15",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hafiz, dari tadi pakai fon telinga. Tengah dengar apa?",
+     "Hafiz, dari tadi pakai fon telinga. Tengah dengar apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Rahsia lah. Kau mesti tak akan sangka.",
+     "Rahsia lah. Kau mesti tak akan sangka."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Mesti muzik rock yang menjerit-jerit tu, kan?",
+     "Mesti muzik rock yang menjerit-jerit tu, kan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Salah besar. Nah, dengar sendiri.",
+     "Salah besar. Nah, dengar sendiri."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, ni kan dangdut lama? Serius ke kau?",
+     "Eh, ni kan dangdut lama? Serius ke kau?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Serius. Ni lagu kegemaran Mak Long aku dulu.",
+     "Serius. Ni lagu kegemaran Mak Long aku dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Mak Long yang kau selalu ceritakan tu?",
+     "Mak Long yang kau selalu ceritakan tu?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ha'ah. Dulu setiap kali ikut pergi pasar, Mak Long mesti menyanyi lagu ni.",
+     "Ha'ah. Dulu setiap kali ikut pergi pasar, Mak Long mesti menyanyi lagu ni."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Patutlah kau hafal sangat. Jadi rindu, ya?",
+     "Patutlah kau hafal sangat. Jadi rindu, ya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Betul. Kaset tu masih aku simpan, tu harta karun aku.",
+     "Betul. Kaset tu masih aku simpan, tu harta karun aku."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Hafiz, mata kau merah. Kau menangis, ya?",
+     "Hafiz, mata kau merah. Kau menangis, ya?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Tak, ni masuk habuk. Dah, giliran kau, dengar apa?",
+     "Tak, ni masuk habuk. Dah, giliran kau, dengar apa?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Jangan gelak. Sebenarnya aku pun suka dangdut.",
+     "Jangan gelak. Sebenarnya aku pun suka dangdut."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Tengok, kan! Jom, nyanyi sama-sama bahagian ni.",
+     "Tengok, kan! Jom, nyanyi sama-sama bahagian ni."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Okey, tapi jangan komplen kalau suara aku pecah.",
+     "Okey, tapi jangan komplen kalau suara aku pecah."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Rilekslah, suara aku lagi teruk.",
+     "Rilekslah, suara aku lagi teruk."
+    ]
+   ]
+  }
+ }
+}

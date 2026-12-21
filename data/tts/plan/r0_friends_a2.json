@@ -1,14 +1,15 @@
 {
  "ep": "r0_friends_a2",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "sad",
-     "Aku lapar banget"
+     "Aku lapar sangat",
+     "Aku lapar sangat."
     ]
    ]
   },
@@ -16,6 +17,7 @@
    "segs": [
     [
      "neutral",
+     "Ada makanan?",
      "Ada makanan?"
     ]
    ]
@@ -24,7 +26,8 @@
    "segs": [
     [
      "worried",
-     "Mie instan cuma satu"
+     "Mi segera cuma satu",
+     "Mi segera cuma satu."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "gentle",
-     "Kita bagi dua aja"
+     "Kita kongsi je",
+     "Kita kongsi je."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "cheerful",
-     "Kamu baik banget"
+     "Kau baik sangat",
+     "Kau baik sangat."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Itu mie aku! Enak banget"
+     "Itu mi aku! Sedap sangat",
+     "Itu mi aku! Sedap sangat."
     ]
    ]
   }

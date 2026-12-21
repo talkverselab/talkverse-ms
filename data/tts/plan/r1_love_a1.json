@@ -8,7 +8,8 @@
    "segs": [
     [
      "shy",
-     "Kursinya kosong nggak, Kak?"
+     "Kerusi ni kosong tak, Kak?",
+     "Kerusi ni kosong tak, Kak?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "gentle",
-     "Iya, kosong. Silakan Kak."
+     "Ya, kosong. Silakan, Kak.",
+     "Ya, kosong. Silakan, Kak."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Makasih Kak. Sering ke sini?"
+     "Terima kasih, Kak. Sering ke sini?",
+     "Terima kasih, Kak. Sering ke sini?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "gentle",
-     "Lumayan. Kopinya enak banget."
+     "Boleh tahan. Kopinya sedap sangat.",
+     "Boleh tahan. Kopinya sedap sangat."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "shy",
-     "Tiap Sabtu saya ke sini... bukan karena kopi."
+     "Tiap Sabtu saya datang sini... bukan kerana kopi.",
+     "Tiap Sabtu saya datang sini, bukan kerana kopi."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "neutral",
-     "Lho, terus karena apa dong?"
+     "Eh, habis tu sebab apa pula?",
+     "Eh, habis tu sebab apa pula?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Hehe, kopinya enak juga kok."
+     "Hehe, kopinya sedap juga lah.",
+     "Hehe, kopinya sedap juga lah."
     ]
    ]
   }

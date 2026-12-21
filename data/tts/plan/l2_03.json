@@ -1,0 +1,116 @@
+{
+ "ep": "l2_03",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Nadia, dah pukul satu, awak belum tidur?",
+     "Nadia, dah pukul satu, awak belum tidur?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Belum. Gara-gara awak, aku tak mengantuk.",
+     "Belum. Gara-gara awak, aku tak mengantuk."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kenapa gara-gara aku? Aku cuma cerita pasal penjual nasi goreng.",
+     "Kenapa gara-gara aku? Aku cuma cerita pasal penjual nasi goreng."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Sebab tulah, cerita awak best sangat, aku jadi lapar.",
+     "Sebab tulah, cerita awak best sangat, aku jadi lapar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Okeylah, jom tidur. Nanti kena marah dengan mak awak, tau.",
+     "Okeylah, jom tidur. Nanti kena marah dengan mak awak, tau."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mak dah tidur. Bunyi motosikal kat luar pun dah tak ada.",
+     "Mak dah tidur. Bunyi motosikal kat luar pun dah tak ada."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tengok tu, semua dah tidur, tinggal kita berdua.",
+     "Tengok tu, semua dah tidur, tinggal kita berdua."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Sebab tulah jangan lari dulu, temankan aku lima minit lagi.",
+     "Sebab tulah jangan lari dulu, temankan aku lima minit lagi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Lima minit awak tadi dah jadi dua jam.",
+     "Lima minit awak tadi dah jadi dua jam."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Sebab kalau sembang dengan awak, masa cepat sangat.",
+     "Sebab kalau sembang dengan awak, masa cepat sangat."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Okey, lima minit lagi. Lepas tu betul-betul tidur ya.",
+     "Okey, lima minit lagi. Lepas tu betul-betul tidur ya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ya... tapi awak jangan cakap selamat malam dulu ya.",
+     "Ya, tapi awak jangan cakap selamat malam dulu ya."
+    ]
+   ]
+  }
+ }
+}

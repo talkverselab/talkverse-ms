@@ -1,14 +1,15 @@
 {
  "ep": "r2_travel_a1",
  "cast": {
-  "B": "darto"
+  "B": "hamid"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "neutral",
-     "Mobilnya di mana? Sudah booking"
+     "Mana keretanya? Dah tempah",
+     "Mana keretanya? Dah tempah."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "flustered",
-     "Maaf, mobilnya tidak ada, dipakai orang"
+     "Maaf, keretanya tiada, sedang digunakan orang lain",
+     "Maaf, keretanya tiada, sedang digunakan orang lain."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "annoyed",
-     "Saya bayar seminggu lalu"
+     "Saya dah bayar seminggu lalu",
+     "Saya dah bayar seminggu lalu."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "gentle",
-     "Bisa diganti motor, lebih murah dan cepat"
+     "Boleh ditukar dengan motosikal, lebih murah dan cepat",
+     "Boleh ditukar dengan motosikal, lebih murah dan cepat."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "worried",
-     "Koper saya besar dua buah"
+     "Beg bagasi saya besar, dua buah",
+     "Beg bagasi saya besar, dua buah."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "cheerful",
-     "Tenang, kulkas pun pernah saya angkut"
+     "Jangan risau, peti sejuk pun pernah saya angkut",
+     "Jangan risau, peti sejuk pun pernah saya angkut."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "surprised",
-     "Bagaimana caranya?"
+     "Macam mana caranya?",
+     "Macam mana caranya?"
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "cheerful",
-     "Satu depan, satu belakang, Anda di tengah"
+     "Satu depan, satu belakang, anda di tengah",
+     "Satu depan, satu belakang, anda di tengah."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "worried",
-     "Tolong pelan-pelan ya"
+     "Tolong perlahan-lahan ya",
+     "Tolong perlahan-lahan ya."
     ]
    ]
   }

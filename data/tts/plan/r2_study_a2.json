@@ -1,14 +1,15 @@
 {
  "ep": "r2_study_a2",
  "cast": {
-  "B": "dimas"
+  "B": "hafiz"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "worried",
-     "Bagian kamu sudah dikerjakan?"
+     "Bahagian awak dah siap?",
+     "Bahagian awak dah siap?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "sad",
-     "Kesimpulan aja yang belum"
+     "Kesimpulan je yang belum",
+     "Kesimpulan je yang belum."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Yang lain belum mulai sama sekali"
+     "Yang lain belum mula langsung",
+     "Yang lain belum mula langsung."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "surprised",
-     "Besok pagi kumpul, kan?"
+     "Esok pagi hantar, kan?",
+     "Esok pagi hantar, kan?"
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "worried",
-     "Makanya aku telepon. Tenang saja"
+     "Sebab tu aku telefon. Tenang je",
+     "Sebab tu aku telefon. Tenang je."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "neutral",
-     "Jangan-jangan mau lempar semua ke aku"
+     "Entah-entah nak lempar semua kat aku",
+     "Entah-entah nak lempar semua kat aku."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "cheerful",
-     "Nggak, bagian mereka sudah aku selesaiin"
+     "Tak, bahagian diorang dah aku siapkan",
+     "Tak, bahagian diorang dah aku siapkan."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "surprised",
-     "Kamu yang kerjain semuanya?"
+     "Awak yang buat semuanya?",
+     "Awak yang buat semuanya?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "sad",
-     "Dua hari nggak tidur"
+     "Dua hari tak tidur",
+     "Dua hari tak tidur."
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "gentle",
-     "Sekarang tidur, kesimpulan aku yang buat"
+     "Sekarang tidur, kesimpulan aku yang buat",
+     "Sekarang tidur, kesimpulan aku yang buat."
     ]
    ]
   }

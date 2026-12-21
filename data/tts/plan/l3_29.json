@@ -1,0 +1,152 @@
+{
+ "ep": "l3_29",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat tengah hari, Kak, tengah cari laptop yang macam mana?",
+     "Selamat tengah hari, Kak, tengah cari laptop yang macam mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Untuk kerja dan tengok video je, Bang, yang ringan.",
+     "Untuk kerja dan tengok video je, Bang, yang ringan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Ada dua pilihan, masing-masing ada kelebihan sendiri.",
+     "Ada dua pilihan, masing-masing ada kelebihan sendiri."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Bezanya apa, Bang? Harganya jauh sangat.",
+     "Bezanya apa, Bang? Harganya jauh sangat."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Yang mahal lebih laju, sesuai untuk edit video.",
+     "Yang mahal lebih laju, sesuai untuk edit video."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Saya tak edit video pun, cuma tugasan yang bertimbun.",
+     "Saya tak edit video pun, cuma tugasan yang bertimbun."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Kalau macam tu yang murah je, Kak, lagipun sama-sama tahan lama.",
+     "Kalau macam tu yang murah je, Kak, lagipun sama-sama tahan lama."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Jarang-jarang ada penjual cadangkan yang murah.",
+     "Jarang-jarang ada penjual cadangkan yang murah."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Saya dulu pernah kena tipu, Kak, jadi tak sampai hati.",
+     "Saya dulu pernah kena tipu, Kak, jadi tak sampai hati."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Wah, jujur betul. Baiklah, saya ambil yang murah.",
+     "Wah, jujur betul. Baiklah, saya ambil yang murah."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, tunggu dulu, Kak, jangan beli hari ini.",
+     "Eh, tunggu dulu, Kak, jangan beli hari ini."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kenapa? Saya kena halau ke ni?",
+     "Eh, kenapa? Saya kena halau ke ni?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Bukan, Isnin depan harganya turun dua ratus ringgit.",
+     "Bukan, Isnin depan harganya turun dua ratus ringgit."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Betul ke? Abang tak kena marah dengan bos?",
+     "Betul ke? Abang tak kena marah dengan bos?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Asalkan Isnin Kakak cari saya, bonusnya tetap masuk.",
+     "Asalkan Isnin Kakak cari saya, bonusnya tetap masuk."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Okey, jumpa Isnin, Bang Jujur.",
+     "Okey, jumpa Isnin, Bang Jujur."
+    ]
+   ]
+  }
+ }
+}

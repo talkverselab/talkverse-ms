@@ -1,0 +1,116 @@
+{
+ "ep": "l2_32",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dari sini kita belok kanan, kemudian lalu hutan kecil.",
+     "Dari sini kita belok kanan, kemudian lalu hutan kecil."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Kampung awak jauh juga ya. Kat sana ada hotel?",
+     "Kampung awak jauh juga ya. Kat sana ada hotel?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Hotel? Tak ada. Awak tidur kat rumah nenek aku.",
+     "Hotel? Tak ada. Awak tidur kat rumah nenek aku."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Alamak. Tapi alam semula jadi cantik sangat, macam kat pulau lain.",
+     "Alamak. Tapi alam semula jadi cantik sangat, macam kat pulau lain."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Tanahnya subur. Masa kecil, aku main kat sawah tu.",
+     "Tanahnya subur. Masa kecil, aku main kat sawah tu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Tengok, ada burung putih terbang atas sawah!",
+     "Tengok, ada burung putih terbang atas sawah!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tu burung bangau. Kawan-kawan aku dulu suka kejar dia orang.",
+     "Tu burung bangau. Kawan-kawan aku dulu suka kejar dia orang."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kenapa ramai orang berdiri kat depan pintu masuk kampung?",
+     "Eh, kenapa ramai orang berdiri kat depan pintu masuk kampung?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Tu penduduk kampung. Dia orang nak tengok awak.",
+     "Tu penduduk kampung. Dia orang nak tengok awak."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Tengok aku? Apa yang awak cakap sebenarnya kat dia orang?",
+     "Tengok aku? Apa yang awak cakap sebenarnya kat dia orang?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Cuma kat Mak. Tapi berita tu cepat sampai ke seluruh kampung.",
+     "Cuma kat Mak. Tapi berita tu cepat sampai ke seluruh kampung."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Berita apa, Hafiz? Jawab dulu!",
+     "Berita apa, Hafiz? Jawab dulu!"
+    ]
+   ]
+  }
+ }
+}

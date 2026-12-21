@@ -8,7 +8,8 @@
    "segs": [
     [
      "neutral",
-     "Eh, ujianmu tadi gimana?"
+     "Eh, peperiksaan kau tadi macam mana?",
+     "Eh, peperiksaan kau tadi macam mana?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "sad",
-     "Hancur total. Aku nggak belajar."
+     "Teruk betul. Aku tak belajar.",
+     "Teruk betul. Aku tak belajar."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "worried",
-     "Kenapa nggak bilang ke aku?"
+     "Kenapa tak beritahu aku?",
+     "Kenapa tak beritahu aku?"
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "flustered",
-     "Malu. Kamu selalu pintar banget."
+     "Malu. Kau selalu pandai sangat.",
+     "Malu. Kau selalu pandai sangat."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "gentle",
-     "Mulai besok aku jadi guru pribadimu deh."
+     "Mulai esok aku jadi cikgu peribadi kau lah.",
+     "Mulai esok aku jadi cikgu peribadi kau lah."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Beneran? Tiap hari gitu?"
+     "Betul ke? Setiap hari macam tu?",
+     "Betul ke? Setiap hari macam tu?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "teasing",
-     "Tiap hari dong. Tapi kopi kamu yang bayar."
+     "Setiap hari lah. Tapi kopi kau yang bayar.",
+     "Setiap hari lah. Tapi kopi kau yang bayar."
     ]
    ]
   }

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_23",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Amir suka sukan tak?",
+     "Amir suka sukan tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Suka. Aku lari lima kali seminggu.",
+     "Suka. Aku lari lima kali seminggu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Betul ke? Rajin betul kau!",
+     "Betul ke? Rajin betul kau!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Sebenarnya doktor yang suruh.",
+     "Sebenarnya doktor yang suruh."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Oh macam tu. Jauh ke larinya?",
+     "Oh macam tu. Jauh ke larinya?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Sampai kedai depan, lepas tu berhenti.",
+     "Sampai kedai depan, lepas tu berhenti."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, berhenti nak buat apa?",
+     "Eh, berhenti nak buat apa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Beli pisang goreng. Kaki aku perlu hadiah.",
+     "Beli pisang goreng. Kaki aku perlu hadiah."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "ep": "l3_10",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Nadia, jujur lah. Orang idaman kau macam mana?",
+     "Nadia, jujur lah. Orang idaman kau macam mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Kenapa tiba-tiba tanya macam tu? Penyibuk betul kau.",
+     "Kenapa tiba-tiba tanya macam tu? Penyibuk betul kau."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Saja nak tahu. Jom, sebut satu-satu.",
+     "Saja nak tahu. Jom, sebut satu-satu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Okey. Pertama, mesti sayang kucing.",
+     "Okey. Pertama, mesti sayang kucing."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Kucing? Senang je tu. Lepas tu, yang kedua?",
+     "Kucing? Senang je tu. Lepas tu, yang kedua?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sabar. Sabar macam doktor menghadapi pesakit yang banyak kerenah.",
+     "Sabar. Sabar macam doktor menghadapi pesakit yang banyak kerenah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Hmm, agak berat. Yang ketiga apa?",
+     "Hmm, agak berat. Yang ketiga apa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau ada projek berkumpulan, dia tak lari bila susah.",
+     "Kalau ada projek berkumpulan, dia tak lari bila susah."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Alamak, banyak juga syarat kau, ya. Ada lagi ke?",
+     "Alamak, banyak juga syarat kau, ya. Ada lagi ke?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Satu lagi. Tinggal di tingkat tiga, rumah sewa warna hijau.",
+     "Satu lagi. Tinggal di tingkat tiga, rumah sewa warna hijau."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu. Tingkat tiga, rumah sewa hijau, itu kan tempat aku?",
+     "Tunggu. Tingkat tiga, rumah sewa hijau, itu kan tempat aku?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Ye ke? Kebetulan betul, ya.",
+     "Ye ke? Kebetulan betul, ya."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Nadia, jangan main-main. Jantung aku hampir luruh, ni.",
+     "Nadia, jangan main-main. Jantung aku hampir luruh, ni."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Dah, sekarang giliran kau. Orang idaman kau macam mana?",
+     "Dah, sekarang giliran kau. Orang idaman kau macam mana?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shy",
+     "Orang yang suka buat syarat pelik-pelik.",
+     "Orang yang suka buat syarat pelik-pelik."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_11",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "{name}, dah sampai rumah belum?",
+     "{name}, dah sampai rumah belum?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Dah, baru je. Awak pula macam mana?",
+     "Dah, baru je. Awak pula macam mana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Aku pun dah. Baru nak mandi ni.",
+     "Aku pun dah. Baru nak mandi ni."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Eh, terima kasih ya anak patung tu. Comel sangat.",
+     "Eh, terima kasih ya anak patung tu. Comel sangat."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Sama-sama. Tadi muka awak merah sangat masa terima.",
+     "Sama-sama. Tadi muka awak merah sangat masa terima."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Tu sebab panas, seribu peratus bukan sebab awak!",
+     "Tu sebab panas, seribu peratus bukan sebab awak!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Yalah, percaya. Aku mandi dulu ya.",
+     "Yalah, percaya. Aku mandi dulu ya."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Okey. Eh, Nadia, tadi tu... aku seronok sangat.",
+     "Okey. Eh, Nadia, tadi tu, aku seronok sangat."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Aku pun. Patutlah dari tadi aku senyum sorang-sorang.",
+     "Aku pun. Patutlah dari tadi aku senyum sorang-sorang."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Aku doakan malam ni awak mimpi indah.",
+     "Aku doakan malam ni awak mimpi indah."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Kalau awak ada dalam mimpi tu, mesti indah.",
+     "Kalau awak ada dalam mimpi tu, mesti indah."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, sekarang muka aku merah betul-betul.",
+     "Aduh, sekarang muka aku merah betul-betul."
+    ]
+   ]
+  }
+ }
+}

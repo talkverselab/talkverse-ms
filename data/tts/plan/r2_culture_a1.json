@@ -8,7 +8,8 @@
    "segs": [
     [
      "sad",
-     "Aku mau mudik, tapi tiketnya habis"
+     "Aku nak balik kampung, tapi tiket dah habis",
+     "Aku nak balik kampung, tapi tiket dah habis."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "gentle",
-     "Kasihan deh, rumahmu di mana?"
+     "Kesian, rumah kau kat mana?",
+     "Kesian, rumah kau kat mana?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "sad",
-     "Di Solo, mama udah masak opor"
+     "Kat Kota Bharu, mak dah masak rendang",
+     "Kat Kota Bharu, mak dah masak rendang."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Aku juga ke Solo, pakai mobil pinjam"
+     "Aku pun balik Kota Bharu, guna kereta pinjam",
+     "Aku pun balik Kota Bharu, guna kereta pinjam."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "gentle",
-     "Ikut aku dong, please"
+     "Aku ikut kau lah, please",
+     "Aku ikut kau lah, please."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "neutral",
-     "Tapi perjalanan dua belas jam"
+     "Tapi perjalanan dua belas jam",
+     "Tapi perjalanan dua belas jam."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "cheerful",
-     "Nggak apa-apa, aku bawa camilan banyak"
+     "Tak apa, aku bawa banyak snek",
+     "Tak apa, aku bawa banyak snek."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "flustered",
-     "Sebenarnya aku nggak bisa nyetir"
+     "Sebenarnya aku tak boleh memandu",
+     "Sebenarnya aku tak boleh memandu."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "amused",
-     "Jadi kamu cari supir ya? wkwk"
+     "Jadi kau cari pemandu ya? haha",
+     "Jadi kau cari pemandu ya? haha."
     ]
    ]
   }

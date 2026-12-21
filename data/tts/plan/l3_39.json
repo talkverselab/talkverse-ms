@@ -1,0 +1,152 @@
+{
+ "ep": "l3_39",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat petang, Puan, leher saya kaku dan kepala pening.",
+     "Selamat petang, Puan, leher saya kaku dan kepala pening."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Dah berapa hari macam tu, Cik?",
+     "Dah berapa hari macam tu, Cik?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Dua hari, Puan, walaupun dah tidur tetap lenguh.",
+     "Dua hari, Puan, walaupun dah tidur tetap lenguh."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Biasanya tidur pukul berapa, Cik?",
+     "Biasanya tidur pukul berapa, Cik?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Pukul tiga pagi, Puan, saya tengok drama sambil baring.",
+     "Pukul tiga pagi, Puan, saya tengok drama sambil baring."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Nah, itulah puncanya, bukan penyakit.",
+     "Nah, itulah puncanya, bukan penyakit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Tapi ada ubatnya, kan, Puan?",
+     "Tapi ada ubatnya, kan, Puan?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Ada koyok dan ubat lenguh, tapi hadnya tiga hari je.",
+     "Ada koyok dan ubat lenguh, tapi hadnya tiga hari je."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Boleh digabung dengan vitamin, Puan?",
+     "Boleh digabung dengan vitamin, Puan?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Boleh, tapi ubat utamanya tidur sebelum pukul sebelas.",
+     "Boleh, tapi ubat utamanya tidur sebelum pukul sebelas."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, susah, Puan, dramanya tengah syok.",
+     "Aduh, susah, Puan, dramanya tengah syok."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Yang ceritanya doktor jatuh cinta dengan jirannya tu?",
+     "Yang ceritanya doktor jatuh cinta dengan jirannya tu?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, Puan tengok juga?",
+     "Eh, Puan tengok juga?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Sebab tu leher saya pun pakai koyok, ni.",
+     "Sebab tu leher saya pun pakai koyok, ni."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau macam tu koyoknya dua bungkus, Puan, satu untuk Puan.",
+     "Kalau macam tu koyoknya dua bungkus, Puan, satu untuk Puan."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan bocorkan episod terakhir, ya.",
+     "Jangan bocorkan episod terakhir, ya."
+    ]
+   ]
+  }
+ }
+}

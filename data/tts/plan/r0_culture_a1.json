@@ -1,13 +1,14 @@
 {
  "ep": "r0_culture_a1",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "cheerful",
+     "Sambal? Pedas?",
      "Sambal? Pedas?"
     ]
    ]
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Sedikit saja, Bu."
+     "Sedikit saja, Mak Cik.",
+     "Sedikit saja, Mak Cik."
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "cheerful",
-     "Enak, coba."
+     "Sedap, cuba.",
+     "Sedap, cuba."
     ]
    ]
   },
@@ -32,6 +35,7 @@
    "segs": [
     [
      "surprised",
+     "Banyak sekali!",
      "Banyak sekali!"
     ]
    ]
@@ -40,6 +44,7 @@
    "segs": [
     [
      "teasing",
+     "Di sini semua begini.",
      "Di sini semua begini."
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Air, Bu!"
+     "Air, Mak Cik!",
+     "Air, Mak Cik!"
     ]
    ]
   }

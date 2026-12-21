@@ -1,0 +1,143 @@
+{
+ "ep": "l3_23",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, nombor satu kau jawab apa?",
+     "{name}, nombor satu kau jawab apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Bumi mengelilingi matahari, jawapannya B, kan?",
+     "Bumi mengelilingi matahari, jawapannya B, kan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Sama! Kalau nombor lima, yang soalan tekanan udara?",
+     "Sama! Kalau nombor lima, yang soalan tekanan udara?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku pilih C, kau pun?",
+     "Aku pilih C, kau pun?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "C juga! Wah, kita serasi gila hari ini.",
+     "C juga! Wah, kita serasi gila hari ini."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Maknanya misi lulus sama-sama kita berjaya, lah.",
+     "Maknanya misi lulus sama-sama kita berjaya, lah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Mari sini, aku peluk dulu, kawan seperjuanganku!",
+     "Mari sini, aku peluk dulu, kawan seperjuanganku!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Eh, jangan gembira dulu, syarat lulus berapa?",
+     "Eh, jangan gembira dulu, syarat lulus berapa?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Minimum tujuh puluh, selamat lah kita.",
+     "Minimum tujuh puluh, selamat lah kita."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Lepas tu esei kat muka surat belakang kau tulis apa?",
+     "Lepas tu esei kat muka surat belakang kau tulis apa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Muka surat belakang? Ada ke muka surat belakang?",
+     "Muka surat belakang? Ada ke muka surat belakang?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Ada, markahnya tiga puluh peratus, Hafiz.",
+     "Ada, markahnya tiga puluh peratus, Hafiz."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "sad",
+     "Alamak, patut aku siap paling cepat.",
+     "Alamak, patut aku siap paling cepat."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Aku pulangkan pelukan tadi, ye, untuk memujuk.",
+     "Aku pulangkan pelukan tadi, ye, untuk memujuk."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "sad",
+     "Peluk lama sikit, aku memang perlu.",
+     "Peluk lama sikit, aku memang perlu."
+    ]
+   ]
+  }
+ }
+}

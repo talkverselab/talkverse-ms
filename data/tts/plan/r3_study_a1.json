@@ -1,14 +1,15 @@
 {
  "ep": "r3_study_a1",
  "cast": {
-  "B": "busri"
+  "B": "rosnah"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "stiff",
-     "Saya sudah baca draf skripsi sampai selesai."
+     "Saya dah baca draf tesis sampai habis.",
+     "Saya dah baca draf tesis sampai habis."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "worried",
-     "Menurut Ibu, perlu diperbaiki banyak?"
+     "Menurut Puan, perlu diperbaiki banyak?",
+     "Menurut Puan, perlu diperbaiki banyak?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "stiff",
-     "Hampir setiap paragraf ada catatan merah."
+     "Hampir setiap perenggan ada catatan merah.",
+     "Hampir setiap perenggan ada catatan merah."
     ]
    ]
   },
@@ -32,6 +35,7 @@
    "segs": [
     [
      "worried",
+     "Kalau boleh saya jelaskan, data masih kurang.",
      "Kalau boleh saya jelaskan, data masih kurang."
     ]
    ]
@@ -40,6 +44,7 @@
    "segs": [
     [
      "neutral",
+     "Bukan masalah data, Nak.",
      "Bukan masalah data, Nak."
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Lalu apa yang perlu diperbaiki?"
+     "Jadi apa yang perlu diperbaiki?",
+     "Jadi apa yang perlu diperbaiki?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Kalimatnya terlalu indah untuk tulisan akademik."
+     "Ayatnya terlalu indah untuk tulisan akademik.",
+     "Ayatnya terlalu indah untuk tulisan akademik."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "flustered",
-     "Dulu saya bermimpi jadi novelis."
+     "Dulu saya bermimpi nak jadi novelis.",
+     "Dulu saya bermimpi nak jadi novelis."
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "teasing",
-     "Bab dua mulai dengan hujan di jendela, kelihatan."
+     "Bab dua bermula dengan hujan di tingkap, kelihatan jelas.",
+     "Bab dua bermula dengan hujan di tingkap, kelihatan jelas."
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "stiff",
-     "Saya akan buat kalimatnya lebih kering."
+     "Saya akan jadikan ayatnya lebih kering.",
+     "Saya akan jadikan ayatnya lebih kering."
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "gentle",
-     "Skripsi perbaiki, tapi draf ini jangan dibuang."
+     "Baiki tesis itu, tapi draf ini jangan dibuang.",
+     "Baiki tesis itu, tapi draf ini jangan dibuang."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "neutral",
-     "Kenapa, Bu?"
+     "Kenapa, Puan?",
+     "Kenapa, Puan?"
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "gentle",
-     "Saya penasaran sama akhir ceritanya."
+     "Saya ingin tahu pengakhiran ceritanya.",
+     "Saya ingin tahu pengakhiran ceritanya."
     ]
    ]
   }

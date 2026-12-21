@@ -1,0 +1,80 @@
+{
+ "ep": "l1_21",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hafiz tengah tengok drama apa sekarang?",
+     "Hafiz tengah tengok drama apa sekarang?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Drama detektif, pasal kes pembunuhan.",
+     "Drama detektif, pasal kes pembunuhan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Seram lah! Kau berani tengok sendiri?",
+     "Seram lah! Kau berani tengok sendiri?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Tak. Aku tengok dengan mak.",
+     "Tak. Aku tengok dengan mak."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Mak kau suka drama macam ni?",
+     "Mak kau suka drama macam ni?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Suka sangat. Dia jauh lebih berani.",
+     "Suka sangat. Dia jauh lebih berani."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Habis tu kau buat apa masa adegan seram?",
+     "Habis tu kau buat apa masa adegan seram?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Tutup mata, pegang tangan mak.",
+     "Tutup mata, pegang tangan mak."
+    ]
+   ]
+  }
+ }
+}

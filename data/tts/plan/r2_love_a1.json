@@ -1,14 +1,15 @@
 {
  "ep": "r2_love_a1",
  "cast": {
-  "B": "raka"
+  "B": "amir"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "shy",
-     "Hujan deras, bareng saja."
+     "Hujan lebat, kongsi je.",
+     "Hujan lebat, kongsi je."
     ]
    ]
   },
@@ -16,6 +17,7 @@
    "segs": [
     [
      "worried",
+     "Nanti basah, payungnya kecil.",
      "Nanti basah, payungnya kecil."
     ]
    ]
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Aku biasa basah, tidak apa-apa."
+     "Aku biasa basah, tak apa.",
+     "Aku biasa basah, tak apa."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "worried",
-     "Bahumu udah basah semua."
+     "Bahu awak dah basah semua.",
+     "Bahu awak dah basah semua."
     ]
    ]
   },
@@ -40,7 +44,8 @@
    "segs": [
     [
      "shy",
-     "Emang, nggak apa-apa sih."
+     "Betul, tak apa pun.",
+     "Betul, tak apa pun."
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "neutral",
-     "Kenapa hari ini baik banget?"
+     "Kenapa hari ni baik sangat?",
+     "Kenapa hari ni baik sangat?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "flustered",
-     "Aku sengaja nggak bawa yang besar."
+     "Aku sengaja tak bawa yang besar.",
+     "Aku sengaja tak bawa yang besar."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "surprised",
-     "Kenapa nggak bawa yang besar?"
+     "Kenapa tak bawa yang besar?",
+     "Kenapa tak bawa yang besar?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "shy",
-     "Mau jalan deket sama kamu."
+     "Nak jalan dekat dengan awak.",
+     "Nak jalan dekat dengan awak."
     ]
    ]
   }

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_17",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Hafiz, aku dah sampai. Kau kat mana?",
+     "Hafiz, aku dah sampai. Kau kat mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Rilek, aku pun dah kat sini.",
+     "Rilek, aku pun dah kat sini."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kat mana? Aku dekat air pancut.",
+     "Kat mana? Aku dekat air pancut."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Kau pakai jaket biru, kan?",
+     "Kau pakai jaket biru, kan?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Ya. Macam mana kau tahu?",
+     "Ya. Macam mana kau tahu?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Kau macam orang sesat, tau.",
+     "Kau macam orang sesat, tau."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Kau buat apa ni? Cepat datang sini!",
+     "Kau buat apa ni? Cepat datang sini!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Cuba tengok belakang.",
+     "Cuba tengok belakang."
+    ]
+   ]
+  }
+ }
+}

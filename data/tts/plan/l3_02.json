@@ -1,0 +1,134 @@
+{
+ "ep": "l3_02",
+ "cast": {
+  "B": "hamid"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, Pak Cik Hamid. Tengah bersiar-siar pagi, ya, Pak Cik?",
+     "Pagi, Pak Cik Hamid. Tengah bersiar-siar pagi, ya, Pak Cik?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, {name}. Ha'ah, biasa, sepuluh ribu langkah sehari.",
+     "Pagi, {name}. Ha'ah, biasa, sepuluh ribu langkah sehari."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Patutlah Pak Cik jalan tegap, macam jeneral.",
+     "Patutlah Pak Cik jalan tegap, macam jeneral."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah, jeneral bersara kut. Eh, malam tadi lampu depan rumah awak menyala tak?",
+     "Ah, jeneral bersara kut. Eh, malam tadi lampu depan rumah awak menyala tak?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Tak, Pak Cik. Gelap sangat, saya sampai guna lampu suluh telefon.",
+     "Tak, Pak Cik. Gelap sangat, saya sampai guna lampu suluh telefon."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sama. Nanti Pak Cik lapor ketua kampung, supaya cepat dibaiki.",
+     "Sama. Nanti Pak Cik lapor ketua kampung, supaya cepat dibaiki."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Terima kasih, Pak Cik. Oh ya, Pak Cik beli kek? Jarang-jarang ni.",
+     "Terima kasih, Pak Cik. Oh ya, Pak Cik beli kek? Jarang-jarang ni."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Sst, perlahan-lahan. Ni untuk isteri saya.",
+     "Sst, perlahan-lahan. Ni untuk isteri saya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Wah, ada apa hari ni, Pak Cik?",
+     "Wah, ada apa hari ni, Pak Cik?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Hari ni ulang tahun perkahwinan kami. Dah empat puluh tahun.",
+     "Hari ni ulang tahun perkahwinan kami. Dah empat puluh tahun."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Empat puluh tahun? Hebat. Setiap tahun Pak Cik beli kek?",
+     "Empat puluh tahun? Hebat. Setiap tahun Pak Cik beli kek?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Setiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang.",
+     "Setiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Wah, romantik juga ya, Pak Cik ni.",
+     "Wah, romantik juga ya, Pak Cik ni."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Bukan romantik, {name}. Takut.",
+     "Bukan romantik, {name}. Takut."
+    ]
+   ]
+  }
+ }
+}

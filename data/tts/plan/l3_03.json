@@ -1,0 +1,143 @@
+{
+ "ep": "l3_03",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, Nadia? Kenapa kau ada kat sini?",
+     "Eh, Nadia? Kenapa kau ada kat sini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, {name}! Aduh, jangan tengok kaki aku dulu.",
+     "Eh, {name}! Aduh, jangan tengok kaki aku dulu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Kenapa? Eh, tumit kasut kau patah?",
+     "Kenapa? Eh, tumit kasut kau patah?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Ya, baru sampai mall terus patah. Geram betul aku.",
+     "Ya, baru sampai mall terus patah. Geram betul aku."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Sabar, sabar. Kau nak ke mana, kemas sangat?",
+     "Sabar, sabar. Kau nak ke mana, kemas sangat?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Hari ni aku ada temu janji, sejam lagi.",
+     "Hari ni aku ada temu janji, sejam lagi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Hah, temu janji? Kau nak keluar dating? Kenapa tak cerita-cerita?",
+     "Hah, temu janji? Kau nak keluar dating? Kenapa tak cerita-cerita?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Bukan dating, {name}. Aku nak pergi temu duga kerja kat tingkat tiga.",
+     "Bukan dating, {name}. Aku nak pergi temu duga kerja kat tingkat tiga."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, kerja. Aku dah berdebar-debar dulu tadi.",
+     "Oh, kerja. Aku dah berdebar-debar dulu tadi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa kau yang berdebar-debar? Hah, kenapa?",
+     "Kenapa kau yang berdebar-debar? Hah, kenapa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Tak, tak ada apa-apa. Jom, kita cari kasut dulu.",
+     "Tak, tak ada apa-apa. Jom, kita cari kasut dulu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Terima kasih, ya. Hari ni kacau gila, nasib baik jumpa kau.",
+     "Terima kasih, ya. Hari ni kacau gila, nasib baik jumpa kau."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Rilek, pakai kasut baru mesti terus hebat.",
+     "Rilek, pakai kasut baru mesti terus hebat."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Kalau aku diterima, aku belanja kau, ya.",
+     "Kalau aku diterima, aku belanja kau, ya."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Okey, asalkan kasut tu jangan patah lagi.",
+     "Okey, asalkan kasut tu jangan patah lagi."
+    ]
+   ]
+  }
+ }
+}

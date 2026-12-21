@@ -8,7 +8,8 @@
    "segs": [
     [
      "gentle",
-     "Nanti sore buka puasa bareng-bareng yuk."
+     "Nanti petang jom buka puasa sama-sama.",
+     "Nanti petang jom buka puasa sama-sama."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "worried",
-     "Aku kan nggak puasa, boleh ikut?"
+     "Aku kan tak puasa, boleh ikut?",
+     "Aku kan tak puasa, boleh ikut?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "gentle",
-     "Justru karena itu, buka puasa itu untuk berbagi."
+     "Sebab itulah, buka puasa tu untuk berkongsi.",
+     "Sebab itulah, buka puasa tu untuk berkongsi."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "neutral",
-     "Dari subuh nggak makan sama sekali?"
+     "Dari subuh tak makan langsung?",
+     "Dari subuh tak makan langsung?"
     ]
    ]
   },
@@ -40,6 +44,7 @@
    "segs": [
     [
      "sad",
+     "Yang paling berat bukan lapar, tapi haus.",
      "Yang paling berat bukan lapar, tapi haus."
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Maaf ya, tadi siang aku minum kopi di depanmu."
+     "Maaf ya, tadi tengah hari aku minum kopi depan awak.",
+     "Maaf ya, tadi tengah hari aku minum kopi depan awak."
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "gentle",
-     "Nggak apa-apa, menahan godaan juga bagian puasa."
+     "Tak apa, menahan godaan pun sebahagian daripada puasa.",
+     "Tak apa, menahan godaan pun sebahagian daripada puasa."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "neutral",
-     "Aku bawa apa nanti?"
+     "Nanti aku bawa apa?",
+     "Nanti aku bawa apa?"
     ]
    ]
   },
@@ -72,7 +80,8 @@
    "segs": [
     [
      "cheerful",
-     "Bawa yang manis-manis aja."
+     "Bawa yang manis-manis je.",
+     "Bawa yang manis-manis je."
     ]
    ]
   },
@@ -80,7 +89,8 @@
    "segs": [
     [
      "neutral",
-     "Kenapa harus yang manis?"
+     "Kenapa mesti yang manis?",
+     "Kenapa mesti yang manis?"
     ]
    ]
   },
@@ -88,7 +98,8 @@
    "segs": [
     [
      "gentle",
-     "Orang tua bilang, buka dengan yang manis lebih baik."
+     "Orang tua cakap, berbuka dengan yang manis lebih baik.",
+     "Orang tua cakap, berbuka dengan yang manis lebih baik."
     ]
    ]
   },
@@ -96,7 +107,8 @@
    "segs": [
     [
      "stiff",
-     "Aku coba bikin sendiri boleh?"
+     "Boleh aku cuba buat sendiri?",
+     "Boleh aku cuba buat sendiri?"
     ]
    ]
   },
@@ -104,7 +116,8 @@
    "segs": [
     [
      "gentle",
-     "Ini resep nenek, nanti aku ajarin deh."
+     "Ni resipi nenek, nanti aku ajar lah.",
+     "Ni resipi nenek, nanti aku ajar lah."
     ]
    ]
   }

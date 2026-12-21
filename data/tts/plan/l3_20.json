@@ -1,0 +1,152 @@
+{
+ "ep": "l3_20",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ayu, telefon aku isinya game je. Ada aplikasi yang berguna tak?",
+     "Ayu, telefon aku isinya game je. Ada aplikasi yang berguna tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Banyak. Tanya je, aku kan pakar bab macam ni.",
+     "Banyak. Tanya je, aku kan pakar bab macam ni."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Aku selalu sesat kalau naik pengangkutan awam.",
+     "Aku selalu sesat kalau naik pengangkutan awam."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Guna yang ikon biru ni. Jadual bas dengan tren semua ada.",
+     "Guna yang ikon biru ni. Jadual bas dengan tren semua ada."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Wah, best. Kalau nak urus duit poket?",
+     "Wah, best. Kalau nak urus duit poket?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada juga. Setiap kali beli kau catat, nanti nampak boros kat mana.",
+     "Ada juga. Setiap kali beli kau catat, nanti nampak boros kat mana."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Hmm, yang tu rasanya aku belum bersedia nak tengok.",
+     "Hmm, yang tu rasanya aku belum bersedia nak tengok."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Kena berani lah. Sini, aku pasang sekali.",
+     "Kena berani lah. Sini, aku pasang sekali."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Eh, tunggu, jangan buka telefon aku dulu!",
+     "Eh, tunggu, jangan buka telefon aku dulu!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shout",
+     "Astagfirullah, {name}. Masa skrin kau sebelas jam sehari?",
+     "Astagfirullah, {name}. Masa skrin kau sebelas jam sehari?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Tu, err, semalam kan hari cuti.",
+     "Tu, err, semalam kan hari cuti."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ni purata seminggu. Semua aplikasi kau buka, kecuali aplikasi belajar.",
+     "Ni purata seminggu. Semua aplikasi kau buka, kecuali aplikasi belajar."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, kantoi. Jangan cakap kat sesiapa, ya.",
+     "Aduh, kantoi. Jangan cakap kat sesiapa, ya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Okey, satu aplikasi lagi. Ni untuk kunci telefon kau.",
+     "Okey, satu aplikasi lagi. Ni untuk kunci telefon kau."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "worried",
+     "Dikunci berapa lama? Sejam?",
+     "Dikunci berapa lama? Sejam?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Sampai kau hafal jadual bas.",
+     "Sampai kau hafal jadual bas."
+    ]
+   ]
+  }
+ }
+}

@@ -8,7 +8,8 @@
    "segs": [
     [
      "gentle",
-     "Udah bobok belum?"
+     "Dah tidur belum?",
+     "Dah tidur belum?"
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "gentle",
-     "Belum nih. Kamu?"
+     "Belum lagi. Kau?",
+     "Belum lagi. Kau?"
     ]
    ]
   },
@@ -24,6 +26,7 @@
    "segs": [
     [
      "gentle",
+     "Belum juga. Mimpi indah ya.",
      "Belum juga. Mimpi indah ya."
     ]
    ]
@@ -33,7 +36,7 @@
     [
      "gentle",
      "❤️❤️❤️",
-     ""
+     "️️️."
     ]
    ]
   },
@@ -41,7 +44,8 @@
    "segs": [
     [
      "surprised",
-     "Kok sepi? Kamu kirim ke mana?"
+     "Eh, kenapa senyap? Kau hantar ke mana?",
+     "Eh, kenapa senyap? Kau hantar ke mana?"
     ]
    ]
   },
@@ -49,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Ke grup keluarga. Ibu udah balas."
+     "Ke group keluarga. Mak dah balas.",
+     "Ke group keluarga. Mak dah balas."
     ]
    ]
   },
@@ -57,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Wkwk. Terus buat aku mana?"
+     "Hahaha. Habis tu yang untuk aku mana?",
+     "Hahaha. Habis tu yang untuk aku mana?"
     ]
    ]
   },
@@ -66,7 +72,7 @@
     [
      "shy",
      "❤️",
-     ""
+     "️."
     ]
    ]
   }

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_02",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, apa sebab belajar bahasa Melayu?",
+     "{name}, apa sebab belajar bahasa Melayu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Sebab saya sangat suka nasi goreng.",
+     "Sebab saya sangat suka nasi goreng."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Itu je tujuannya?",
+     "Serius? Itu je tujuannya?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Betul, nak cuba pesan sendiri masa bercuti nanti.",
+     "Betul, nak cuba pesan sendiri masa bercuti nanti."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Cepat betul awak belajar, dah lancar macam ni.",
+     "Cepat betul awak belajar, dah lancar macam ni."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Taklah, saya masih selalu salah.",
+     "Taklah, saya masih selalu salah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Betul juga, tadi awak panggil saya Mak Cik.",
+     "Betul juga, tadi awak panggil saya Mak Cik."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, maaf ya, Pak Cik Amir!",
+     "Aduh, maaf ya, Pak Cik Amir!"
+    ]
+   ]
+  }
+ }
+}

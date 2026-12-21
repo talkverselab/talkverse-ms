@@ -1,0 +1,152 @@
+{
+ "ep": "l3_42",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "{name}, data klien untuk mesyuarat petang ini dah siap?",
+     "{name}, data klien untuk mesyuarat petang ini dah siap?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Sedang dalam proses, Kak. Maklumat daripada pihak klien belum lengkap.",
+     "Sedang dalam proses, Kak. Maklumat daripada pihak klien belum lengkap."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Aduh. Ketua pasukan mahu semua data serta laporannya sebelum pukul dua.",
+     "Aduh. Ketua pasukan mahu semua data serta laporannya sebelum pukul dua."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Baik, saya akan segera ambil tindakan. Siapa sahaja yang terlibat dalam mesyuarat?",
+     "Baik, saya akan segera ambil tindakan. Siapa sahaja yang terlibat dalam mesyuarat?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pihak klien, timbalan pengarah, serta pasukan khidmat pelanggan.",
+     "Pihak klien, timbalan pengarah, serta pasukan khidmat pelanggan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Timbalan pengarah pun hadir? Adakah beliau dah menerima maklumatnya?",
+     "Timbalan pengarah pun hadir? Adakah beliau dah menerima maklumatnya?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Dah. Beliau malah minta lokasi mesyuarat dipindahkan.",
+     "Dah. Beliau malah minta lokasi mesyuarat dipindahkan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Dipindahkan? Lokasi barunya di mana, Kak?",
+     "Dipindahkan? Lokasi barunya di mana, Kak?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Di balai raya, sebab projek ini melibatkan penduduk setempat.",
+     "Di balai raya, sebab projek ini melibatkan penduduk setempat."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Saya faham. Sila tunggu sebentar, datanya sedang saya semak sekali lagi.",
+     "Saya faham. Sila tunggu sebentar, datanya sedang saya semak sekali lagi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Tolong cepat ye. Klien ini sangat mementingkan kualiti perkhidmatan kita.",
+     "Tolong cepat ye. Klien ini sangat mementingkan kualiti perkhidmatan kita."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Siap, Kak. Tapi ada satu nama yang saya belum kenal dalam senarai ini.",
+     "Siap, Kak. Tapi ada satu nama yang saya belum kenal dalam senarai ini."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Nama siapa? Biar saya tengok senarainya.",
+     "Nama siapa? Biar saya tengok senarainya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Kat sini tertulis, timbalan ketua projek ialah saya sendiri.",
+     "Kat sini tertulis, timbalan ketua projek ialah saya sendiri."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Betul. Ketua pasukan pilih awak pagi tadi. Tahniah!",
+     "Betul. Ketua pasukan pilih awak pagi tadi. Tahniah!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kenapa saya orang terakhir yang tahu?",
+     "Kenapa saya orang terakhir yang tahu?"
+    ]
+   ]
+  }
+ }
+}

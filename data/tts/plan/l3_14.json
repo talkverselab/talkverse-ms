@@ -1,0 +1,152 @@
+{
+ "ep": "l3_14",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, tengok ni. Jadual percutian kita aku dah buat.",
+     "{name}, tengok ni. Jadual percutian kita aku dah buat."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, kemas gila. Tunggu, bangun pukul lima pagi?",
+     "Wah, kemas gila. Tunggu, bangun pukul lima pagi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Mestilah. Kita kena guna masa sebaik mungkin.",
+     "Mestilah. Kita kena guna masa sebaik mungkin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nadia, ini percutian, bukan latihan tentera.",
+     "Nadia, ini percutian, bukan latihan tentera."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Jangan bantah. Pukul enam sarapan, pukul tujuh dah di pantai.",
+     "Jangan bantah. Pukul enam sarapan, pukul tujuh dah di pantai."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Baik, Komander. Habis, payung ni untuk apa? Kan tengah musim kemarau.",
+     "Baik, Komander. Habis, payung ni untuk apa? Kan tengah musim kemarau."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Sedia payung sebelum hujan. Kau kan mudah jatuh sakit.",
+     "Sedia payung sebelum hujan. Kau kan mudah jatuh sakit."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Prihatin betul. Eh, ni apa? Pukul lima petang, acara peribadi?",
+     "Prihatin betul. Eh, ni apa? Pukul lima petang, acara peribadi?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, tu. Tu tak payah baca dulu.",
+     "Oh, tu. Tu tak payah baca dulu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Acara peribadi siapa? Kau nak jumpa orang kat sana?",
+     "Acara peribadi siapa? Kau nak jumpa orang kat sana?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Bukan. Tu acara kita berdua.",
+     "Bukan. Tu acara kita berdua."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Kita berdua? Nak buat apa?",
+     "Kita berdua? Nak buat apa?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Tengok matahari terbenam. Tak boleh ada yang main telefon.",
+     "Tengok matahari terbenam. Tak boleh ada yang main telefon."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Oh. Kalau yang tu, aku tak akan bantah.",
+     "Oh. Kalau yang tu, aku tak akan bantah."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Bagus. Tapi tetap bangun pukul lima, ya.",
+     "Bagus. Tapi tetap bangun pukul lima, ya."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Demi yang pukul lima petang, baik, Komander.",
+     "Demi yang pukul lima petang, baik, Komander."
+    ]
+   ]
+  }
+ }
+}

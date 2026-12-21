@@ -8,7 +8,8 @@
    "segs": [
     [
      "sad",
-     "Saya mau check-in"
+     "Saya nak check-in",
+     "Saya nak check-in."
     ]
    ]
   },
@@ -16,6 +17,7 @@
    "segs": [
     [
      "neutral",
+     "Atas nama siapa?",
      "Atas nama siapa?"
     ]
    ]
@@ -24,7 +26,8 @@
    "segs": [
     [
      "neutral",
-     "Atas nama {name}"
+     "Atas nama {name}",
+     "Atas nama {name}."
     ]
    ]
   },
@@ -32,7 +35,8 @@
    "segs": [
     [
      "worried",
-     "Tidak ada. Kamar nomor?"
+     "Tiada. Bilik nombor?",
+     "Tiada. Bilik nombor?"
     ]
    ]
   },
@@ -40,6 +44,7 @@
    "segs": [
     [
      "worried",
+     "Ini hotel Mawar?",
      "Ini hotel Mawar?"
     ]
    ]
@@ -48,7 +53,8 @@
    "segs": [
     [
      "flustered",
-     "Hotel Mawar di sebelah"
+     "Hotel Mawar di sebelah",
+     "Hotel Mawar di sebelah."
     ]
    ]
   }

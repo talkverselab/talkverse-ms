@@ -1,0 +1,152 @@
+{
+ "ep": "l3_38",
+ "cast": {
+  "B": "hamid"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Pak Cik Hamid, maaf mengganggu, air kat bilik saya tak keluar.",
+     "Pak Cik Hamid, maaf mengganggu, air kat bilik saya tak keluar."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, sejak bila, {name}?",
+     "Eh, sejak bila, {name}?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Sejak pagi, Pak Cik, mungkin dah takdir saya tak mandi hari ni.",
+     "Sejak pagi, Pak Cik, mungkin dah takdir saya tak mandi hari ni."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Bilik lain lancar, nampaknya cuma bilik awak.",
+     "Bilik lain lancar, nampaknya cuma bilik awak."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Paip bocor ke, Pak Cik?",
+     "Paip bocor ke, Pak Cik?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Sekejap, saya ambil sepana paip, peralatan saya lengkap.",
+     "Sekejap, saya ambil sepana paip, peralatan saya lengkap."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Maaf, ya, Pak Cik, jadi menyusahkan pagi-pagi.",
+     "Maaf, ya, Pak Cik, jadi menyusahkan pagi-pagi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Tak apa, memang dah tugas saya.",
+     "Tak apa, memang dah tugas saya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Macam mana, Pak Cik, rosaknya teruk?",
+     "Macam mana, Pak Cik, rosaknya teruk?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Hmm, injap utamanya tertutup rapat. Siapa yang tutup?",
+     "Hmm, injap utamanya tertutup rapat. Siapa yang tutup?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Oh… malam tadi saya pulas, saya ingatkan itu yang buat bising.",
+     "Oh, malam tadi saya pulas, saya ingatkan itu yang buat bising."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Yang bising tu pam, bukan injap, {name}.",
+     "Yang bising tu pam, bukan injap, {name}."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, saya malu sangat, Pak Cik.",
+     "Aduh, saya malu sangat, Pak Cik."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Berbanding penyewa dulu yang bakar periuk, ini kecil je.",
+     "Berbanding penyewa dulu yang bakar periuk, ini kecil je."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Kalau macam tu saya masih penyewa teladan, ya, Pak Cik?",
+     "Kalau macam tu saya masih penyewa teladan, ya, Pak Cik?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Teladan, asalkan jangan sentuh injap tu lagi.",
+     "Teladan, asalkan jangan sentuh injap tu lagi."
+    ]
+   ]
+  }
+ }
+}

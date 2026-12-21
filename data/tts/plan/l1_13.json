@@ -1,0 +1,80 @@
+{
+ "ep": "l1_13",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Hafiz, aku tak boleh tidur.",
+     "Hafiz, aku tak boleh tidur."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Kau kurang bersenam, kot.",
+     "Kau kurang bersenam, kot."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Mungkin. Dah cuba dengar lagu juga.",
+     "Mungkin. Dah cuba dengar lagu juga."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Lepas tu masih tak mengantuk?",
+     "Lepas tu masih tak mengantuk?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Ya, mata aku masih segar.",
+     "Ya, mata aku masih segar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Kalau macam tu, aku cerita pasal kerja aku.",
+     "Kalau macam tu, aku cerita pasal kerja aku."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Baru dengar tu, aku terus mengantuk.",
+     "Baru dengar tu, aku terus mengantuk."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Jahat! Tapi berjaya, kan?",
+     "Jahat! Tapi berjaya, kan?"
+    ]
+   ]
+  }
+ }
+}

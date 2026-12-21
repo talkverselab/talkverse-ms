@@ -1,0 +1,152 @@
+{
+ "ep": "l3_25",
+ "cast": {
+  "B": "hafiz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, balik kerja jom minum dulu!",
+     "{name}, balik kerja jom minum dulu!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, aku tak tahan minum, segelas je dah mabuk.",
+     "Aduh, aku tak tahan minum, segelas je dah mabuk."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mabuk apa pulak, kita minum ais cendol depan pejabat.",
+     "Mabuk apa pulak, kita minum ais cendol depan pejabat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Oh, ais cendol! Cakaplah dari tadi.",
+     "Oh, ais cendol! Cakaplah dari tadi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Sebab tu jangan fikir yang pelik-pelik dulu.",
+     "Sebab tu jangan fikir yang pelik-pelik dulu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Tapi laporan aku belum siap, kau pergi dulu je.",
+     "Tapi laporan aku belum siap, kau pergi dulu je."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Tak best sorang-sorang, aku tunggu kat tempat parking basikal.",
+     "Tak best sorang-sorang, aku tunggu kat tempat parking basikal."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Lima belas minit lagi aku menyusul, janji.",
+     "Lima belas minit lagi aku menyusul, janji."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Okey, nanti aku bonceng, basikal aku kuat tau.",
+     "Okey, nanti aku bonceng, basikal aku kuat tau."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Kat sana ada makanan tak? Perut aku kosong dari tengah hari.",
+     "Kat sana ada makanan tak? Perut aku kosong dari tengah hari."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada kuih goreng panas, sesuai sangat untuk perut lapar.",
+     "Ada kuih goreng panas, sesuai sangat untuk perut lapar."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Tiba-tiba je kau ajak, biasanya terus balik.",
+     "Tiba-tiba je kau ajak, biasanya terus balik."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Hari ni kan genap sebulan kau kerja kat sini.",
+     "Hari ni kan genap sebulan kau kerja kat sini."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Kau ingat? Aku sendiri pun lupa.",
+     "Kau ingat? Aku sendiri pun lupa."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Ingatlah, sebab tu hari ni aku belanja.",
+     "Ingatlah, sebab tu hari ni aku belanja."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "excited",
+     "Kalau macam tu aku pesan dua gelas!",
+     "Kalau macam tu aku pesan dua gelas!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_21",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Selamat pagi, Ayu. Eh... tidur nyenyak?",
+     "Selamat pagi, Ayu. Eh, tidur nyenyak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Pagi. Kenapa kaku sangat, macam cakap dengan nenek.",
+     "Pagi. Kenapa kaku sangat, macam cakap dengan nenek."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Sebab aku keliru, sekarang nak panggil awak apa.",
+     "Sebab aku keliru, sekarang nak panggil awak apa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ayu je lah. Selain tu nak panggil apa?",
+     "Ayu je lah. Selain tu nak panggil apa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Sayang? Aduh, tak jadi, aku malu.",
+     "Sayang? Aduh, tak jadi, aku malu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Tu kan, aku pun jadi malu. Awak sihat kan?",
+     "Tu kan, aku pun jadi malu. Awak sihat kan?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sihat. Cuma malam tadi tak boleh tidur.",
+     "Sihat. Cuma malam tadi tak boleh tidur."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sama. Aku golek-golek macam bayi sampai Subuh.",
+     "Sama. Aku golek-golek macam bayi sampai Subuh."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Seumur hidup, baru kali ini aku kalah dengan debaran.",
+     "Seumur hidup, baru kali ini aku kalah dengan debaran."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Eh, tadi aku lalu kedai bunga, teringat awak.",
+     "Eh, tadi aku lalu kedai bunga, teringat awak."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa teringat aku? Aku kan bukan bunga.",
+     "Kenapa teringat aku? Aku kan bukan bunga."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Sebab sejak semalam, semua yang indah mengingatkan awak.",
+     "Sebab sejak semalam, semua yang indah mengingatkan awak."
+    ]
+   ]
+  }
+ }
+}

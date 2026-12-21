@@ -1,0 +1,80 @@
+{
+ "ep": "l1_14",
+ "cast": {
+  "B": "amir"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, Sabtu aku nak ajak kau tengok wayang.",
+     "{name}, Sabtu aku nak ajak kau tengok wayang."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Boleh! Paling sesuai pukul berapa?",
+     "Boleh! Paling sesuai pukul berapa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pukul sepuluh je, macam mana?",
+     "Pukul sepuluh je, macam mana?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Okey, pukul sepuluh pagi ya.",
+     "Okey, pukul sepuluh pagi ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Pagi? Maksud aku pukul sepuluh malam.",
+     "Pagi? Maksud aku pukul sepuluh malam."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Lewat sangat! Aku dah mengantuk.",
+     "Lewat sangat! Aku dah mengantuk."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Tak apalah, pukul tujuh. Macam tu je?",
+     "Tak apalah, pukul tujuh. Macam tu je?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Haa, macam tu lah!",
+     "Haa, macam tu lah!"
+    ]
+   ]
+  }
+ }
+}

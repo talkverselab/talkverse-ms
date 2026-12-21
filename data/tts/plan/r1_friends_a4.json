@@ -8,7 +8,8 @@
    "segs": [
     [
      "stiff",
-     "Sini dong. Aku mau bilang rahasia."
+     "Mari sini. Aku nak beritahu satu rahsia.",
+     "Mari sini. Aku nak beritahu satu rahsia."
     ]
    ]
   },
@@ -16,7 +17,8 @@
    "segs": [
     [
      "neutral",
-     "Rahasia? Kalau aku tak boleh tahu?"
+     "Rahsia? Kalau aku tak boleh tahu?",
+     "Rahsia? Kalau aku tak boleh tahu?"
     ]
    ]
   },
@@ -24,7 +26,8 @@
    "segs": [
     [
      "stiff",
-     "Jangan bilang siapa-siapa ya."
+     "Jangan beritahu sesiapa ya.",
+     "Jangan beritahu sesiapa ya."
     ]
    ]
   },
@@ -32,6 +35,7 @@
    "segs": [
     [
      "gentle",
+     "Baik. Aku tutup mulut rapat.",
      "Baik. Aku tutup mulut rapat."
     ]
    ]
@@ -40,7 +44,8 @@
    "segs": [
     [
      "teasing",
-     "Raka dan Dimas sudah tahu duluan!"
+     "Amir dan Hafiz sudah tahu dulu!",
+     "Amir dan Hafiz sudah tahu dulu!"
     ]
    ]
   },
@@ -48,7 +53,8 @@
    "segs": [
     [
      "surprised",
-     "Mereka tahu? Benar?"
+     "Mereka tahu? Betul ke?",
+     "Mereka tahu? Betul ke?"
     ]
    ]
   },
@@ -56,7 +62,8 @@
    "segs": [
     [
      "amused",
-     "Kami semua tahu. Cuma kamu belum."
+     "Kami semua tahu. Cuma kau je belum.",
+     "Kami semua tahu. Cuma kau je belum."
     ]
    ]
   },
@@ -64,7 +71,8 @@
    "segs": [
     [
      "surprised",
-     "Jadi rahasia ini tentang aku?!"
+     "Jadi rahsia ini tentang aku?!",
+     "Jadi rahsia ini tentang aku?!"
     ]
    ]
   }
