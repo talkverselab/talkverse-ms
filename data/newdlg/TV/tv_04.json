@@ -1,0 +1,182 @@
+{
+ "id": "tv_04",
+ "lang": "ms",
+ "free": true,
+ "island": "survival",
+ "kind": "short",
+ "title": "돈 필수 회화 · 거스름돈은 과자로",
+ "emoji": "💵",
+ "scene": "아침, 길가 찻집 노점. 떼 따릭 한 잔 값을 50링깃짜리 지폐로 낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Peniaga"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know money: ringgit, sen, berapa, murah, duit kecil, baki, berapa satu",
+ "topic_why": "값을 묻고(berapa) 링깃·센으로 듣고 거스름돈(baki)을 확인하는 일은 매일 한다. 큰 지폐를 내면 잔돈이 없다는 말을 꼭 듣는다.",
+ "series": "토크버스 필수 회화",
+ "written_by": "fable",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Mak Cik, teh tarik satu. Berapa?",
+   "rd": "막 찍, 떼흐 따릭 사뚜. 브라빠?",
+   "ko": "아주머니, 떼 따릭 하나요. 얼마예요?",
+   "note": "Berapa? = 얼마예요? teh tarik = 달콤한 밀크티",
+   "emotion": "polite",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Dua ringgit lima puluh sen, dik.",
+   "rd": "두아 링깃 리마 뿔루흐 슨, 딕.",
+   "ko": "2링깃 50센이에요.",
+   "note": "1 ringgit(RM) = 100 sen. lima puluh = 50. dik(adik) = 손아랫사람을 부르는 말",
+   "emotion": "friendly",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Murahnya! Nah, lima puluh ringgit.",
+   "rd": "무라흐냐! 나흐, 리마 뿔루흐 링깃.",
+   "ko": "싸다! 여기 50링깃이요.",
+   "note": "murah = 싸다(↔ mahal 비싸다). -nya 를 붙이면 '~하네!'",
+   "emotion": "happy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Alamak, lima puluh ringgit? Mak cik tak ada duit kecil.",
+   "rd": "알라막, 리마 뿔루흐 링깃? 막 찍 딱 아다 두잇 끄찔.",
+   "ko": "아이고, 50링깃? 아줌마는 잔돈이 없는데.",
+   "note": "duit = 돈. duit kecil = 잔돈('작은 돈')",
+   "emotion": "troubled",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Saya pun tak ada duit kecil. Macam mana ni?",
+   "rd": "사야 뿐 딱 아다 두잇 끄찔. 마짬 마나 니?",
+   "ko": "저도 잔돈이 없어요. 어떡하죠?",
+   "note": "pun = ~도. macam mana = 어떻게",
+   "emotion": "worried",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Bakinya empat puluh tujuh ringgit lima puluh sen.",
+   "rd": "바끼냐 음빳 뿔루흐 뚜주흐 링깃 리마 뿔루흐 슨.",
+   "ko": "거스름돈이 47링깃 50센인데.",
+   "note": "baki = 거스름돈·나머지",
+   "emotion": "thinking",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Mak Cik ada berapa ringgit sekarang?",
+   "rd": "막 찍 아다 브라빠 링깃 스까랑?",
+   "ko": "아주머니 지금 몇 링깃 있으세요?",
+   "emotion": "hopeful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ada tujuh ringgit je. Baki lagi empat puluh ringgit lima puluh sen.",
+   "rd": "아다 뚜주흐 링깃 제. 바끼 라기 음빳 뿔루흐 링깃 리마 뿔루흐 슨.",
+   "ko": "7링깃밖에 없어요. 아직 40링깃 50센이 남네.",
+   "emotion": "apologetic",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Jadi macam mana dengan baki saya?",
+   "rd": "자디 마짬 마나 등안 바끼 사야?",
+   "ko": "그럼 제 거스름돈은 어떻게 해요?",
+   "emotion": "confused",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Adik ambil kuih je lah. Lima puluh sen satu.",
+   "rd": "아딕 암빌 꾸이흐 제 라흐. 리마 뿔루흐 슨 사뚜.",
+   "ko": "그냥 과자로 가져가요. 하나에 50센이에요.",
+   "note": "kuih = 말레이 전통 간식. lima puluh sen satu = 하나에 50센",
+   "emotion": "bright",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Empat puluh ringgit lima puluh sen… tu berapa kuih?",
+   "rd": "음빳 뿔루흐 링깃 리마 뿔루흐 슨… 뚜 브라빠 꾸이흐?",
+   "ko": "40링깃 50센이면… 과자가 몇 개예요?",
+   "emotion": "uneasy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Lapan puluh satu kuih. Mak cik bungkus sekarang!",
+   "rd": "라빤 뿔루흐 사뚜 꾸이흐. 막 찍 붕꾸스 스까랑!",
+   "ko": "과자 여든한 개. 아줌마가 지금 싸 줄게!",
+   "note": "bungkus = 포장하다",
+   "emotion": "cheerful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Lapan puluh satu?! Saya nak minum teh je!",
+   "rd": "라빤 뿔루흐 사뚜?! 사야 낙 미눔 떼흐 제!",
+   "ko": "여든한 개요?! 저는 차만 마시려고 했는데요!",
+   "emotion": "shocked",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Kongsi dengan kawan. Adik ada lapan puluh orang kawan, kan?",
+   "rd": "꽁시 등안 까완. 아딕 아다 라빤 뿔루흐 오랑 까완, 깐?",
+   "ko": "친구랑 나눠 먹어요. 친구 여든 명은 있죠?",
+   "note": "kongsi = 나누다",
+   "emotion": "teasing",
+   "tags": [],
+   "lemmas": []
+  }
+ ]
+}

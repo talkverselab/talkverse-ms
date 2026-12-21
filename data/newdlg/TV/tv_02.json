@@ -1,0 +1,191 @@
+{
+ "id": "tv_02",
+ "lang": "ms",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "시간 필수 회화 · 일곱 시 반, 그런데…",
+ "emoji": "🕢",
+ "scene": "밤, 친구 아유와 내일 믈라카 가는 버스 시간에 맞춰 일어날 시간을 거꾸로 계산한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know time: pukul berapa, pukul tujuh, setengah, suku, tiga suku, pagi, tengah hari, petang, malam",
+ "topic_why": "시간은 pukul + 숫자. 말레이어의 'tujuh setengah' 은 7시 반, suku 는 15분 — 그리고 pagi/malam 을 빼먹으면 12시간이 어긋난다.",
+ "series": "토크버스 필수 회화",
+ "written_by": "fable",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Bas kita ke Melaka esok pukul berapa?",
+   "rd": "바스 끼따 끄 믈라까 에속 뿌꿀 브라빠?",
+   "ko": "내일 우리 믈라카 가는 버스 몇 시야?",
+   "note": "pukul berapa = 몇 시. pukul + 숫자 = ~시",
+   "emotion": "curious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Pukul tujuh setengah pagi. Aku dah beli tiket.",
+   "rd": "뿌꿀 뚜주흐 스뜽아흐 빠기. 아꾸 다흐 블리 띠끗.",
+   "ko": "아침 일곱 시 반. 표는 내가 벌써 샀어.",
+   "note": "setengah = 반. pukul tujuh setengah = 7시 30분. pagi = 아침",
+   "emotion": "confident",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Awalnya! Jadi kita kena bangun pukul berapa?",
+   "rd": "아왈냐! 자디 끼따 끄나 방운 뿌꿀 브라빠?",
+   "ko": "이르다! 그럼 우리 몇 시에 일어나야 해?",
+   "note": "kena = ~해야 하다",
+   "emotion": "surprised",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Bangun pukul enam pagi. Keluar rumah pukul enam suku.",
+   "rd": "방운 뿌꿀 에남 빠기. 끌루아르 루마흐 뿌꿀 에남 수꾸.",
+   "ko": "아침 여섯 시에 일어나. 여섯 시 십오 분에 집에서 나가.",
+   "note": "suku = 4분의 1 → 15분. pukul enam suku = 6시 15분",
+   "emotion": "serious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Pukul enam suku? Aku nak mandi lama sikit.",
+   "rd": "뿌꿀 에남 수꾸? 아꾸 낙 만디 라마 시낏.",
+   "ko": "여섯 시 십오 분? 나 좀 오래 씻고 싶은데.",
+   "emotion": "whiny",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tak boleh. LRT kita pukul enam tiga suku.",
+   "rd": "딱 볼레흐. 르르뜨 끼따 뿌꿀 에남 띠가 수꾸.",
+   "ko": "안 돼. 우리 LRT 가 여섯 시 사십오 분이야.",
+   "note": "tiga suku = 4분의 3 → 45분",
+   "emotion": "firm",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Okey, okey. Sampai stesen bas pukul berapa?",
+   "rd": "오께이, 오께이. 삼빠이 스뜨슨 바스 뿌꿀 브라빠?",
+   "ko": "알았어, 알았어. 버스 터미널에는 몇 시에 도착해?",
+   "emotion": "resigned",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Sampai pukul tujuh suku. Bas jalan pukul tujuh setengah.",
+   "rd": "삼빠이 뿌꿀 뚜주흐 수꾸. 바스 잘란 뿌꿀 뚜주흐 스뜽아흐.",
+   "ko": "일곱 시 십오 분 도착. 버스는 일곱 시 반에 출발해.",
+   "emotion": "proud",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Bagus. Bagi aku tengok tiket tu sekejap.",
+   "rd": "바구스. 바기 아꾸 뜽옥 띠끗 뚜 스끄잡.",
+   "ko": "좋아. 그 표 잠깐 보여 줘.",
+   "emotion": "calm",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Nah. Pukul tujuh setengah, kan?",
+   "rd": "나흐. 뿌꿀 뚜주흐 스뜽아흐, 깐?",
+   "ko": "자. 일곱 시 반 맞지?",
+   "emotion": "confident",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Ya, pukul tujuh setengah… malam. Bukan pagi.",
+   "rd": "야, 뿌꿀 뚜주흐 스뜽아흐… 말람. 부깐 빠기.",
+   "ko": "응, 일곱 시 반… 밤. 아침이 아니고.",
+   "note": "malam = 밤(저녁 7시쯤부터). 숫자 뒤에 pagi·malam 을 붙여 오전·오후를 가른다",
+   "emotion": "deadpan",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Hah? Malam? Aku ingat pukul tujuh setengah pagi!",
+   "rd": "하? 말람? 아꾸 잉앗 뿌꿀 뚜주흐 스뜽아흐 빠기!",
+   "ko": "어? 밤? 난 아침 일곱 시 반인 줄 알았는데!",
+   "note": "aku ingat… = 나는 ~인 줄 알았다",
+   "emotion": "shocked",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Jadi kita bangun pukul enam pagi untuk apa?",
+   "rd": "자디 끼따 방운 뿌꿀 에남 빠기 운뚝 아빠?",
+   "ko": "그럼 우리 아침 여섯 시에 뭐 하러 일어나?",
+   "emotion": "teasing",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Sarapan pagi, makan tengah hari, minum petang… lepas tu baru naik bas?",
+   "rd": "사라빤 빠기, 마깐 뜽아흐 하리, 미눔 쁘땅… 르빠스 뚜 바루 나익 바스?",
+   "ko": "아침 먹고, 점심 먹고, 오후 차 마시고… 그다음에 버스 타?",
+   "note": "tengah hari = 한낮(12시쯤), petang = 오후(1시~해 질 때)",
+   "emotion": "sheepish",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Tak nak. Aku tidur sampai pukul lima petang.",
+   "rd": "딱 낙. 아꾸 띠두르 삼빠이 뿌꿀 리마 쁘땅.",
+   "ko": "싫어. 난 오후 다섯 시까지 잘 거야.",
+   "emotion": "smug",
+   "tags": [],
+   "lemmas": []
+  }
+ ]
+}

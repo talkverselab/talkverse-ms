@@ -1,5 +1,11 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
+## ★ 12-21 필수 회화 10편 원고 + 아티팩트 (uk 전달, 사용자 지시)
+- `data/newdlg/TV/tv_01~10.json` 새로 씀(Fable 하위 에이전트, 초안 148줄). 말레이어앱에는 필수 회화가 없어 10편 모두 새로: 숫자·시간·요일·돈·큰 숫자 + 호칭·나와 너(kami/kita)·세는 말·때를 나타내는 말·부정. 편별 까닭·의심 줄은 `data/newdlg/TV/NOTES.md`.
+- 아티팩트 「말레이어 필수 회화」 https://claude.ai/artifact/Eo4SnKzVrduUu1mJfJVXEG — `python3 tools/tv_artifact.py <폴더>` 로 다시 만들어 같은 주소에 올린다.
+- **안 한 것(사용자가 말할 때까지)**: 서버 원고 올림·`series` 태그를 읽는 앱 코드(본보기 ko 68c3d3e)·빌드·20개 언어 번역·음성·그림 요청. 제미나이 검수 못 함(말레이어 크롬 창 없음). 앱에는 아직 안 들어감(`assets/` 에 넣지 않음).
+- 그 밖의 바뀐 규칙: 하위 에이전트는 전부 Fable(12-21) · 시뮬레이터는 M4 에서만(`~/bin/sim-m4`) · 빌드는 사용자가 말할 때 한 번에.
+
 ## ★ 12-13 외부 앱 리뷰 수정 + L0 동네 지도 → 최종 빌드 0.1.0+13 (27993df)
 - 설치 https://apps.talkverse.uk/osLT2/1403 · PC 백업 `D:\OneDrive\app project\Malay Universe\`(latest·0.1.0-13). +12(d27b5f8, …/1399)는 새 번역 틀 7개가 "t" 칸에 들어가 빠졌던 판 — +13 에서 "s" 로 옮김(`trf` 에 글자 그대로 넣은 틀은 뽑기에서 "s" 로 나온다). 지도 장소 이름은 `UiLang.trUi`(화면 문구 우선, 뜻풀이 「school」에 안 덮임), 결제창 「언어감각 S6」 → 「6단계」. 지도 그림은 uk 12-13 「다시 내려받아」 때 서버 것과 같은 파일(SHA-1 일치) 확인.
 - 확인 컷(TV-Duo) `~/talkverse/READY/shots/ms/review_1213/` — L0 지도 한·영, 결제창 X·무료 범위·해지 안내. Flutter 3.50 에서는 `flutter drive` 가 앱 print 를 안 넘겨 `tools/pane_shots.py` 가 못 찍음 → `flutter test <파일> -d <UDID>` 출력에서 SHOT: 을 잡아야 한다(옛 iPhone Duo UDID F31F… 는 없어짐, 지금은 TV-Duo 500B59CE…, 꺼져 있으면 boot 후 shutdown). 지시 = `RELAY_from_uk_20261213.md`(high·mid 만).

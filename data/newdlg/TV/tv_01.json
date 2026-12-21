@@ -1,0 +1,195 @@
+{
+ "id": "tv_01",
+ "lang": "ms",
+ "free": true,
+ "island": "life",
+ "kind": "short",
+ "title": "숫자 필수 회화 · 내 번호가 온 동네에",
+ "emoji": "🔢",
+ "scene": "새로 이사 온 아파트 1층. 이웃 하밋 아저씨가 '나'의 전화번호를 저장해 주겠다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pak Cik Hamid",
+  "C": "Mak Cik Rosnah"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know numbers: kosong, satu, dua, tiga, empat, lima, enam, tujuh, lapan, sembilan; nombor telefon, tingkat, berapa",
+ "topic_why": "전화번호·층·호수는 숫자를 하나씩 끊어 읽는다. 0 은 kosong, 8 은 lapan — 첫날부터 쓰는 말.",
+ "series": "토크버스 필수 회화",
+ "written_by": "fable",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Awak orang baru, kan? Tinggal di tingkat berapa?",
+   "rd": "아왁 오랑 바루, 깐? 띵갈 디 띵깟 브라빠?",
+   "ko": "새로 온 분이죠? 몇 층에 살아요?",
+   "note": "tingkat = 층, berapa = 몇·얼마",
+   "emotion": "friendly",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Ya, Pak Cik. Saya di tingkat tujuh, unit nombor lapan.",
+   "rd": "야, 빡 찍. 사야 디 띵깟 뚜주흐, 우닛 놈보르 라빤.",
+   "ko": "네, 아저씨. 7층 8호예요.",
+   "note": "tujuh = 7, lapan = 8. nombor = 번호",
+   "emotion": "polite",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Bagus. Bagi nombor telefon awak, pak cik simpan.",
+   "rd": "바구스. 바기 놈보르 뜰르폰 아왁, 빡 찍 심빤.",
+   "ko": "좋아요. 전화번호 줘요, 아저씨가 저장해 둘게.",
+   "note": "나이 든 사람은 자기를 pak cik(아저씨)이라고 부른다. simpan = 저장하다",
+   "emotion": "friendly",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Kosong satu lima, kosong dua tiga, empat enam lapan sembilan.",
+   "rd": "꼬송 사뚜 리마, 꼬송 두아 띠가, 음빳 에남 라빤 슴빌란.",
+   "ko": "공일오, 공이삼, 사육팔구예요.",
+   "note": "전화번호는 숫자를 하나씩 읽는다. 0 = kosong(본뜻 '비어 있다'), 1 satu, 2 dua, 3 tiga, 4 empat, 5 lima, 6 enam, 9 sembilan",
+   "emotion": "calm",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Sekejap. Kosong satu lima, kosong dua tiga… empat enam tujuh?",
+   "rd": "스끄잡. 꼬송 사뚜 리마, 꼬송 두아 띠가… 음빳 에남 뚜주흐?",
+   "ko": "잠깐만. 공일오, 공이삼… 사육칠?",
+   "note": "sekejap = 잠깐",
+   "emotion": "confused",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Bukan tujuh, Pak Cik. Empat enam lapan sembilan.",
+   "rd": "부깐 뚜주흐, 빡 찍. 음빳 에남 라빤 슴빌란.",
+   "ko": "칠이 아니에요, 아저씨. 사육팔구예요.",
+   "emotion": "patient",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Okey. Empat, enam, lapan, sembilan. Dah betul?",
+   "rd": "오께이. 음빳, 에남, 라빤, 슴빌란. 다흐 브뚤?",
+   "ko": "알았어요. 사, 육, 팔, 구. 이제 맞아요?",
+   "note": "betul = 맞다",
+   "emotion": "careful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Betul. Pak Cik dah simpan nombor saya?",
+   "rd": "브뚤. 빡 찍 다흐 심빤 놈보르 사야?",
+   "ko": "맞아요. 제 번호 저장하셨어요?",
+   "emotion": "relieved",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Alamak. Pak cik terhantar ke group penduduk blok ni.",
+   "rd": "알라막. 빡 찍 뜨르한따르 끄 그로웁 쁜두둑 브록 니.",
+   "ko": "아이고. 아저씨가 이 동 주민 단체방에 잘못 보냈네.",
+   "note": "alamak = 아이고·이런. terhantar = 실수로 보내다(ter- = 실수로)",
+   "emotion": "embarrassed",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Group blok? Dalam group tu ada berapa orang?",
+   "rd": "그로웁 브록? 달람 그로웁 뚜 아다 브라빠 오랑?",
+   "ko": "동 단체방요? 그 방에 몇 명이나 있어요?",
+   "emotion": "shocked",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Tak ramai. Tingkat satu sampai tingkat sembilan je.",
+   "rd": "딱 라마이. 띵깟 사뚜 삼빠이 띵깟 슴빌란 제.",
+   "ko": "많지 않아요. 1층부터 9층까지뿐이에요.",
+   "note": "sampai = ~까지, je = ~만·뿐",
+   "emotion": "casual",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "id": "Helo, {name}? Ini mak cik dari tingkat tiga. Dah makan?",
+   "rd": "헬로, {name}? 이니 막 찍 다리 띵깟 띠가. 다흐 마깐?",
+   "ko": "여보세요, {name}? 3층 아줌마예요. 밥 먹었어요?",
+   "note": "Dah makan? = 밥 먹었어요? — 인사처럼 쓰는 말",
+   "emotion": "warm",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Belum, Mak Cik. Maaf, telefon saya asyik berbunyi ni.",
+   "rd": "블룸, 막 찍. 마아프, 뜰르폰 사야 아식 브르부니 니.",
+   "ko": "아직요, 아주머니. 죄송해요, 전화가 계속 울려서요.",
+   "note": "asyik = 자꾸·계속",
+   "emotion": "flustered",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Tingkat dua, tingkat empat, tingkat lima… semua dah simpan nombor awak.",
+   "rd": "띵깟 두아, 띵깟 음빳, 띵깟 리마… 스무아 다흐 심빤 놈보르 아왁.",
+   "ko": "2층, 4층, 5층… 다들 벌써 번호를 저장했네요.",
+   "emotion": "amused",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "id": "Turun ke tingkat tiga sekarang. Enam orang jiran tengah tunggu awak.",
+   "rd": "뚜룬 끄 띵깟 띠가 스까랑. 에남 오랑 지란 뜽아흐 뚱구 아왁.",
+   "ko": "지금 3층으로 내려와요. 이웃 여섯 명이 기다리고 있어요.",
+   "note": "jiran = 이웃",
+   "emotion": "cheerful",
+   "tags": [],
+   "lemmas": []
+  }
+ ]
+}
