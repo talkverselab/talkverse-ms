@@ -927,7 +927,16 @@
 "그림 {0}장 · 약 {1}MB": "{0} ta rasm · taxminan {1}MB",
 "오류": "Xato",
 "환불 규정": "Pulni qaytarish qoidalari",
-"비슷한 소리: {0}\n\n{1}": "O‘xshash tovush: {0}\n\n{1}"
+"비슷한 소리: {0}\n\n{1}": "O‘xshash tovush: {0}\n\n{1}",
+"그림 내려받기": "Rasmlarni yuklab olish",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wi-Fi orqali yuklab olish tavsiya etiladi. «Keyinroq»ni tanlasangiz, yuklamasdan ilova ochiladi.",
+"지금 받기": "Hozir yuklab olish",
+"다시 받기": "Qayta yuklab olish",
+"앱 열기": "Ilovani ochish",
+"그만 받고 앱 열기": "Yuklashni to'xtatib, ilovani ochish",
+"받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Yuklanmagan rasmlarni keyinroq profildagi sozlamalardan yuklab olishingiz mumkin.",
+"받는 중 — 누르면 멈춤": "Yuklanmoqda — to‘xtatish uchun bosing",
+"그림 {0}장을 받지 못했어요.": "{0} ta rasm yuklab olinmadi."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

@@ -927,7 +927,16 @@
 "그림 {0}장 · 약 {1}MB": "{0} pictures · about {1} MB",
 "오류": "Error",
 "환불 규정": "Refund policy",
-"비슷한 소리: {0}\n\n{1}": "Similar sounds: {0}\n\n{1}"
+"비슷한 소리: {0}\n\n{1}": "Similar sounds: {0}\n\n{1}",
+"그림 내려받기": "Download pictures",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "We recommend downloading on Wi-Fi. If you choose \"Later\", the app opens without downloading.",
+"지금 받기": "Download now",
+"다시 받기": "Download again",
+"앱 열기": "Open app",
+"그만 받고 앱 열기": "Stop downloading and open the app",
+"받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "You can download the pictures later from Settings in your Profile.",
+"받는 중 — 누르면 멈춤": "Downloading — tap to stop",
+"그림 {0}장을 받지 못했어요.": "Couldn't download {0} of the pictures."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nDiagram number: {0}",

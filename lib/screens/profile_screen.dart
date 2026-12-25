@@ -16,6 +16,7 @@ import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
 import '../services/learner_prefs.dart';
+import '../widgets/art_download_tile.dart';
 import '../widgets/indo_decor.dart';
 import '../widgets/reading_toggle.dart';
 
@@ -167,6 +168,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
           ),
           const SizedBox(height: 8),
+          ArtDownloadTile(leading: _leadIcon(Icons.image_outlined), frame: (c) => Padding(padding: const EdgeInsets.only(bottom: 8), child: _Box(child: c))),
           ValueListenableBuilder<bool>(
             valueListenable: LearnerPrefs.reading,
             builder: (context, on, _) => _Box(

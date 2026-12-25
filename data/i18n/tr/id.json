@@ -924,7 +924,16 @@
 "그림 {0}장 · 약 {1}MB": "{0} gambar · sekitar {1}MB",
 "오류": "Kesalahan",
 "환불 규정": "Kebijakan pengembalian dana",
-"비슷한 소리: {0}\n\n{1}": "Bunyi mirip: {0}\n\n{1}"
+"비슷한 소리: {0}\n\n{1}": "Bunyi mirip: {0}\n\n{1}",
+"그림 내려받기": "Unduh gambar",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Disarankan mengunduh lewat Wi-Fi. Jika memilih “Nanti”, aplikasi dibuka tanpa mengunduh.",
+"지금 받기": "Unduh sekarang",
+"다시 받기": "Unduh lagi",
+"앱 열기": "Buka aplikasi",
+"그만 받고 앱 열기": "Berhenti mengunduh dan buka aplikasi",
+"받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Gambar yang belum diunduh bisa diunduh nanti lewat Pengaturan di Profil.",
+"받는 중 — 누르면 멈춤": "Sedang mengunduh — ketuk untuk berhenti",
+"그림 {0}장을 받지 못했어요.": "{0} gambar tidak berhasil diunduh."
 },
 "t": {
 "{0} MB 받는 중…": "Mengunduh {0} MB…",

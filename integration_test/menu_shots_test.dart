@@ -29,7 +29,7 @@ void main() {
     await t.pumpWidget(embedApp());
     await wait(t, 2000);
     // 새로 깐 기기는 그림 내려받기 화면이 먼저 — 「나중에」로 앱부터 연다
-    final later = find.textContaining('나중에');
+    final later = find.text('나중에');
     if (later.evaluate().isNotEmpty) {
       print('SHOT:00_sync');
       await t.tap(later);

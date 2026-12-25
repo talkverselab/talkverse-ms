@@ -927,7 +927,16 @@
 "그림 {0}장 · 약 {1}MB": "{0} larawan · mga {1}MB",
 "오류": "Error",
 "환불 규정": "Patakaran sa refund",
-"비슷한 소리: {0}\n\n{1}": "Katulad na tunog: {0}\n\n{1}"
+"비슷한 소리: {0}\n\n{1}": "Katulad na tunog: {0}\n\n{1}",
+"그림 내려받기": "I-download ang mga larawan",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Inirerekomendang mag-download gamit ang Wi-Fi. Kung pipiliin ang “Mamaya na”, bubuksan ang app nang hindi nagda-download.",
+"지금 받기": "I-download na ngayon",
+"다시 받기": "I-download muli",
+"앱 열기": "Buksan ang app",
+"그만 받고 앱 열기": "Ihinto ang pag-download at buksan ang app",
+"받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Puwede mong i-download ang mga larawan mamaya sa Settings ng iyong Profile.",
+"받는 중 — 누르면 멈춤": "Nagda-download — i-tap para ihinto",
+"그림 {0}장을 받지 못했어요.": "Hindi na-download ang {0} larawan."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero ng larawan: {0}",

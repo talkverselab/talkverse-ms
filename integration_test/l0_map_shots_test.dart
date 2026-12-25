@@ -41,7 +41,7 @@ void main() {
     await startupDone;
     await t.pumpWidget(embedApp());
     await wait(t, 2500);
-    final later = find.textContaining('나중에');
+    final later = find.text('나중에');
     if (later.evaluate().isNotEmpty) {
       await t.tap(later.first);
       await wait(t, 2000);

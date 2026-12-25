@@ -927,7 +927,16 @@
 "그림 {0}장 · 약 {1}MB": "{0} imágenes · unos {1} MB",
 "오류": "Error",
 "환불 규정": "Política de reembolso",
-"비슷한 소리: {0}\n\n{1}": "Sonidos parecidos: {0}\n\n{1}"
+"비슷한 소리: {0}\n\n{1}": "Sonidos parecidos: {0}\n\n{1}",
+"그림 내려받기": "Descargar imágenes",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Se recomienda descargar con Wi-Fi. Si eliges «Más tarde», la app se abre sin descargar.",
+"지금 받기": "Descargar ahora",
+"다시 받기": "Volver a descargar",
+"앱 열기": "Abrir la app",
+"그만 받고 앱 열기": "Dejar de descargar y abrir la app",
+"받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Puedes descargar las imágenes más tarde en Ajustes, dentro de tu perfil.",
+"받는 중 — 누르면 멈춤": "Descargando: toca para detener",
+"그림 {0}장을 받지 못했어요.": "No se pudieron descargar {0} imágenes."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNúmero de ilustración: {0}",
