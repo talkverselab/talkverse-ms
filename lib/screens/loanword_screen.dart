@@ -151,7 +151,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(color: AppColors.washi, borderRadius: BorderRadius.circular(10), border: Border.all(color: AppColors.line)),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text('${r[0]}  →  ${r[1]}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                Text('${UiLang.tr(r[0])}  →  ${UiLang.tr(r[1])}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 if (r.length > 2) Text(r[2], style: const TextStyle(fontSize: 12.5, color: AppColors.ai, fontWeight: FontWeight.w600)),
               ]),
             ),
@@ -185,7 +185,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
                 ),
               ],
             ]),
-            subtitle: Text('${w.en} · ${w.ko}${w.note == null ? '' : '\n${w.note}'}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.35)),
+            subtitle: Text('${w.en} · ${UiLang.trWord(w.ko)}${w.note == null ? '' : '\n${UiLang.tr(w.note!)}'}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.35)),
             trailing: const Icon(Icons.volume_up, size: 18, color: AppColors.beni),
           ),
       ],

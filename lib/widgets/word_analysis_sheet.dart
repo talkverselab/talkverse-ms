@@ -3,6 +3,7 @@ import '../core/ui_lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
+import '../core/constants.dart';
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../data/repositories/root_repository.dart';
@@ -19,12 +20,22 @@ class WordAnalysisSheet extends StatelessWidget {
   final List<RootFamilyItem> family;
   const WordAnalysisSheet({super.key, required this.parse, required this.root, required this.family});
 
+  /// 창에 보일 어근: 분해기가 찾은 어근 → 없으면 그 단어 자체.
+  /// 어근으로는 뜻을 알 수 없는 말(terlalu ≠ lalu, biasanya …)이 낱말로 실려 있으면 쪼개지 않고 그 낱말의 뜻을 보인다(12-26).
+  static Future<(AffixParse, RootRow?)> resolve(RootRepository repo, AffixParse parse) async {
+    final word = parse.word.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
+    final row = await repo.find(parse.root);
+    if (row != null && (parse.root == word || repo.familyOf(row).any((f) => f.word == word && f.ko.isNotEmpty))) return (parse, row);
+    final whole = await repo.find(word);
+    if (whole == null) return (parse, row);
+    return (AffixParse(word: parse.word, segments: [AffixSegment(parse.word, AffixKind.root)], root: word, rootKnown: true), whole);
+  }
+
   static Future<void> show(BuildContext context, AffixParse parse) async {
     final word = parse.word.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
     if (word.isEmpty) return;
-    // 어근: 분해기가 찾은 어근 → 없으면 그 단어 자체가 어근인지
-    var row = await rootRepo.find(parse.root);
-    row ??= await rootRepo.find(word);
+    final RootRow? row;
+    (parse, row) = await resolve(rootRepo, parse);
     final fam = row == null ? <RootFamilyItem>[] : rootRepo.familyOf(row);
     if (!context.mounted) return;
     TtsService.instance.speak(word);

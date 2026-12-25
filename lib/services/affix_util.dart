@@ -110,7 +110,7 @@ class AffixUtil {
     final candidates = <AffixParse>[];
     // surface: 화면 표시용 표면형 어근 (menulis → 'ulis'), root: 사전 조회용 복원 어근 ('tulis')
     void add(String? pre, String preKind, String surface, String root, String? suf, String sufKind) {
-      if (root.length < 2) return;
+      if (root.length < 2 && (pre != null || suf != null)) return; // 한 글자 낱말(한 글자 이름 등)도 원형 그대로는 남긴다 — 비면 죽는다(12-26)
       final segs = <AffixSegment>[
         if (pre != null) AffixSegment(pre, preKind),
         AffixSegment(surface, AffixKind.root),

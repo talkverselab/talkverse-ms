@@ -25,14 +25,18 @@ def main():
     import csv
     words = {r['ko'] for r in csv.DictReader((ROOT / 'assets/data/freq/lang_ms_cliff2000.csv').open(encoding='utf-8'))}
     words |= set(json.loads((ROOT / 'data/i18n/words1226/old_ko.json').read_text(encoding='utf-8')))  # 고치기 전 뜻 — 깔린 앱의 단어표가 아직 쓴다
+    for f in ('kata_dasar_core', 'kata_conv'):  # 어근·파생어·외래어 뜻도 화면 문구에 밀리지 않게(12-26)
+        for r in json.loads((ROOT / f'assets/data/roots/{f}.json').read_text(encoding='utf-8'))['roots']:
+            words |= {r.get('ko')} | {m.get('ko') for m in r.get('family') or []}
+    words |= {w['ko'] for b in json.loads((ROOT / 'assets/data/vocab/loanwords.json').read_text(encoding='utf-8'))['branches'] for w in b['words']}
     out_dir = ROOT / 'assets/data/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_out').iterdir()):
         if not d.is_dir(): continue
         s, t, cw, empty, han, ph, todo = {}, {}, {}, 0, 0, 0, 0
-        # 묶음 = 뜻풀이 조각들 + 필수 회화(data/i18n/tv/src.json ↔ tv/out/<코드>.json, 12-25) + 문화 점검·상대역 판(data/i18n/edit1225, 같은 꼴) + 고친 낱말 뜻(words1226 · 가른 뜻 words1226b · 이름 든 문장 names1226)
+        # 묶음 = 뜻풀이 조각들 + 필수 회화(data/i18n/tv/src.json ↔ tv/out/<코드>.json, 12-25) + 문화 점검·상대역 판(data/i18n/edit1225, 같은 꼴) + 고친 낱말 뜻(words1226 · 가른 뜻 words1226b · 이름 든 문장 names1226 · 굳은 말 words1226c)
         pairs = [(json.loads(c.read_text(encoding='utf-8')), d / c.name) for c in sorted((ROOT / 'data/i18n/content_chunks').glob('*.json'))]
-        for x in ('tv', 'edit1225', 'words1226', 'words1226b', 'names1226'):
+        for x in ('tv', 'edit1225', 'words1226', 'words1226b', 'names1226', 'words1226c'):
             tv = ROOT / f'data/i18n/{x}/src.json'
             if tv.exists():
                 pairs.append((json.loads(tv.read_text(encoding='utf-8')), ROOT / f'data/i18n/{x}/out' / f'{d.name}.json'))

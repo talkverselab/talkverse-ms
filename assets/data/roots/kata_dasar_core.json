@@ -2237,7 +2237,7 @@
     {
      "word": "terlebih",
      "affix": "ter-",
-     "ko": "특히"
+     "ko": "실수로 너무 많이"
     },
     {
      "word": "kelebihan",
@@ -2309,7 +2309,7 @@
    "rank": 36,
    "pos": "conj",
    "phase": 2,
-   "ko": "그래서",
+   "ko": "되다·그래서",
    "family": [
     {
      "word": "menjadi",
@@ -2505,7 +2505,7 @@
    "rank": 80,
    "pos": "prep",
    "phase": 2,
-   "ko": "~까지",
+   "ko": "도착하다·~까지",
    "family": [
     {
      "word": "menyampaikan",
@@ -2562,7 +2562,7 @@
    "rank": 102,
    "pos": "adv",
    "phase": 2,
-   "ko": "그리고 나서",
+   "ko": "지나가다·그러고는",
    "family": [
     {
      "word": "melalui",
@@ -2706,7 +2706,7 @@
     {
      "word": "perhatikan",
      "affix": "per-kan",
-     "ko": "주목하라"
+     "ko": "눈여겨보다"
     },
     {
      "word": "berhati",
@@ -2720,7 +2720,7 @@
    "rank": 165,
    "pos": "prep",
    "phase": 2,
-   "ko": "~을 위해·~에게는",
+   "ko": "주다·~에게·~를 위해",
    "family": [
     {
      "word": "bagian",
@@ -2749,7 +2749,7 @@
    "rank": 167,
    "pos": "adj",
    "phase": 2,
-   "ko": "안녕/축하",
+   "ko": "안녕(인사)·안전하다·축하",
    "family": [
     {
      "word": "menyelamatkan",
@@ -2825,12 +2825,12 @@
    "rank": 221,
    "pos": "adj",
    "phase": 2,
-   "ko": "준비되다",
+   "ko": "준비되다·끝나다",
    "family": [
     {
      "word": "siapkan",
      "affix": "-kan",
-     "ko": "준비하라"
+     "ko": "끝내다·준비하다"
     },
     {
      "word": "persiapan",
@@ -2954,7 +2954,7 @@
    "rank": 265,
    "pos": "n",
    "phase": 2,
-   "ko": "가운데",
+   "ko": "가운데·~하는 중(입말)",
    "family": [
     {
      "word": "setengah",
@@ -3193,7 +3193,7 @@
    "rank": 434,
    "pos": "n",
    "phase": 2,
-   "ko": "수준",
+   "ko": "층·수준",
    "family": [
     {
      "word": "meningkat",
@@ -3255,7 +3255,7 @@
    "rank": 502,
    "pos": "conj",
    "phase": 2,
-   "ko": "~하도록",
+   "ko": "내버려 두다·~하도록",
    "family": [
     {
      "word": "biarkan",
@@ -3977,7 +3977,7 @@
    "rank": 1484,
    "pos": "v",
    "phase": 3,
-   "ko": "맞다",
+   "ko": "~해야 하다(입말)·당하다·맞다",
    "family": [
     {
      "word": "mengenai",
@@ -4068,7 +4068,7 @@
    "rank": 1595,
    "pos": "n",
    "phase": 3,
-   "ko": "쓸모",
+   "ko": "사용하다·쓸모",
    "family": [
     {
      "word": "menggunakan",
@@ -4231,7 +4231,7 @@
    "rank": 2288,
    "pos": "n",
    "phase": 3,
-   "ko": "모습",
+   "ko": "생김새·모습",
    "family": [
     {
      "word": "merupakan",
@@ -4312,7 +4312,7 @@
    "rank": 2470,
    "pos": "n",
    "phase": 3,
-   "ko": "움직임",
+   "ko": "움직이다·출발하다(입말)",
    "family": [
     {
      "word": "bergerak",

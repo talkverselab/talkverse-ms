@@ -26,7 +26,7 @@ kerana sebab je sahaja nak tak awak korang kitorang diorang kat dekat macam tu n
 encik puan cik mak pakcik makcik abang adik tuan'''.split())
 NAMES = set('raka nadia dimas ayu sri budi sari mark mina rina andi joko putri dewi hafiz amir rosnah hamid sofea aisyah'.split())
 # 분석기가 접사를 잘못 벗기는 낱말: 표면형(-nya 는 떼고) → 바른 어근(12-26, sarapan → sarap 등)
-ROOT_FIX = {'bercuti': 'cuti', 'pencuri': 'curi', 'berkenalan': 'kenal', 'kesian': 'kesian', 'lapan': 'lapan', 'pasukan': 'pasukan', 'peratus': 'peratus', 'perasaan': 'rasa', 'terasa': 'rasa', 'pengawal': 'kawal', 'memulas': 'pulas', 'suntikan': 'suntik', 'teksi': 'teksi', 'tertelan': 'telan', 'kantoi': 'kantoi', 'babai': 'babai', 'pelikat': 'pelikat', 'kerenah': 'kerenah', 'mengaji': 'kaji', 'mengantuk': 'kantuk', 'sepana': 'sepana', 'timbalan': 'timbalan', 'sarapan': 'sarapan'}
+ROOT_FIX = {'bercuti': 'cuti', 'pencuri': 'curi', 'berkenalan': 'kenal', 'kesian': 'kesian', 'lapan': 'lapan', 'pasukan': 'pasukan', 'peratus': 'peratus', 'perasaan': 'rasa', 'terasa': 'rasa', 'pengawal': 'kawal', 'memulas': 'pulas', 'suntikan': 'suntik', 'teksi': 'teksi', 'tertelan': 'telan', 'kantoi': 'kantoi', 'babai': 'babai', 'pelikat': 'pelikat', 'kerenah': 'kerenah', 'mengaji': 'kaji', 'mengantuk': 'kantuk', 'sepana': 'sepana', 'timbalan': 'timbalan', 'sarapan': 'sarapan', 'keselamatan': 'keselamatan', 'penyelamat': 'penyelamat', 'menarik': 'menarik', 'sama-sama': 'sama-sama', 'sebenarnya': 'sebenarnya', 'kebetulan': 'kebetulan', 'pasangan': 'pasangan', 'berdiri': 'berdiri', 'rupa-rupanya': 'rupa-rupanya', 'rupanya': 'rupanya', 'adakah': 'adakah', 'setengah': 'setengah', 'akhirnya': 'akhirnya', 'hati-hati': 'hati-hati', 'dahlah': 'dahlah', 'katanya': 'katanya', 'baiki': 'baiki', 'keputusan': 'keputusan', 'putuskan': 'putuskan', 'sebelum': 'sebelum', 'kelebihan': 'kelebihan', 'lagipun': 'lagipun', 'ingatkan': 'ingatkan', 'terpulang': 'terpulang', 'biasanya': 'biasanya', 'penunggu': 'penunggu', 'beringin': 'beringin', 'berjaga-jaga': 'berjaga-jaga', 'berharga': 'berharga', 'sertai': 'sertai', 'berjaga': 'berjaga', 'sekurang-kurangnya': 'sekurang-kurangnya', 'berbaik': 'berbaik', 'tertanya-tanya': 'tertanya-tanya', 'kebelakangan': 'kebelakangan', 'semula': 'semula', 'berbuka': 'berbuka', 'mempertahankan': 'mempertahankan', 'pendapat': 'pendapat', 'selalunya': 'selalu', 'laluan': 'laluan', 'beberapa': 'beberapa', 'mengapa': 'mengapa', 'adalah': 'adalah', 'perhati': 'perhati', 'mulai': 'mulai', 'semalam': 'semalam', 'pejabat': 'pejabat', 'pelanggan': 'pelanggan', 'diperbaiki': 'baiki', 'dibaiki': 'baiki', 'keputusannya': 'keputusan', 'berhati-hati': 'hati-hati', 'bezanya': 'beza', 'berbeza': 'beza', 'menyertai': 'sertai', 'belikan': 'beli', 'berfikir': 'fikir', 'perhatikan': 'perhati', 'siapkan': 'siap'}
 VAR = re.compile(r'\{[a-z_]+\}')
 WORD = re.compile(r"[A-Za-z]+(?:-[A-Za-z]+)*")
 
@@ -42,7 +42,7 @@ for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
                 continue
             toks = analyze(low)
             base = next((x for x in toks if not x.endswith('-') and not x.startswith('-') and x != 'RED'), low)
-            base = ROOT_FIX.get(low.removesuffix('nya'), base)
+            base = ROOT_FIX.get(low, ROOT_FIX.get(low.removesuffix('nya'), base))
             if base in FUNC or len(base) < 2 or base in seen:
                 continue
             seen.add(base)

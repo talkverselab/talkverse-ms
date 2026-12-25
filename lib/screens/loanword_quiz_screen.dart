@@ -155,7 +155,7 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
               for (final w in _missed)
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 2),
-                  child: Text('${w.id}  ${w.en} · ${w.ko}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
+                  child: Text('${w.id}  ${w.en} · ${UiLang.trWord(w.ko)}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                 ),
             ],
             const SizedBox(height: 16),
@@ -176,7 +176,7 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
         Text('${tr(q.spelling ? '표기' : '뜻')} · ${_i + 1} / $n', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
         const SizedBox(height: 14),
         Text(
-          q.spelling ? '${w.en} · ${w.ko}' : w.id,
+          q.spelling ? '${w.en} · ${UiLang.trWord(w.ko)}' : w.id,
           key: const ValueKey('lq-stem'),
           style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900, color: AppColors.sumi, decoration: TextDecoration.underline, decorationColor: AppColors.sumiLight),
         ),
@@ -211,7 +211,7 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
                     },
               child: Row(children: [
                 SizedBox(width: 26, child: Text('${k + 1}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumiLight))),
-                Expanded(child: Text(q.options[k], style: TextStyle(fontSize: q.spelling ? 19 : 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+                Expanded(child: Text(q.spelling ? q.options[k] : UiLang.trWord(q.options[k]), style: TextStyle(fontSize: q.spelling ? 19 : 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
               ]),
             ),
           ),

@@ -368,7 +368,7 @@ class _WordSheet extends StatelessWidget {
               const SizedBox(height: 10),
               if (root != null) ...[
                 Text(
-                  '${root.root}  —  ${root.meaningKo ?? ''}'
+                  '${root.root}  —  ${UiLang.trWord(root.meaningKo ?? '')}'
                   '${root.pos != null ? '  (${root.pos})' : ''}',
                   style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
                 ),
@@ -389,7 +389,7 @@ class _WordSheet extends StatelessWidget {
                     children: [
                       for (final f in family)
                         Chip(
-                          label: Text('${f.word}  ${f.ko}', style: const TextStyle(fontSize: 12)),
+                          label: Text('${f.word}  ${UiLang.trWord(f.ko)}', style: const TextStyle(fontSize: 12)),
                           visualDensity: VisualDensity.compact,
                         ),
                     ],

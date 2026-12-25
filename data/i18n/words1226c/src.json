@@ -1,0 +1,352 @@
+[
+ {
+  "i": 0,
+  "ko": "되다·그래서",
+  "id": "jadi",
+  "where": "word gloss",
+  "sense": "to become, turn into; also: so, therefore"
+ },
+ {
+  "i": 1,
+  "ko": "가운데·~하는 중(입말)",
+  "id": "tengah",
+  "where": "word gloss",
+  "sense": "middle; also colloquial Malay progressive marker \"be ...-ing\""
+ },
+ {
+  "i": 2,
+  "ko": "~해야 하다(입말)·당하다·맞다",
+  "id": "kena",
+  "where": "word gloss",
+  "sense": "colloquial Malay: have to, must; also: be affected by / get hit by"
+ },
+ {
+  "i": 3,
+  "ko": "도착하다·~까지",
+  "id": "sampai",
+  "where": "word gloss",
+  "sense": "to arrive; also: until, as far as"
+ },
+ {
+  "i": 4,
+  "ko": "움직이다·출발하다(입말)",
+  "id": "gerak",
+  "where": "word gloss",
+  "sense": "to move; also colloquial: to head out, get going"
+ },
+ {
+  "i": 5,
+  "ko": "실수로 너무 많이",
+  "id": "terlebih",
+  "where": "word gloss",
+  "sense": "too much by mistake (terlebih banyak)"
+ },
+ {
+  "i": 6,
+  "ko": "끝내다·준비하다",
+  "id": "siapkan",
+  "where": "word gloss",
+  "sense": "to finish, get done; to prepare"
+ },
+ {
+  "i": 7,
+  "ko": "눈여겨보다",
+  "id": "perhatikan",
+  "where": "word gloss",
+  "sense": "to observe, watch closely"
+ },
+ {
+  "i": 8,
+  "ko": "안전(명사)",
+  "id": "keselamatan",
+  "where": "word gloss",
+  "sense": "safety"
+ },
+ {
+  "i": 9,
+  "ko": "구해 준 사람",
+  "id": "penyelamat",
+  "where": "word gloss",
+  "sense": "saviour, rescuer"
+ },
+ {
+  "i": 10,
+  "ko": "흥미롭다·매력 있다",
+  "id": "menarik",
+  "where": "word gloss",
+  "sense": "interesting, attractive"
+ },
+ {
+  "i": 11,
+  "ko": "함께·천만에요",
+  "id": "sama-sama",
+  "where": "word gloss",
+  "sense": "together; also the reply \"you're welcome\""
+ },
+ {
+  "i": 12,
+  "ko": "사실은",
+  "id": "sebenarnya",
+  "where": "word gloss",
+  "sense": "actually, in fact"
+ },
+ {
+  "i": 13,
+  "ko": "우연·마침",
+  "id": "kebetulan",
+  "where": "word gloss",
+  "sense": "coincidence; by chance"
+ },
+ {
+  "i": 14,
+  "ko": "커플·짝",
+  "id": "pasangan",
+  "where": "word gloss",
+  "sense": "couple, partner, pair"
+ },
+ {
+  "i": 15,
+  "ko": "서다·일어서다",
+  "id": "berdiri",
+  "where": "word gloss",
+  "sense": "to stand, stand up"
+ },
+ {
+  "i": 16,
+  "ko": "알고 보니",
+  "id": "rupa-rupanya",
+  "where": "word gloss",
+  "sense": "it turns out (that)"
+ },
+ {
+  "i": 17,
+  "ko": "알고 보니·생김새",
+  "id": "rupanya",
+  "where": "word gloss",
+  "sense": "it turns out; also: its appearance"
+ },
+ {
+  "i": 18,
+  "ko": "~입니까?(묻는 말)",
+  "id": "adakah",
+  "where": "word gloss",
+  "sense": "yes/no question marker at the start of a sentence: is it...? do...?"
+ },
+ {
+  "i": 19,
+  "ko": "절반·(시각) 반",
+  "id": "setengah",
+  "where": "word gloss",
+  "sense": "half; half past (o'clock)"
+ },
+ {
+  "i": 20,
+  "ko": "드디어·결국",
+  "id": "akhirnya",
+  "where": "word gloss",
+  "sense": "finally, in the end"
+ },
+ {
+  "i": 21,
+  "ko": "조심하다",
+  "id": "hati-hati",
+  "where": "word gloss",
+  "sense": "be careful, take care"
+ },
+ {
+  "i": 22,
+  "ko": "됐어·그만해(입말)",
+  "id": "dahlah",
+  "where": "word gloss",
+  "sense": "colloquial: enough, never mind, let's stop"
+ },
+ {
+  "i": 23,
+  "ko": "~라고 하더라",
+  "id": "katanya",
+  "where": "word gloss",
+  "sense": "they say, reportedly, I hear"
+ },
+ {
+  "i": 24,
+  "ko": "고치다·수리하다",
+  "id": "baiki",
+  "where": "word gloss",
+  "sense": "to repair, fix"
+ },
+ {
+  "i": 25,
+  "ko": "결과·결정",
+  "id": "keputusan",
+  "where": "word gloss",
+  "sense": "result (of an exam); decision"
+ },
+ {
+  "i": 26,
+  "ko": "결정하다·끊다",
+  "id": "putuskan",
+  "where": "word gloss",
+  "sense": "to decide; to break off"
+ },
+ {
+  "i": 27,
+  "ko": "~하기 전에",
+  "id": "sebelum",
+  "where": "word gloss",
+  "sense": "before"
+ },
+ {
+  "i": 28,
+  "ko": "장점",
+  "id": "kelebihan",
+  "where": "word gloss",
+  "sense": "strength, advantage, strong point"
+ },
+ {
+  "i": 29,
+  "ko": "게다가·어차피",
+  "id": "lagipun",
+  "where": "word gloss",
+  "sense": "besides, moreover, anyway"
+ },
+ {
+  "i": 30,
+  "ko": "~인 줄 알았다(입말)·일깨우다",
+  "id": "ingatkan",
+  "where": "word gloss",
+  "sense": "colloquial: I thought that (mistakenly); to remind"
+ },
+ {
+  "i": 31,
+  "ko": "~에게 달려 있다",
+  "id": "terpulang",
+  "where": "word gloss",
+  "sense": "to be up to (someone)"
+ },
+ {
+  "i": 32,
+  "ko": "보통·평소에",
+  "id": "biasanya",
+  "where": "word gloss",
+  "sense": "usually"
+ },
+ {
+  "i": 33,
+  "ko": "(장소를 지키는) 귀신",
+  "id": "penunggu",
+  "where": "word gloss",
+  "sense": "guardian spirit that haunts a place"
+ },
+ {
+  "i": 34,
+  "ko": "반얀나무",
+  "id": "beringin",
+  "where": "word gloss",
+  "sense": "banyan tree"
+ },
+ {
+  "i": 35,
+  "ko": "만일에 대비하다",
+  "id": "berjaga-jaga",
+  "where": "word gloss",
+  "sense": "to take precautions, just in case"
+ },
+ {
+  "i": 36,
+  "ko": "소중하다·귀중하다",
+  "id": "berharga",
+  "where": "word gloss",
+  "sense": "precious, valuable"
+ },
+ {
+  "i": 37,
+  "ko": "참여하다·함께하다",
+  "id": "sertai",
+  "where": "word gloss",
+  "sense": "to join, take part in"
+ },
+ {
+  "i": 38,
+  "ko": "(밤에) 깨어 있다",
+  "id": "berjaga",
+  "where": "word gloss",
+  "sense": "to stay awake, stay up"
+ },
+ {
+  "i": 39,
+  "ko": "적어도",
+  "id": "sekurang-kurangnya",
+  "where": "word gloss",
+  "sense": "at least"
+ },
+ {
+  "i": 40,
+  "ko": "화해하다·사이가 좋다",
+  "id": "berbaik",
+  "where": "word gloss",
+  "sense": "to make up with someone, be on good terms"
+ },
+ {
+  "i": 41,
+  "ko": "궁금해하다",
+  "id": "tertanya-tanya",
+  "where": "word gloss",
+  "sense": "to wonder, be curious"
+ },
+ {
+  "i": 42,
+  "ko": "요즘·최근",
+  "id": "kebelakangan",
+  "where": "word gloss",
+  "sense": "lately, recently (kebelakangan ini)"
+ },
+ {
+  "i": 43,
+  "ko": "다시·처음",
+  "id": "semula",
+  "where": "word gloss",
+  "sense": "again, anew; originally"
+ },
+ {
+  "i": 44,
+  "ko": "금식을 풀다(해 진 뒤 첫 식사)",
+  "id": "berbuka",
+  "where": "word gloss",
+  "sense": "to break the fast at sunset"
+ },
+ {
+  "i": 45,
+  "ko": "지키다·방어하다",
+  "id": "mempertahankan",
+  "where": "word gloss",
+  "sense": "to defend"
+ },
+ {
+  "i": 46,
+  "ko": "의견",
+  "id": "pendapat",
+  "where": "word gloss",
+  "sense": "opinion"
+ },
+ {
+  "i": 47,
+  "ko": "보통·대개",
+  "id": "selalunya",
+  "where": "word gloss",
+  "sense": "usually, mostly"
+ },
+ {
+  "i": 48,
+  "ko": "지나가는 길·통로",
+  "id": "laluan",
+  "where": "word gloss",
+  "sense": "way through, passage, path"
+ },
+ {
+  "i": 49,
+  "ko": "시작하다·~부터",
+  "id": "mulai",
+  "where": "word gloss",
+  "sense": "to begin; starting from"
+ }
+]
