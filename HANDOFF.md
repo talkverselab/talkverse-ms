@@ -9,6 +9,7 @@
 - **학습 자료 받기 전에 묻기(12-25 밤, 다음 빌드에 들어감 · 기기에서 안 켜 봄)**: `SyncScreen` 이 개수·크기·와이파이 권장을 보이고 「지금 받기 / 나중에」. 「나중에」는 정말 멈추고 다시 묻지 않음(`art_download_later`), 이어 받기는 프로필 → 설정(`ArtDownloadTile`). 성별을 바꿔도 다시 묻지 않음. **ms 는 서버 그림 목록이 0장이라 받는 것은 회화 음성 2,137개(실측 약 54MB)뿐** — 그림이 올라오면 `ContentSync.estimate` 의 장당 크기를 다시 잴 것. 새 문구는 서버(rev 7)에도 있음.
 - **서버에 없던 파일 112개 채움(12-25 밤)**: 목록에만 있고 404 였음. 이제 256개 모두 있음. 찾기 `script_publish.py --check`(올린 뒤 저절로), 채우기 `--fill`.
 - **자료를 다시 채워도 학습 기록 남김(12-26, 다음 빌드에 들어감 · 기기에서 안 켜 봄)**: ms 는 원래 지우지 않는 대신 옛 회화 80줄이 깔린 앱에서 새 글로 안 바뀌었음 → 이제 함께 다시 채우고 기록을 (단계·편·턴 번호)로 되붙임(한 트랜잭션, `seed_loader.dart`, 시험 `test/seed_progress_test.dart`). 자료 번호는 7 그대로. 이 80줄 화면(`ConversationScreen`)은 지금 메뉴에서 열리지 않음.
+- **단어표 고침(12-26, 다음 빌드에 들어감 · 기기에서 안 켜 봄)**: 뜻 49개 고침(목록 `READY/hints_run/flags_all/ms.tsv` + 영어·다른 언어에서 동음이의어로 뒤바뀐 kapal·perut·kain·asap·teh 등), 29개 숨김(`kind=hidden`, 순위 번호 그대로: jahanam·bedebah, 사람 이름, 인니어, 조각 — `READY/hints_run/renamed/ms.tsv`). 번역 `data/i18n/words1226/`(Opus 5.6, 20개 언어), 서버 rev 8. 자료 번호 8. 옛 뜻 번역은 깔린 앱용으로 남김(`old_ko.json`). 한국어 뜻이 다른 낱말과 같아지면 번역이 섞이므로 괄호로 구별할 것. 시험 `test/word_table_test.dart`.
 - **아이폰**: uk 가 시작하라고 했으나 App Store Connect 에 앱 레코드가 없음(12-08·12-10 기록, 사이트에서 직접 확인은 안 함) → 「새로 만들지 말라」는 지시대로 빌드하지 않음. 사용자가 앱(번들 ID `com.talkverse.malayUniverse`)을 만들면 1493962 로 `tools/ios_release.sh`.
 - **남은 것**: 아이폰(위) · 다시 녹음 527줄(`~/talkverse/READY/rerecord/ms.tsv`, 사용자가 「PC 다시」 할 때) · 안드로이드 구독 바꾸기 실구매 확인.
 

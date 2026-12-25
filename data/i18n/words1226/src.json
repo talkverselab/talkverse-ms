@@ -1,0 +1,352 @@
+[
+ {
+  "i": 0,
+  "ko": "가져오다·가져가다·데려가다",
+  "id": "bawa",
+  "where": "word gloss",
+  "sense": "bring; take along; carry"
+ },
+ {
+  "i": 1,
+  "ko": "~할 때",
+  "id": "apabila",
+  "where": "word gloss",
+  "sense": "when, whenever (conjunction; NOT if)"
+ },
+ {
+  "i": 2,
+  "ko": "말하다·언급하다",
+  "id": "sebut",
+  "where": "word gloss",
+  "sense": "say, mention, utter"
+ },
+ {
+  "i": 3,
+  "ko": "정당·파티",
+  "id": "parti",
+  "where": "word gloss",
+  "sense": "political party; party (celebration)"
+ },
+ {
+  "i": 4,
+  "ko": "법(undang-undang)·초대하다",
+  "id": "undang",
+  "where": "word gloss",
+  "sense": "law (as in undang-undang); invite"
+ },
+ {
+  "i": 5,
+  "ko": "알아맞히다",
+  "id": "teka",
+  "where": "word gloss",
+  "sense": "guess (an answer)"
+ },
+ {
+  "i": 6,
+  "ko": "상속인·유족",
+  "id": "waris",
+  "where": "word gloss",
+  "sense": "heir; next of kin"
+ },
+ {
+  "i": 7,
+  "ko": "헛되이(sia-sia)",
+  "id": "sia",
+  "where": "word gloss",
+  "sense": "in vain (used doubled: sia-sia)"
+ },
+ {
+  "i": 8,
+  "ko": "쓰레기·아침 식사(sarapan 어근)",
+  "id": "sarap",
+  "where": "word gloss",
+  "sense": "rubbish; breakfast (root of sarapan)"
+ },
+ {
+  "i": 9,
+  "ko": "누나·언니(호칭)",
+  "id": "kak",
+  "where": "word gloss",
+  "sense": "older sister (form of address)"
+ },
+ {
+  "i": 10,
+  "ko": "맏이(친척 호칭)",
+  "id": "long",
+  "where": "word gloss",
+  "sense": "eldest one, used in kinship address (Pak Long = eldest uncle)"
+ },
+ {
+  "i": 11,
+  "ko": "편들다·기르다(입말)",
+  "id": "bela",
+  "where": "word gloss",
+  "sense": "defend, side with; (spoken Malay) raise, keep an animal or child"
+ },
+ {
+  "i": 12,
+  "ko": "한숨(keluh-kesah)·신경 쓰다(입말)",
+  "id": "kesah",
+  "where": "word gloss",
+  "sense": "sigh, complaint (in keluh-kesah); (spoken) care, mind"
+ },
+ {
+  "i": 13,
+  "ko": "다리(jambatan 어근)",
+  "id": "jambat",
+  "where": "word gloss",
+  "sense": "bridge over water (root of jambatan)"
+ },
+ {
+  "i": 14,
+  "ko": "문장·구절(경전)",
+  "id": "ayat",
+  "where": "word gloss",
+  "sense": "sentence; verse (of scripture)"
+ },
+ {
+  "i": 15,
+  "ko": "가스",
+  "id": "gas",
+  "where": "word gloss",
+  "sense": "gas"
+ },
+ {
+  "i": 16,
+  "ko": "난리·혼란(huru-hara)",
+  "id": "hara",
+  "where": "word gloss",
+  "sense": "chaos, turmoil (used in huru-hara)"
+ },
+ {
+  "i": 17,
+  "ko": "활(화살은 anak panah)",
+  "id": "panah",
+  "where": "word gloss",
+  "sense": "bow, the weapon (arrow = anak panah)"
+ },
+ {
+  "i": 18,
+  "ko": "상호 간의(timbal balik)",
+  "id": "timbal",
+  "where": "word gloss",
+  "sense": "mutual, reciprocal (in timbal balik)"
+ },
+ {
+  "i": 19,
+  "ko": "광장·마당·싸움터",
+  "id": "medan",
+  "where": "word gloss",
+  "sense": "square, open field, arena; battlefield"
+ },
+ {
+  "i": 20,
+  "ko": "부족·4분의 1",
+  "id": "suku",
+  "where": "word gloss",
+  "sense": "tribe; a quarter (1/4)"
+ },
+ {
+  "i": 21,
+  "ko": "어떻게(입말, 바른 꼴은 macam mana)",
+  "id": "macamana",
+  "where": "word gloss",
+  "sense": "how (spoken; standard spelling is macam mana)"
+ },
+ {
+  "i": 22,
+  "ko": "하다·행동(어근)·잘 팔리다",
+  "id": "laku",
+  "where": "word gloss",
+  "sense": "do, act; behaviour (root of lakukan, kelakuan); sell well"
+ },
+ {
+  "i": 23,
+  "ko": "재수 없다·불운하다",
+  "id": "sial",
+  "where": "word gloss",
+  "sense": "unlucky, ill-fated (neutral word, not a curse)"
+ },
+ {
+  "i": 24,
+  "ko": "재난·불운하다",
+  "id": "celaka",
+  "where": "word gloss",
+  "sense": "disaster, misfortune; ill-fated (neutral word, not a curse)"
+ },
+ {
+  "i": 25,
+  "ko": "속이다·바람피우다",
+  "id": "curang",
+  "where": "word gloss",
+  "sense": "cheat, be dishonest; be unfaithful to a partner"
+ },
+ {
+  "i": 26,
+  "ko": "너(가까운 사이)",
+  "id": "engkau",
+  "where": "word gloss",
+  "sense": "you (informal, to a close friend; NOT archaic)"
+ },
+ {
+  "i": 27,
+  "ko": "~인 척하다(pura-pura)",
+  "id": "pura",
+  "where": "word gloss",
+  "sense": "pretend (used doubled: pura-pura)"
+ },
+ {
+  "i": 28,
+  "ko": "명령·경고(amaran 어근)",
+  "id": "amar",
+  "where": "word gloss",
+  "sense": "command; warning (root of amaran)"
+ },
+ {
+  "i": 29,
+  "ko": "악수하다·부서(jabatan 어근)",
+  "id": "jabat",
+  "where": "word gloss",
+  "sense": "shake hands; department (root of jabatan)"
+ },
+ {
+  "i": 30,
+  "ko": "역할(peranan 어근)",
+  "id": "peran",
+  "where": "word gloss",
+  "sense": "role (root of peranan)"
+ },
+ {
+  "i": 31,
+  "ko": "배(타는 것)",
+  "id": "kapal",
+  "where": "word gloss",
+  "sense": "ship"
+ },
+ {
+  "i": 32,
+  "ko": "배(몸)",
+  "id": "perut",
+  "where": "word gloss",
+  "sense": "belly, stomach"
+ },
+ {
+  "i": 33,
+  "ko": "천(옷감)",
+  "id": "kain",
+  "where": "word gloss",
+  "sense": "cloth, fabric"
+ },
+ {
+  "i": 34,
+  "ko": "연기(불에서 나는)",
+  "id": "asap",
+  "where": "word gloss",
+  "sense": "smoke"
+ },
+ {
+  "i": 35,
+  "ko": "차(마시는 것)",
+  "id": "teh",
+  "where": "word gloss",
+  "sense": "tea"
+ },
+ {
+  "i": 36,
+  "ko": "이(치아)",
+  "id": "gigi",
+  "where": "word gloss",
+  "sense": "tooth"
+ },
+ {
+  "i": 37,
+  "ko": "밧줄·끈",
+  "id": "tali",
+  "where": "word gloss",
+  "sense": "rope, string"
+ },
+ {
+  "i": 38,
+  "ko": "전등·불빛",
+  "id": "lampu",
+  "where": "word gloss",
+  "sense": "lamp, light"
+ },
+ {
+  "i": 39,
+  "ko": "자국·전(前)·담는 통",
+  "id": "bekas",
+  "where": "word gloss",
+  "sense": "mark, trace; former, ex-; container"
+ },
+ {
+  "i": 40,
+  "ko": "(해가) 뜨다·출판되다",
+  "id": "terbit",
+  "where": "word gloss",
+  "sense": "rise (of the sun); be published"
+ },
+ {
+  "i": 41,
+  "ko": "섹시하다·부서(과)",
+  "id": "seksi",
+  "where": "word gloss",
+  "sense": "sexy; section, department"
+ },
+ {
+  "i": 42,
+  "ko": "산을 오르다·때(몸의)",
+  "id": "daki",
+  "where": "word gloss",
+  "sense": "climb a mountain; grime on the skin"
+ },
+ {
+  "i": 43,
+  "ko": "붙잡다·체포하다",
+  "id": "tangkap",
+  "where": "word gloss",
+  "sense": "catch; arrest"
+ },
+ {
+  "i": 44,
+  "ko": "때리다·~시(시각)",
+  "id": "pukul",
+  "where": "word gloss",
+  "sense": "hit, beat; o'clock"
+ },
+ {
+  "i": 45,
+  "ko": "일어난 일·사건",
+  "id": "peristiwa",
+  "where": "word gloss",
+  "sense": "event, incident (NOT a legal case)"
+ },
+ {
+  "i": 46,
+  "ko": "가로막다(halangan 어근)",
+  "id": "halang",
+  "where": "word gloss",
+  "sense": "block, obstruct (root of halangan)"
+ },
+ {
+  "i": 47,
+  "ko": "장난이 심하다·말썽부리다",
+  "id": "nakal",
+  "where": "word gloss",
+  "sense": "naughty, mischievous (adjective)"
+ },
+ {
+  "i": 48,
+  "ko": "위험 부담",
+  "id": "risiko",
+  "where": "word gloss",
+  "sense": "risk"
+ },
+ {
+  "i": 49,
+  "ko": "가져오다·가져가다",
+  "id": "membawa",
+  "where": "word gloss",
+  "sense": "bring; take, carry"
+ }
+]

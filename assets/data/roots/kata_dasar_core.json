@@ -593,12 +593,12 @@
    "rank": 22,
    "pos": "v",
    "phase": 1,
-   "ko": "가져가다·데려가다",
+   "ko": "가져오다·가져가다·데려가다",
    "family": [
     {
      "word": "membawa",
      "affix": "meN-",
-     "ko": "가져가다"
+     "ko": "가져오다·가져가다"
     },
     {
      "word": "membawakan",
@@ -3790,7 +3790,7 @@
    "rank": 1165,
    "pos": "v",
    "phase": 3,
-   "ko": "부르다",
+   "ko": "말하다·언급하다",
    "family": [
     {
      "word": "tersebut",
