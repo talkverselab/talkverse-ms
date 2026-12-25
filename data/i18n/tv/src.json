@@ -55,44 +55,44 @@
  },
  {
   "i": 9,
-  "ko": "공일오, 공이삼, 사육팔구예요.",
-  "id": "Kosong satu lima, kosong dua tiga, empat enam lapan sembilan.",
+  "ko": "공일이, 삼사오, 육팔…",
+  "id": "Kosong satu dua, tiga empat lima, enam lapan…",
   "where": "tv_01 turn 4"
  },
  {
   "i": 10,
-  "ko": "전화번호는 숫자를 하나씩 읽는다. 0 = kosong(본뜻 '비어 있다'), 1 satu, 2 dua, 3 tiga, 4 empat, 5 lima, 6 enam, 9 sembilan",
-  "id": "Kosong satu lima, kosong dua tiga, empat enam lapan sembilan.",
+  "ko": "전화번호는 숫자를 하나씩 읽는다. 0 = kosong(본뜻 '비어 있다'), 1 satu, 2 dua, 3 tiga, 4 empat, 5 lima, 6 enam",
+  "id": "Kosong satu dua, tiga empat lima, enam lapan…",
   "where": "tv_01 turn 4 note"
  },
  {
   "i": 11,
-  "ko": "잠깐만. 공일오, 공이삼… 사육칠?",
-  "id": "Sekejap. Kosong satu lima, kosong dua tiga… empat enam tujuh?",
+  "ko": "잠깐만. 공일이, 삼사오… 육칠?",
+  "id": "Sekejap. Kosong satu dua, tiga empat lima… enam tujuh?",
   "where": "tv_01 turn 5"
  },
  {
   "i": 12,
   "ko": "sekejap = 잠깐",
-  "id": "Sekejap. Kosong satu lima, kosong dua tiga… empat enam tujuh?",
+  "id": "Sekejap. Kosong satu dua, tiga empat lima… enam tujuh?",
   "where": "tv_01 turn 5 note"
  },
  {
   "i": 13,
-  "ko": "칠이 아니에요, 아저씨. 사육팔구예요.",
-  "id": "Bukan tujuh, Pak Cik. Empat enam lapan sembilan.",
+  "ko": "칠이 아니에요, 아저씨. 육팔이에요. 나머지 둘은 제 화면 보세요.",
+  "id": "Bukan tujuh, Pak Cik. Enam lapan. Dua lagi, tengok skrin saya.",
   "where": "tv_01 turn 6"
  },
  {
   "i": 14,
-  "ko": "알았어요. 사, 육, 팔, 구. 이제 맞아요?",
-  "id": "Okey. Empat, enam, lapan, sembilan. Dah betul?",
+  "ko": "알았어요. 육, 팔… 그리고 화면에 있는 두 개. 이제 맞아요?",
+  "id": "Okey. Enam, lapan… dan dua nombor di skrin. Dah betul?",
   "where": "tv_01 turn 7"
  },
  {
   "i": 15,
-  "ko": "betul = 맞다",
-  "id": "Okey. Empat, enam, lapan, sembilan. Dah betul?",
+  "ko": "betul = 맞다. dan = 그리고",
+  "id": "Okey. Enam, lapan… dan dua nombor di skrin. Dah betul?",
   "where": "tv_01 turn 7 note"
  },
  {
@@ -127,7 +127,7 @@
  },
  {
   "i": 21,
-  "ko": "sampai = ~까지, je = ~만·뿐",
+  "ko": "sampai = ~까지, sembilan = 9, je = ~만·뿐",
   "id": "Tak ramai. Tingkat satu sampai tingkat sembilan je.",
   "where": "tv_01 turn 11 note"
  },
@@ -1696,5 +1696,11 @@
   "ko": "takkan(= tak akan) = ~하지 않을 것이다",
   "id": "Saya takkan lambat. Ini bukan makan biasa.",
   "where": "tv_10 turn 14 note"
+ },
+ {
+  "i": 283,
+  "ko": "dua lagi = 두 개 더. tengok = 보다, skrin = 화면",
+  "id": "Bukan tujuh, Pak Cik. Enam lapan. Dua lagi, tengok skrin saya.",
+  "where": "tv_01 turn 6 note"
  }
 ]

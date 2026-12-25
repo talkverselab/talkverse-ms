@@ -65,10 +65,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Kosong satu lima, kosong dua tiga, empat enam lapan sembilan.",
-   "rd": "꼬송 사뚜 리마, 꼬송 두아 띠가, 음빳 에남 라빤 슴빌란.",
-   "ko": "공일오, 공이삼, 사육팔구예요.",
-   "note": "전화번호는 숫자를 하나씩 읽는다. 0 = kosong(본뜻 '비어 있다'), 1 satu, 2 dua, 3 tiga, 4 empat, 5 lima, 6 enam, 9 sembilan",
+   "id": "Kosong satu dua, tiga empat lima, enam lapan…",
+   "rd": "꼬송 사뚜 두아, 띠가 음빳 리마, 에남 라빤…",
+   "ko": "공일이, 삼사오, 육팔…",
+   "note": "전화번호는 숫자를 하나씩 읽는다. 0 = kosong(본뜻 '비어 있다'), 1 satu, 2 dua, 3 tiga, 4 empat, 5 lima, 6 enam",
    "emotion": "calm",
    "tags": [],
    "lemmas": []
@@ -76,9 +76,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Sekejap. Kosong satu lima, kosong dua tiga… empat enam tujuh?",
-   "rd": "스끄잡. 꼬송 사뚜 리마, 꼬송 두아 띠가… 음빳 에남 뚜주흐?",
-   "ko": "잠깐만. 공일오, 공이삼… 사육칠?",
+   "id": "Sekejap. Kosong satu dua, tiga empat lima… enam tujuh?",
+   "rd": "스끄잡. 꼬송 사뚜 두아, 띠가 음빳 리마… 에남 뚜주흐?",
+   "ko": "잠깐만. 공일이, 삼사오… 육칠?",
    "note": "sekejap = 잠깐",
    "emotion": "confused",
    "tags": [],
@@ -87,20 +87,21 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Bukan tujuh, Pak Cik. Empat enam lapan sembilan.",
-   "rd": "부깐 뚜주흐, 빡 찍. 음빳 에남 라빤 슴빌란.",
-   "ko": "칠이 아니에요, 아저씨. 사육팔구예요.",
+   "id": "Bukan tujuh, Pak Cik. Enam lapan. Dua lagi, tengok skrin saya.",
+   "rd": "부깐 뚜주흐, 빡 찍. 에남 라빤. 두아 라기, 뜽옥 스끄린 사야.",
+   "ko": "칠이 아니에요, 아저씨. 육팔이에요. 나머지 둘은 제 화면 보세요.",
    "emotion": "patient",
    "tags": [],
-   "lemmas": []
+   "lemmas": [],
+   "note": "dua lagi = 두 개 더. tengok = 보다, skrin = 화면"
   },
   {
    "num": 7,
    "speaker": "B",
-   "id": "Okey. Empat, enam, lapan, sembilan. Dah betul?",
-   "rd": "오께이. 음빳, 에남, 라빤, 슴빌란. 다흐 브뚤?",
-   "ko": "알았어요. 사, 육, 팔, 구. 이제 맞아요?",
-   "note": "betul = 맞다",
+   "id": "Okey. Enam, lapan… dan dua nombor di skrin. Dah betul?",
+   "rd": "오께이. 에남, 라빤… 단 두아 놈보르 디 스끄린. 다흐 브뚤?",
+   "ko": "알았어요. 육, 팔… 그리고 화면에 있는 두 개. 이제 맞아요?",
+   "note": "betul = 맞다. dan = 그리고",
    "emotion": "careful",
    "tags": [],
    "lemmas": []
@@ -142,7 +143,7 @@
    "id": "Tak ramai. Tingkat satu sampai tingkat sembilan je.",
    "rd": "딱 라마이. 띵깟 사뚜 삼빠이 띵깟 슴빌란 제.",
    "ko": "많지 않아요. 1층부터 9층까지뿐이에요.",
-   "note": "sampai = ~까지, je = ~만·뿐",
+   "note": "sampai = ~까지, sembilan = 9, je = ~만·뿐",
    "emotion": "casual",
    "tags": [],
    "lemmas": []
