@@ -9,7 +9,7 @@
  "scene": "미니버스 안. 반대 방향으로 가는 걸 알았는데 기사가 안 세워 준다",
  "speakers": {
   "A": "{name}",
-  "B": "Pemandu"
+  "B": "Pak Cik Zainal"
  },
  "register": "polite",
  "twist": 4,
@@ -255,5 +255,8 @@
    "emotion": "amused"
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "genders": {
+  "B": "male"
+ }
 }

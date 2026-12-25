@@ -10,7 +10,7 @@
  "speakers": {
   "A": "{name}",
   "B": "Hafiz",
-  "C": "Peniaga",
+  "C": "Aina",
   "D": "Pak Cik Hamid"
  },
  "register": "casual",
@@ -200,5 +200,10 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "genders": {
+  "B": "male",
+  "C": "female",
+  "D": "male"
+ }
 }

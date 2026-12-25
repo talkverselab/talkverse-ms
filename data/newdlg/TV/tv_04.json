@@ -9,7 +9,7 @@
  "scene": "아침, 길가 찻집 노점. 떼 따릭 한 잔 값을 50링깃짜리 지폐로 낸다.",
  "speakers": {
   "A": "{name}",
-  "B": "Peniaga"
+  "B": "Mak Cik Zaiton"
  },
  "register": "polite",
  "twist": 12,
@@ -180,5 +180,8 @@
    "lemmas": []
   }
  ],
- "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/",
+ "genders": {
+  "B": "female"
+ }
 }

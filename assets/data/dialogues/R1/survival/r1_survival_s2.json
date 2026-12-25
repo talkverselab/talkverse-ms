@@ -9,7 +9,7 @@
  "scene": "기차역 안내 창구. 여권이 없어졌다고 뛰어왔는데…",
  "speakers": {
   "A": "{name}",
-  "B": "Pegawai"
+  "B": "Faizal"
  },
  "register": "polite",
  "twist": 5,
@@ -260,5 +260,8 @@
    "emotion": "amused"
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "genders": {
+  "B": "male"
+ }
 }

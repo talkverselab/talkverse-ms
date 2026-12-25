@@ -9,7 +9,7 @@
  "scene": "전통 시장에서 값을 흥정하는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Peniaga"
+  "B": "Mak Cik Salmah"
  },
  "register": "casual",
  "kick": "사십오 링깃을 불렀는데 사십 링깃에 주더니, 기분 좋아진 내가 두 장을 사게 만드는 게 상인의 진짜 수",
@@ -546,5 +546,8 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "genders": {
+  "B": "female"
+ }
 }

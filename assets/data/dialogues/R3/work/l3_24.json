@@ -9,7 +9,7 @@
  "scene": "새 직장 첫날 옆자리 동료와 나누는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Rakan sekerja"
+  "B": "Suraya"
  },
  "register": "casual",
  "kick": "무서운 팀장 소문을 털어놓은 상대가 바로 그 팀장님",
@@ -551,5 +551,8 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "genders": {
+  "B": "female"
+ }
 }

@@ -9,7 +9,7 @@
  "scene": "Grab 오토바이 기사와 길이 막혀 나누는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Pemandu"
+  "B": "Azlan"
  },
  "register": "casual",
  "kick": "목숨 걸고 샛길을 돌아 나왔더니 아까 그 신호등, 다만 맨 앞줄이다",
@@ -561,5 +561,8 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "genders": {
+  "B": "male"
+ }
 }
