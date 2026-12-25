@@ -22,7 +22,7 @@
  ],
  "expressions": [
   "Hutang",
-  "Bila nak dibayar?",
+  "tak payah bayar",
   "Lupa"
  ],
  "region": "R2",
@@ -107,7 +107,7 @@
    "id": "Masa konsert, lima puluh ringgit",
    "rd": "마사 꼰스르뜨, 리마 뿔루흐 링깃",
    "ko": "콘서트 때, 오십 링깃",
-   "note": "konser = 콘서트",
+   "note": "konsert = 콘서트",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [

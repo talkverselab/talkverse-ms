@@ -272,7 +272,7 @@
    "id": "Setiap kali aku kerja, dia duduk atas laptop.",
    "rd": "스띠압 깔리 아꾸 끄르자, 디아 두둑 아따스 랍똡.",
    "ko": "일할 때마다 노트북 위에 앉아.",
-   "note": "duduk di laptop = 노트북에 앉다",
+   "note": "duduk atas laptop = 노트북에 앉다",
    "emotion": "laughing",
    "tags": [],
    "lemmas": [
@@ -400,7 +400,7 @@
    "id": "Esok kalau ada apa-apa, tanya aku dulu ya.",
    "rd": "에속 깔라우 아다 아빠-아빠, 따냐 아꾸 둘루 야.",
    "ko": "다음엔 뭐 있으면 바로 나한테 물어.",
-   "note": "tanya dulu = 먼저 묻다",
+   "note": "tanya … dulu = 먼저 묻다",
    "emotion": "warm",
    "tags": [],
    "lemmas": [

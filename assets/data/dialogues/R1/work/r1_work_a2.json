@@ -24,7 +24,7 @@
  "expressions": [
   "masih di pejabat",
   "ada teman wanita",
-  "salah sambung",
+  "Matilah saya",
   "cakap apa"
  ],
  "region": "R1",
@@ -119,7 +119,7 @@
    "id": "Eh, tu nombor Puan Bos, kan?",
    "rd": "에, 뚜 놈보르 뿌안 보스, 깐?",
    "ko": "어, 그거 사장님 번호잖아요?",
-   "note": "bukan = 아니다(명사 부정)",
+   "note": "nombor = 번호 · kan? = ~잖아요?",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a2_2.jpg",
    "lemmas": [
@@ -142,7 +142,7 @@
    "id": "Alamak! Tak! Saya cakap sayang kat Puan Bos!",
    "rd": "알라막! 딱! 사야 짜깝 사양 깟 뿌안 보스!",
    "ko": "아이고! 아니! 사장님한테 자기야라고 했어요!",
-   "note": "salah sambung = 잘못 건 전화",
+   "note": "cakap = 말하다 · kat = ~에게(입말)",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a2_3.jpg",
    "lemmas": [

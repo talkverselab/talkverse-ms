@@ -24,7 +24,7 @@
  "expressions": [
   "Seandainya",
   "Tak pernah kusangka",
-  "Berjanji"
+  "Bukan kebetulan"
  ],
  "region": "R4",
  "turns": [
@@ -34,7 +34,7 @@
    "id": "Esok kita rasmi jadi suami isteri, masih tak percaya.",
    "rd": "에속 끼따 라스미 자디 수아미 이스뜨리, 마시흐 딱 쁘르짜야.",
    "ko": "내일이면 정식 부부인데, 아직 안 믿겨.",
-   "note": "resmi = 정식으로",
+   "note": "rasmi = 정식으로",
    "emotion": "moved",
    "tags": [],
    "lemmas": [

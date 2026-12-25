@@ -45,4 +45,28 @@ void main() {
     UiLang.setForTest('en', const {'(일이) 일어나다': '(event) to happen'});
     expect(shortGloss('(일이) 일어나다'), '(event) to happen');
   });
+
+  test('끝난 뒤 보이는 표현과 「말 = 뜻」 메모의 말이 그 회화·그 줄에 있다(상대역 판까지, 2026-12-26)', () {
+    String n(String x) => ' ${x.toLowerCase().replaceAll(RegExp(r"[^a-z0-9{}']+"), ' ').trim()} ';
+    bool has(String e, String line) => e.split(RegExp(r'…|/')).map(n).where((p) => p.trim().isNotEmpty).every((p) => n(line).contains(p.trimRight()));
+    final bad = <String>[];
+    for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.json') && f.path.contains('/R'))) {
+      final m = json.decode(f.readAsStringSync()) as Map;
+      final sw = ((m['swap'] as Map?)?['turns'] as Map?) ?? const {};
+      for (final turns in [
+        (m['turns'] as List).cast<Map>(),
+        [for (final t in (m['turns'] as List).cast<Map>()) {...t, ...?(sw['${t['num']}'] as Map?)}],
+      ]) {
+        for (final e in (m['expressions'] as List).cast<String>()) {
+          if (!turns.any((t) => has(e, '${t['id']}'))) bad.add('${m['id']} 표현 $e');
+        }
+        for (final t in turns) {
+          final note = '${t['note'] ?? ''}';
+          final k = RegExp(r"^([A-Za-z][A-Za-z '…]*?) = ").firstMatch(note)?[1]; // 붙임표로 접사를 가른 설명은 보지 않는다
+          if (k != null && !n(k.replaceAll('…', ' ')).trim().split(' ').every(n('${t['id']}').contains)) bad.add('${m['id']}#${t['num']} 메모 $note | ${t['id']}');
+        }
+      }
+    }
+    expect(bad, isEmpty);
+  });
 }

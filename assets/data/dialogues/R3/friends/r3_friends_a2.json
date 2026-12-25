@@ -22,7 +22,7 @@
  ],
  "expressions": [
   "Modal",
-  "Untung",
+  "Untungnya",
   "Fikir-fikir dulu"
  ],
  "region": "R3",
@@ -65,7 +65,7 @@
    "id": "Kau cakap macam tu setiap tahun lah.",
    "rd": "까우 짜깝 마짬 뚜 스띠압 따훈 라흐.",
    "ko": "너 매년 그렇게 말하잖아.",
-   "note": "tiap tahun = 매년",
+   "note": "setiap tahun = 매년",
    "emotion": "curious",
    "tags": [],
    "lemmas": [

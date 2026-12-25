@@ -52,6 +52,7 @@ class UiLang {
   static Map<String, String> _ui = const {}; // 화면 문구 묶음에만 있는 번역(뜻풀이에 덮이기 전) — [trUi]
   static List<(RegExp, String)> _t = const [];
   static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「저」= Low / I, 「금」= Fri / gold)
+  static final _lead0 = RegExp(r'^([^\p{L}\p{N}「(\[<]+\s)(.+)$', unicode: true, dotAll: true);
   static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
@@ -273,6 +274,9 @@ class UiLang {
     final h2 = trimmed.length != ko.length ? _s[trimmed] : null;
     if (h2 != null) {
       out = ko.replaceFirst(trimmed, h2);
+    } else if (_lead0.firstMatch(trimmed) case final l? when _s[l[2]!] != null) {
+      // 「💡 메모」 — 뒤 글이 통째로 표에 있으면 틀(「{0}어」)보다 먼저 쓴다. 틀에 먼저 걸리면 「드디 Wörter」처럼 깨진다(12-26)
+      out = ko.replaceFirst(trimmed, '${l[1]}${_s[l[2]!]}');
     } else {
       for (final (re, tpl) in _t) {
         final mm = re.firstMatch(ko);

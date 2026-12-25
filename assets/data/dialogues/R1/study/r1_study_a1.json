@@ -26,7 +26,7 @@
  "expressions": [
   "Terima kasih",
   "Aku belanja",
-  "Maksudnya",
+  "setiap hari",
   "tanpa"
  ],
  "region": "R1",
@@ -60,7 +60,7 @@
    "id": "Terima kasih! Aku belajar setiap hari.",
    "rd": "뜨리마 까시흐! 아꾸 블라자르 스띠압 하리.",
    "ko": "고마워! 나 매일 공부해.",
-   "note": "tiap hari = 매일",
+   "note": "setiap hari = 매일",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a1_1.jpg",
    "lemmas": [
@@ -154,7 +154,7 @@
    "id": "Kepala?! Hahaha! Kelapa lah!",
    "rd": "끄빨라?! 하하하! 끌라빠 라흐!",
    "ko": "머리?! 하하하! 코코넛이지!",
-   "note": "maksudnya = ~라는 뜻이지",
+   "note": "kelapa = 코코넛",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a1_3.jpg",
    "lemmas": [

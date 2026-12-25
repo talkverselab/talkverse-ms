@@ -25,7 +25,7 @@
  "expressions": [
   "Kiri, Pak Cik!",
   "Ke mana?",
-  "kena turun",
+  "salah naik bas",
   "Jom"
  ],
  "keep": [
@@ -232,7 +232,7 @@
    "id": "Mereka pun salah naik bas, saya pun.",
    "rd": "므르까 뿐 살라흐 나익 바스, 사야 뿐.",
    "ko": "저 사람들도 잘못 탔고, 저도요.",
-   "note": "dan = 그리고",
+   "note": "salah naik bas = 버스를 잘못 타다 · pun = ~도",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s3_4.jpg",
    "lemmas": [

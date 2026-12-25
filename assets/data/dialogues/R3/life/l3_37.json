@@ -14,7 +14,7 @@
  "register": "casual",
  "kick": "목숨 걸고 샛길을 돌아 나왔더니 아까 그 신호등, 다만 맨 앞줄이다",
  "expressions": [
-  "langsung tak bergerak",
+  "tak bergerak langsung",
   "Jem teruk",
   "jalan tikus",
   "pakai tali pinggang keledar",
@@ -23,7 +23,7 @@
  ],
  "expression_notes": [
   {
-   "id": "langsung tak bergerak",
+   "id": "tak bergerak langsung",
    "ko": "전혀 안 움직인다 — sama sekali 로 '전혀'를 강조할 때"
   },
   {

@@ -15,7 +15,7 @@
  "kick": "치우라던 빨간 신발의 주인이 바로 공지를 올린 Mak Cik Rosnah 본인.",
  "expressions": [
   "Saya faham",
-  "bukan milik saya",
+  "bukan saya punya",
   "agar tidak salah"
  ],
  "expression_notes": [
@@ -24,7 +24,7 @@
    "ko": "알겠습니다 — 공지나 설명을 이해했다고 정중히 답할 때"
   },
   {
-   "id": "bukan milik saya",
+   "id": "bukan saya punya",
    "ko": "제 것이 아니에요 — 물건 주인이 내가 아니라고 밝힐 때"
   },
   {

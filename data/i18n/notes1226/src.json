@@ -1,0 +1,102 @@
+[
+ {
+  "i": 0,
+  "ko": "setiap hari = 매일",
+  "where": "dialogue note"
+ },
+ {
+  "i": 1,
+  "ko": "konsert = 콘서트",
+  "where": "dialogue note"
+ },
+ {
+  "i": 2,
+  "ko": "balik = 돌아가다",
+  "where": "dialogue note"
+ },
+ {
+  "i": 3,
+  "ko": "lepas = 넘다",
+  "where": "dialogue note"
+ },
+ {
+  "i": 4,
+  "ko": "macam mana = 어떻게",
+  "where": "dialogue note"
+ },
+ {
+  "i": 5,
+  "ko": "duduk atas laptop = 노트북에 앉다",
+  "where": "dialogue note"
+ },
+ {
+  "i": 6,
+  "ko": "tanya … dulu = 먼저 묻다",
+  "where": "dialogue note"
+ },
+ {
+  "i": 7,
+  "ko": "setiap tahun = 매년",
+  "where": "dialogue note"
+ },
+ {
+  "i": 8,
+  "ko": "tauke = 주인",
+  "where": "dialogue note"
+ },
+ {
+  "i": 9,
+  "ko": "rasmi = 정식으로",
+  "where": "dialogue note"
+ },
+ {
+  "i": 10,
+  "ko": "pedas = 맵다",
+  "where": "dialogue note"
+ },
+ {
+  "i": 11,
+  "ko": "semalam = 어제 · belum = 아직 ~않다",
+  "where": "dialogue note"
+ },
+ {
+  "i": 12,
+  "ko": "kelapa = 코코넛",
+  "where": "dialogue note"
+ },
+ {
+  "i": 13,
+  "ko": "jadi tontonan = 구경거리가 되다",
+  "where": "dialogue note"
+ },
+ {
+  "i": 14,
+  "ko": "cikgu peribadi = 개인 선생님",
+  "where": "dialogue note"
+ },
+ {
+  "i": 15,
+  "ko": "bayar = (돈을) 내다",
+  "where": "dialogue note"
+ },
+ {
+  "i": 16,
+  "ko": "salah naik bas = 버스를 잘못 타다 · pun = ~도",
+  "where": "dialogue note"
+ },
+ {
+  "i": 17,
+  "ko": "nombor = 번호 · kan? = ~잖아요?",
+  "where": "dialogue note"
+ },
+ {
+  "i": 18,
+  "ko": "cakap = 말하다 · kat = ~에게(입말)",
+  "where": "dialogue note"
+ },
+ {
+  "i": 19,
+  "ko": "kesilapan = 실수 · segera = 바로",
+  "where": "dialogue note"
+ }
+]

@@ -21,9 +21,9 @@
   "life"
  ],
  "expressions": [
-  "yang pedas",
+  "pedas",
   "Terima kasih",
-  "seperti anak saya",
+  "Seperti anak sendiri",
   "baik sekali"
  ],
  "region": "R1",
@@ -62,7 +62,7 @@
    "id": "Nasi goreng pedas satu, Mak Cik.",
    "rd": "나시 고렝 뻬다스 사뚜, 막 찍.",
    "ko": "나시고렝 매운 거 하나요, 아주머니.",
-   "note": "yang = ~한 것",
+   "note": "pedas = 맵다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a3_1.jpg",
    "lemmas": [
@@ -207,7 +207,7 @@
    "id": "Eh, tapi semalam belum bayar lagi tau!",
    "rd": "에, 따삐 스말람 블룸 바야르 라기 따우!",
    "ko": "어, 근데 어제 거는 아직 안 냈잖아!",
-   "note": "di- = ~되다(수동)",
+   "note": "semalam = 어제 · belum = 아직 ~않다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a3_4.jpg",
    "lemmas": [

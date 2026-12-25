@@ -36,7 +36,7 @@ def main():
         s, t, cw, empty, han, ph, todo = {}, {}, {}, 0, 0, 0, 0
         # 묶음 = 뜻풀이 조각들 + 필수 회화(data/i18n/tv/src.json ↔ tv/out/<코드>.json, 12-25) + 문화 점검·상대역 판(data/i18n/edit1225, 같은 꼴) + 고친 낱말 뜻(words1226 · 가른 뜻 words1226b · 이름 든 문장 names1226 · 굳은 말 words1226c)
         pairs = [(json.loads(c.read_text(encoding='utf-8')), d / c.name) for c in sorted((ROOT / 'data/i18n/content_chunks').glob('*.json'))]
-        for x in ('tv', 'edit1225', 'words1226', 'words1226b', 'names1226', 'words1226c'):
+        for x in ('tv', 'edit1225', 'words1226', 'words1226b', 'names1226', 'words1226c', 'notes1226'):
             tv = ROOT / f'data/i18n/{x}/src.json'
             if tv.exists():
                 pairs.append((json.loads(tv.read_text(encoding='utf-8')), ROOT / f'data/i18n/{x}/out' / f'{d.name}.json'))
@@ -57,6 +57,8 @@ def main():
                     t[ko.replace('{name}', '{0}')] = tr.replace('{name}', '{0}')  # 같은 틀이면 나중 묶음이 이긴다
                 else:
                     s[ko] = tr
+        for n in json.loads((ROOT / 'data/i18n/note_lead.json').read_text(encoding='utf-8')):  # 깔린 앱(빌드 14까지)은 「💡 메모」를 틀에 먼저 걸어 깨뜨린다 → 그림 글자째 열쇠로도 싣는다(12-26)
+            if n in s: s['💡 ' + n] = '💡 ' + s[n]
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': [[k, v] for k, v in t.items()], 'c': cw}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(cw)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · 아직 안 온 묶음 {todo}문장 · {f.stat().st_size // 1024}KB')

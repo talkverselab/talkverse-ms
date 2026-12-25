@@ -14,7 +14,7 @@
  "register": "casual",
  "kick": "「친구」라고 소개했는데, 할머니는 벌써 새 손주 후보로 보고 계셨다.",
  "expressions": [
-  "berkumpul di rumah Nenek",
+  "berkumpul kat rumah Nenek",
   "Ingatkan",
   "Mari sini, Dik",
   "berkenalan dulu",
@@ -22,7 +22,7 @@
  ],
  "expression_notes": [
   {
-   "id": "berkumpul di rumah Nenek",
+   "id": "berkumpul kat rumah Nenek",
    "ko": "할머니(할아버지) 댁에 모이다 — 명절에 온 가족이 모인다고 할 때"
   },
   {
