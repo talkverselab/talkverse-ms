@@ -76,10 +76,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Fikir je? Bila kau akan basuh?",
-   "rd": "피끼르 제? 빌라 까우 아깐 바수흐?",
+   "id": "Fikir je? Bila kau nak basuh?",
+   "rd": "피끼르 제? 빌라 까우 낙 바수흐?",
    "ko": "생각만? 언제 씻을 건데?",
-   "note": "akan + 동사 = ~할 것이다. bila = 언제",
+   "note": "nak + 동사 = ~하려고 하다(입말에서 앞일을 말할 때 흔히 쓴다). bila = 언제",
    "emotion": "annoyed",
    "tags": [],
    "lemmas": []
@@ -92,7 +92,8 @@
    "ko": "내일 씻을 거야. 아니면 모레.",
    "emotion": "carefree",
    "tags": [],
-   "lemmas": []
+   "lemmas": [],
+   "note": "akan + 동사 = ~할 것이다. lusa = 모레"
   },
   {
    "num": 7,
@@ -141,9 +142,9 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Bagus! Akhirnya kau akan basuh pinggan!",
-   "rd": "바구스! 악히르냐 까우 아깐 바수흐 삥간!",
-   "ko": "좋아! 드디어 설거지하는구나!",
+   "id": "Bagus! Akhirnya kau nak basuh pinggan juga!",
+   "rd": "바구스! 악히르냐 까우 낙 바수흐 삥간 주가!",
+   "ko": "좋아! 드디어 설거지하려는구나!",
    "note": "akhirnya = 드디어",
    "emotion": "hopeful",
    "tags": [],
@@ -163,9 +164,9 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Tak ada! Semua pinggan belum basuh!",
-   "rd": "딱 아다! 스무아 삥간 블룸 바수흐!",
-   "ko": "없어! 접시 전부 아직 안 씻었다고!",
+   "id": "Tak ada! Semua pinggan kau belum basuh!",
+   "rd": "딱 아다! 스무아 삥간 까우 블룸 바수흐!",
+   "ko": "없어! 접시 전부 네가 아직 안 씻었잖아!",
    "emotion": "furious",
    "tags": [],
    "lemmas": []
@@ -181,5 +182,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
 }

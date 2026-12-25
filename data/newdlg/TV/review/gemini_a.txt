@@ -1,0 +1,123 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 줄별 검수 (고칠 것이 있는 줄만)
+1편
+1번: Pak Cik Hamid: Awak orang baru, ya? Tinggal di tingkat berapa? — kan도 쓰지만, 이웃이 다정하게 확인하는 입말에선 ya가 더 자연스럽다.
+4번: Saya: Kosong satu lima, kosong dua tiga, empat enam lapan sembilan. — 구어 대사에는 Saya나 Aku 같은 화자 표기를 쓰는 편이 자연스럽다.
+9번: Pak Cik Hamid: Alamak, pak cik tersalah hantar ke group penduduk blok ni. — '잘못 보냈다'는 뜻에는 terhantar보다 tersalah hantar가 훨씬 자연스럽다.
+13번: Saya: Belum, mak cik. Maaf, telefon saya asyik bunyi je ni. — asyik berbunyi보다 asyik bunyi가 입말에 가깝다.
+2편
+2번: Saya: Pukul tujuh setengah pagi. Aku dah beli tiket. — 2편 전체가 Aku 반말 톤인데 2번만 Saya로 시작해 톤이 엇갈린다.
+8번: Saya: Sampai pukul tujuh suku. Bas gerak pukul tujuh setengah. — jalan도 쓰지만 출발한다는 입말로는 gerak이 더 자연스럽다.
+12번: Saya: Hah? Malam? Aku ingat pukul tujuh setengah pagi! — 역시 Aku로 통일하는 편이 자연스럽다.
+3편
+13번: Nadia: Semalam?! Isnin, Selasa… alamak, aku salah kira! — 인도네시아어 꼴 주의: salah kira도 쓰이지만, 말레이시아 입말에서는 salah anggar나 tersilap kira가 더 자연스럽다. (5편은 인도네시아어 꼴이 거의 없고, 전체에서 가장 눈에 띄는 건 3편 13번·4편 14번의 화법/어휘 뉘앙스 정도다.)
+4편
+1번: Saya: Mak cik, teh tarik satu. Berapa? — 화자 표기 통일.
+2번: Peniaga: Tiga ringgit lima puluh sen, dik. — 요즘 KL 길가 노점 기준 2.50링깃은 꽤 싸고, 3.50링깃 안팎이 더 현실적이다.
+6번: Peniaga: Bakinya empat puluh enam ringgit lima puluh sen. — 50.00 - 3.50 = 46.50링깃으로 계산 수정.
+8번: Peniaga: Ada enam ringgit je. Baki lagi empat puluh ringgit lima puluh sen. — 46.50 - 6.00 = 40.50링깃으로 맞춰야 앞뒤가 맞는다.
+10번: Peniaga: Adik ambil kuih je lah. Lima puluh sen sebiji. — kuih 한 개는 satu보다 sebiji가 자연스럽다.
+12번: Peniaga: Lapan puluh satu biji kuih. Mak cik bungkus sekarang! — 40.50 ÷ 0.50 = 81개는 맞지만, 개수를 셀 때 biji를 붙여야 한다.
+14번: Peniaga: Kongsi dengan kawan. Adik ada lapan puluh orang kawan, kan? — kongsi는 입말에서 다소 거칠거나 상업적일 수 있어 bahagi나 kongsi-kongsi가 부드럽다.
+5편
+1번: Amir: Tahun depan aku nak beli rumah. Harga sejuta ringgit. — satu juta도 틀리진 않지만, se- 규칙을 가르치는 편이라면 sejuta가 훨씬 자연스럽다.
+2번: Saya: Sejuta? Gaji kau berapa sebulan? — 1번과 맞춰 Sejuta로 통일.
+8번: Saya: Seratus sebulan… sejuta tu sepuluh ribu bulan! — 1·2번과 맞춰 sejuta로 통일.
+2. 말레이시아 현실·지정 항목 확인
+1편 4·6·7번 (전화번호 끊어 읽기 & 015-023 4689): 한 자리씩 kosong, lapan으로 읽는 방식은 매우 자연스럽다. 015는 가상/특수 대역 느낌이라 실제 개인 번호로 잘 안 쓰이므로 "없는 번호 예시"라는 맥락에 오히려 잘 맞는다.
+1편 9·10번 (group vs kumpulan): 실생활에서는 group이 압도적이다. kumpulan으로 바꾸면 교과서처럼 딱딱해진다.
+2편 8번 (jalan vs bertolak): bertolak은 안내 방송/시간표 문어체이고, 회화에서는 jalan이나 gerak이 자연스럽다.
+2편 2·4·6·8번 (setengah, suku, tiga suku): 모두 실제 쓰는 표현이다. 다만 초보자는 enam tiga suku를 듣고 바로 6시 45분으로 환산하기 어려울 수 있다.
+3편 9·10번 (lapang vs free): 친구 사이엔 free가 훨씬 흔하다. lapang은 약간 점잖거나 나이 든 층·문어체 느낌이 난다.
+4편 값·잔돈·kuih: 요즘 KL 노점 기준 떼 따릭 2.50링깃은 꽤 저렴한 편(3.00~4.00링깃대가 흔함), kuih 50센은 아직도 간혹 보이지만 60~80센도 많다. 50링깃을 내고 잔돈이 없어 kuih로 떠넘기는 전개는 아주 현실적이다.
+5편 금액·satu juta vs sejuta: KL 젊은 직장인 월급 3,500링깃, 방세 800링깃, 차 8만 링깃, 집 100만 링깃은 현실감 있다. se- 학습 편이라면 sejuta가 자연스럽다.
+5편 인도네시아어 꼴: 눈에 띄는 인도네시아어 혼입은 없다.
+3. 초급 학습자용 쉬운 대안
+terhantar → tersalah hantar (실수로 보냄)
+asyik berbunyi → asyik bunyi (계속 울림)
+baki → duit baki 또는 lebihan (거스름돈)
+kongsi → bahagi (나눠 가지다)
+4. 반전 평가
+5편 모두 "생활 밀착형 과장"이라 말레이시아 사람에게도 꽤 웃긴 편이다. 특히 1편(이웃 6명이 3층에 매복)과 5편(백만 링깃 꿈꾸다 떼 따릭 구걸)의 타율이 높고, 4편은 잔돈 핑계로 과자 폭탄 맞는 현실 공감 때문에 피식할 만하다.
+5. 수정본 (말레이어만, 줄 번호 유지)
+1편
+Pak Cik Hamid: Awak orang baru, ya? Tinggal di tingkat berapa?
+Saya: Ya, pak cik. Saya di tingkat tujuh, unit nombor lapan.
+Pak Cik Hamid: Bagus. Bagi nombor telefon awak, pak cik simpan.
+Saya: Kosong satu lima, kosong dua tiga, empat enam lapan sembilan.
+Pak Cik Hamid: Sekejap. Kosong satu lima, kosong dua tiga… empat enam tujuh?
+Saya: Bukan tujuh, pak cik. Empat enam lapan sembilan.
+Pak Cik Hamid: Okey. Empat, enam, lapan, sembilan. Dah betul?
+Saya: Betul. Pak cik dah simpan nombor saya?
+Pak Cik Hamid: Alamak, pak cik tersalah hantar ke group penduduk blok ni.
+Saya: Group blok? Dalam group tu ada berapa orang?
+Pak Cik Hamid: Tak ramai. Tingkat satu sampai tingkat sembilan je.
+Mak Cik Rosnah: Helo, Alex? Ini mak cik dari tingkat tiga. Dah makan?
+Saya: Belum, mak cik. Maaf, telefon saya asyik bunyi je ni.
+Pak Cik Hamid: Tingkat dua, tingkat empat, tingkat lima… semua dah simpan nombor awak.
+Mak Cik Rosnah: Turun ke tingkat tiga sekarang. Enam orang jiran tengah tunggu awak.
+2편
+Ayu: Bas kita ke Melaka esok pukul berapa?
+Saya: Pukul tujuh setengah pagi. Aku dah beli tiket.
+Ayu: Awalnya! Jadi kita kena bangun pukul berapa?
+Saya: Bangun pukul enam pagi. Keluar rumah pukul enam suku.
+Ayu: Pukul enam suku? Aku nak mandi lama sikit.
+Saya: Tak boleh. LRT kita pukul enam tiga suku.
+Ayu: Okey, okey. Sampai stesen bas pukul berapa?
+Saya: Sampai pukul tujuh suku. Bas gerak pukul tujuh setengah.
+Ayu: Bagus. Bagi aku tengok tiket tu sekejap.
+Saya: Nah. Pukul tujuh setengah, kan?
+Ayu: Ya, pukul tujuh setengah… malam. Bukan pagi.
+Saya: Hah? Malam? Aku ingat pukul tujuh setengah pagi!
+Ayu: Jadi kita bangun pukul enam pagi untuk apa?
+Saya: Sarapan pagi, makan tengah hari, minum petang… lepas tu baru naik bas?
+Ayu: Tak nak. Aku tidur sampai pukul lima petang.
+3편
+Nadia: Hari ini hari apa? Rabu, kan?
+Saya: Ya, hari ini Rabu. Kenapa kau tanya?
+Nadia: Hari jadi Ayu hari Jumaat. Lusa!
+Saya: Lusa? Esok Khamis, lusa Jumaat… betul!
+Nadia: Esok kita beli kek. Lusa kita buat kejutan.
+Saya: Sabtu dan Ahad kita buat apa?
+Nadia: Sabtu kita makan kek lagi. Ahad kita rehat.
+Ayu: Hai! Sembang pasal apa tu?
+Nadia: Tak ada apa-apa! Ayu, lusa kau lapang tak?
+Ayu: Lusa? Hari Jumaat aku lapang. Kenapa?
+Saya: Sebab hari Jumaat tu… hari jadi kau, kan?
+Ayu: Hari jadi aku hari Selasa. Semalam.
+Nadia: Semalam?! Isnin, Selasa… alamak, aku salah kira!
+Ayu: Tak apa. Esok beli kek, lusa aku makan.
+Saya: Betul ke kau tak marah?
+Ayu: Tak. Tapi tahun depan hari jadi aku seminggu. Isnin sampai Ahad.
+4편
+Saya: Mak cik, teh tarik satu. Berapa?
+Peniaga: Tiga ringgit lima puluh sen, dik.
+Saya: Murahnya! Nah, lima puluh ringgit.
+Peniaga: Alamak, lima puluh ringgit? Mak cik tak ada duit kecil.
+Saya: Saya pun tak ada duit kecil. Macam mana ni?
+Peniaga: Bakinya empat puluh enam ringgit lima puluh sen.
+Saya: Mak cik ada berapa ringgit sekarang?
+Peniaga: Ada enam ringgit je. Baki lagi empat puluh ringgit lima puluh sen.
+Saya: Jadi macam mana dengan baki saya?
+Peniaga: Adik ambil kuih je lah. Lima puluh sen sebiji.
+Saya: Empat puluh ringgit lima puluh sen… tu berapa kuih?
+Peniaga: Lapan puluh satu biji kuih. Mak cik bungkus sekarang!
+Saya: Lapan puluh satu?! Saya nak minum teh je!
+Peniaga: Bahagi dengan kawan. Adik ada lapan puluh orang kawan, kan?
+5편
+Amir: Tahun depan aku nak beli rumah. Harga sejuta ringgit.
+Saya: Sejuta? Gaji kau berapa sebulan?
+Amir: Tiga ribu lima ratus ringgit.
+Saya: Sewa bilik kau pula berapa?
+Amir: Lapan ratus ringgit sebulan. Makan pula seribu.
+Saya: Jadi kau simpan berapa setiap bulan?
+Amir: Lebih kurang seratus ringgit. Kadang-kadang lima puluh.
+Saya: Seratus sebulan… sejuta tu sepuluh ribu bulan!
+Amir: Sepuluh ribu bulan tu berapa tahun?
+Saya: Lapan ratus tahun lebih. Kau sabar je lah.
+Amir: Tak apa. Aku beli kereta dulu. Lapan puluh ribu je.
+Saya: Sekarang dalam dompet kau ada berapa?
+Amir: Dua puluh ringgit. Eh, tunggu… dua ringgit.
+Saya: Dua ringgit? Tadi juta, sekarang dua ringgit?
+Amir: Ya. Jadi… kau belanja aku teh tarik, boleh?

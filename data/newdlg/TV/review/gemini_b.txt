@@ -1,0 +1,141 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 자연스러움 검수 및 수정 (고칠 것이 있는 줄만)
+6편 · 호칭 필수 회화
+6-6: Cuba lah! → Cubalah! (접미사 -lah는 붙여 쓰는 것이 표준 말레이어 철자입니다.)
+6-7: Mak Cik, jus mangga ni berapa? → Mak Cik, jus mangga ni berapa ringgit? (야시장에서는 보통 끝을 berapa?보다 berapa ringgit?이나 berapa ni?로 닫는 편이 자연스럽습니다.)
+6-8: Saya baru dua puluh lima tahun! → Saya baru dua puluh lima tahun tau! 또는 Umur saya baru dua puluh lima! (발끈하는 말투라 tau나 나이 언급이 들어가면 훨씬 살아납니다.)
+6-10: Untuk awak, enam. → Untuk awak, enam ringgit. (입말에서 금액 단위 ringgit을 생략하면 뚝 끊겨 들립니다.)
+6-12: Abang, satay ni berapa? → Abang, satay ni berapa cucuk? 또는 Abang, satay ni berapa ringgit? (사테는 꼬치 수나 가격 기준을 붙여야 자연스럽습니다.)
+6-13: Pak cik dah enam puluh tahun, dik! → Pak cik dah enam puluh, dik! (나이 말할 때 tahun을 빼는 쪽이 입말에 가깝습니다.)
+6-14: Tapi Abang nampak muda sangat! → Tapi Abang nampak muda sangatlah! 또는 Tapi Abang nampak muda betul! (칭찬할 때 강조어 -lah나 betul을 얹는 편이 자연스럽습니다.)
+6-15: lebih dua cucuk satay → tambah dua cucuk satay 또는 lebih dua cucuk lagi (어순·표현 모두 어색해 아래 2번에서 자세히 다룹니다.)
+6-16: jus tu percuma! → jus tu free! 또는 jus tu percuma je! (야시장 상인 입말로는 free나 percuma je가 훨씬 자연스럽습니다.)
+7편 · 나와 너 필수 회화
+7-3: Jadi aku tak ikut lah… → Jadi aku tak ikutlah… (-lah 붙여 쓰기.)
+7-4: Kalau macam tu, kita pergi sama-sama! → Kalau macam tu, jom kita pergi sama-sama! (메시지에서 같이 가자고 할 때 jom이 붙어야 자연스럽습니다.)
+7-6: Ya lah. Kami tiga orang, campur kau, jadi kita. → Yalah. Kami bertiga, campur kau, jadilah kita. (세 명을 묶을 때 bertiga가 자연스럽고 jadilah로 맺는 편이 매끄럽습니다.)
+7-12: Dengan orang istimewa, saya cakap "awak". → Dengan crush / orang yang spesial, saya pakai "awak". (아래 2번에서 성별 중립 대안과 함께 설명합니다.)
+7-13: Orang istimewa? → Orang yang spesial? (글말 느낌을 줄이고 성별 중립을 유지합니다.)
+7-14: Kita je. → Kita berdua je. (둘만 남았다는 반전이 더 선명해집니다.)
+8편 · 세는 말 필수 회화
+8-6: dua batang sosej → dua ketul sosej 또는 dua cucuk sosej (소시지는 모양·조리에 따라 ketul이나 cucuk이 자연스럽고 batang은 어색합니다.)
+8-7: Sosej aku?! → Sosej aku?! (문법은 맞으나 Sosej aku tu?!로 하면 지적 느낌이 살아납니다.)
+8-12: bawa sebuah kerusi → bawa satu kerusi (의자 같은 일상 물건은 입말에서 sebuah보다 satu가 훨씬 자연스럽습니다.)
+8-15: Kau tinggal lah dengan lapan ekor kucing tu. → Kau tinggallah dengan lapan ekor kucing tu. (-lah 붙여 쓰기.)
+9편 · 때를 나타내는 말 필수 회화
+9-5: Bila kau akan basuh? → Bila kau nak basuh? (일상 독촉에는 akan보다 nak이 자연스럽습니다.)
+9-6: Aku akan basuh esok. Atau lusa. → Esoklah aku basuh. Atau lusa. (미래 계획·미루기는 akan보다 nak이나 nanti가 자연스럽습니다.)
+9-8: sebiji cawan → sebiji gelas 또는 secawan (컵·잔은 sebiji보다 secawan이나 sebiji gelas가 자연스럽습니다.)
+9-9: dan akan basuh setiap hari! → dan nak basuh setiap hari! (습관·의지 표현에는 akan보다 nak이 자연스럽습니다.)
+9-11: Akhirnya kau akan basuh pinggan! → Akhirnya kau basuh juga pinggan! (곧 할 것 같을 때 akan보다 juga가 자연스럽습니다.)
+9-13: Semua pinggan belum basuh! → Semua pinggan belum dibasuh lagi! 또는 Semua pinggan belum berbasuh! (아래 2번에서 상세 검토.)
+9-14: makan terus dari periuk → makan terus dari periuk (의미는 통하나 makan direct dari periuk이나 makan terus dari kuali가 입말에 가깝습니다.)
+10편 · 부정 필수 회화
+10-5: Ini bukan temu janji. → Ini bukan date. (아래 2번에서 상세 검토.)
+10-6: Bukan temu janji. → Bukan date.
+10-7: Awak bukan teman istimewa saya. → Awak bukan yang istimewa buat saya. (성별 중립·구어화.)
+10-8: Kalau bukan temu janji → Kalau bukan date
+10-10: bukan temu janji. → bukan date.
+10-11: Belum temu janji. → Belum date lagi.
+10-12: belum jadi teman istimewa awak? → belum jadi yang istimewa untuk awak?
+10-14: Saya tak akan lambat. → Saya takkan lambat. (구어 축약 takkan이 자연스럽고, bukan makan biasa는 bukan sesi makan biasa가 매끄럽습니다.)
+2. 말레이시아 현실·지정 항목 점검 및 인도네시아어 흔적
+6편 10번(망고 주스 5링깃): 요즘 쿠알라룸푸르 야시장 기준으로 5~7링깃 선이라 그럴듯합니다. 바가지 느낌을 주려면 enam 대신 enam ringgit으로 닫는 편이 좋습니다.
+6편 15번(lebih dua cucuk satay & Pandai awak!): 어순이 어색합니다. lebih는 보통 수량 뒤에 오거나(dua cucuk lebih) tambah dua cucuk처럼 씁니다. Pandai awak!는 아주 틀리진 않으나 13번에서 dik을 썼다면 Pandai adik ni!가 호칭 일관성과 친근감 면에서 훨씬 자연스럽습니다.
+7편 12·13번(orang istimewa): 친구끼리 톡에서 쓰기엔 딱딱한 글말입니다. 성별 중립 대안으로는 orang yang spesial이나 orang paling dekat이 무난합니다.
+9편 13번(Semua pinggan belum basuh): 학습 목적의 의도는 이해되지만, 원어민 귀에는 문장이 덜 끝난 것처럼 들립니다. 입말로 살리려면 belum berbasuh 또는 belum dibasuh lagi 쪽이 안전합니다.
+9편 5·6·9·11번(akan): 친구 사이 입말에서 akan을 네 번 연달아 쓰면 번역투·교과서투처럼 들립니다. 5·6·9는 nak/nanti로 바꾸고, 11번이나 9번 중 한 곳에만 akan을 남기는 타협안이 좋습니다(아래 수정판에서는 9번에 akan을 살려 뒀습니다).
+10편 5·6·8·10·11번(temu janji): 젊은 층의 '데이트'는 date(또는 dating)가 압도적으로 자연스럽습니다. temu janji는 병원·치과 예약이나 공식 미팅 냄새가 납니다.
+10편 7·12번(teman istimewa): 역시 문어체·인도네시아어권 냄새가 납니다. 성별 중립 대안으로는 yang istimewa 또는 orang istimewa(말레이시아에선 teman lelaki/wanita로 성별이 갈리므로 yang istimewa가 깔끔합니다).
+인도네시아어 꼴 점검: 전반적으로 말레이시아 말레이어 축에 있으나, temu janji 반복(10편), teman istimewa (10편), campur (7편·구어 혼용), lebih dua cucuk (6편) 등이 섞여 어색함을 키웁니다.
+3. 초급(A1~A2) 어휘 쉬운 대안
+peniaga → kakak/abang jual tu 또는 orang jual tu
+akhirnya → akhirnya 유지 가능하나 lepas ni / dah nak도 병기 추천
+maksudnya → maknanya
+salah faham → salah sangka (대화 맥락에 따라 jangan salah faham은 관용구로 그대로 두어도 무방)
+4. 편별 반전·설렘 평가
+6편: 막판에 주스 상인이 adik으로 부르면 공짜라고 치고 들어오는 반전이 야시장 분위기랑 잘 맞고 웃깁니다.
+7편: Kita berdua je.로 닫히는 결말은 초급 회화치고 설렘 포인트가 확실합니다.
+8편: 고양이 8마리 증식과 이사 선언은 무난하게 웃기지만 중반(5마리→8마리) 전개가 조금 빠릅니다.
+9편: 냄비째 먹겠다는 마지막 줄이 생활 개그로 꽤 웃깁니다.
+10편: takkan lambat으로 받아치는 마무리에서 설렘이 살짝 살아납니다.
+5. 수정판 (말레이어만 · 줄 번호 유지)
+6편
+Hafiz, macam mana nak panggil orang di sini?
+Senang je. Lelaki lebih tua, panggil abang.
+Kalau perempuan lebih tua?
+Panggil kakak. Kalau lebih muda, panggil adik.
+Kalau jauh lebih tua, macam mak ayah kita?
+Panggil pak cik atau mak cik. Cubalah!
+Okey. Mak Cik, jus mangga ni berapa ringgit?
+Mak cik? Umur saya baru dua puluh lima tau!
+Alamak! Maaf, Kak. Maaf sangat, Kakak!
+Hmm. Jus mangga lima ringgit. Untuk awak, enam ringgit.
+Haha! Kalau tak pasti, panggil encik atau puan je.
+Okey, aku cuba lagi. Abang, satay ni berapa ringgit?
+Abang? Pak cik dah enam puluh, dik!
+Tapi Abang nampak muda sangatlah!
+Pandai adik ni! Nah, tambah dua cucuk satay. Percuma!
+Eh! Panggil saya adik, jus tu free!
+7편
+Nadia, hujung minggu ni kau buat apa?
+Kami nak tengok wayang. Aku, Ayu dan Sofea.
+Kami? Jadi aku tak ikutlah…
+Eh, kau nak ikut? Kalau macam tu, jom kita pergi sama-sama!
+Kita? Maksudnya aku pun ikut?
+Yalah. Kami bertiga, campur kau, jadilah kita.
+Okey! Kita jumpa pukul berapa?
+Sekejap… Ayu dan Sofea kata mereka tak jadi pergi.
+Jadi sekarang "kita" tu siapa?
+Kita tu… awak dan saya je.
+Kejap. Kenapa tiba-tiba "awak" dan "saya"?
+Dengan kawan, aku cakap "kau". Dengan orang yang spesial, saya pakai "awak".
+Orang yang spesial? Aku… eh, saya… eh…
+Haha! Jumpa pukul lapan, awak. Jangan ajak orang lain. Kita berdua je.
+8편
+Kenapa ada seekor kucing di depan pintu?
+Aku bagi dia sekeping roti tadi. Seekor je!
+Seekor? Cuba kira lagi. Tu dua ekor.
+Eh, dua ekor? Tadi seekor je, betul!
+Kau bagi apa lagi selain roti?
+Sebiji telur dan dua ketul sosej.
+Sosej aku tu?! Sekarang dah ada lima ekor kucing!
+Seekor lagi tengah tidur atas sehelai baju kau.
+Baju baru aku! Suruh semua kucing tu keluar!
+Tak boleh. Ada dua orang budak tengah main dengan kucing.
+Dua orang budak? Anak siapa pula tu?
+Anak jiran. Mak mereka pun datang, bawa satu kerusi.
+Jadi rumah kita ada tiga orang tetamu dan lima ekor kucing?
+Bukan lima. Lapan ekor. Mak kucing tu bawa tiga ekor anak.
+Okey, aku pindah. Kau tinggallah dengan lapan ekor kucing tu.
+9편
+Amir, kau dah basuh pinggan?
+Belum. Nanti aku basuh.
+Semalam pun kau kata "nanti". Sekarang kau tengah buat apa?
+Aku tengah rehat. Tengah fikir pasal pinggan tu.
+Fikir je? Bila kau nak basuh?
+Esoklah aku basuh. Atau lusa.
+Kau pernah basuh pinggan tak di rumah ni?
+Pernah! Aku pernah basuh secawan. Tahun lepas.
+Secawan? Aku dah basuh, tengah basuh, dan akan basuh setiap hari!
+Sabar. Tengok, aku dah bangun. Aku tengah jalan ke dapur.
+Bagus! Akhirnya kau basuh juga pinggan!
+Belum. Aku lapar. Pinggan bersih ada lagi tak?
+Tak ada! Semua pinggan belum dibasuh lagi!
+Tak apa. Aku pernah makan terus dari periuk.
+10편
+Alex, malam ni awak sibuk tak?
+Tak sibuk. Malam ni saya tak ada kelas.
+Jom makan satay. Tapi jangan salah faham, ya.
+Salah faham? Maksud awak apa?
+Ini bukan date. Makan biasa je.
+Oh. Bukan date. Saya tak salah faham.
+Bagus. Awak bukan yang istimewa buat saya. Kita kawan je.
+Okey. Kalau bukan date, saya tak nak pergi.
+Eh, jangan! Jangan cakap macam tu!
+Kenapa? Awak kata ini bukan date.
+Bukan… maksud saya, belum. Belum date lagi.
+Jadi saya belum jadi yang istimewa untuk awak?
+Belum. Tapi… jangan lambat malam ni, ya.
+Saya takkan lambat. Ini bukan sesi makan biasa.

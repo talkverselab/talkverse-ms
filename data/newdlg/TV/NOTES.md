@@ -1,8 +1,8 @@
 # 말레이어 필수 회화 10편 (2026-12-21, Fable 하위 에이전트 작성 · 초안)
 
 uk 전달 `READY/RELAY_tv_from_ko_20261221.md`. 말레이어앱에는 필수 회화가 한 편도 없었으므로 10편 모두 새로 썼다.
-아티팩트: https://claude.ai/artifact/Eo4SnKzVrduUu1mJfJVXEG (`python3 tools/tv_artifact.py <폴더>` 로 다시 만든다)
-서버 올림·태그 읽는 앱 코드·빌드·번역·음성·그림 요청은 하지 않음(사용자가 말할 때까지). 제미나이 검수 못 함(말레이어에 배정된 크롬 창 없음).
+아티팩트(검수 반영판): https://claude.ai/artifact/GwbYQDLve7Y2PZGkovCqMq (처음 판 Eo4SnKzVrduUu1mJfJVXEG 는 다른 계정 것이라 더 못 고침) (`python3 tools/tv_artifact.py <폴더>` 로 다시 만든다)
+서버 올림·태그 읽는 앱 코드·빌드·번역·음성·그림 요청은 하지 않음(사용자가 말할 때까지). **12-25 제미나이 검수 끝**(M6 9226 창, 5편씩 두 건). 프롬프트 만들기와 답 판단은 claude-opus-5-6 — 고침 54건 반영·27건 받지 않음(까닭은 `review/decision_*.json`), 새로 쓴 편 없음. 주요 고침: 떼 따릭 RM3.50 으로 계산 줄 맞춤, sejuta, tersalah hantar, temu janji → date, akan 겹침을 nak 으로, -lah 붙여쓰기, 6편 한국어 뜻의 언니·형님 → 카칵·아방.
 
 | 편 | 주제 | 고른 까닭 | 줄 | 반전 |
 |---|---|---|---|---|

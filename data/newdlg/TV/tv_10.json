@@ -75,10 +75,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Ini bukan temu janji. Makan biasa je.",
-   "rd": "이니 부깐 뜨무 잔지. 마깐 비아사 제.",
+   "id": "Ini bukan date. Makan biasa je.",
+   "rd": "이니 부깐 다뜨. 마깐 비아사 제.",
    "ko": "이건 데이트가 아니에요. 그냥 밥 먹는 거예요.",
-   "note": "bukan + 명사 = ~이 아니다. temu janji = 만날 약속·데이트",
+   "note": "bukan + 명사 = ~이 아니다. date = 데이트(영어에서 온 입말). temu janji 는 병원 예약 같은 공식 약속에도 쓰는 말",
    "emotion": "flustered",
    "tags": [],
    "lemmas": []
@@ -86,8 +86,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Oh. Bukan temu janji. Saya tak salah faham.",
-   "rd": "오. 부깐 뜨무 잔지. 사야 딱 살라흐 파함.",
+   "id": "Oh. Bukan date. Saya tak salah faham.",
+   "rd": "오. 부깐 다뜨. 사야 딱 살라흐 파함.",
    "ko": "아. 데이트가 아니군요. 오해 안 해요.",
    "emotion": "calm",
    "tags": [],
@@ -107,8 +107,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Okey. Kalau bukan temu janji, saya tak nak pergi.",
-   "rd": "오께이. 깔라우 부깐 뜨무 잔지, 사야 딱 낙 쁘르기.",
+   "id": "Okey. Kalau bukan date, saya tak nak pergi.",
+   "rd": "오께이. 깔라우 부깐 다뜨, 사야 딱 낙 쁘르기.",
    "ko": "알겠어요. 데이트가 아니면 저는 안 갈래요.",
    "note": "tak nak = 하고 싶지 않다",
    "emotion": "playful",
@@ -128,8 +128,8 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Kenapa? Awak kata ini bukan temu janji.",
-   "rd": "끄나빠? 아왁 까따 이니 부깐 뜨무 잔지.",
+   "id": "Kenapa? Awak kata ini bukan date.",
+   "rd": "끄나빠? 아왁 까따 이니 부깐 다뜨.",
    "ko": "왜요? 데이트가 아니라면서요.",
    "emotion": "teasing",
    "tags": [],
@@ -138,8 +138,8 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Bukan… maksud saya, belum. Belum temu janji.",
-   "rd": "부깐… 막숫 사야, 블룸. 블룸 뜨무 잔지.",
+   "id": "Bukan… maksud saya, belum. Belum date lagi.",
+   "rd": "부깐… 막숫 사야, 블룸. 블룸 다뜨 라기.",
    "ko": "아니… 제 말은, 아직요. 아직은 데이트가 아니에요.",
    "note": "belum = 아직 아니다 — 앞으로 그렇게 될 수 있다는 뜻이 남는다. bukan·tak 은 그냥 아니다",
    "emotion": "blushing",
@@ -170,13 +170,14 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Saya tak akan lambat. Ini bukan makan biasa.",
-   "rd": "사야 딱 아깐 람밧. 이니 부깐 마깐 비아사.",
+   "id": "Saya takkan lambat. Ini bukan makan biasa.",
+   "rd": "사야 딱깐 람밧. 이니 부깐 마깐 비아사.",
    "ko": "안 늦을게요. 이건 그냥 밥이 아니니까요.",
-   "note": "tak akan = ~하지 않을 것이다",
+   "note": "takkan(= tak akan) = ~하지 않을 것이다",
    "emotion": "warm",
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
 }

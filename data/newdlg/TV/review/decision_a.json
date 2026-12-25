@@ -1,0 +1,166 @@
+{
+ "edits": [
+  {
+   "ep": "tv_01",
+   "num": 9,
+   "field": "id",
+   "new": "Alamak. Pak cik tersalah hantar ke group penduduk blok ni."
+  },
+  {
+   "ep": "tv_01",
+   "num": 9,
+   "field": "note",
+   "new": "alamak = 아이고·이런. tersalah hantar = 실수로 잘못 보내다(ter- = 실수로, salah = 잘못, hantar = 보내다)"
+  },
+  {
+   "ep": "tv_04",
+   "num": 2,
+   "field": "id",
+   "new": "Tiga ringgit lima puluh sen, dik."
+  },
+  {
+   "ep": "tv_04",
+   "num": 2,
+   "field": "ko",
+   "new": "3링깃 50센이에요."
+  },
+  {
+   "ep": "tv_04",
+   "num": 6,
+   "field": "id",
+   "new": "Bakinya empat puluh enam ringgit lima puluh sen."
+  },
+  {
+   "ep": "tv_04",
+   "num": 6,
+   "field": "ko",
+   "new": "거스름돈이 46링깃 50센인데."
+  },
+  {
+   "ep": "tv_04",
+   "num": 8,
+   "field": "id",
+   "new": "Ada enam ringgit je. Baki lagi empat puluh ringgit lima puluh sen."
+  },
+  {
+   "ep": "tv_04",
+   "num": 8,
+   "field": "ko",
+   "new": "6링깃밖에 없어요. 아직 40링깃 50센이 남네."
+  },
+  {
+   "ep": "tv_04",
+   "num": 11,
+   "field": "id",
+   "new": "Empat puluh ringgit lima puluh sen… tu berapa biji kuih?"
+  },
+  {
+   "ep": "tv_04",
+   "num": 11,
+   "field": "note",
+   "new": "biji = ~개(과자·과일처럼 작은 것을 세는 말). berapa biji = 몇 개"
+  },
+  {
+   "ep": "tv_04",
+   "num": 12,
+   "field": "id",
+   "new": "Lapan puluh satu biji kuih. Mak cik bungkus sekarang!"
+  },
+  {
+   "ep": "tv_05",
+   "num": 0,
+   "field": "topic_why",
+   "new": "월급·집세·물건값은 전부 ratus·ribu 로 말한다. 1 이 앞에 오면 se- 가 붙는다(seratus, seribu, sejuta)."
+  },
+  {
+   "ep": "tv_05",
+   "num": 0,
+   "field": "goal",
+   "new": "Must-know big numbers: puluh, ratus, ribu, juta; sepuluh, seratus, seribu, sejuta; gaji, sewa, sebulan"
+  },
+  {
+   "ep": "tv_05",
+   "num": 1,
+   "field": "id",
+   "new": "Tahun depan aku nak beli rumah. Harga sejuta ringgit."
+  },
+  {
+   "ep": "tv_05",
+   "num": 1,
+   "field": "note",
+   "new": "juta = 백만 단위, sejuta = 1,000,000(se- = 하나). harga = 값"
+  },
+  {
+   "ep": "tv_05",
+   "num": 2,
+   "field": "id",
+   "new": "Sejuta? Gaji kau berapa sebulan?"
+  },
+  {
+   "ep": "tv_05",
+   "num": 5,
+   "field": "note",
+   "new": "seribu = 1,000. 1 은 se- 로 붙여 쓴다: sepuluh 10, seratus 100, seribu 1,000, sejuta 1,000,000"
+  },
+  {
+   "ep": "tv_05",
+   "num": 8,
+   "field": "id",
+   "new": "Seratus sebulan… sejuta tu sepuluh ribu bulan!"
+  },
+  {
+   "ep": "tv_05",
+   "num": 14,
+   "field": "id",
+   "new": "Dua ringgit? Tadi sejuta, sekarang dua ringgit?"
+  }
+ ],
+ "rejected": [
+  {
+   "where": "전체 화자 표기(tv_01 4, tv_02 2·12, tv_04 1 등)",
+   "why": "「나:」는 화자 표기일 뿐 대사가 아니다. tv_02 의 대사는 이미 aku 로 통일돼 있다."
+  },
+  {
+   "where": "전체 Pak Cik·Mak Cik 소문자화, {name} → Alex",
+   "why": "상대를 부를 때는 대문자가 맞고, 자기를 가리킬 때만 소문자로 쓰는 지금 원고의 구분이 옳다. {name} 은 학습자 이름이 들어갈 자리라 그대로 둔다."
+  },
+  {
+   "where": "tv_01 1",
+   "why": "kan? 도 확인하는 입말로 자연스럽다. ya? 로 바꿀 까닭이 약하다."
+  },
+  {
+   "where": "tv_01 13",
+   "why": "asyik berbunyi 는 맞고 자연스러운 말이다. 초급에는 ber- 가 붙은 온전한 동사 꼴이 낫다."
+  },
+  {
+   "where": "tv_02 8",
+   "why": "제미나이도 jalan 이 회화에서 자연스럽다고 했다. gerak 으로 바꿀 필요가 없고 jalan 이 초급에 더 쉽다."
+  },
+  {
+   "where": "tv_02 6 (tiga suku 가 어렵다)",
+   "why": "tiga suku 는 이 편에서 외우게 할 말이고 note 에 45분 풀이가 있다."
+  },
+  {
+   "where": "tv_03 9·10",
+   "why": "free 가 흔한 것은 맞지만 lapang 도 친구 사이에 쓰는 말이고 말레이어 낱말로 배울 값어치가 있다. 제미나이의 수정본도 lapang 을 그대로 두었다."
+  },
+  {
+   "where": "tv_03 13",
+   "why": "salah kira 는 '잘못 세다'로 맞는 말레이어이며 인도네시아어 꼴이 아니다. salah anggar 는 '어림을 잘못하다'라 요일을 잘못 센 장면과 어긋난다. 제미나이의 수정본도 그대로 두었다."
+  },
+  {
+   "where": "tv_04 10",
+   "why": "lima puluh sen satu 는 노점에서 흔히 쓰는 말이고, 목표 문형 berapa satu 와 짝이 된다. biji 는 11·12번에서 익히게 했다."
+  },
+  {
+   "where": "tv_04 14",
+   "why": "kongsi dengan kawan 은 '친구와 나눠 먹다'의 가장 자연스러운 말로 거칠지 않다. bahagi 는 '몫을 나누다' 쪽이라 덜 맞는다."
+  },
+  {
+   "where": "tv_04 baki → duit baki·lebihan",
+   "why": "baki 는 이 편의 목표 낱말이고 거스름돈을 가리키는 일상어다. lebihan 은 '남은 것·초과분'이라 덜 맞는다."
+  }
+ ],
+ "rewrite": [],
+ "summary": "1편은 terhantar 를 tersalah hantar 로 고치고, 5편은 satu juta 를 sejuta 로 통일해 se- 규칙과 맞췄다(14번 juta 와 goal·topic_why·note 포함). 4편은 떼 따릭 값을 3링깃 50센으로 올려 거스름돈 46.50, 가진 돈 6, 남은 돈 40.50 으로 이어 맞췄고(과자 81개는 그대로), 과자를 세는 말 biji 를 넣었다. 2·3편은 고칠 것이 없고, 새로 써야 할 편도 없다."
+}

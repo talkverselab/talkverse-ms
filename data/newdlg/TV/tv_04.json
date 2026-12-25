@@ -43,9 +43,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Dua ringgit lima puluh sen, dik.",
-   "rd": "두아 링깃 리마 뿔루흐 슨, 딕.",
-   "ko": "2링깃 50센이에요.",
+   "id": "Tiga ringgit lima puluh sen, dik.",
+   "rd": "띠가 링깃 리마 뿔루흐 슨, 딕.",
+   "ko": "3링깃 50센이에요.",
    "note": "1 ringgit(RM) = 100 sen. lima puluh = 50. dik(adik) = 손아랫사람을 부르는 말",
    "emotion": "friendly",
    "tags": [],
@@ -87,9 +87,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Bakinya empat puluh tujuh ringgit lima puluh sen.",
-   "rd": "바끼냐 음빳 뿔루흐 뚜주흐 링깃 리마 뿔루흐 슨.",
-   "ko": "거스름돈이 47링깃 50센인데.",
+   "id": "Bakinya empat puluh enam ringgit lima puluh sen.",
+   "rd": "바끼냐 음빳 뿔루흐 에남 링깃 리마 뿔루흐 슨.",
+   "ko": "거스름돈이 46링깃 50센인데.",
    "note": "baki = 거스름돈·나머지",
    "emotion": "thinking",
    "tags": [],
@@ -108,9 +108,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Ada tujuh ringgit je. Baki lagi empat puluh ringgit lima puluh sen.",
-   "rd": "아다 뚜주흐 링깃 제. 바끼 라기 음빳 뿔루흐 링깃 리마 뿔루흐 슨.",
-   "ko": "7링깃밖에 없어요. 아직 40링깃 50센이 남네.",
+   "id": "Ada enam ringgit je. Baki lagi empat puluh ringgit lima puluh sen.",
+   "rd": "아다 에남 링깃 제. 바끼 라기 음빳 뿔루흐 링깃 리마 뿔루흐 슨.",
+   "ko": "6링깃밖에 없어요. 아직 40링깃 50센이 남네.",
    "emotion": "apologetic",
    "tags": [],
    "lemmas": []
@@ -139,18 +139,19 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Empat puluh ringgit lima puluh sen… tu berapa kuih?",
-   "rd": "음빳 뿔루흐 링깃 리마 뿔루흐 슨… 뚜 브라빠 꾸이흐?",
+   "id": "Empat puluh ringgit lima puluh sen… tu berapa biji kuih?",
+   "rd": "음빳 뿔루흐 링깃 리마 뿔루흐 슨… 뚜 브라빠 비지 꾸이흐?",
    "ko": "40링깃 50센이면… 과자가 몇 개예요?",
    "emotion": "uneasy",
    "tags": [],
-   "lemmas": []
+   "lemmas": [],
+   "note": "biji = ~개(과자·과일처럼 작은 것을 세는 말). berapa biji = 몇 개"
   },
   {
    "num": 12,
    "speaker": "B",
-   "id": "Lapan puluh satu kuih. Mak cik bungkus sekarang!",
-   "rd": "라빤 뿔루흐 사뚜 꾸이흐. 막 찍 붕꾸스 스까랑!",
+   "id": "Lapan puluh satu biji kuih. Mak cik bungkus sekarang!",
+   "rd": "라빤 뿔루흐 사뚜 비지 꾸이흐. 막 찍 붕꾸스 스까랑!",
    "ko": "과자 여든한 개. 아줌마가 지금 싸 줄게!",
    "note": "bungkus = 포장하다",
    "emotion": "cheerful",
@@ -178,5 +179,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
 }

@@ -54,8 +54,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Kami? Jadi aku tak ikut lah…",
-   "rd": "까미? 자디 아꾸 딱 이꿋 라흐…",
+   "id": "Kami? Jadi aku tak ikutlah…",
+   "rd": "까미? 자디 아꾸 딱 이꿋라흐…",
    "ko": "'까미'? 그럼 난 못 끼는 거네…",
    "note": "ikut = 따라가다·끼다",
    "emotion": "sad",
@@ -65,10 +65,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Eh, kau nak ikut? Kalau macam tu, kita pergi sama-sama!",
-   "rd": "에, 까우 낙 이꿋? 깔라우 마짬 뚜, 끼따 쁘르기 사마-사마!",
+   "id": "Eh, kau nak ikut? Kalau macam tu, jom kita pergi sama-sama!",
+   "rd": "에, 까우 낙 이꿋? 깔라우 마짬 뚜, 좀 끼따 쁘르기 사마-사마!",
    "ko": "어, 너도 갈래? 그러면 우리 같이 가자!",
-   "note": "kita = 우리(듣는 사람도 넣어서)",
+   "note": "kita = 우리(듣는 사람도 넣어서). jom = 가자·하자",
    "emotion": "bright",
    "tags": [],
    "lemmas": []
@@ -87,10 +87,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Ya lah. Kami tiga orang, campur kau, jadi kita.",
-   "rd": "야 라흐. 까미 띠가 오랑, 짬뿌르 까우, 자디 끼따.",
-   "ko": "그럼. 우리(kami) 세 명에 너를 더하면 우리(kita)가 돼.",
-   "note": "campur = 더하다·섞다",
+   "id": "Yalah. Kami bertiga, campur kau, jadi kita.",
+   "rd": "얄라흐. 까미 브르띠가, 짬뿌르 까우, 자디 끼따.",
+   "ko": "그럼. 우리(kami) 셋에 너를 더하면 우리(kita)가 돼.",
+   "note": "bertiga = 셋이서. campur = 더하다·섞다",
    "emotion": "playful",
    "tags": [],
    "lemmas": []
@@ -172,13 +172,14 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Haha! Jumpa pukul lapan, awak. Jangan ajak orang lain. Kita je.",
-   "rd": "하하! 줌빠 뿌꿀 라빤, 아왁. 장안 아작 오랑 라인. 끼따 제.",
-   "ko": "하하! 여덟 시에 봐요. 다른 사람 부르지 말고. 우리끼리만.",
-   "note": "ajak = 같이 하자고 부르다",
+   "id": "Haha! Jumpa pukul lapan, awak. Jangan ajak orang lain. Kita berdua je.",
+   "rd": "하하! 줌빠 뿌꿀 라빤, 아왁. 장안 아작 오랑 라인. 끼따 브르두아 제.",
+   "ko": "하하! 여덟 시에 봐요. 다른 사람 부르지 말고. 우리 둘이서만.",
+   "note": "ajak = 같이 하자고 부르다. berdua = 둘이서",
    "emotion": "teasing",
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
 }

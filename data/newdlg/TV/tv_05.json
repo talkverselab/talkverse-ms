@@ -23,8 +23,8 @@
  ],
  "expressions": [],
  "region": "R1",
- "goal": "Must-know big numbers: puluh, ratus, ribu, juta; sepuluh, seratus, seribu; gaji, sewa, sebulan",
- "topic_why": "월급·집세·물건값은 전부 ratus·ribu 로 말한다. 1 이 앞에 오면 se- 가 붙는다(seratus, seribu).",
+ "goal": "Must-know big numbers: puluh, ratus, ribu, juta; sepuluh, seratus, seribu, sejuta; gaji, sewa, sebulan",
+ "topic_why": "월급·집세·물건값은 전부 ratus·ribu 로 말한다. 1 이 앞에 오면 se- 가 붙는다(seratus, seribu, sejuta).",
  "series": "토크버스 필수 회화",
  "written_by": "fable",
  "draft": true,
@@ -32,10 +32,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Tahun depan aku nak beli rumah. Harga satu juta ringgit.",
-   "rd": "따훈 드빤 아꾸 낙 블리 루마흐. 하르가 사뚜 주따 링깃.",
+   "id": "Tahun depan aku nak beli rumah. Harga sejuta ringgit.",
+   "rd": "따훈 드빤 아꾸 낙 블리 루마흐. 하르가 스주따 링깃.",
    "ko": "내년에 집 살 거야. 값은 백만 링깃.",
-   "note": "juta = 백만. harga = 값",
+   "note": "juta = 백만 단위, sejuta = 1,000,000(se- = 하나). harga = 값",
    "emotion": "dreamy",
    "tags": [],
    "lemmas": []
@@ -43,8 +43,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Satu juta? Gaji kau berapa sebulan?",
-   "rd": "사뚜 주따? 가지 까우 브라빠 스불란?",
+   "id": "Sejuta? Gaji kau berapa sebulan?",
+   "rd": "스주따? 가지 까우 브라빠 스불란?",
    "ko": "백만? 너 한 달 월급이 얼만데?",
    "note": "gaji = 월급. sebulan = 한 달에",
    "emotion": "doubtful",
@@ -79,7 +79,7 @@
    "id": "Lapan ratus ringgit sebulan. Makan pula seribu.",
    "rd": "라빤 라뚜스 링깃 스불란. 마깐 뿔라 스리부.",
    "ko": "한 달에 8백 링깃. 밥값은 또 천.",
-   "note": "seribu = 1,000. 1 은 se- 로 붙여 쓴다: sepuluh 10, seratus 100, seribu 1,000",
+   "note": "seribu = 1,000. 1 은 se- 로 붙여 쓴다: sepuluh 10, seratus 100, seribu 1,000, sejuta 1,000,000",
    "emotion": "casual",
    "tags": [],
    "lemmas": []
@@ -109,8 +109,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Seratus sebulan… satu juta tu sepuluh ribu bulan!",
-   "rd": "스라뚜스 스불란… 사뚜 주따 뚜 스뿔루흐 리부 불란!",
+   "id": "Seratus sebulan… sejuta tu sepuluh ribu bulan!",
+   "rd": "스라뚜스 스불란… 스주따 뚜 스뿔루흐 리부 불란!",
    "ko": "한 달에 백… 백만이면 만 달이야!",
    "note": "sepuluh ribu = 10 × 1,000 = 만",
    "emotion": "shocked",
@@ -173,8 +173,8 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Dua ringgit? Tadi juta, sekarang dua ringgit?",
-   "rd": "두아 링깃? 따디 주따, 스까랑 두아 링깃?",
+   "id": "Dua ringgit? Tadi sejuta, sekarang dua ringgit?",
+   "rd": "두아 링깃? 따디 스주따, 스까랑 두아 링깃?",
    "ko": "2링깃? 아까는 백만이더니 이제 2링깃?",
    "emotion": "incredulous",
    "tags": [],
@@ -191,5 +191,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
 }

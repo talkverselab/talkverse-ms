@@ -119,10 +119,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Alamak. Pak cik terhantar ke group penduduk blok ni.",
-   "rd": "알라막. 빡 찍 뜨르한따르 끄 그로웁 쁜두둑 브록 니.",
+   "id": "Alamak. Pak cik tersalah hantar ke group penduduk blok ni.",
+   "rd": "알라막. 빡 찍 뜨르살라흐 한따르 끄 그로웁 쁜두둑 브록 니.",
    "ko": "아이고. 아저씨가 이 동 주민 단체방에 잘못 보냈네.",
-   "note": "alamak = 아이고·이런. terhantar = 실수로 보내다(ter- = 실수로)",
+   "note": "alamak = 아이고·이런. tersalah hantar = 실수로 잘못 보내다(ter- = 실수로, salah = 잘못, hantar = 보내다)",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": []
@@ -191,5 +191,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
 }

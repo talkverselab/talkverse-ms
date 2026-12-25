@@ -88,8 +88,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Panggil pak cik atau mak cik. Cuba lah!",
-   "rd": "빵길 빡 찍 아따우 막 찍. 쭈바 라흐!",
+   "id": "Panggil pak cik atau mak cik. Cubalah!",
+   "rd": "빵길 빡 찍 아따우 막 찍. 쭈발라흐!",
    "ko": "팍칙이나 막칙이라고 불러. 해 봐!",
    "note": "pak cik = 아저씨, mak cik = 아주머니",
    "emotion": "encouraging",
@@ -122,7 +122,7 @@
    "speaker": "A",
    "id": "Alamak! Maaf, Kak. Maaf sangat, Kakak!",
    "rd": "알라막! 마아프, 깍. 마아프 상앗, 까깍!",
-   "ko": "아이고! 죄송해요, 언니. 정말 죄송해요!",
+   "ko": "아이고! 죄송해요, 카칵. 정말 죄송해요!",
    "emotion": "panicked",
    "tags": [],
    "lemmas": []
@@ -130,9 +130,9 @@
   {
    "num": 10,
    "speaker": "C",
-   "id": "Hmm. Jus mangga lima ringgit. Untuk awak, enam.",
-   "rd": "흐므므. 주스 망가 리마 링깃. 운뚝 아왁, 에남.",
-   "ko": "흠. 망고 주스는 5링깃. 당신한테는 6.",
+   "id": "Hmm. Jus mangga lima ringgit. Untuk awak, enam ringgit.",
+   "rd": "흐므므. 주스 망가 리마 링깃. 운뚝 아왁, 에남 링깃.",
+   "ko": "흠. 망고 주스는 5링깃. 당신한테는 6링깃.",
    "emotion": "sulky",
    "tags": [],
    "lemmas": []
@@ -153,7 +153,7 @@
    "speaker": "A",
    "id": "Okey, aku cuba lagi. Abang, satay ni berapa?",
    "rd": "오께이, 아꾸 쭈바 라기. 아방, 사따이 니 브라빠?",
-   "ko": "좋아, 다시 해 볼게. 형님, 이 사테 얼마예요?",
+   "ko": "좋아, 다시 해 볼게. 아방, 이 사테 얼마예요?",
    "emotion": "sly",
    "tags": [],
    "lemmas": []
@@ -163,7 +163,7 @@
    "speaker": "D",
    "id": "Abang? Pak cik dah enam puluh tahun, dik!",
    "rd": "아방? 빡 찍 다흐 에남 뿔루흐 따훈, 딕!",
-   "ko": "형님? 아저씨는 벌써 예순이야!",
+   "ko": "아방? 아저씨는 벌써 예순이야!",
    "note": "dik = adik. 손아랫사람이면 남녀 상관없이 부른다",
    "emotion": "surprised",
    "tags": [],
@@ -174,7 +174,7 @@
    "speaker": "A",
    "id": "Tapi Abang nampak muda sangat!",
    "rd": "따삐 아방 남빡 무다 상앗!",
-   "ko": "그래도 형님은 정말 젊어 보이세요!",
+   "ko": "그래도 아방은 정말 젊어 보이세요!",
    "note": "nampak = ~해 보이다",
    "emotion": "flattering",
    "tags": [],
@@ -183,10 +183,10 @@
   {
    "num": 15,
    "speaker": "D",
-   "id": "Pandai awak! Nah, lebih dua cucuk satay. Percuma!",
-   "rd": "빤다이 아왁! 나흐, 르비흐 두아 쭈쭉 사따이. 쁘르쭈마!",
-   "ko": "말 잘하네! 자, 사테 두 꼬치 더. 공짜!",
-   "note": "percuma = 공짜. cucuk = 꼬치(세는 말)",
+   "id": "Pandai adik ni! Nah, pak cik tambah dua cucuk. Percuma!",
+   "rd": "빤다이 아딕 니! 나흐, 빡 찍 땀바흐 두아 쭈쭉. 쁘르쭈마!",
+   "ko": "말 잘하네! 자, 아저씨가 두 꼬치 더 줄게. 공짜!",
+   "note": "percuma = 공짜. tambah = 더하다·더 주다. cucuk = 꼬치(세는 말)",
    "emotion": "delighted",
    "tags": [],
    "lemmas": []
@@ -201,5 +201,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
 }

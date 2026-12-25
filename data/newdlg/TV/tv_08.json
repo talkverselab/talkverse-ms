@@ -182,13 +182,14 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Okey, aku pindah. Kau tinggal lah dengan lapan ekor kucing tu.",
-   "rd": "오께이, 아꾸 삔다흐. 까우 띵갈 라흐 등안 라빤 에꼬르 꾸찡 뚜.",
+   "id": "Okey, aku pindah. Kau tinggallah dengan lapan ekor kucing tu.",
+   "rd": "오께이, 아꾸 삔다흐. 까우 띵갈라흐 등안 라빤 에꼬르 꾸찡 뚜.",
    "ko": "됐어, 내가 이사 갈게. 넌 그 고양이 여덟 마리랑 살아.",
    "note": "pindah = 이사하다",
    "emotion": "defeated",
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
 }

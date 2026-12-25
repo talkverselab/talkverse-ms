@@ -1,0 +1,104 @@
+당신은 쿠알라룸푸르에 사는 말레이시아 표준 말레이어(Bahasa Melayu Malaysia) 원어민 편집자입니다. 아래는 외국인 초급(A1~A2) 학습 앱의 짧은 회화 5편 초안입니다. 각 편은 한 가지 기초(숫자·시간·요일·돈·큰 숫자)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다. 「나」는 학습자 본인(이름 Alex)입니다. 괄호 안은 한국어 뜻입니다.
+
+검수해 주세요:
+1. 각 줄이 실제 말레이시아 사람이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 말레이시아 현실과 안 맞는 것(가격·관행·호칭·말장난)이 있으면 지적해 주세요. 특히 다음이 자연스러운지 하나씩 확인해 주세요.
+   - 1편 4·6·7번: 전화번호를 kosong·lapan 으로 한 자리씩 끊어 읽는 방식. 번호 015-023 4689 는 실제로 없는 번호가 되도록 일부러 만든 것인데, 말레이시아 사람에게 어색하게 들리거나 실제로 쓰일 수 있는 번호인지.
+   - 1편 9·10번: 「group penduduk blok ni」「Group blok」의 입말 group. 표준어 kumpulan 으로 바꾸는 편이 나은지(상표를 피하려고 WhatsApp 은 일부러 뺐습니다).
+   - 2편 8번: 「Bas jalan pukul tujuh setengah」의 jalan. 버스가 출발한다는 입말로 괜찮은지, 표준어 bertolak 이 나은지.
+   - 2편 2·4·6·8번: setengah(30분)·suku(15분)·tiga suku(45분)로 시각을 말하는 방식.
+   - 3편 9·10번: 「lusa kau lapang tak?」「Hari Jumaat aku lapang」의 lapang. 친구 사이 입말로는 free 가 더 자연스러운지.
+   - 4편 2번 떼 따릭 한 잔 2링깃 50센, 10번 kuih 한 개 50센: 요즘 쿠알라룸푸르 길가 노점 값으로 그럴듯한지. 12번의 81개는 40링깃 50센 ÷ 50센으로 맞춘 수이니, 값을 고치면 개수와 관련 줄도 함께 고쳐 주세요.
+   - 4편 4~10번: 50링깃 지폐를 내자 잔돈이 없다고 하고, 거스름돈 대신 kuih 를 가져가라고 하는 전개.
+   - 5편 1번 집값 100만 링깃, 3번 월급 3,500링깃, 5번 방세 800링깃, 11번 차값 8만 링깃: 쿠알라룸푸르 젊은 직장인의 이야기로 그럴듯한지.
+   - 5편 1·2·8번: 이 편은 1 이 se- 로 붙는 것(seratus·seribu)을 가르치는데, 「satu juta」를 그대로 두어도 되는지, sejuta 가 나은지.
+   그리고 5편 전체에서 인도네시아어 꼴(낱말·철자·시각이나 숫자를 말하는 방식·말투)이 섞인 곳이 없는지 꼭 봐 주세요. 있으면 줄 번호와 함께 말레이시아 말로 고쳐 주세요.
+3. 초급 학습자에게 너무 어려운 낱말이 있으면 쉬운 대안을 주세요.
+4. 반전(끝줄)이 말레이시아 사람에게도 웃긴지 짧게 평가해 주세요.
+
+고칠 것이 없는 줄은 적지 마세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(말레이어만, 줄 번호 유지).
+
+## 1편 숫자 필수 회화 · 내 번호가 온 동네에  (장면: 새로 이사 온 아파트 1층. 이웃 하밋 아저씨가 '나'의 전화번호를 저장해 주겠다고 한다. / 주제와 까닭: 전화번호·층·호수는 숫자를 하나씩 끊어 읽는다. 0 은 kosong, 8 은 lapan — 첫날부터 쓰는 말.)
+1. Pak Cik Hamid: Awak orang baru, kan? Tinggal di tingkat berapa? (새로 온 분이죠? 몇 층에 살아요?)
+2. 나: Ya, Pak Cik. Saya di tingkat tujuh, unit nombor lapan. (네, 아저씨. 7층 8호예요.)
+3. Pak Cik Hamid: Bagus. Bagi nombor telefon awak, pak cik simpan. (좋아요. 전화번호 줘요, 아저씨가 저장해 둘게.)
+4. 나: Kosong satu lima, kosong dua tiga, empat enam lapan sembilan. (공일오, 공이삼, 사육팔구예요.)
+5. Pak Cik Hamid: Sekejap. Kosong satu lima, kosong dua tiga… empat enam tujuh? (잠깐만. 공일오, 공이삼… 사육칠?)
+6. 나: Bukan tujuh, Pak Cik. Empat enam lapan sembilan. (칠이 아니에요, 아저씨. 사육팔구예요.)
+7. Pak Cik Hamid: Okey. Empat, enam, lapan, sembilan. Dah betul? (알았어요. 사, 육, 팔, 구. 이제 맞아요?)
+8. 나: Betul. Pak Cik dah simpan nombor saya? (맞아요. 제 번호 저장하셨어요?)
+9. Pak Cik Hamid: Alamak. Pak cik terhantar ke group penduduk blok ni. (아이고. 아저씨가 이 동 주민 단체방에 잘못 보냈네.)
+10. 나: Group blok? Dalam group tu ada berapa orang? (동 단체방요? 그 방에 몇 명이나 있어요?)
+11. Pak Cik Hamid: Tak ramai. Tingkat satu sampai tingkat sembilan je. (많지 않아요. 1층부터 9층까지뿐이에요.)
+12. Mak Cik Rosnah: Helo, Alex? Ini mak cik dari tingkat tiga. Dah makan? (여보세요, 알렉스? 3층 아줌마예요. 밥 먹었어요?)
+13. 나: Belum, Mak Cik. Maaf, telefon saya asyik berbunyi ni. (아직요, 아주머니. 죄송해요, 전화가 계속 울려서요.)
+14. Pak Cik Hamid: Tingkat dua, tingkat empat, tingkat lima… semua dah simpan nombor awak. (2층, 4층, 5층… 다들 벌써 번호를 저장했네요.)
+15. Mak Cik Rosnah: Turun ke tingkat tiga sekarang. Enam orang jiran tengah tunggu awak. (지금 3층으로 내려와요. 이웃 여섯 명이 기다리고 있어요.)
+
+## 2편 시간 필수 회화 · 일곱 시 반, 그런데…  (장면: 밤, 친구 아유와 내일 믈라카 가는 버스 시간에 맞춰 일어날 시간을 거꾸로 계산한다. / 주제와 까닭: 시간은 pukul + 숫자. 말레이어의 'tujuh setengah' 은 7시 반, suku 는 15분 — 그리고 pagi/malam 을 빼먹으면 12시간이 어긋난다.)
+1. Ayu: Bas kita ke Melaka esok pukul berapa? (내일 우리 믈라카 가는 버스 몇 시야?)
+2. 나: Pukul tujuh setengah pagi. Aku dah beli tiket. (아침 일곱 시 반. 표는 내가 벌써 샀어.)
+3. Ayu: Awalnya! Jadi kita kena bangun pukul berapa? (이르다! 그럼 우리 몇 시에 일어나야 해?)
+4. 나: Bangun pukul enam pagi. Keluar rumah pukul enam suku. (아침 여섯 시에 일어나. 여섯 시 십오 분에 집에서 나가.)
+5. Ayu: Pukul enam suku? Aku nak mandi lama sikit. (여섯 시 십오 분? 나 좀 오래 씻고 싶은데.)
+6. 나: Tak boleh. LRT kita pukul enam tiga suku. (안 돼. 우리 LRT 가 여섯 시 사십오 분이야.)
+7. Ayu: Okey, okey. Sampai stesen bas pukul berapa? (알았어, 알았어. 버스 터미널에는 몇 시에 도착해?)
+8. 나: Sampai pukul tujuh suku. Bas jalan pukul tujuh setengah. (일곱 시 십오 분 도착. 버스는 일곱 시 반에 출발해.)
+9. Ayu: Bagus. Bagi aku tengok tiket tu sekejap. (좋아. 그 표 잠깐 보여 줘.)
+10. 나: Nah. Pukul tujuh setengah, kan? (자. 일곱 시 반 맞지?)
+11. Ayu: Ya, pukul tujuh setengah… malam. Bukan pagi. (응, 일곱 시 반… 밤. 아침이 아니고.)
+12. 나: Hah? Malam? Aku ingat pukul tujuh setengah pagi! (어? 밤? 난 아침 일곱 시 반인 줄 알았는데!)
+13. Ayu: Jadi kita bangun pukul enam pagi untuk apa? (그럼 우리 아침 여섯 시에 뭐 하러 일어나?)
+14. 나: Sarapan pagi, makan tengah hari, minum petang… lepas tu baru naik bas? (아침 먹고, 점심 먹고, 오후 차 마시고… 그다음에 버스 타?)
+15. Ayu: Tak nak. Aku tidur sampai pukul lima petang. (싫어. 난 오후 다섯 시까지 잘 거야.)
+
+## 3편 요일 필수 회화 · 생일은 어제였어  (장면: 수요일, 카페. 나디아와 '나'가 아유의 깜짝 생일 파티를 요일별로 짜고 있는데 아유가 들어온다. / 주제와 까닭: 약속은 전부 요일과 semalam·esok·lusa 로 잡는다. 요일 이름은 통째로 외워야 한다.)
+1. Nadia: Hari ini hari apa? Rabu, kan? (오늘 무슨 요일이지? 수요일 맞지?)
+2. 나: Ya, hari ini Rabu. Kenapa kau tanya? (응, 오늘 수요일이야. 왜 물어?)
+3. Nadia: Hari jadi Ayu hari Jumaat. Lusa! (아유 생일이 금요일이야. 모레!)
+4. 나: Lusa? Esok Khamis, lusa Jumaat… betul! (모레? 내일이 목요일, 모레가 금요일… 맞네!)
+5. Nadia: Esok kita beli kek. Lusa kita buat kejutan. (내일 케이크 사자. 모레 깜짝 파티 하고.)
+6. 나: Sabtu dan Ahad kita buat apa? (토요일이랑 일요일에는 뭐 해?)
+7. Nadia: Sabtu kita makan kek lagi. Ahad kita rehat. (토요일엔 케이크 또 먹고. 일요일엔 쉬자.)
+8. Ayu: Hai! Sembang pasal apa tu? (안녕! 무슨 얘기 해?)
+9. Nadia: Tak ada apa-apa! Ayu, lusa kau lapang tak? (아무것도 아니야! 아유, 모레 시간 돼?)
+10. Ayu: Lusa? Hari Jumaat aku lapang. Kenapa? (모레? 금요일은 한가해. 왜?)
+11. 나: Sebab hari Jumaat tu… hari jadi kau, kan? (왜냐하면 그 금요일이… 네 생일이잖아?)
+12. Ayu: Hari jadi aku hari Selasa. Semalam. (내 생일은 화요일이야. 어제.)
+13. Nadia: Semalam?! Isnin, Selasa… alamak, aku salah kira! (어제?! 월요일, 화요일… 아이고, 잘못 셌다!)
+14. Ayu: Tak apa. Esok beli kek, lusa aku makan. (괜찮아. 내일 케이크 사, 모레 내가 먹을게.)
+15. 나: Betul ke kau tak marah? (진짜 화 안 났어?)
+16. Ayu: Tak. Tapi tahun depan hari jadi aku seminggu. Isnin sampai Ahad. (응. 대신 내년 내 생일은 일주일이야. 월요일부터 일요일까지.)
+
+## 4편 돈 필수 회화 · 거스름돈은 과자로  (장면: 아침, 길가 찻집 노점. 떼 따릭 한 잔 값을 50링깃짜리 지폐로 낸다. / 주제와 까닭: 값을 묻고(berapa) 링깃·센으로 듣고 거스름돈(baki)을 확인하는 일은 매일 한다. 큰 지폐를 내면 잔돈이 없다는 말을 꼭 듣는다.)
+1. 나: Mak Cik, teh tarik satu. Berapa? (아주머니, 떼 따릭 하나요. 얼마예요?)
+2. Peniaga: Dua ringgit lima puluh sen, dik. (2링깃 50센이에요.)
+3. 나: Murahnya! Nah, lima puluh ringgit. (싸다! 여기 50링깃이요.)
+4. Peniaga: Alamak, lima puluh ringgit? Mak cik tak ada duit kecil. (아이고, 50링깃? 아줌마는 잔돈이 없는데.)
+5. 나: Saya pun tak ada duit kecil. Macam mana ni? (저도 잔돈이 없어요. 어떡하죠?)
+6. Peniaga: Bakinya empat puluh tujuh ringgit lima puluh sen. (거스름돈이 47링깃 50센인데.)
+7. 나: Mak Cik ada berapa ringgit sekarang? (아주머니 지금 몇 링깃 있으세요?)
+8. Peniaga: Ada tujuh ringgit je. Baki lagi empat puluh ringgit lima puluh sen. (7링깃밖에 없어요. 아직 40링깃 50센이 남네.)
+9. 나: Jadi macam mana dengan baki saya? (그럼 제 거스름돈은 어떻게 해요?)
+10. Peniaga: Adik ambil kuih je lah. Lima puluh sen satu. (그냥 과자로 가져가요. 하나에 50센이에요.)
+11. 나: Empat puluh ringgit lima puluh sen… tu berapa kuih? (40링깃 50센이면… 과자가 몇 개예요?)
+12. Peniaga: Lapan puluh satu kuih. Mak cik bungkus sekarang! (과자 여든한 개. 아줌마가 지금 싸 줄게!)
+13. 나: Lapan puluh satu?! Saya nak minum teh je! (여든한 개요?! 저는 차만 마시려고 했는데요!)
+14. Peniaga: Kongsi dengan kawan. Adik ada lapan puluh orang kawan, kan? (친구랑 나눠 먹어요. 친구 여든 명은 있죠?)
+
+## 5편 큰 숫자 필수 회화 · 백만 링깃의 꿈  (장면: 찻집. 친구 아미르가 내년에 집을 사겠다며 큰 숫자를 늘어놓는다. / 주제와 까닭: 월급·집세·물건값은 전부 ratus·ribu 로 말한다. 1 이 앞에 오면 se- 가 붙는다(seratus, seribu).)
+1. Amir: Tahun depan aku nak beli rumah. Harga satu juta ringgit. (내년에 집 살 거야. 값은 백만 링깃.)
+2. 나: Satu juta? Gaji kau berapa sebulan? (백만? 너 한 달 월급이 얼만데?)
+3. Amir: Tiga ribu lima ratus ringgit. (3천5백 링깃.)
+4. 나: Sewa bilik kau pula berapa? (네 방세는 얼만데?)
+5. Amir: Lapan ratus ringgit sebulan. Makan pula seribu. (한 달에 8백 링깃. 밥값은 또 천.)
+6. 나: Jadi kau simpan berapa setiap bulan? (그럼 매달 얼마씩 모아?)
+7. Amir: Lebih kurang seratus ringgit. Kadang-kadang lima puluh. (백 링깃쯤. 가끔은 오십.)
+8. 나: Seratus sebulan… satu juta tu sepuluh ribu bulan! (한 달에 백… 백만이면 만 달이야!)
+9. Amir: Sepuluh ribu bulan tu berapa tahun? (만 달이면 몇 년이야?)
+10. 나: Lapan ratus tahun lebih. Kau sabar je lah. (8백 년 넘어. 그냥 참고 기다려.)
+11. Amir: Tak apa. Aku beli kereta dulu. Lapan puluh ribu je. (괜찮아. 차 먼저 살게. 8만밖에 안 해.)
+12. 나: Sekarang dalam dompet kau ada berapa? (지금 네 지갑에 얼마 있는데?)
+13. Amir: Dua puluh ringgit. Eh, tunggu… dua ringgit. (20링깃. 어, 잠깐… 2링깃.)
+14. 나: Dua ringgit? Tadi juta, sekarang dua ringgit? (2링깃? 아까는 백만이더니 이제 2링깃?)
+15. Amir: Ya. Jadi… kau belanja aku teh tarik, boleh? (응. 그러니까… 떼 따릭은 네가 사 주면 안 돼?)
