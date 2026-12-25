@@ -936,7 +936,13 @@
 "그만 받고 앱 열기": "Dừng tải và mở ứng dụng",
 "받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Bạn có thể tải hình sau trong phần Cài đặt ở Hồ sơ.",
 "받는 중 — 누르면 멈춤": "Đang tải — chạm để dừng",
-"그림 {0}장을 받지 못했어요.": "Không tải được {0} hình."
+"그림 {0}장을 받지 못했어요.": "Không tải được {0} hình.",
+"학습 자료 내려받기": "Tải tài liệu học",
+"학습 자료를 내려받는 중": "Đang tải tài liệu học",
+"회화 음성 같은 학습 자료를 미리 받아 두면 기다리지 않고 바로 들을 수 있어요.": "Tải trước tài liệu học như âm thanh hội thoại thì bạn có thể nghe ngay mà không phải chờ.",
+"파일 {0}개 · 약 {1}MB": "{0} tệp · khoảng {1} MB",
+"받지 않은 파일은 프로필의 설정에서 받을 수 있어요.": "Bạn có thể tải các tệp còn lại trong phần Cài đặt ở Hồ sơ.",
+"파일 {0}개를 받지 못했어요.": "Không tải được {0} tệp."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nSố hình: {0}",

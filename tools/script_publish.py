@@ -6,6 +6,8 @@
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
   python3 tools/script_publish.py --publish   # 턴 번호 잠금 검사 → 바뀐 파일을 R2 에 → index.json → 기준표 rev+1 (기준표는 커밋할 것)
+  python3 tools/script_publish.py --check     # 서버 목록의 파일이 모두 있고 내용이 맞는지 읽어 본다(--publish 뒤에는 저절로)
+  python3 tools/script_publish.py --fill      # 목록에는 있는데 서버에 없는 파일(404)만 채운다 — 있는 파일·목록은 건드리지 않음(12-25, --init 이 목록만 올려 112개가 비어 있었음)
   python3 tools/script_publish.py --init      # 처음 한 번: 지금 상태를 rev 1 기준표로 찍고 index.json 만 올림
 
 서버: R2 `talkverse-art` 의 `script/ms/<경로>` · 앱이 읽는 주소 `https://auth.talkverse.uk/art/script/ms/<경로>`.
@@ -20,6 +22,8 @@ import json
 import subprocess
 import sys
 import tempfile
+import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +32,7 @@ DATA = ROOT / 'assets/data'
 BASE = DATA / 'script_rev.json'
 BUCKET = 'talkverse-art'
 PREFIX = 'script/ms'
+URL = f'https://auth.talkverse.uk/art/{PREFIX}'
 HOLD = ROOT / 'data/publish_hold.txt'
 
 
@@ -62,7 +67,46 @@ def write_base(rev, files):
     BASE.write_text(json.dumps({'rev': rev, 'files': files}, ensure_ascii=False, indent=0, sort_keys=True) + '\n', encoding='utf-8')
 
 
+def fetch(path):
+    r = subprocess.run(['curl', '-s', '--retry', '2', '-w', '\n%{http_code}', f'{URL}/{path}'], capture_output=True)
+    body, code = r.stdout.rsplit(b'\n', 1)
+    return code.decode(), body
+
+
+def check():
+    """서버 목록의 파일을 모두 읽어 (없는 것, 내용이 다른 것)."""
+    code, body = fetch(f'index.json?t={time.time()}')
+    if code != '200': sys.exit(f'목록을 못 읽음 {code}')
+    j = json.loads(body)
+
+    def one(e):
+        c, b = fetch(f'{e[0]}?v={e[1]}&t={int(time.time())}')
+        return e[0], c, c == '200' and hashlib.sha1(b).hexdigest()[:12] == e[1]
+    with ThreadPoolExecutor(8) as ex:
+        res = list(ex.map(one, j['files'].items()))
+    gone = [p for p, c, _ in res if c == '404']
+    bad = [p for p, c, ok in res if c != '404' and not ok]
+    print(f'서버 rev {j["rev"]} — 파일 {len(res)} · 없음 {len(gone)} · 다르거나 못 읽음 {len(bad)}')
+    return j['files'], gone, bad
+
+
+def fill():
+    files, gone, bad = check()
+    now = current()
+    diff = [p for p in gone if now.get(p) != files[p]]
+    if bad or diff: sys.exit(f'멈춤 — 다른 파일 {bad[:5]} · 앱 파일이 목록과 다름 {diff[:5]}')
+    with ThreadPoolExecutor(4) as ex:
+        list(ex.map(lambda p: put(p, DATA / p), gone))
+    _, gone, bad = check()
+    if gone or bad: sys.exit(f'남음 {gone[:5]} {bad[:5]}')
+
+
 def main():
+    if '--check' in sys.argv:
+        _, gone, bad = check()
+        sys.exit(1 if gone or bad else 0)
+    if '--fill' in sys.argv:
+        return fill()
     import strip_review  # 작업 기록 칸(review·draft)을 공개 원고에서 뺀다(출시 심사 점검 11-23)
     strip_review.strip()
     now = current()
@@ -99,6 +143,8 @@ def main():
     put_index(rev, now)  # 파일을 다 올린 뒤에 목록 — 앱이 없는 파일을 찾지 않게
     write_base(rev, now)
     print(f'rev {rev} 올림 — assets/data/script_rev.json 을 커밋할 것')
+    _, gone, bad = check()
+    if gone or bad: sys.exit(f'서버에 없거나 다른 파일: {(gone + bad)[:10]} — 없는 것은 --fill')
 
 
 if __name__ == '__main__':

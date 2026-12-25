@@ -42,13 +42,21 @@ void main() {
     late HttpServer server;
     await t.runAsync(() async {
       server = await HttpServer.bind('127.0.0.1', 0);
-      server.listen((r) {
+      server.listen((r) async {
         final p = r.uri.path;
         if (p.endsWith('/manifest')) {
           final words = p == '/art/ms/manifest';
-          r.response.write(json.encode({'items': [if (words) for (var i = 0; i < 30; i++) {'key_512': 'ms/512/$i.webp?v=a'}]}));
+          r.response.write(json.encode({
+            'items': [
+              if (words) for (var i = 0; i < 30; i++) {'key_512': 'ms/512/$i.webp?v=a'},
+              if (p.contains('/audio/'))
+                for (var i = 1; i <= 5; i++)
+                  for (final v in ['m', 'f']) {'episode': 'ep', 'turn': i, 'voice': v, 'key': 'audio/ms/ep/${i}_$v.mp4?v=a', 'ms': 1},
+            ],
+          }));
         } else {
           files++;
+          await Future<void>.delayed(const Duration(milliseconds: 20));
           r.response.write('x');
         }
         r.response.close();
@@ -66,7 +74,7 @@ void main() {
     }
 
     expect(await t.runAsync(sync.init), isTrue);
-    expect(sync.estimate.$1, 30);
+    expect(sync.estimate.$1, 35); // 그림 30 + 내 성별 음성 5
     await t.pumpWidget(const MaterialApp(home: SyncScreen(next: Scaffold(key: ValueKey('home')))));
     await pause();
     expect(find.text('지금 받기'), findsOneWidget);
@@ -80,16 +88,34 @@ void main() {
     expect(files, 0);
     expect(await t.runAsync(sync.init), isFalse); // 다음에 켤 때 다시 묻지 않는다
 
+    // 받기·멈춤을 빨리 번갈아 눌러도 마지막이 멈춤이면 멈춰 있다
+    await t.runAsync(() async {
+      sync.download().ignore();
+      await Future<void>.delayed(const Duration(milliseconds: 10));
+      sync.postpone().ignore();
+      sync.download().ignore();
+      sync.postpone().ignore();
+      await Future<void>.delayed(const Duration(milliseconds: 1000));
+    });
+    expect(sync.progress.value.running, isFalse);
+    expect(files, lessThan(15));
+    final left = sync.missing;
+    expect(left, greaterThan(20));
+
     await t.pumpWidget(MaterialApp(key: const ValueKey('settings'), home: Scaffold(body: ArtDownloadTile(leading: const SizedBox(), frame: (c) => c))));
-    expect(find.textContaining('그림 30장'), findsOneWidget);
+    expect(find.textContaining('파일 $left개'), findsOneWidget);
     await t.runAsync(() async {
       await t.tap(find.byKey(const ValueKey('art-download')));
       await Future<void>.delayed(const Duration(milliseconds: 1500));
     });
     await t.pump();
-    expect(files, 30);
+    expect(files, 35);
     expect(sync.missing, 0);
     expect(find.byKey(const ValueKey('art-download')), findsNothing); // 다 받으면 칸이 사라진다
+
+    // 성별을 바꾸면 받을 음성이 5개 생기지만 켤 때 다시 묻지 않는다
+    expect(await t.runAsync(() => sync.init(female: true)), isFalse);
+    expect(sync.missing, 5);
   });
 
   testWidgets('좁은 화면·긴 언어(독일어)에서도 넘치지 않는다', (t) async {

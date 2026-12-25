@@ -936,7 +936,13 @@
 "그만 받고 앱 열기": "Ihinto ang pag-download at buksan ang app",
 "받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Puwede mong i-download ang mga larawan mamaya sa Settings ng iyong Profile.",
 "받는 중 — 누르면 멈춤": "Nagda-download — i-tap para ihinto",
-"그림 {0}장을 받지 못했어요.": "Hindi na-download ang {0} larawan."
+"그림 {0}장을 받지 못했어요.": "Hindi na-download ang {0} larawan.",
+"학습 자료 내려받기": "I-download ang mga file sa pag-aaral",
+"학습 자료를 내려받는 중": "Dina-download ang mga file sa pag-aaral",
+"회화 음성 같은 학습 자료를 미리 받아 두면 기다리지 않고 바로 들을 수 있어요.": "Kung ida-download mo na ang mga file sa pag-aaral, gaya ng audio ng mga usapan, mapapakinggan mo agad ang mga ito nang hindi naghihintay.",
+"파일 {0}개 · 약 {1}MB": "{0} file · mga {1} MB",
+"받지 않은 파일은 프로필의 설정에서 받을 수 있어요.": "Puwede mong i-download ang mga natitirang file sa Settings ng iyong Profile.",
+"파일 {0}개를 받지 못했어요.": "Hindi na-download ang {0} file."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero ng larawan: {0}",

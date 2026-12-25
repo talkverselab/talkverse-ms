@@ -936,7 +936,13 @@
 "그만 받고 앱 열기": "Yuklashni to'xtatib, ilovani ochish",
 "받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Yuklanmagan rasmlarni keyinroq profildagi sozlamalardan yuklab olishingiz mumkin.",
 "받는 중 — 누르면 멈춤": "Yuklanmoqda — to‘xtatish uchun bosing",
-"그림 {0}장을 받지 못했어요.": "{0} ta rasm yuklab olinmadi."
+"그림 {0}장을 받지 못했어요.": "{0} ta rasm yuklab olinmadi.",
+"학습 자료 내려받기": "O‘quv fayllarini yuklab olish",
+"학습 자료를 내려받는 중": "O‘quv fayllari yuklab olinmoqda",
+"회화 음성 같은 학습 자료를 미리 받아 두면 기다리지 않고 바로 들을 수 있어요.": "Suhbat audiosi kabi o‘quv fayllarini oldindan yuklab olsangiz, kutmasdan darhol tinglay olasiz.",
+"파일 {0}개 · 약 {1}MB": "{0} ta fayl · taxminan {1} MB",
+"받지 않은 파일은 프로필의 설정에서 받을 수 있어요.": "Qolgan fayllarni profildagi sozlamalardan yuklab olishingiz mumkin.",
+"파일 {0}개를 받지 못했어요.": "{0} ta fayl yuklab olinmadi."
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

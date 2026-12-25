@@ -60,6 +60,8 @@ class ContentSync {
   bool _large = false;
   bool _female = false;
   bool _cancel = false;
+  int _stops = 0; // 멈춘 횟수 — 멈춤을 기다리던 받기가 그 뒤의 멈춤을 무시하고 시작하지 않게
+  final Set<String> _otherVoice = {}; // 다른 성별 판 음성 — 받지 않지만 판 번호에는 넣는다(성별을 바꿔도 다시 묻지 않게)
   Map<String, Map<int, String>> sceneIndex = {}; // 편id → {컷 → 키(?v 포함)} — ArtService 가 네트워크 전에 본다
   Map<String, Map<int, Map<String, AudioLine>>> audioIndex = {}; // 편id → {턴 → {m|f → 음성}}
   String get base => _base;
@@ -99,6 +101,7 @@ class ContentSync {
   /// 「나중에」·「그만 받기」 — 받던 것을 멈추고, 다음에 켤 때 다시 묻지 않는다([download] 를 부르면 풀린다).
   Future<void> postpone() async {
     _cancel = true;
+    _stops++;
     await (await Prefs.getInstance()).setBool(_prefLater, true);
   }
 
@@ -112,6 +115,7 @@ class ContentSync {
       final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
+      _otherVoice.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
       _base = (wj['base'] as String? ?? _base).replaceAll(RegExp(r'/$'), '');
       for (final it in (wj['items'] as List? ?? const [])) {
@@ -131,7 +135,7 @@ class ContentSync {
       } catch (e) {
         debugPrint('ContentSync: 음성 매니페스트 없음 $e');
       }
-      final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
+      final keys = {for (final e in _wanted.entries) '${e.key}@${e.value}', for (final k in _otherVoice) k.replaceFirst('?v=', '@')}.toList()..sort();
       _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
       return true;
     } catch (e) {
@@ -175,7 +179,11 @@ class ContentSync {
         String s(String f) => m[f] is String ? m[f] as String : '';
         idx.putIfAbsent(ep, () => {}).putIfAbsent(turn, () => {})[voice] =
             AudioLine(k, (m['ms'] as num?)?.toInt() ?? 0, s('text'), s('reading'), s('rd'), s('ko'));
-        if (voice == mine) _put(k);
+        if (voice == mine) {
+          _put(k);
+        } else {
+          _otherVoice.add(k);
+        }
       }
       audioIndex = idx;
       return true;
@@ -196,7 +204,11 @@ class ContentSync {
   Future<void>? _running;
   Future<void> download() async {
     final old = _running;
-    if (old != null && _cancel) await old; // 멈추는 중이면 다 멈춘 뒤 새로 시작한다
+    if (old != null && _cancel) {
+      final stops = _stops;
+      await old; // 멈추는 중이면 다 멈춘 뒤 새로 시작한다
+      if (_stops != stops) return; // 기다리는 사이에 또 멈췄다
+    }
     await (_running ??= _download().whenComplete(() => _running = null));
   }
 
@@ -302,7 +314,8 @@ class ContentSync {
     final n = keys.length;
     final cuts = keys.where((k) => k.startsWith('scene/')).length;
     final aud = keys.where((k) => k.startsWith('audio/')).length;
-    final mb = (cuts * (_large ? 120 : 44) + aud * 42 + (n - cuts - aud) * 27) ~/ 1024;
+    // 장당 KB: 음성 = 이 앱 서버 파일 실측(12-25, 남성판 26.3 · 여성판 22.5, 60개씩). 그림은 아직 0장이라 다른 언어앱 실측값(태블릿 컷 약 250, 낱말 18) — 그림이 올라오면 다시 잴 것.
+    final mb = (cuts * (_large ? 250 : 44) + aud * (_female ? 23 : 26) + (n - cuts - aud) * 18) ~/ 1024;
     return (n, mb);
   }
 }

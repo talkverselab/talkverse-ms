@@ -936,7 +936,13 @@
 "그만 받고 앱 열기": "Dejar de descargar y abrir la app",
 "받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Puedes descargar las imágenes más tarde en Ajustes, dentro de tu perfil.",
 "받는 중 — 누르면 멈춤": "Descargando: toca para detener",
-"그림 {0}장을 받지 못했어요.": "No se pudieron descargar {0} imágenes."
+"그림 {0}장을 받지 못했어요.": "No se pudieron descargar {0} imágenes.",
+"학습 자료 내려받기": "Descargar material de estudio",
+"학습 자료를 내려받는 중": "Descargando material de estudio",
+"회화 음성 같은 학습 자료를 미리 받아 두면 기다리지 않고 바로 들을 수 있어요.": "Si descargas antes el material de estudio, como el audio de los diálogos, podrás escucharlo al instante, sin esperas.",
+"파일 {0}개 · 약 {1}MB": "{0} archivos · unos {1} MB",
+"받지 않은 파일은 프로필의 설정에서 받을 수 있어요.": "Puedes descargar los archivos restantes en Ajustes, dentro de tu perfil.",
+"파일 {0}개를 받지 못했어요.": "Archivos que no se pudieron descargar: {0}"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNúmero de ilustración: {0}",

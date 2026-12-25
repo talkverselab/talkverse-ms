@@ -933,7 +933,13 @@
 "그만 받고 앱 열기": "Berhenti mengunduh dan buka aplikasi",
 "받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Gambar yang belum diunduh bisa diunduh nanti lewat Pengaturan di Profil.",
 "받는 중 — 누르면 멈춤": "Sedang mengunduh — ketuk untuk berhenti",
-"그림 {0}장을 받지 못했어요.": "{0} gambar tidak berhasil diunduh."
+"그림 {0}장을 받지 못했어요.": "{0} gambar tidak berhasil diunduh.",
+"학습 자료 내려받기": "Unduh materi belajar",
+"학습 자료를 내려받는 중": "Sedang mengunduh materi belajar",
+"회화 음성 같은 학습 자료를 미리 받아 두면 기다리지 않고 바로 들을 수 있어요.": "Jika materi belajar seperti audio percakapan diunduh lebih dulu, kamu bisa langsung mendengarkannya tanpa menunggu.",
+"파일 {0}개 · 약 {1}MB": "{0} file · sekitar {1} MB",
+"받지 않은 파일은 프로필의 설정에서 받을 수 있어요.": "File yang belum diunduh bisa diunduh lewat Pengaturan di Profil.",
+"파일 {0}개를 받지 못했어요.": "{0} file gagal diunduh."
 },
 "t": {
 "{0} MB 받는 중…": "Mengunduh {0} MB…",

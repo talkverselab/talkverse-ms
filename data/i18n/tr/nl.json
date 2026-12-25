@@ -936,7 +936,13 @@
 "그만 받고 앱 열기": "Stoppen met downloaden en de app openen",
 "받지 않은 그림은 프로필의 설정에서 받을 수 있어요.": "Je kunt de afbeeldingen later downloaden via de instellingen in je profiel.",
 "받는 중 — 누르면 멈춤": "Bezig met downloaden — tik om te stoppen",
-"그림 {0}장을 받지 못했어요.": "{0} afbeeldingen konden niet worden gedownload."
+"그림 {0}장을 받지 못했어요.": "{0} afbeeldingen konden niet worden gedownload.",
+"학습 자료 내려받기": "Studiemateriaal downloaden",
+"학습 자료를 내려받는 중": "Studiemateriaal wordt gedownload",
+"회화 음성 같은 학습 자료를 미리 받아 두면 기다리지 않고 바로 들을 수 있어요.": "Als je studiemateriaal zoals de dialoogaudio vooraf downloadt, kun je meteen luisteren, zonder te wachten.",
+"파일 {0}개 · 약 {1}MB": "{0} bestanden · ongeveer {1} MB",
+"받지 않은 파일은 프로필의 설정에서 받을 수 있어요.": "Je kunt de overige bestanden downloaden via de instellingen in je profiel.",
+"파일 {0}개를 받지 못했어요.": "Niet-gedownloade bestanden: {0}"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nBeeldnummer: {0}",

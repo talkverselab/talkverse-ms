@@ -6,7 +6,7 @@ import '../core/theme.dart';
 import '../services/content_sync.dart';
 import '../widgets/indo_decor.dart';
 
-/// 그림 내려받기 — 먼저 개수·크기를 보여 주고 「지금 받기 / 나중에」를 묻는다(누르기 전에는 받지 않음, 사용자 승인 12-25 · de 방식).
+/// 학습 자료(회화 음성·그림) 내려받기 — 먼저 개수·크기를 보여 주고 「지금 받기 / 나중에」를 묻는다(누르기 전에는 받지 않음, 사용자 승인 12-25 · de 방식).
 /// 받는 동안 진행률을 보이고 끝나면 홈으로. 「나중에」·「그만 받고 앱 열기」는 정말 멈추고, 프로필 → 설정에서 이어 받는다.
 class SyncScreen extends StatefulWidget {
   final Widget next;
@@ -72,16 +72,16 @@ class _SyncScreenState extends State<SyncScreen> {
                 builder: (context, p, _) => Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                   Center(child: GradText(tr('말레이어유니버스'), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900))),
                   const SizedBox(height: 28),
-                  Text(tr(_started ? '그림을 내려받는 중' : '그림 내려받기'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  Text(tr(_started ? '학습 자료를 내려받는 중' : '학습 자료 내려받기'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   const SizedBox(height: 8),
-                  Text(tr('처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.5)),
+                  Text(tr('회화 음성 같은 학습 자료를 미리 받아 두면 기다리지 않고 바로 들을 수 있어요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.5)),
                   if (!_started) ...[
                     const SizedBox(height: 14),
-                    Text(trf('그림 {0}장 · 약 {1}MB', [n, mb]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                    Text(trf('파일 {0}개 · 약 {1}MB', [n, mb]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                     const SizedBox(height: 8),
                     Text(tr('와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.5)),
                     const SizedBox(height: 4),
-                    Text(tr('받지 않은 그림은 프로필의 설정에서 받을 수 있어요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.5)),
+                    Text(tr('받지 않은 파일은 프로필의 설정에서 받을 수 있어요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.5)),
                     const SizedBox(height: 22),
                     _yes('지금 받기'),
                     const SizedBox(height: 10),
@@ -93,10 +93,10 @@ class _SyncScreenState extends State<SyncScreen> {
                       child: LinearProgressIndicator(value: p.total == 0 ? null : p.ratio, minHeight: 10, backgroundColor: AppColors.washiDeep, color: AppColors.beni),
                     ),
                     const SizedBox(height: 10),
-                    Text('${p.done} / ${p.total}   ·   ${trf('그림 {0}장 · 약 {1}MB', [n, mb])}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+                    Text('${p.done} / ${p.total}   ·   ${trf('파일 {0}개 · 약 {1}MB', [n, mb])}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 12, color: AppColors.muted)),
                     const SizedBox(height: 28),
                     if (_failed > 0) ...[
-                      Text(trf('그림 {0}장을 받지 못했어요.', [_failed]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.beni)),
+                      Text(trf('파일 {0}개를 받지 못했어요.', [_failed]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.beni)),
                       const SizedBox(height: 10),
                       _yes('다시 받기'),
                       const SizedBox(height: 10),
