@@ -159,7 +159,8 @@ class UiLang {
       return;
     }
     final s = <String, String>{};
-    final t = <(RegExp, String)>[];
+    // 문장은 나중 묶음이 이기지만 틀은 먼저 맞는 것을 쓴다 → 묶음마다 모아 화면 문구 → 고른 언어 → 영어 차례로 잇는다(12-26)
+    final ts = <List<(RegExp, String)>>[];
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     final texts = <String>[];
     try {
@@ -182,6 +183,8 @@ class UiLang {
     }
     final ui = <String, String>{};
     for (final (i, text) in texts.indexed) {
+      final t = <(RegExp, String)>[];
+      ts.add(t);
       try {
         final j = json.decode(text) as Map<String, dynamic>;
         if (i == 0) {
@@ -216,7 +219,7 @@ class UiLang {
     _content = content;
     _s = s;
     _ui = ui;
-    _t = t;
+    _t = [if (ts.isNotEmpty) ...ts.first, for (final x in ts.skip(1).toList().reversed) ...x];
     _c = cw;
     if (fetch) {
       if (code != 'en') _fetchContent('en').ignore();

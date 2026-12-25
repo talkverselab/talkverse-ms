@@ -29,10 +29,10 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_out').iterdir()):
         if not d.is_dir(): continue
-        s, t, cw, empty, han, ph, todo = {}, [], {}, 0, 0, 0, 0
-        # 묶음 = 뜻풀이 조각들 + 필수 회화(data/i18n/tv/src.json ↔ tv/out/<코드>.json, 12-25) + 문화 점검·상대역 판(data/i18n/edit1225, 같은 꼴) + 고친 낱말 뜻(words1226 · 가른 뜻 words1226b)
+        s, t, cw, empty, han, ph, todo = {}, {}, {}, 0, 0, 0, 0
+        # 묶음 = 뜻풀이 조각들 + 필수 회화(data/i18n/tv/src.json ↔ tv/out/<코드>.json, 12-25) + 문화 점검·상대역 판(data/i18n/edit1225, 같은 꼴) + 고친 낱말 뜻(words1226 · 가른 뜻 words1226b · 이름 든 문장 names1226)
         pairs = [(json.loads(c.read_text(encoding='utf-8')), d / c.name) for c in sorted((ROOT / 'data/i18n/content_chunks').glob('*.json'))]
-        for x in ('tv', 'edit1225', 'words1226', 'words1226b'):
+        for x in ('tv', 'edit1225', 'words1226', 'words1226b', 'names1226'):
             tv = ROOT / f'data/i18n/{x}/src.json'
             if tv.exists():
                 pairs.append((json.loads(tv.read_text(encoding='utf-8')), ROOT / f'data/i18n/{x}/out' / f'{d.name}.json'))
@@ -50,11 +50,11 @@ def main():
                 if HAN.search(PH.sub('', tr)): han += 1; continue
                 if sorted(map(ph_key, PH.findall(ko))) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue
                 if '{name}' in ko:
-                    t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
+                    t[ko.replace('{name}', '{0}')] = tr.replace('{name}', '{0}')  # 같은 틀이면 나중 묶음이 이긴다
                 else:
                     s[ko] = tr
         f = out_dir / f'{d.name}.json'
-        f.write_text(json.dumps({'s': s, 't': t, 'c': cw}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        f.write_text(json.dumps({'s': s, 't': [[k, v] for k, v in t.items()], 'c': cw}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(cw)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · 아직 안 온 묶음 {todo}문장 · {f.stat().st_size // 1024}KB')
 
 

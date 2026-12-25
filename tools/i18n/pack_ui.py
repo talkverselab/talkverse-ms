@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """화면 문구 번역 묶음 만들기 — data/i18n/tr/<코드>.json(번역 원고) → assets/data/i18n/<코드>.json(앱·서버 원고).
 
-  python3 tools/i18n/pack_ui.py          # 검사하고 묶음을 쓴다
+  python3 tools/i18n/pack_ui.py          # 검사하고 묶음을 쓴다(뜻풀이를 고쳤으면 pack_content.py 를 먼저)
 
 검사: 원본(data/i18n/ui_src.json)에 없는 키는 버리고, 자리표가 원문과 다른 틀·한글이 남은 번역은 빼고 알린다(앱에서는 한국어로 나온다).
 묶음 형식 {"s": {한국어: 번역}, "t": [[한국어 틀, 번역 틀]]} — 틀은 긴 것부터(먼저 맞는 것을 쓴다).
@@ -36,10 +36,15 @@ def main():
             if sorted(PH.findall(k)) != sorted(PH.findall(v)) or HAN.search(v):
                 bad += 1; continue
             t.append([k, v])
+        # 이름이 든 회화 문장 틀(뜻풀이 묶음)도 함께 싣는다 — 12-26 앞의 깔린 앱은 영어 뜻풀이 틀을 고른 언어 것보다 먼저 쓰는데, 화면 문구 틀은 그보다 앞선다
+        cp = ROOT / f'assets/data/i18n_content/{code}.json'
+        have, names = {k for k, _ in t}, 0
+        for k, v in (json.loads(cp.read_text(encoding='utf-8'))['t'] if cp.exists() else []):
+            if k not in have: t.append([k, v]); have.add(k); names += 1
         t.sort(key=lambda x: -len(PH.sub('', x[0])))
         han = sum(1 for k, v in d.get('s', {}).items() if k in S and v and HAN.search(v))
         (out_dir / f'{code}.json').write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-        print(f'{code}: 문장 {len(s)}/{len(S)} · 틀 {len(t)}/{len(T)} · 뺀 틀 {bad} · 한글 남아 뺀 문장 {han}')
+        print(f'{code}: 문장 {len(s)}/{len(S)} · 틀 {len(t) - names}/{len(T)} · 이름 틀 {names} · 뺀 틀 {bad} · 한글 남아 뺀 문장 {han}')
 
 
 if __name__ == '__main__':

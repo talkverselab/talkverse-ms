@@ -1,0 +1,47 @@
+[
+ {
+  "i": 0,
+  "ko": "{name} 는 무슨 음식이 제일 좋아?",
+  "where": "name line"
+ },
+ {
+  "i": 1,
+  "ko": "맞아요. 팀장님이 오늘 아침에 {name} 씨를 뽑으셨어요. 축하해요!",
+  "where": "name line"
+ },
+ {
+  "i": 2,
+  "ko": "동의해요. 전화는 {name} 씨가 하세요.",
+  "where": "name line"
+ },
+ {
+  "i": 3,
+  "ko": "아직 안 끝났어. 나 너 좋아해, {name}.",
+  "where": "name line"
+ },
+ {
+  "i": 4,
+  "ko": "안녕, 얘. 난 {name}, Ayu 언니랑 친한 친구야.",
+  "where": "name line"
+ },
+ {
+  "i": 5,
+  "ko": "로맨틱한 게 아니야, {name}. 무서워서 그래.",
+  "where": "name line"
+ },
+ {
+  "i": 6,
+  "ko": "데이트가 아니라, {name}. 삼 층에 면접 보러 가는 거야.",
+  "where": "name line"
+ },
+ {
+  "i": 7,
+  "ko": "여보세요, {name}? 3층 아줌마예요. 밥 먹었어요?",
+  "where": "name line"
+ },
+ {
+  "i": 8,
+  "ko": "안녕, 얘. 난 {name}, Amir 오빠랑 친한 친구야.",
+  "where": "name line"
+ }
+]
