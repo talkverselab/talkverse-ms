@@ -1,0 +1,751 @@
+[
+ {
+  "i": 0,
+  "ko": "(일이) 일어나다",
+  "id": "terjadi",
+  "where": "word gloss",
+  "sense": "(of an event) happen, occur; NOT wake/get up"
+ },
+ {
+  "i": 1,
+  "ko": "(행사가) 열리다",
+  "id": "diadakan",
+  "where": "word gloss",
+  "sense": "(of an event) be held, take place"
+ },
+ {
+  "i": 2,
+  "ko": "얼마나(정도)",
+  "id": "seberapa",
+  "where": "word gloss",
+  "sense": "how much, to what extent (question word)"
+ },
+ {
+  "i": 3,
+  "ko": "차이·다르다",
+  "id": "beza",
+  "where": "word gloss",
+  "sense": "difference; to differ"
+ },
+ {
+  "i": 4,
+  "ko": "일어난 일",
+  "id": "kejadian",
+  "where": "word gloss",
+  "sense": "event, occurrence, something that happened"
+ },
+ {
+  "i": 5,
+  "ko": "즐기다·누리다",
+  "id": "nikmati",
+  "where": "word gloss",
+  "sense": "enjoy, savour"
+ },
+ {
+  "i": 6,
+  "ko": "아이(어린이)",
+  "id": "budak",
+  "where": "word gloss",
+  "sense": "child, kid (young person in general, not \"my child\")"
+ },
+ {
+  "i": 7,
+  "ko": "이로움·쓸모",
+  "id": "manfaat",
+  "where": "word gloss",
+  "sense": "benefit, usefulness (not money profit)"
+ },
+ {
+  "i": 8,
+  "ko": "이해관계·중요성",
+  "id": "kepentingan",
+  "where": "word gloss",
+  "sense": "interests (of a person or group); importance"
+ },
+ {
+  "i": 9,
+  "ko": "저장 탱크(물·기름)",
+  "id": "tangki",
+  "where": "word gloss",
+  "sense": "storage tank for liquid; NOT a military vehicle"
+ },
+ {
+  "i": 10,
+  "ko": "잡다(손에 쥐다)",
+  "id": "pegang",
+  "where": "word gloss",
+  "sense": "hold, grip in the hand"
+ },
+ {
+  "i": 11,
+  "ko": "일반적인",
+  "id": "umum",
+  "where": "word gloss",
+  "sense": "general, common, public (adjective)"
+ },
+ {
+  "i": 12,
+  "ko": "무서워하다",
+  "id": "takut",
+  "where": "word gloss",
+  "sense": "be afraid, scared (the person feels fear)"
+ },
+ {
+  "i": 13,
+  "ko": "게으르다·하기 싫다",
+  "id": "malas",
+  "where": "word gloss",
+  "sense": "lazy; not feel like doing it"
+ },
+ {
+  "i": 14,
+  "ko": "~한 뒤에·놓아주다·지나다",
+  "id": "lepas",
+  "where": "word gloss",
+  "sense": "after; let go, release; pass"
+ },
+ {
+  "i": 15,
+  "ko": "고리로 걸다·관련",
+  "id": "kait",
+  "where": "word gloss",
+  "sense": "to hook; connection, relation"
+ },
+ {
+  "i": 16,
+  "ko": "장차 ~할·앞으로 될",
+  "id": "bakal",
+  "where": "word gloss",
+  "sense": "will; future, -to-be (e.g. future husband)"
+ },
+ {
+  "i": 17,
+  "ko": "(병이) 낫다",
+  "id": "sembuh",
+  "where": "word gloss",
+  "sense": "recover, be healed from illness"
+ },
+ {
+  "i": 18,
+  "ko": "달다(맛)",
+  "id": "manis",
+  "where": "word gloss",
+  "sense": "sweet (taste)"
+ },
+ {
+  "i": 19,
+  "ko": "꿈(잠잘 때)",
+  "id": "mimpi",
+  "where": "word gloss",
+  "sense": "dream while sleeping"
+ },
+ {
+  "i": 20,
+  "ko": "적다(글로)",
+  "id": "catat",
+  "where": "word gloss",
+  "sense": "note down, write down"
+ },
+ {
+  "i": 21,
+  "ko": "위로 떨어져 덮치다",
+  "id": "timpa",
+  "where": "word gloss",
+  "sense": "fall on top of and crush"
+ },
+ {
+  "i": 22,
+  "ko": "임시의·~하는 동안",
+  "id": "sementara",
+  "where": "word gloss",
+  "sense": "temporary; while, meanwhile"
+ },
+ {
+  "i": 23,
+  "ko": "유효하다·합법이다",
+  "id": "sah",
+  "where": "word gloss",
+  "sense": "valid, legal, legitimate"
+ },
+ {
+  "i": 24,
+  "ko": "야생의·길들지 않은",
+  "id": "liar",
+  "where": "word gloss",
+  "sense": "wild, untamed"
+ },
+ {
+  "i": 25,
+  "ko": "같이 하자고 하다·데려가다",
+  "id": "ajak",
+  "where": "word gloss",
+  "sense": "invite someone to join; take along"
+ },
+ {
+  "i": 26,
+  "ko": "회기·진행 시간",
+  "id": "sesi",
+  "where": "word gloss",
+  "sense": "session; time slot of an activity"
+ },
+ {
+  "i": 27,
+  "ko": "씨앗·낱알",
+  "id": "biji",
+  "where": "word gloss",
+  "sense": "seed; grain, kernel"
+ },
+ {
+  "i": 28,
+  "ko": "~을 위해·~에게는",
+  "id": "bagi",
+  "where": "word gloss",
+  "sense": "for (someone); as far as someone is concerned"
+ },
+ {
+  "i": 29,
+  "ko": "말하다·~라고 하다",
+  "id": "cakap",
+  "where": "word gloss",
+  "sense": "to speak, to say"
+ },
+ {
+  "i": 30,
+  "ko": "시간·때",
+  "id": "masa",
+  "where": "word gloss",
+  "sense": "time, period, moment"
+ },
+ {
+  "i": 31,
+  "ko": "남다·두고 가다·살다",
+  "id": "tinggal",
+  "where": "word gloss",
+  "sense": "to remain; to leave behind; to reside"
+ },
+ {
+  "i": 32,
+  "ko": "~도·~조차",
+  "id": "pun",
+  "where": "word gloss",
+  "sense": "also, even"
+ },
+ {
+  "i": 33,
+  "ko": "~당하다·맞다·걸리다",
+  "id": "kena",
+  "where": "word gloss",
+  "sense": "to be hit or affected by, to suffer, to catch"
+ },
+ {
+  "i": 34,
+  "ko": "단지·~만",
+  "id": "cuma",
+  "where": "word gloss",
+  "sense": "only, merely"
+ },
+ {
+  "i": 35,
+  "ko": "사랑하는·아깝다",
+  "id": "sayang",
+  "where": "word gloss",
+  "sense": "dear, beloved; what a pity, a waste"
+ },
+ {
+  "i": 36,
+  "ko": "견디다",
+  "id": "tahan",
+  "where": "word gloss",
+  "sense": "to endure, withstand"
+ },
+ {
+  "i": 37,
+  "ko": "부디·~하세요",
+  "id": "sila",
+  "where": "word gloss",
+  "sense": "please; go ahead (polite invitation)"
+ },
+ {
+  "i": 38,
+  "ko": "화분·꽃병",
+  "id": "pasu",
+  "where": "word gloss",
+  "sense": "flower pot; vase"
+ },
+ {
+  "i": 39,
+  "ko": "~까지",
+  "id": "sehingga",
+  "where": "word gloss",
+  "sense": "until; up to"
+ },
+ {
+  "i": 40,
+  "ko": "다치다·부상",
+  "id": "cedera",
+  "where": "word gloss",
+  "sense": "injured; injury"
+ },
+ {
+  "i": 41,
+  "ko": "밍밍하다·제안하다",
+  "id": "tawar",
+  "where": "word gloss",
+  "sense": "bland, tasteless; to bargain, to offer"
+ },
+ {
+  "i": 42,
+  "ko": "피해자·먹이",
+  "id": "mangsa",
+  "where": "word gloss",
+  "sense": "victim; prey"
+ },
+ {
+  "i": 43,
+  "ko": "어떤",
+  "id": "suatu",
+  "where": "word gloss",
+  "sense": "a certain, one (unspecified)"
+ },
+ {
+  "i": 44,
+  "ko": "열중하다·몰두하다",
+  "id": "asyik",
+  "where": "word gloss",
+  "sense": "absorbed, engrossed"
+ },
+ {
+  "i": 45,
+  "ko": "부유하다",
+  "id": "kaya",
+  "where": "word gloss",
+  "sense": "rich, wealthy"
+ },
+ {
+  "i": 46,
+  "ko": "마을·시골",
+  "id": "kampung",
+  "where": "word gloss",
+  "sense": "village; countryside"
+ },
+ {
+  "i": 47,
+  "ko": "깔개·받침",
+  "id": "alas",
+  "where": "word gloss",
+  "sense": "mat, base, underlay"
+ },
+ {
+  "i": 48,
+  "ko": "임무",
+  "id": "misi",
+  "where": "word gloss",
+  "sense": "mission, task"
+ },
+ {
+  "i": 49,
+  "ko": "(돈을) 쓰다·쇼핑·한턱내다",
+  "id": "belanja",
+  "where": "word gloss",
+  "sense": "to spend (money); to shop; to treat someone"
+ },
+ {
+  "i": 50,
+  "ko": "단정하다·정리하다",
+  "id": "kemas",
+  "where": "word gloss",
+  "sense": "neat, tidy; to tidy up"
+ },
+ {
+  "i": 51,
+  "ko": "~만·그냥(입말)",
+  "id": "je",
+  "where": "word gloss",
+  "sense": "only, just (colloquial)"
+ },
+ {
+  "i": 52,
+  "ko": "행성",
+  "id": "planet",
+  "where": "word gloss",
+  "sense": "planet"
+ },
+ {
+  "i": 53,
+  "ko": "일어서다",
+  "id": "bangkit",
+  "where": "word gloss",
+  "sense": "to rise, stand up"
+ },
+ {
+  "i": 54,
+  "ko": "쪽빛·(이름)",
+  "id": "nila",
+  "where": "word gloss",
+  "sense": "indigo"
+ },
+ {
+  "i": 55,
+  "ko": "쪼그라들다·겁먹다",
+  "id": "kecut",
+  "where": "word gloss",
+  "sense": "to shrivel, shrink; to be scared"
+ },
+ {
+  "i": 56,
+  "ko": "엉덩이",
+  "id": "punggung",
+  "where": "word gloss",
+  "sense": "buttocks"
+ },
+ {
+  "i": 57,
+  "ko": "사촌",
+  "id": "sepupu",
+  "where": "word gloss",
+  "sense": "cousin"
+ },
+ {
+  "i": 58,
+  "ko": "너희들(입말)",
+  "id": "korang",
+  "where": "word gloss",
+  "sense": "you all (colloquial)"
+ },
+ {
+  "i": 59,
+  "ko": "경사, 하사관",
+  "id": "sarjan",
+  "where": "word gloss",
+  "sense": "sergeant"
+ },
+ {
+  "i": 60,
+  "ko": "후보",
+  "id": "calon",
+  "where": "word gloss",
+  "sense": "candidate"
+ },
+ {
+  "i": 61,
+  "ko": "사슬·목걸이",
+  "id": "rantai",
+  "where": "word gloss",
+  "sense": "chain"
+ },
+ {
+  "i": 62,
+  "ko": "맞붙이다·고자질하다",
+  "id": "adu",
+  "where": "word gloss",
+  "sense": "to pit against; to complain, tell on"
+ },
+ {
+  "i": 63,
+  "ko": "팔",
+  "id": "lengan",
+  "where": "word gloss",
+  "sense": "arm"
+ },
+ {
+  "i": 64,
+  "ko": "점치다·예언하다",
+  "id": "ramal",
+  "where": "word gloss",
+  "sense": "to predict, to tell fortunes"
+ },
+ {
+  "i": 65,
+  "ko": "유혹하다·놀리다",
+  "id": "goda",
+  "where": "word gloss",
+  "sense": "to tempt, to tease"
+ },
+ {
+  "i": 66,
+  "ko": "뽑다·뜨다(구어)",
+  "id": "cabut",
+  "where": "word gloss",
+  "sense": "to pull out; (colloquial) to leave, take off"
+ },
+ {
+  "i": 67,
+  "ko": "중위",
+  "id": "leftenan",
+  "where": "word gloss",
+  "sense": "lieutenant (junior army officer)"
+ },
+ {
+  "i": 68,
+  "ko": "정장·수트",
+  "id": "sut",
+  "where": "word gloss",
+  "sense": "suit (formal clothing)"
+ },
+ {
+  "i": 69,
+  "ko": "웹사이트·마당",
+  "id": "laman",
+  "where": "word gloss",
+  "sense": "website; yard"
+ },
+ {
+  "i": 70,
+  "ko": "팔찌",
+  "id": "gelang",
+  "where": "word gloss",
+  "sense": "bracelet"
+ },
+ {
+  "i": 71,
+  "ko": "당황하다",
+  "id": "panik",
+  "where": "word gloss",
+  "sense": "to panic"
+ },
+ {
+  "i": 72,
+  "ko": "미끼",
+  "id": "umpan",
+  "where": "word gloss",
+  "sense": "bait"
+ },
+ {
+  "i": 73,
+  "ko": "깡패",
+  "id": "samseng",
+  "where": "word gloss",
+  "sense": "thug, gangster"
+ },
+ {
+  "i": 74,
+  "ko": "인쇄하다·찍다",
+  "id": "cetak",
+  "where": "word gloss",
+  "sense": "to print"
+ },
+ {
+  "i": 75,
+  "ko": "놀다·어슬렁거리다",
+  "id": "lepak",
+  "where": "word gloss",
+  "sense": "to hang out, to loiter"
+ },
+ {
+  "i": 76,
+  "ko": "인척(처남·시누이 등)",
+  "id": "ipar",
+  "where": "word gloss",
+  "sense": "brother-in-law or sister-in-law"
+ },
+ {
+  "i": 77,
+  "ko": "골목",
+  "id": "gang",
+  "where": "word gloss",
+  "sense": "alley, narrow lane"
+ },
+ {
+  "i": 78,
+  "ko": "보안관",
+  "id": "syerif",
+  "where": "word gloss",
+  "sense": "sheriff"
+ },
+ {
+  "i": 79,
+  "ko": "광산",
+  "id": "lombong",
+  "where": "word gloss",
+  "sense": "mine (place where minerals are dug)"
+ },
+ {
+  "i": 80,
+  "ko": "자랑하다",
+  "id": "pamer",
+  "where": "word gloss",
+  "sense": "to show off"
+ },
+ {
+  "i": 81,
+  "ko": "정박하다",
+  "id": "labuh",
+  "where": "word gloss",
+  "sense": "to anchor, to moor"
+ },
+ {
+  "i": 82,
+  "ko": "통·드럼통",
+  "id": "tong",
+  "where": "word gloss",
+  "sense": "barrel, drum (container)"
+ },
+ {
+  "i": 83,
+  "ko": "매듭",
+  "id": "simpul",
+  "where": "word gloss",
+  "sense": "knot"
+ },
+ {
+  "i": 84,
+  "ko": "절굿공이",
+  "id": "alu",
+  "where": "word gloss",
+  "sense": "pestle"
+ },
+ {
+  "i": 85,
+  "ko": "가위",
+  "id": "gunting",
+  "where": "word gloss",
+  "sense": "scissors"
+ },
+ {
+  "i": 86,
+  "ko": "가령·만약",
+  "id": "andai",
+  "where": "word gloss",
+  "sense": "supposing, if"
+ },
+ {
+  "i": 87,
+  "ko": "사룽·칼집",
+  "id": "sarung",
+  "where": "word gloss",
+  "sense": "sarong; sheath"
+ },
+ {
+  "i": 88,
+  "ko": "숨 막히다·익사하다·힘이 빠지다",
+  "id": "lemas",
+  "where": "word gloss",
+  "sense": "to be suffocated; to drown; to be weak"
+ },
+ {
+  "i": 89,
+  "ko": "기어오르다",
+  "id": "panjat",
+  "where": "word gloss",
+  "sense": "to climb"
+ },
+ {
+  "i": 90,
+  "ko": "장면·막",
+  "id": "babak",
+  "where": "word gloss",
+  "sense": "scene, act (of a play); round, stage"
+ },
+ {
+  "i": 91,
+  "ko": "지름길·가로막다",
+  "id": "pintas",
+  "where": "word gloss",
+  "sense": "shortcut (route); to cut across, to intercept"
+ },
+ {
+  "i": 92,
+  "ko": "가오리",
+  "id": "pari",
+  "where": "word gloss",
+  "sense": "stingray, ray (fish)"
+ },
+ {
+  "i": 93,
+  "ko": "강판·흉터",
+  "id": "parut",
+  "where": "word gloss",
+  "sense": "grater; scar"
+ },
+ {
+  "i": 94,
+  "ko": "두근거리다",
+  "id": "degup",
+  "where": "word gloss",
+  "sense": "to throb, to beat (of the heart)"
+ },
+ {
+  "i": 95,
+  "ko": "여신",
+  "id": "dewi",
+  "where": "word gloss",
+  "sense": "goddess"
+ },
+ {
+  "i": 96,
+  "ko": "주문·부적",
+  "id": "jampi",
+  "where": "word gloss",
+  "sense": "incantation, magic spell"
+ },
+ {
+  "i": 97,
+  "ko": "~를 좋아하다",
+  "id": "menyukai",
+  "where": "word gloss",
+  "sense": "to like (someone or something)"
+ },
+ {
+  "i": 98,
+  "ko": "좋아하는 것",
+  "id": "kesukaan",
+  "where": "word gloss",
+  "sense": "favourite thing, liking"
+ },
+ {
+  "i": 99,
+  "ko": "가지다·취하다",
+  "id": "ambil",
+  "where": "word gloss",
+  "sense": "to take"
+ },
+ {
+  "i": 100,
+  "ko": "찾아지다·수배되다",
+  "id": "dicari",
+  "where": "word gloss",
+  "sense": "to be searched for, wanted"
+ },
+ {
+  "i": 101,
+  "ko": "건망증 있는 사람",
+  "id": "pelupa",
+  "where": "word gloss",
+  "sense": "forgetful person"
+ },
+ {
+  "i": 102,
+  "ko": "보내 주다",
+  "id": "menghantarkan",
+  "where": "word gloss",
+  "sense": "to send or deliver something to/for someone"
+ },
+ {
+  "i": 103,
+  "ko": "알고 보니",
+  "id": "ternyata",
+  "where": "word gloss",
+  "sense": "it turns out that, as it turns out"
+ },
+ {
+  "i": 104,
+  "ko": "사용되다",
+  "id": "digunakan",
+  "where": "word gloss",
+  "sense": "to be used"
+ },
+ {
+  "i": 105,
+  "ko": "지름길",
+  "id": "pintas",
+  "where": "word gloss",
+  "sense": "shortcut (shorter route), to cut across"
+ },
+ {
+  "i": 106,
+  "ko": "한턱내다",
+  "id": "belanja",
+  "where": "word gloss",
+  "sense": "to treat someone (pay for them), to spend"
+ }
+]

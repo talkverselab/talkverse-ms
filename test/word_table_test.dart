@@ -34,5 +34,8 @@ void main() {
     expect(en[shown['perut']], contains('stomach'));
     expect(en[shown['kain']], contains('cloth'));
     expect(en[shown['asap']], 'smoke');
+    expect(en[shown['tangki']], contains('storage'));
+    expect(en[shown['mimpi']], contains('sleep'));
+    expect(en['(일이) 일어나다'], contains('to happen'));
   });
 }

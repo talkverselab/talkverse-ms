@@ -1773,7 +1773,7 @@
    "rank": 64,
    "pos": "adj",
    "phase": 1,
-   "ko": "무서운",
+   "ko": "무서워하다",
    "family": [
     {
      "word": "ketakutan",
@@ -2218,7 +2218,7 @@
     {
      "word": "diadakan",
      "affix": "di-kan",
-     "ko": "열리다"
+     "ko": "(행사가) 열리다"
     }
    ]
   },
@@ -2319,12 +2319,12 @@
     {
      "word": "terjadi",
      "affix": "ter-",
-     "ko": "일어나다"
+     "ko": "(일이) 일어나다"
     },
     {
      "word": "kejadian",
      "affix": "ke-an",
-     "ko": "사건"
+     "ko": "일어난 일"
     },
     {
      "word": "dijadikan",
@@ -2720,7 +2720,7 @@
    "rank": 165,
    "pos": "prep",
    "phase": 2,
-   "ko": "~에게",
+   "ko": "~을 위해·~에게는",
    "family": [
     {
      "word": "bagian",
@@ -2873,7 +2873,7 @@
     {
      "word": "kepentingan",
      "affix": "ke-an",
-     "ko": "이익"
+     "ko": "이해관계·중요성"
     },
     {
      "word": "terpenting",
@@ -3112,7 +3112,7 @@
    "rank": 345,
    "pos": "adj",
    "phase": 2,
-   "ko": "일반의",
+   "ko": "일반적인",
    "family": [
     {
      "word": "pengumuman",
@@ -3160,7 +3160,7 @@
     {
      "word": "seberapa",
      "affix": "se-",
-     "ko": "얼마나"
+     "ko": "얼마나(정도)"
     }
    ]
   },
@@ -3714,7 +3714,7 @@
    "rank": 976,
    "pos": "adj",
    "phase": 3,
-   "ko": "다른",
+   "ko": "차이·다르다",
    "family": [
     {
      "word": "berbeza",
@@ -4164,7 +4164,7 @@
    "rank": 1940,
    "pos": "n",
    "phase": 3,
-   "ko": "이익",
+   "ko": "이로움·쓸모",
    "family": [
     {
      "word": "bermanfaat",
@@ -4260,12 +4260,12 @@
     {
      "word": "menikmati",
      "affix": "meN-i",
-     "ko": "즐기다"
+     "ko": "즐기다·누리다"
     },
     {
      "word": "nikmati",
      "affix": "-i",
-     "ko": "즐기다"
+     "ko": "즐기다·누리다"
     }
    ]
   },
