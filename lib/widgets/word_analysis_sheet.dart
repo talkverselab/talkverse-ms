@@ -1,3 +1,4 @@
+import '../core/l10n.dart';
 import '../core/ui_lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
@@ -61,18 +62,18 @@ class WordAnalysisSheet extends StatelessWidget {
               const Text('→', style: TextStyle(fontSize: 20, color: AppColors.muted)),
             ],
             Text(word, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi)),
-            if (meaning != null && meaning.isNotEmpty) Text('($meaning)', style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
+            if (meaning != null && meaning.isNotEmpty) Text('(${UiLang.trWord(meaning)})', style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
             IconButton(visualDensity: VisualDensity.compact, onPressed: () => TtsService.instance.speak(word), icon: const Icon(Icons.volume_up, size: 20, color: AppColors.beni)),
           ]),
           if (root != null) ...[
             const SizedBox(height: 6),
-            Text('어근 ${root!.root}${root!.meaningKo != null ? ' · ${root!.meaningKo}' : ''}',
+            Text('${trf('어근 {0}', [root!.root])}${root!.meaningKo != null ? ' · ${UiLang.trWord(root!.meaningKo!)}' : ''}',
                 style: const TextStyle(fontSize: 12, color: AppColors.muted)),
             const SizedBox(height: 10),
             const Text('어근 가족', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: AppColors.muted)),
             const SizedBox(height: 6),
             Wrap(spacing: 8, runSpacing: 8, children: [
-              _chip(root!.root, root!.meaningKo, root!.root == word),
+              _chip(root!.root, UiLang.trWord(root!.meaningKo ?? ''), root!.root == word),
               for (final f in family) _chip(f.word, UiLang.trWord(f.ko), f.word == word),
             ]),
           ] else ...[

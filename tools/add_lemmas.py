@@ -25,6 +25,8 @@ pak bu bapak ibu mas mbak kak dik om tante bang neng nya ku mu
 kerana sebab je sahaja nak tak awak korang kitorang diorang kat dekat macam tu ni kot ke jom ye ya lah kan pula pun
 encik puan cik mak pakcik makcik abang adik tuan'''.split())
 NAMES = set('raka nadia dimas ayu sri budi sari mark mina rina andi joko putri dewi hafiz amir rosnah hamid sofea aisyah'.split())
+# 분석기가 접사를 잘못 벗기는 낱말: 표면형(-nya 는 떼고) → 바른 어근(12-26, sarapan → sarap 등)
+ROOT_FIX = {'bercuti': 'cuti', 'pencuri': 'curi', 'berkenalan': 'kenal', 'kesian': 'kesian', 'lapan': 'lapan', 'pasukan': 'pasukan', 'peratus': 'peratus', 'perasaan': 'rasa', 'terasa': 'rasa', 'pengawal': 'kawal', 'memulas': 'pulas', 'suntikan': 'suntik', 'teksi': 'teksi', 'tertelan': 'telan', 'kantoi': 'kantoi', 'babai': 'babai', 'pelikat': 'pelikat', 'kerenah': 'kerenah', 'mengaji': 'kaji', 'mengantuk': 'kantuk', 'sepana': 'sepana', 'timbalan': 'timbalan', 'sarapan': 'sarapan'}
 VAR = re.compile(r'\{[a-z_]+\}')
 WORD = re.compile(r"[A-Za-z]+(?:-[A-Za-z]+)*")
 
@@ -40,6 +42,7 @@ for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
                 continue
             toks = analyze(low)
             base = next((x for x in toks if not x.endswith('-') and not x.startswith('-') and x != 'RED'), low)
+            base = ROOT_FIX.get(low.removesuffix('nya'), base)
             if base in FUNC or len(base) < 2 or base in seen:
                 continue
             seen.add(base)

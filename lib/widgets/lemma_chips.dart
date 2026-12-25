@@ -47,12 +47,20 @@ class LemmaChips extends StatelessWidget {
   }
 }
 
+/// 칩에 보일 첫 뜻만 — 먼저 화면 언어로 옮기고 자른다(한국어를 먼저 자르면 번역을 못 찾거나 다른 말의 번역이 나온다, 12-26).
+String shortGloss(String ko) {
+  final s = UiLang.trWord(ko);
+  final first = s.split(RegExp(r'[,;·・、/(（]')).first.trim();
+  return first.isEmpty ? s : first;
+}
+
 class _Chip extends StatelessWidget {
   final String label;
   final String? gloss;
   final bool compact;
   final VoidCallback? onTap;
   const _Chip({required this.label, this.gloss, this.compact = false, this.onTap});
+
   @override
   Widget build(BuildContext context) {
     final on = onTap != null;
@@ -70,7 +78,7 @@ class _Chip extends StatelessWidget {
           Text(label, style: TextStyle(fontSize: compact ? 12 : 13.5, fontWeight: FontWeight.w800, color: on ? AppColors.sumi : AppColors.muted)),
           if (gloss != null && gloss!.isNotEmpty) ...[
             const SizedBox(width: 5),
-            Text(gloss!.split(RegExp(r'[,;·/(]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
+            Text(shortGloss(gloss!), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
           ],
         ]),
       ),
