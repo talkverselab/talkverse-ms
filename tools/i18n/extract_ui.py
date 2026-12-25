@@ -90,6 +90,11 @@ def main():
                     nonlocal k; k += 1; return '{%d}' % (k - 1)
                 tpl = re.sub('\0', rep, text)
                 if HAN.search(re.sub(r'\{\d+\}', '', tpl)): T.setdefault(tpl, Path(p).name)
+        # 다른 문자열의 `${…}` 안에 든 tr('…')·trf('…') — literals() 는 식 안의 문자열을 건너뛰므로 따로(12-25, 내려받기 화면 「그림 {0}장 · 약 {1}MB」가 빠졌던 것)
+        code = re.sub(r'^\s*//.*$', '', Path(p).read_text(encoding='utf-8'), flags=re.M)
+        for m in re.finditer(r"""\btrf?\(\s*'((?:[^'\\$]|\\.)*)'""", code):
+            v = re.sub(r'\\(.)', lambda x: {'n': '\n', 't': '\t'}.get(x[1], x[1]), m[1])
+            if HAN.search(v): S.setdefault(v, Path(p).name)
     # 커리큘럼 단계 제목·설명(assets/curriculum_*.json) — 코드 밖 문구라 따로 넣는다(uk 공지 12-10 10:55)
     for p in sorted(glob.glob(str(ROOT / 'assets/curriculum_*.json'))):
         for st in json.loads(Path(p).read_text(encoding='utf-8')).get('stages', []):
