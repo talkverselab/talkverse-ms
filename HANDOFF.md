@@ -1,5 +1,9 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
+## ★ 12-25 번역 정지 풀림 — ms 는 Opus 5.6 을 못 불러 멈춤
+- 남은 번역 = 필수 회화 10편 281줄(`data/i18n/tv/src.json`, 제목·장면·까닭·뜻·풀이) × 20개 언어. 앱 안의 화면 문구·뜻풀이는 남은 것 없음(빈 칸은 한글 독음·내부 꼬리표 「가림:욕설·선정」·한 글자 낱말 「시」「독」뿐).
+- 번역은 Opus 5.6 으로만(12-25 공지). 이 세션의 Agent `model: opus` 는 claude-opus-5-5 로 떠서 멈춤 — uk 에 알림, 다른 모델로 대신하지 않음. 5.6 으로 돌릴 수 있게 되면: 출력 `data/i18n/tv/out/<코드>.json`(src 와 같은 차례 목록), 검사 `python3 tools/i18n/check_tv.py <코드>`, 지침 `data/i18n/TRANSLATE_CONTENT_BRIEF.md` 규칙. 뱃지 「필수」「토크버스 필수 회화」는 vi 묶음 것을 씀.
+
 ## ★ 12-21 필수 회화 10편 원고 + 아티팩트 (uk 전달, 사용자 지시)
 - `data/newdlg/TV/tv_01~10.json` 새로 씀(Fable 하위 에이전트, 초안 148줄). 말레이어앱에는 필수 회화가 없어 10편 모두 새로: 숫자·시간·요일·돈·큰 숫자 + 호칭·나와 너(kami/kita)·세는 말·때를 나타내는 말·부정. 편별 까닭·의심 줄은 `data/newdlg/TV/NOTES.md`.
 - 아티팩트 「말레이어 필수 회화」 https://claude.ai/artifact/Eo4SnKzVrduUu1mJfJVXEG — `python3 tools/tv_artifact.py <폴더>` 로 다시 만들어 같은 주소에 올린다.

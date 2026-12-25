@@ -1,0 +1,1688 @@
+[
+ {
+  "i": 0,
+  "ko": "숫자 필수 회화 · 내 번호가 온 동네에",
+  "id": null,
+  "where": "tv_01 title"
+ },
+ {
+  "i": 1,
+  "ko": "새로 이사 온 아파트 1층. 이웃 하밋 아저씨가 '나'의 전화번호를 저장해 주겠다고 한다.",
+  "id": null,
+  "where": "tv_01 scene"
+ },
+ {
+  "i": 2,
+  "ko": "전화번호·층·호수는 숫자를 하나씩 끊어 읽는다. 0 은 kosong, 8 은 lapan — 첫날부터 쓰는 말.",
+  "id": null,
+  "where": "tv_01 topic_why"
+ },
+ {
+  "i": 3,
+  "ko": "새로 온 분이죠? 몇 층에 살아요?",
+  "id": "Awak orang baru, kan? Tinggal di tingkat berapa?",
+  "where": "tv_01 turn 1"
+ },
+ {
+  "i": 4,
+  "ko": "tingkat = 층, berapa = 몇·얼마",
+  "id": "Awak orang baru, kan? Tinggal di tingkat berapa?",
+  "where": "tv_01 turn 1 note"
+ },
+ {
+  "i": 5,
+  "ko": "네, 아저씨. 7층 8호예요.",
+  "id": "Ya, Pak Cik. Saya di tingkat tujuh, unit nombor lapan.",
+  "where": "tv_01 turn 2"
+ },
+ {
+  "i": 6,
+  "ko": "tujuh = 7, lapan = 8. nombor = 번호",
+  "id": "Ya, Pak Cik. Saya di tingkat tujuh, unit nombor lapan.",
+  "where": "tv_01 turn 2 note"
+ },
+ {
+  "i": 7,
+  "ko": "좋아요. 전화번호 줘요, 아저씨가 저장해 둘게.",
+  "id": "Bagus. Bagi nombor telefon awak, pak cik simpan.",
+  "where": "tv_01 turn 3"
+ },
+ {
+  "i": 8,
+  "ko": "나이 든 사람은 자기를 pak cik(아저씨)이라고 부른다. simpan = 저장하다",
+  "id": "Bagus. Bagi nombor telefon awak, pak cik simpan.",
+  "where": "tv_01 turn 3 note"
+ },
+ {
+  "i": 9,
+  "ko": "공일오, 공이삼, 사육팔구예요.",
+  "id": "Kosong satu lima, kosong dua tiga, empat enam lapan sembilan.",
+  "where": "tv_01 turn 4"
+ },
+ {
+  "i": 10,
+  "ko": "전화번호는 숫자를 하나씩 읽는다. 0 = kosong(본뜻 '비어 있다'), 1 satu, 2 dua, 3 tiga, 4 empat, 5 lima, 6 enam, 9 sembilan",
+  "id": "Kosong satu lima, kosong dua tiga, empat enam lapan sembilan.",
+  "where": "tv_01 turn 4 note"
+ },
+ {
+  "i": 11,
+  "ko": "잠깐만. 공일오, 공이삼… 사육칠?",
+  "id": "Sekejap. Kosong satu lima, kosong dua tiga… empat enam tujuh?",
+  "where": "tv_01 turn 5"
+ },
+ {
+  "i": 12,
+  "ko": "sekejap = 잠깐",
+  "id": "Sekejap. Kosong satu lima, kosong dua tiga… empat enam tujuh?",
+  "where": "tv_01 turn 5 note"
+ },
+ {
+  "i": 13,
+  "ko": "칠이 아니에요, 아저씨. 사육팔구예요.",
+  "id": "Bukan tujuh, Pak Cik. Empat enam lapan sembilan.",
+  "where": "tv_01 turn 6"
+ },
+ {
+  "i": 14,
+  "ko": "알았어요. 사, 육, 팔, 구. 이제 맞아요?",
+  "id": "Okey. Empat, enam, lapan, sembilan. Dah betul?",
+  "where": "tv_01 turn 7"
+ },
+ {
+  "i": 15,
+  "ko": "betul = 맞다",
+  "id": "Okey. Empat, enam, lapan, sembilan. Dah betul?",
+  "where": "tv_01 turn 7 note"
+ },
+ {
+  "i": 16,
+  "ko": "맞아요. 제 번호 저장하셨어요?",
+  "id": "Betul. Pak Cik dah simpan nombor saya?",
+  "where": "tv_01 turn 8"
+ },
+ {
+  "i": 17,
+  "ko": "아이고. 아저씨가 이 동 주민 단체방에 잘못 보냈네.",
+  "id": "Alamak. Pak cik terhantar ke group penduduk blok ni.",
+  "where": "tv_01 turn 9"
+ },
+ {
+  "i": 18,
+  "ko": "alamak = 아이고·이런. terhantar = 실수로 보내다(ter- = 실수로)",
+  "id": "Alamak. Pak cik terhantar ke group penduduk blok ni.",
+  "where": "tv_01 turn 9 note"
+ },
+ {
+  "i": 19,
+  "ko": "동 단체방요? 그 방에 몇 명이나 있어요?",
+  "id": "Group blok? Dalam group tu ada berapa orang?",
+  "where": "tv_01 turn 10"
+ },
+ {
+  "i": 20,
+  "ko": "많지 않아요. 1층부터 9층까지뿐이에요.",
+  "id": "Tak ramai. Tingkat satu sampai tingkat sembilan je.",
+  "where": "tv_01 turn 11"
+ },
+ {
+  "i": 21,
+  "ko": "sampai = ~까지, je = ~만·뿐",
+  "id": "Tak ramai. Tingkat satu sampai tingkat sembilan je.",
+  "where": "tv_01 turn 11 note"
+ },
+ {
+  "i": 22,
+  "ko": "여보세요, {name}? 3층 아줌마예요. 밥 먹었어요?",
+  "id": "Helo, {name}? Ini mak cik dari tingkat tiga. Dah makan?",
+  "where": "tv_01 turn 12"
+ },
+ {
+  "i": 23,
+  "ko": "Dah makan? = 밥 먹었어요? — 인사처럼 쓰는 말",
+  "id": "Helo, {name}? Ini mak cik dari tingkat tiga. Dah makan?",
+  "where": "tv_01 turn 12 note"
+ },
+ {
+  "i": 24,
+  "ko": "아직요, 아주머니. 죄송해요, 전화가 계속 울려서요.",
+  "id": "Belum, Mak Cik. Maaf, telefon saya asyik berbunyi ni.",
+  "where": "tv_01 turn 13"
+ },
+ {
+  "i": 25,
+  "ko": "asyik = 자꾸·계속",
+  "id": "Belum, Mak Cik. Maaf, telefon saya asyik berbunyi ni.",
+  "where": "tv_01 turn 13 note"
+ },
+ {
+  "i": 26,
+  "ko": "2층, 4층, 5층… 다들 벌써 번호를 저장했네요.",
+  "id": "Tingkat dua, tingkat empat, tingkat lima… semua dah simpan nombor awak.",
+  "where": "tv_01 turn 14"
+ },
+ {
+  "i": 27,
+  "ko": "지금 3층으로 내려와요. 이웃 여섯 명이 기다리고 있어요.",
+  "id": "Turun ke tingkat tiga sekarang. Enam orang jiran tengah tunggu awak.",
+  "where": "tv_01 turn 15"
+ },
+ {
+  "i": 28,
+  "ko": "jiran = 이웃",
+  "id": "Turun ke tingkat tiga sekarang. Enam orang jiran tengah tunggu awak.",
+  "where": "tv_01 turn 15 note"
+ },
+ {
+  "i": 29,
+  "ko": "시간 필수 회화 · 일곱 시 반, 그런데…",
+  "id": null,
+  "where": "tv_02 title"
+ },
+ {
+  "i": 30,
+  "ko": "밤, 친구 아유와 내일 믈라카 가는 버스 시간에 맞춰 일어날 시간을 거꾸로 계산한다.",
+  "id": null,
+  "where": "tv_02 scene"
+ },
+ {
+  "i": 31,
+  "ko": "시간은 pukul + 숫자. 말레이어의 'tujuh setengah' 은 7시 반, suku 는 15분 — 그리고 pagi/malam 을 빼먹으면 12시간이 어긋난다.",
+  "id": null,
+  "where": "tv_02 topic_why"
+ },
+ {
+  "i": 32,
+  "ko": "내일 우리 믈라카 가는 버스 몇 시야?",
+  "id": "Bas kita ke Melaka esok pukul berapa?",
+  "where": "tv_02 turn 1"
+ },
+ {
+  "i": 33,
+  "ko": "pukul berapa = 몇 시. pukul + 숫자 = ~시",
+  "id": "Bas kita ke Melaka esok pukul berapa?",
+  "where": "tv_02 turn 1 note"
+ },
+ {
+  "i": 34,
+  "ko": "아침 일곱 시 반. 표는 내가 벌써 샀어.",
+  "id": "Pukul tujuh setengah pagi. Aku dah beli tiket.",
+  "where": "tv_02 turn 2"
+ },
+ {
+  "i": 35,
+  "ko": "setengah = 반. pukul tujuh setengah = 7시 30분. pagi = 아침",
+  "id": "Pukul tujuh setengah pagi. Aku dah beli tiket.",
+  "where": "tv_02 turn 2 note"
+ },
+ {
+  "i": 36,
+  "ko": "이르다! 그럼 우리 몇 시에 일어나야 해?",
+  "id": "Awalnya! Jadi kita kena bangun pukul berapa?",
+  "where": "tv_02 turn 3"
+ },
+ {
+  "i": 37,
+  "ko": "kena = ~해야 하다",
+  "id": "Awalnya! Jadi kita kena bangun pukul berapa?",
+  "where": "tv_02 turn 3 note"
+ },
+ {
+  "i": 38,
+  "ko": "아침 여섯 시에 일어나. 여섯 시 십오 분에 집에서 나가.",
+  "id": "Bangun pukul enam pagi. Keluar rumah pukul enam suku.",
+  "where": "tv_02 turn 4"
+ },
+ {
+  "i": 39,
+  "ko": "suku = 4분의 1 → 15분. pukul enam suku = 6시 15분",
+  "id": "Bangun pukul enam pagi. Keluar rumah pukul enam suku.",
+  "where": "tv_02 turn 4 note"
+ },
+ {
+  "i": 40,
+  "ko": "여섯 시 십오 분? 나 좀 오래 씻고 싶은데.",
+  "id": "Pukul enam suku? Aku nak mandi lama sikit.",
+  "where": "tv_02 turn 5"
+ },
+ {
+  "i": 41,
+  "ko": "안 돼. 우리 LRT 가 여섯 시 사십오 분이야.",
+  "id": "Tak boleh. LRT kita pukul enam tiga suku.",
+  "where": "tv_02 turn 6"
+ },
+ {
+  "i": 42,
+  "ko": "tiga suku = 4분의 3 → 45분",
+  "id": "Tak boleh. LRT kita pukul enam tiga suku.",
+  "where": "tv_02 turn 6 note"
+ },
+ {
+  "i": 43,
+  "ko": "알았어, 알았어. 버스 터미널에는 몇 시에 도착해?",
+  "id": "Okey, okey. Sampai stesen bas pukul berapa?",
+  "where": "tv_02 turn 7"
+ },
+ {
+  "i": 44,
+  "ko": "일곱 시 십오 분 도착. 버스는 일곱 시 반에 출발해.",
+  "id": "Sampai pukul tujuh suku. Bas jalan pukul tujuh setengah.",
+  "where": "tv_02 turn 8"
+ },
+ {
+  "i": 45,
+  "ko": "좋아. 그 표 잠깐 보여 줘.",
+  "id": "Bagus. Bagi aku tengok tiket tu sekejap.",
+  "where": "tv_02 turn 9"
+ },
+ {
+  "i": 46,
+  "ko": "자. 일곱 시 반 맞지?",
+  "id": "Nah. Pukul tujuh setengah, kan?",
+  "where": "tv_02 turn 10"
+ },
+ {
+  "i": 47,
+  "ko": "응, 일곱 시 반… 밤. 아침이 아니고.",
+  "id": "Ya, pukul tujuh setengah… malam. Bukan pagi.",
+  "where": "tv_02 turn 11"
+ },
+ {
+  "i": 48,
+  "ko": "malam = 밤(저녁 7시쯤부터). 숫자 뒤에 pagi·malam 을 붙여 오전·오후를 가른다",
+  "id": "Ya, pukul tujuh setengah… malam. Bukan pagi.",
+  "where": "tv_02 turn 11 note"
+ },
+ {
+  "i": 49,
+  "ko": "어? 밤? 난 아침 일곱 시 반인 줄 알았는데!",
+  "id": "Hah? Malam? Aku ingat pukul tujuh setengah pagi!",
+  "where": "tv_02 turn 12"
+ },
+ {
+  "i": 50,
+  "ko": "aku ingat… = 나는 ~인 줄 알았다",
+  "id": "Hah? Malam? Aku ingat pukul tujuh setengah pagi!",
+  "where": "tv_02 turn 12 note"
+ },
+ {
+  "i": 51,
+  "ko": "그럼 우리 아침 여섯 시에 뭐 하러 일어나?",
+  "id": "Jadi kita bangun pukul enam pagi untuk apa?",
+  "where": "tv_02 turn 13"
+ },
+ {
+  "i": 52,
+  "ko": "아침 먹고, 점심 먹고, 오후 차 마시고… 그다음에 버스 타?",
+  "id": "Sarapan pagi, makan tengah hari, minum petang… lepas tu baru naik bas?",
+  "where": "tv_02 turn 14"
+ },
+ {
+  "i": 53,
+  "ko": "tengah hari = 한낮(12시쯤), petang = 오후(1시~해 질 때)",
+  "id": "Sarapan pagi, makan tengah hari, minum petang… lepas tu baru naik bas?",
+  "where": "tv_02 turn 14 note"
+ },
+ {
+  "i": 54,
+  "ko": "싫어. 난 오후 다섯 시까지 잘 거야.",
+  "id": "Tak nak. Aku tidur sampai pukul lima petang.",
+  "where": "tv_02 turn 15"
+ },
+ {
+  "i": 55,
+  "ko": "요일 필수 회화 · 생일은 어제였어",
+  "id": null,
+  "where": "tv_03 title"
+ },
+ {
+  "i": 56,
+  "ko": "수요일, 카페. 나디아와 '나'가 아유의 깜짝 생일 파티를 요일별로 짜고 있는데 아유가 들어온다.",
+  "id": null,
+  "where": "tv_03 scene"
+ },
+ {
+  "i": 57,
+  "ko": "약속은 전부 요일과 semalam·esok·lusa 로 잡는다. 요일 이름은 통째로 외워야 한다.",
+  "id": null,
+  "where": "tv_03 topic_why"
+ },
+ {
+  "i": 58,
+  "ko": "오늘 무슨 요일이지? 수요일 맞지?",
+  "id": "Hari ini hari apa? Rabu, kan?",
+  "where": "tv_03 turn 1"
+ },
+ {
+  "i": 59,
+  "ko": "hari apa = 무슨 요일. hari ini = 오늘. Rabu = 수요일",
+  "id": "Hari ini hari apa? Rabu, kan?",
+  "where": "tv_03 turn 1 note"
+ },
+ {
+  "i": 60,
+  "ko": "응, 오늘 수요일이야. 왜 물어?",
+  "id": "Ya, hari ini Rabu. Kenapa kau tanya?",
+  "where": "tv_03 turn 2"
+ },
+ {
+  "i": 61,
+  "ko": "아유 생일이 금요일이야. 모레!",
+  "id": "Hari jadi Ayu hari Jumaat. Lusa!",
+  "where": "tv_03 turn 3"
+ },
+ {
+  "i": 62,
+  "ko": "hari jadi = 생일. Jumaat = 금요일. lusa = 모레",
+  "id": "Hari jadi Ayu hari Jumaat. Lusa!",
+  "where": "tv_03 turn 3 note"
+ },
+ {
+  "i": 63,
+  "ko": "모레? 내일이 목요일, 모레가 금요일… 맞네!",
+  "id": "Lusa? Esok Khamis, lusa Jumaat… betul!",
+  "where": "tv_03 turn 4"
+ },
+ {
+  "i": 64,
+  "ko": "esok = 내일. Khamis = 목요일",
+  "id": "Lusa? Esok Khamis, lusa Jumaat… betul!",
+  "where": "tv_03 turn 4 note"
+ },
+ {
+  "i": 65,
+  "ko": "내일 케이크 사자. 모레 깜짝 파티 하고.",
+  "id": "Esok kita beli kek. Lusa kita buat kejutan.",
+  "where": "tv_03 turn 5"
+ },
+ {
+  "i": 66,
+  "ko": "kejutan = 깜짝 놀라게 하는 일",
+  "id": "Esok kita beli kek. Lusa kita buat kejutan.",
+  "where": "tv_03 turn 5 note"
+ },
+ {
+  "i": 67,
+  "ko": "토요일이랑 일요일에는 뭐 해?",
+  "id": "Sabtu dan Ahad kita buat apa?",
+  "where": "tv_03 turn 6"
+ },
+ {
+  "i": 68,
+  "ko": "Sabtu = 토요일, Ahad = 일요일",
+  "id": "Sabtu dan Ahad kita buat apa?",
+  "where": "tv_03 turn 6 note"
+ },
+ {
+  "i": 69,
+  "ko": "토요일엔 케이크 또 먹고. 일요일엔 쉬자.",
+  "id": "Sabtu kita makan kek lagi. Ahad kita rehat.",
+  "where": "tv_03 turn 7"
+ },
+ {
+  "i": 70,
+  "ko": "안녕! 무슨 얘기 해?",
+  "id": "Hai! Sembang pasal apa tu?",
+  "where": "tv_03 turn 8"
+ },
+ {
+  "i": 71,
+  "ko": "sembang = 수다 떨다. pasal = ~에 대해",
+  "id": "Hai! Sembang pasal apa tu?",
+  "where": "tv_03 turn 8 note"
+ },
+ {
+  "i": 72,
+  "ko": "아무것도 아니야! 아유, 모레 시간 돼?",
+  "id": "Tak ada apa-apa! Ayu, lusa kau lapang tak?",
+  "where": "tv_03 turn 9"
+ },
+ {
+  "i": 73,
+  "ko": "lapang = 한가하다. …tak? = ~해 안 해?",
+  "id": "Tak ada apa-apa! Ayu, lusa kau lapang tak?",
+  "where": "tv_03 turn 9 note"
+ },
+ {
+  "i": 74,
+  "ko": "모레? 금요일은 한가해. 왜?",
+  "id": "Lusa? Hari Jumaat aku lapang. Kenapa?",
+  "where": "tv_03 turn 10"
+ },
+ {
+  "i": 75,
+  "ko": "왜냐하면 그 금요일이… 네 생일이잖아?",
+  "id": "Sebab hari Jumaat tu… hari jadi kau, kan?",
+  "where": "tv_03 turn 11"
+ },
+ {
+  "i": 76,
+  "ko": "내 생일은 화요일이야. 어제.",
+  "id": "Hari jadi aku hari Selasa. Semalam.",
+  "where": "tv_03 turn 12"
+ },
+ {
+  "i": 77,
+  "ko": "Selasa = 화요일. semalam = 어제",
+  "id": "Hari jadi aku hari Selasa. Semalam.",
+  "where": "tv_03 turn 12 note"
+ },
+ {
+  "i": 78,
+  "ko": "어제?! 월요일, 화요일… 아이고, 잘못 셌다!",
+  "id": "Semalam?! Isnin, Selasa… alamak, aku salah kira!",
+  "where": "tv_03 turn 13"
+ },
+ {
+  "i": 79,
+  "ko": "Isnin = 월요일. 순서: Isnin–Selasa–Rabu–Khamis–Jumaat–Sabtu–Ahad. salah kira = 잘못 세다",
+  "id": "Semalam?! Isnin, Selasa… alamak, aku salah kira!",
+  "where": "tv_03 turn 13 note"
+ },
+ {
+  "i": 80,
+  "ko": "괜찮아. 내일 케이크 사, 모레 내가 먹을게.",
+  "id": "Tak apa. Esok beli kek, lusa aku makan.",
+  "where": "tv_03 turn 14"
+ },
+ {
+  "i": 81,
+  "ko": "진짜 화 안 났어?",
+  "id": "Betul ke kau tak marah?",
+  "where": "tv_03 turn 15"
+ },
+ {
+  "i": 82,
+  "ko": "응. 대신 내년 내 생일은 일주일이야. 월요일부터 일요일까지.",
+  "id": "Tak. Tapi tahun depan hari jadi aku seminggu. Isnin sampai Ahad.",
+  "where": "tv_03 turn 16"
+ },
+ {
+  "i": 83,
+  "ko": "seminggu = 일주일(se- = 하나). tahun depan = 내년",
+  "id": "Tak. Tapi tahun depan hari jadi aku seminggu. Isnin sampai Ahad.",
+  "where": "tv_03 turn 16 note"
+ },
+ {
+  "i": 84,
+  "ko": "돈 필수 회화 · 거스름돈은 과자로",
+  "id": null,
+  "where": "tv_04 title"
+ },
+ {
+  "i": 85,
+  "ko": "아침, 길가 찻집 노점. 떼 따릭 한 잔 값을 50링깃짜리 지폐로 낸다.",
+  "id": null,
+  "where": "tv_04 scene"
+ },
+ {
+  "i": 86,
+  "ko": "값을 묻고(berapa) 링깃·센으로 듣고 거스름돈(baki)을 확인하는 일은 매일 한다. 큰 지폐를 내면 잔돈이 없다는 말을 꼭 듣는다.",
+  "id": null,
+  "where": "tv_04 topic_why"
+ },
+ {
+  "i": 87,
+  "ko": "아주머니, 떼 따릭 하나요. 얼마예요?",
+  "id": "Mak Cik, teh tarik satu. Berapa?",
+  "where": "tv_04 turn 1"
+ },
+ {
+  "i": 88,
+  "ko": "Berapa? = 얼마예요? teh tarik = 달콤한 밀크티",
+  "id": "Mak Cik, teh tarik satu. Berapa?",
+  "where": "tv_04 turn 1 note"
+ },
+ {
+  "i": 89,
+  "ko": "2링깃 50센이에요.",
+  "id": "Dua ringgit lima puluh sen, dik.",
+  "where": "tv_04 turn 2"
+ },
+ {
+  "i": 90,
+  "ko": "1 ringgit(RM) = 100 sen. lima puluh = 50. dik(adik) = 손아랫사람을 부르는 말",
+  "id": "Dua ringgit lima puluh sen, dik.",
+  "where": "tv_04 turn 2 note"
+ },
+ {
+  "i": 91,
+  "ko": "싸다! 여기 50링깃이요.",
+  "id": "Murahnya! Nah, lima puluh ringgit.",
+  "where": "tv_04 turn 3"
+ },
+ {
+  "i": 92,
+  "ko": "murah = 싸다(↔ mahal 비싸다). -nya 를 붙이면 '~하네!'",
+  "id": "Murahnya! Nah, lima puluh ringgit.",
+  "where": "tv_04 turn 3 note"
+ },
+ {
+  "i": 93,
+  "ko": "아이고, 50링깃? 아줌마는 잔돈이 없는데.",
+  "id": "Alamak, lima puluh ringgit? Mak cik tak ada duit kecil.",
+  "where": "tv_04 turn 4"
+ },
+ {
+  "i": 94,
+  "ko": "duit = 돈. duit kecil = 잔돈('작은 돈')",
+  "id": "Alamak, lima puluh ringgit? Mak cik tak ada duit kecil.",
+  "where": "tv_04 turn 4 note"
+ },
+ {
+  "i": 95,
+  "ko": "저도 잔돈이 없어요. 어떡하죠?",
+  "id": "Saya pun tak ada duit kecil. Macam mana ni?",
+  "where": "tv_04 turn 5"
+ },
+ {
+  "i": 96,
+  "ko": "pun = ~도. macam mana = 어떻게",
+  "id": "Saya pun tak ada duit kecil. Macam mana ni?",
+  "where": "tv_04 turn 5 note"
+ },
+ {
+  "i": 97,
+  "ko": "거스름돈이 47링깃 50센인데.",
+  "id": "Bakinya empat puluh tujuh ringgit lima puluh sen.",
+  "where": "tv_04 turn 6"
+ },
+ {
+  "i": 98,
+  "ko": "baki = 거스름돈·나머지",
+  "id": "Bakinya empat puluh tujuh ringgit lima puluh sen.",
+  "where": "tv_04 turn 6 note"
+ },
+ {
+  "i": 99,
+  "ko": "아주머니 지금 몇 링깃 있으세요?",
+  "id": "Mak Cik ada berapa ringgit sekarang?",
+  "where": "tv_04 turn 7"
+ },
+ {
+  "i": 100,
+  "ko": "7링깃밖에 없어요. 아직 40링깃 50센이 남네.",
+  "id": "Ada tujuh ringgit je. Baki lagi empat puluh ringgit lima puluh sen.",
+  "where": "tv_04 turn 8"
+ },
+ {
+  "i": 101,
+  "ko": "그럼 제 거스름돈은 어떻게 해요?",
+  "id": "Jadi macam mana dengan baki saya?",
+  "where": "tv_04 turn 9"
+ },
+ {
+  "i": 102,
+  "ko": "그냥 과자로 가져가요. 하나에 50센이에요.",
+  "id": "Adik ambil kuih je lah. Lima puluh sen satu.",
+  "where": "tv_04 turn 10"
+ },
+ {
+  "i": 103,
+  "ko": "kuih = 말레이 전통 간식. lima puluh sen satu = 하나에 50센",
+  "id": "Adik ambil kuih je lah. Lima puluh sen satu.",
+  "where": "tv_04 turn 10 note"
+ },
+ {
+  "i": 104,
+  "ko": "40링깃 50센이면… 과자가 몇 개예요?",
+  "id": "Empat puluh ringgit lima puluh sen… tu berapa kuih?",
+  "where": "tv_04 turn 11"
+ },
+ {
+  "i": 105,
+  "ko": "과자 여든한 개. 아줌마가 지금 싸 줄게!",
+  "id": "Lapan puluh satu kuih. Mak cik bungkus sekarang!",
+  "where": "tv_04 turn 12"
+ },
+ {
+  "i": 106,
+  "ko": "bungkus = 포장하다",
+  "id": "Lapan puluh satu kuih. Mak cik bungkus sekarang!",
+  "where": "tv_04 turn 12 note"
+ },
+ {
+  "i": 107,
+  "ko": "여든한 개요?! 저는 차만 마시려고 했는데요!",
+  "id": "Lapan puluh satu?! Saya nak minum teh je!",
+  "where": "tv_04 turn 13"
+ },
+ {
+  "i": 108,
+  "ko": "친구랑 나눠 먹어요. 친구 여든 명은 있죠?",
+  "id": "Kongsi dengan kawan. Adik ada lapan puluh orang kawan, kan?",
+  "where": "tv_04 turn 14"
+ },
+ {
+  "i": 109,
+  "ko": "kongsi = 나누다",
+  "id": "Kongsi dengan kawan. Adik ada lapan puluh orang kawan, kan?",
+  "where": "tv_04 turn 14 note"
+ },
+ {
+  "i": 110,
+  "ko": "큰 숫자 필수 회화 · 백만 링깃의 꿈",
+  "id": null,
+  "where": "tv_05 title"
+ },
+ {
+  "i": 111,
+  "ko": "찻집. 친구 아미르가 내년에 집을 사겠다며 큰 숫자를 늘어놓는다.",
+  "id": null,
+  "where": "tv_05 scene"
+ },
+ {
+  "i": 112,
+  "ko": "월급·집세·물건값은 전부 ratus·ribu 로 말한다. 1 이 앞에 오면 se- 가 붙는다(seratus, seribu).",
+  "id": null,
+  "where": "tv_05 topic_why"
+ },
+ {
+  "i": 113,
+  "ko": "내년에 집 살 거야. 값은 백만 링깃.",
+  "id": "Tahun depan aku nak beli rumah. Harga satu juta ringgit.",
+  "where": "tv_05 turn 1"
+ },
+ {
+  "i": 114,
+  "ko": "juta = 백만. harga = 값",
+  "id": "Tahun depan aku nak beli rumah. Harga satu juta ringgit.",
+  "where": "tv_05 turn 1 note"
+ },
+ {
+  "i": 115,
+  "ko": "백만? 너 한 달 월급이 얼만데?",
+  "id": "Satu juta? Gaji kau berapa sebulan?",
+  "where": "tv_05 turn 2"
+ },
+ {
+  "i": 116,
+  "ko": "gaji = 월급. sebulan = 한 달에",
+  "id": "Satu juta? Gaji kau berapa sebulan?",
+  "where": "tv_05 turn 2 note"
+ },
+ {
+  "i": 117,
+  "ko": "3천5백 링깃.",
+  "id": "Tiga ribu lima ratus ringgit.",
+  "where": "tv_05 turn 3"
+ },
+ {
+  "i": 118,
+  "ko": "ribu = 천, ratus = 백. tiga ribu lima ratus = 3,500",
+  "id": "Tiga ribu lima ratus ringgit.",
+  "where": "tv_05 turn 3 note"
+ },
+ {
+  "i": 119,
+  "ko": "네 방세는 얼만데?",
+  "id": "Sewa bilik kau pula berapa?",
+  "where": "tv_05 turn 4"
+ },
+ {
+  "i": 120,
+  "ko": "sewa = 세·임대료. bilik = 방",
+  "id": "Sewa bilik kau pula berapa?",
+  "where": "tv_05 turn 4 note"
+ },
+ {
+  "i": 121,
+  "ko": "한 달에 8백 링깃. 밥값은 또 천.",
+  "id": "Lapan ratus ringgit sebulan. Makan pula seribu.",
+  "where": "tv_05 turn 5"
+ },
+ {
+  "i": 122,
+  "ko": "seribu = 1,000. 1 은 se- 로 붙여 쓴다: sepuluh 10, seratus 100, seribu 1,000",
+  "id": "Lapan ratus ringgit sebulan. Makan pula seribu.",
+  "where": "tv_05 turn 5 note"
+ },
+ {
+  "i": 123,
+  "ko": "그럼 매달 얼마씩 모아?",
+  "id": "Jadi kau simpan berapa setiap bulan?",
+  "where": "tv_05 turn 6"
+ },
+ {
+  "i": 124,
+  "ko": "simpan = 모으다·저축하다",
+  "id": "Jadi kau simpan berapa setiap bulan?",
+  "where": "tv_05 turn 6 note"
+ },
+ {
+  "i": 125,
+  "ko": "백 링깃쯤. 가끔은 오십.",
+  "id": "Lebih kurang seratus ringgit. Kadang-kadang lima puluh.",
+  "where": "tv_05 turn 7"
+ },
+ {
+  "i": 126,
+  "ko": "puluh = 십. lima puluh = 50. lebih kurang = 대략",
+  "id": "Lebih kurang seratus ringgit. Kadang-kadang lima puluh.",
+  "where": "tv_05 turn 7 note"
+ },
+ {
+  "i": 127,
+  "ko": "한 달에 백… 백만이면 만 달이야!",
+  "id": "Seratus sebulan… satu juta tu sepuluh ribu bulan!",
+  "where": "tv_05 turn 8"
+ },
+ {
+  "i": 128,
+  "ko": "sepuluh ribu = 10 × 1,000 = 만",
+  "id": "Seratus sebulan… satu juta tu sepuluh ribu bulan!",
+  "where": "tv_05 turn 8 note"
+ },
+ {
+  "i": 129,
+  "ko": "만 달이면 몇 년이야?",
+  "id": "Sepuluh ribu bulan tu berapa tahun?",
+  "where": "tv_05 turn 9"
+ },
+ {
+  "i": 130,
+  "ko": "8백 년 넘어. 그냥 참고 기다려.",
+  "id": "Lapan ratus tahun lebih. Kau sabar je lah.",
+  "where": "tv_05 turn 10"
+ },
+ {
+  "i": 131,
+  "ko": "lebih = 넘게. sabar = 참다",
+  "id": "Lapan ratus tahun lebih. Kau sabar je lah.",
+  "where": "tv_05 turn 10 note"
+ },
+ {
+  "i": 132,
+  "ko": "괜찮아. 차 먼저 살게. 8만밖에 안 해.",
+  "id": "Tak apa. Aku beli kereta dulu. Lapan puluh ribu je.",
+  "where": "tv_05 turn 11"
+ },
+ {
+  "i": 133,
+  "ko": "lapan puluh ribu = 80 × 1,000 = 8만. kereta = 자동차",
+  "id": "Tak apa. Aku beli kereta dulu. Lapan puluh ribu je.",
+  "where": "tv_05 turn 11 note"
+ },
+ {
+  "i": 134,
+  "ko": "지금 네 지갑에 얼마 있는데?",
+  "id": "Sekarang dalam dompet kau ada berapa?",
+  "where": "tv_05 turn 12"
+ },
+ {
+  "i": 135,
+  "ko": "dompet = 지갑",
+  "id": "Sekarang dalam dompet kau ada berapa?",
+  "where": "tv_05 turn 12 note"
+ },
+ {
+  "i": 136,
+  "ko": "20링깃. 어, 잠깐… 2링깃.",
+  "id": "Dua puluh ringgit. Eh, tunggu… dua ringgit.",
+  "where": "tv_05 turn 13"
+ },
+ {
+  "i": 137,
+  "ko": "2링깃? 아까는 백만이더니 이제 2링깃?",
+  "id": "Dua ringgit? Tadi juta, sekarang dua ringgit?",
+  "where": "tv_05 turn 14"
+ },
+ {
+  "i": 138,
+  "ko": "응. 그러니까… 떼 따릭은 네가 사 주면 안 돼?",
+  "id": "Ya. Jadi… kau belanja aku teh tarik, boleh?",
+  "where": "tv_05 turn 15"
+ },
+ {
+  "i": 139,
+  "ko": "belanja = 한턱내다",
+  "id": "Ya. Jadi… kau belanja aku teh tarik, boleh?",
+  "where": "tv_05 turn 15 note"
+ },
+ {
+  "i": 140,
+  "ko": "호칭 필수 회화 · 아주머니가 아니에요",
+  "id": null,
+  "where": "tv_06 title"
+ },
+ {
+  "i": 141,
+  "ko": "야시장. 친구 하피즈에게 사람 부르는 법을 배우고 바로 써 본다.",
+  "id": null,
+  "where": "tv_06 scene"
+ },
+ {
+  "i": 142,
+  "ko": "처음 본 사람도 나이에 맞춰 가족 호칭으로 부른다. 이름을 몰라도 abang·kak·pak cik 만 알면 가게·길에서 말을 걸 수 있다.",
+  "id": null,
+  "where": "tv_06 topic_why"
+ },
+ {
+  "i": 143,
+  "ko": "하피즈, 여기서는 사람을 어떻게 불러?",
+  "id": "Hafiz, macam mana nak panggil orang di sini?",
+  "where": "tv_06 turn 1"
+ },
+ {
+  "i": 144,
+  "ko": "panggil = 부르다",
+  "id": "Hafiz, macam mana nak panggil orang di sini?",
+  "where": "tv_06 turn 1 note"
+ },
+ {
+  "i": 145,
+  "ko": "쉬워. 나이가 좀 많은 남자는 아방이라고 불러.",
+  "id": "Senang je. Lelaki lebih tua, panggil abang.",
+  "where": "tv_06 turn 2"
+ },
+ {
+  "i": 146,
+  "ko": "abang = 형·오빠. 처음 본 사람도 가족 호칭으로 부른다. lebih tua = 나이가 더 많은",
+  "id": "Senang je. Lelaki lebih tua, panggil abang.",
+  "where": "tv_06 turn 2 note"
+ },
+ {
+  "i": 147,
+  "ko": "나이가 좀 많은 여자면?",
+  "id": "Kalau perempuan lebih tua?",
+  "where": "tv_06 turn 3"
+ },
+ {
+  "i": 148,
+  "ko": "카칵이라고 불러. 더 어리면 아딕.",
+  "id": "Panggil kakak. Kalau lebih muda, panggil adik.",
+  "where": "tv_06 turn 4"
+ },
+ {
+  "i": 149,
+  "ko": "kakak(줄여서 kak) = 누나·언니. adik(줄여서 dik) = 동생 — 남녀 구별 없음",
+  "id": "Panggil kakak. Kalau lebih muda, panggil adik.",
+  "where": "tv_06 turn 4 note"
+ },
+ {
+  "i": 150,
+  "ko": "훨씬 많으면? 우리 부모님 나이쯤?",
+  "id": "Kalau jauh lebih tua, macam mak ayah kita?",
+  "where": "tv_06 turn 5"
+ },
+ {
+  "i": 151,
+  "ko": "mak ayah = 엄마 아빠",
+  "id": "Kalau jauh lebih tua, macam mak ayah kita?",
+  "where": "tv_06 turn 5 note"
+ },
+ {
+  "i": 152,
+  "ko": "팍칙이나 막칙이라고 불러. 해 봐!",
+  "id": "Panggil pak cik atau mak cik. Cuba lah!",
+  "where": "tv_06 turn 6"
+ },
+ {
+  "i": 153,
+  "ko": "pak cik = 아저씨, mak cik = 아주머니",
+  "id": "Panggil pak cik atau mak cik. Cuba lah!",
+  "where": "tv_06 turn 6 note"
+ },
+ {
+  "i": 154,
+  "ko": "좋아. 아주머니, 이 망고 주스 얼마예요?",
+  "id": "Okey. Mak Cik, jus mangga ni berapa?",
+  "where": "tv_06 turn 7"
+ },
+ {
+  "i": 155,
+  "ko": "아주머니요? 저 이제 스물다섯 살인데요!",
+  "id": "Mak cik? Saya baru dua puluh lima tahun!",
+  "where": "tv_06 turn 8"
+ },
+ {
+  "i": 156,
+  "ko": "baru = 겨우·이제 막",
+  "id": "Mak cik? Saya baru dua puluh lima tahun!",
+  "where": "tv_06 turn 8 note"
+ },
+ {
+  "i": 157,
+  "ko": "아이고! 죄송해요, 언니. 정말 죄송해요!",
+  "id": "Alamak! Maaf, Kak. Maaf sangat, Kakak!",
+  "where": "tv_06 turn 9"
+ },
+ {
+  "i": 158,
+  "ko": "흠. 망고 주스는 5링깃. 당신한테는 6.",
+  "id": "Hmm. Jus mangga lima ringgit. Untuk awak, enam.",
+  "where": "tv_06 turn 10"
+ },
+ {
+  "i": 159,
+  "ko": "하하! 잘 모르겠으면 그냥 엔칙이나 푸안이라고 불러.",
+  "id": "Haha! Kalau tak pasti, panggil encik atau puan je.",
+  "where": "tv_06 turn 11"
+ },
+ {
+  "i": 160,
+  "ko": "encik = (남자) 선생님·~씨, puan = (여자) 여사님 — 가게·사무실에서 쓰는 격식 호칭. tak pasti = 확실하지 않다",
+  "id": "Haha! Kalau tak pasti, panggil encik atau puan je.",
+  "where": "tv_06 turn 11 note"
+ },
+ {
+  "i": 161,
+  "ko": "좋아, 다시 해 볼게. 형님, 이 사테 얼마예요?",
+  "id": "Okey, aku cuba lagi. Abang, satay ni berapa?",
+  "where": "tv_06 turn 12"
+ },
+ {
+  "i": 162,
+  "ko": "형님? 아저씨는 벌써 예순이야!",
+  "id": "Abang? Pak cik dah enam puluh tahun, dik!",
+  "where": "tv_06 turn 13"
+ },
+ {
+  "i": 163,
+  "ko": "dik = adik. 손아랫사람이면 남녀 상관없이 부른다",
+  "id": "Abang? Pak cik dah enam puluh tahun, dik!",
+  "where": "tv_06 turn 13 note"
+ },
+ {
+  "i": 164,
+  "ko": "그래도 형님은 정말 젊어 보이세요!",
+  "id": "Tapi Abang nampak muda sangat!",
+  "where": "tv_06 turn 14"
+ },
+ {
+  "i": 165,
+  "ko": "nampak = ~해 보이다",
+  "id": "Tapi Abang nampak muda sangat!",
+  "where": "tv_06 turn 14 note"
+ },
+ {
+  "i": 166,
+  "ko": "말 잘하네! 자, 사테 두 꼬치 더. 공짜!",
+  "id": "Pandai awak! Nah, lebih dua cucuk satay. Percuma!",
+  "where": "tv_06 turn 15"
+ },
+ {
+  "i": 167,
+  "ko": "percuma = 공짜. cucuk = 꼬치(세는 말)",
+  "id": "Pandai awak! Nah, lebih dua cucuk satay. Percuma!",
+  "where": "tv_06 turn 15 note"
+ },
+ {
+  "i": 168,
+  "ko": "저기요! 저를 아딕이라고 부르면 그 주스 공짜예요!",
+  "id": "Eh! Panggil saya adik, jus tu percuma!",
+  "where": "tv_06 turn 16"
+ },
+ {
+  "i": 169,
+  "ko": "나와 너 필수 회화 · '우리'가 두 개",
+  "id": null,
+  "where": "tv_07 title"
+ },
+ {
+  "i": 170,
+  "ko": "저녁, 메시지. 친구 나디아에게 주말 계획을 묻는다. 평소에는 서로 aku·kau 로 말하는 사이다.",
+  "id": null,
+  "where": "tv_07 scene"
+ },
+ {
+  "i": 171,
+  "ko": "'우리'가 둘이다 — kami 는 듣는 사람을 빼고, kita 는 넣는다. 그리고 aku·kau 와 saya·awak 은 사이의 거리를 바꾼다.",
+  "id": null,
+  "where": "tv_07 topic_why"
+ },
+ {
+  "i": 172,
+  "ko": "나디아, 이번 주말에 너 뭐 해?",
+  "id": "Nadia, hujung minggu ni kau buat apa?",
+  "where": "tv_07 turn 1"
+ },
+ {
+  "i": 173,
+  "ko": "친한 친구끼리는 aku(나)·kau(너). hujung minggu = 주말",
+  "id": "Nadia, hujung minggu ni kau buat apa?",
+  "where": "tv_07 turn 1 note"
+ },
+ {
+  "i": 174,
+  "ko": "우리 영화 보러 가. 나, 아유, 소페아.",
+  "id": "Kami nak tengok wayang. Aku, Ayu dan Sofea.",
+  "where": "tv_07 turn 2"
+ },
+ {
+  "i": 175,
+  "ko": "kami = 우리(듣는 사람은 빼고). tengok wayang = 영화 보다",
+  "id": "Kami nak tengok wayang. Aku, Ayu dan Sofea.",
+  "where": "tv_07 turn 2 note"
+ },
+ {
+  "i": 176,
+  "ko": "'까미'? 그럼 난 못 끼는 거네…",
+  "id": "Kami? Jadi aku tak ikut lah…",
+  "where": "tv_07 turn 3"
+ },
+ {
+  "i": 177,
+  "ko": "ikut = 따라가다·끼다",
+  "id": "Kami? Jadi aku tak ikut lah…",
+  "where": "tv_07 turn 3 note"
+ },
+ {
+  "i": 178,
+  "ko": "어, 너도 갈래? 그러면 우리 같이 가자!",
+  "id": "Eh, kau nak ikut? Kalau macam tu, kita pergi sama-sama!",
+  "where": "tv_07 turn 4"
+ },
+ {
+  "i": 179,
+  "ko": "kita = 우리(듣는 사람도 넣어서)",
+  "id": "Eh, kau nak ikut? Kalau macam tu, kita pergi sama-sama!",
+  "where": "tv_07 turn 4 note"
+ },
+ {
+  "i": 180,
+  "ko": "'끼따'? 그러니까 나도 낀다는 뜻이야?",
+  "id": "Kita? Maksudnya aku pun ikut?",
+  "where": "tv_07 turn 5"
+ },
+ {
+  "i": 181,
+  "ko": "maksudnya = 그 말은",
+  "id": "Kita? Maksudnya aku pun ikut?",
+  "where": "tv_07 turn 5 note"
+ },
+ {
+  "i": 182,
+  "ko": "그럼. 우리(kami) 세 명에 너를 더하면 우리(kita)가 돼.",
+  "id": "Ya lah. Kami tiga orang, campur kau, jadi kita.",
+  "where": "tv_07 turn 6"
+ },
+ {
+  "i": 183,
+  "ko": "campur = 더하다·섞다",
+  "id": "Ya lah. Kami tiga orang, campur kau, jadi kita.",
+  "where": "tv_07 turn 6 note"
+ },
+ {
+  "i": 184,
+  "ko": "좋아! 우리 몇 시에 만나?",
+  "id": "Okey! Kita jumpa pukul berapa?",
+  "where": "tv_07 turn 7"
+ },
+ {
+  "i": 185,
+  "ko": "잠깐만… 아유랑 소페아가 못 가게 됐대.",
+  "id": "Sekejap… Ayu dan Sofea kata mereka tak jadi pergi.",
+  "where": "tv_07 turn 8"
+ },
+ {
+  "i": 186,
+  "ko": "mereka = 그들. tak jadi = (하려던 일을) 안 하게 되다",
+  "id": "Sekejap… Ayu dan Sofea kata mereka tak jadi pergi.",
+  "where": "tv_07 turn 8 note"
+ },
+ {
+  "i": 187,
+  "ko": "그럼 이제 그 '우리'가 누구야?",
+  "id": "Jadi sekarang \"kita\" tu siapa?",
+  "where": "tv_07 turn 9"
+ },
+ {
+  "i": 188,
+  "ko": "그 우리는… 당신이랑 나, 둘뿐.",
+  "id": "Kita tu… awak dan saya je.",
+  "where": "tv_07 turn 10"
+ },
+ {
+  "i": 189,
+  "ko": "saya(저·나)·awak(당신) = 덜 친한 사이, 그리고 좋아하는 사이의 말. 광고·안내문의 '당신'은 anda",
+  "id": "Kita tu… awak dan saya je.",
+  "where": "tv_07 turn 10 note"
+ },
+ {
+  "i": 190,
+  "ko": "잠깐. 왜 갑자기 '아왁'이랑 '사야'야?",
+  "id": "Kejap. Kenapa tiba-tiba \"awak\" dan \"saya\"?",
+  "where": "tv_07 turn 11"
+ },
+ {
+  "i": 191,
+  "ko": "tiba-tiba = 갑자기",
+  "id": "Kejap. Kenapa tiba-tiba \"awak\" dan \"saya\"?",
+  "where": "tv_07 turn 11 note"
+ },
+ {
+  "i": 192,
+  "ko": "친구한테는 '까우'라고 해. 특별한 사람한테는 '아왁'이라고 하고.",
+  "id": "Dengan kawan, aku cakap \"kau\". Dengan orang istimewa, saya cakap \"awak\".",
+  "where": "tv_07 turn 12"
+ },
+ {
+  "i": 193,
+  "ko": "orang istimewa = 특별한 사람. aku·kau 에서 saya·awak 으로 바꾸면 분위기가 달라진다",
+  "id": "Dengan kawan, aku cakap \"kau\". Dengan orang istimewa, saya cakap \"awak\".",
+  "where": "tv_07 turn 12 note"
+ },
+ {
+  "i": 194,
+  "ko": "특별한 사람? 나는… 아니, 저는… 어…",
+  "id": "Orang istimewa? Aku… eh, saya… eh…",
+  "where": "tv_07 turn 13"
+ },
+ {
+  "i": 195,
+  "ko": "하하! 여덟 시에 봐요. 다른 사람 부르지 말고. 우리끼리만.",
+  "id": "Haha! Jumpa pukul lapan, awak. Jangan ajak orang lain. Kita je.",
+  "where": "tv_07 turn 14"
+ },
+ {
+  "i": 196,
+  "ko": "ajak = 같이 하자고 부르다",
+  "id": "Haha! Jumpa pukul lapan, awak. Jangan ajak orang lain. Kita je.",
+  "where": "tv_07 turn 14 note"
+ },
+ {
+  "i": 197,
+  "ko": "세는 말 필수 회화 · 고양이 한 마리였는데",
+  "id": null,
+  "where": "tv_08 title"
+ },
+ {
+  "i": 198,
+  "ko": "집 현관. 같이 사는 하피즈가 문 앞의 고양이를 보고 '나'에게 묻는다.",
+  "id": null,
+  "where": "tv_08 scene"
+ },
+ {
+  "i": 199,
+  "ko": "말레이어는 숫자와 명사 사이에 세는 말을 넣는다(dua ekor kucing). 사람은 orang, 동물은 ekor — 한국어 '명·마리·개·장'과 같은 자리.",
+  "id": null,
+  "where": "tv_08 topic_why"
+ },
+ {
+  "i": 200,
+  "ko": "왜 문 앞에 고양이가 한 마리 있어?",
+  "id": "Kenapa ada seekor kucing di depan pintu?",
+  "where": "tv_08 turn 1"
+ },
+ {
+  "i": 201,
+  "ko": "ekor = 동물을 세는 말(본뜻 '꼬리'). se- = 하나: seekor kucing = 고양이 한 마리",
+  "id": "Kenapa ada seekor kucing di depan pintu?",
+  "where": "tv_08 turn 1 note"
+ },
+ {
+  "i": 202,
+  "ko": "아까 빵 한 조각 줬어. 한 마리뿐이야!",
+  "id": "Aku bagi dia sekeping roti tadi. Seekor je!",
+  "where": "tv_08 turn 2"
+ },
+ {
+  "i": 203,
+  "ko": "keping = 얇고 납작한 조각(빵·사진·피자). bagi = 주다",
+  "id": "Aku bagi dia sekeping roti tadi. Seekor je!",
+  "where": "tv_08 turn 2 note"
+ },
+ {
+  "i": 204,
+  "ko": "한 마리? 다시 세어 봐. 저거 두 마리야.",
+  "id": "Seekor? Cuba kira lagi. Tu dua ekor.",
+  "where": "tv_08 turn 3"
+ },
+ {
+  "i": 205,
+  "ko": "숫자 + 세는 말 + 명사: dua ekor kucing. kira = 세다",
+  "id": "Seekor? Cuba kira lagi. Tu dua ekor.",
+  "where": "tv_08 turn 3 note"
+ },
+ {
+  "i": 206,
+  "ko": "어, 두 마리? 아까는 한 마리였어, 진짜야!",
+  "id": "Eh, dua ekor? Tadi seekor je, betul!",
+  "where": "tv_08 turn 4"
+ },
+ {
+  "i": 207,
+  "ko": "빵 말고 또 뭘 줬는데?",
+  "id": "Kau bagi apa lagi selain roti?",
+  "where": "tv_08 turn 5"
+ },
+ {
+  "i": 208,
+  "ko": "selain = ~말고",
+  "id": "Kau bagi apa lagi selain roti?",
+  "where": "tv_08 turn 5 note"
+ },
+ {
+  "i": 209,
+  "ko": "달걀 한 개랑 소시지 두 개.",
+  "id": "Sebiji telur dan dua batang sosej.",
+  "where": "tv_08 turn 6"
+ },
+ {
+  "i": 210,
+  "ko": "biji = 작고 둥근 것(달걀·과일·컵). batang = 길쭉한 것(소시지·펜·나무)",
+  "id": "Sebiji telur dan dua batang sosej.",
+  "where": "tv_08 turn 6 note"
+ },
+ {
+  "i": 211,
+  "ko": "내 소시지?! 이제 고양이가 다섯 마리잖아!",
+  "id": "Sosej aku?! Sekarang dah ada lima ekor kucing!",
+  "where": "tv_08 turn 7"
+ },
+ {
+  "i": 212,
+  "ko": "한 마리는 네 옷 한 벌 위에서 자고 있어.",
+  "id": "Seekor lagi tengah tidur atas sehelai baju kau.",
+  "where": "tv_08 turn 8"
+ },
+ {
+  "i": 213,
+  "ko": "helai = 얇고 넓은 것(옷·종이·머리카락)",
+  "id": "Seekor lagi tengah tidur atas sehelai baju kau.",
+  "where": "tv_08 turn 8 note"
+ },
+ {
+  "i": 214,
+  "ko": "내 새 옷! 고양이들 다 나가라고 해!",
+  "id": "Baju baru aku! Suruh semua kucing tu keluar!",
+  "where": "tv_08 turn 9"
+ },
+ {
+  "i": 215,
+  "ko": "suruh = 시키다",
+  "id": "Baju baru aku! Suruh semua kucing tu keluar!",
+  "where": "tv_08 turn 9 note"
+ },
+ {
+  "i": 216,
+  "ko": "안 돼. 아이 두 명이 고양이랑 놀고 있어.",
+  "id": "Tak boleh. Ada dua orang budak tengah main dengan kucing.",
+  "where": "tv_08 turn 10"
+ },
+ {
+  "i": 217,
+  "ko": "orang = 사람을 세는 말. budak = 아이",
+  "id": "Tak boleh. Ada dua orang budak tengah main dengan kucing.",
+  "where": "tv_08 turn 10 note"
+ },
+ {
+  "i": 218,
+  "ko": "아이 두 명? 그건 또 누구 애야?",
+  "id": "Dua orang budak? Anak siapa pula tu?",
+  "where": "tv_08 turn 11"
+ },
+ {
+  "i": 219,
+  "ko": "옆집 애들. 걔네 엄마도 왔어, 의자 하나 들고.",
+  "id": "Anak jiran. Mak mereka pun datang, bawa sebuah kerusi.",
+  "where": "tv_08 turn 12"
+ },
+ {
+  "i": 220,
+  "ko": "buah = 큰 물건(의자·차·집·책). sebuah kerusi = 의자 하나",
+  "id": "Anak jiran. Mak mereka pun datang, bawa sebuah kerusi.",
+  "where": "tv_08 turn 12 note"
+ },
+ {
+  "i": 221,
+  "ko": "그럼 우리 집에 손님 세 명에 고양이 다섯 마리가 있다는 거야?",
+  "id": "Jadi rumah kita ada tiga orang tetamu dan lima ekor kucing?",
+  "where": "tv_08 turn 13"
+ },
+ {
+  "i": 222,
+  "ko": "tetamu = 손님",
+  "id": "Jadi rumah kita ada tiga orang tetamu dan lima ekor kucing?",
+  "where": "tv_08 turn 13 note"
+ },
+ {
+  "i": 223,
+  "ko": "다섯이 아니야. 여덟 마리. 어미 고양이가 새끼 세 마리를 데려왔어.",
+  "id": "Bukan lima. Lapan ekor. Mak kucing tu bawa tiga ekor anak.",
+  "where": "tv_08 turn 14"
+ },
+ {
+  "i": 224,
+  "ko": "됐어, 내가 이사 갈게. 넌 그 고양이 여덟 마리랑 살아.",
+  "id": "Okey, aku pindah. Kau tinggal lah dengan lapan ekor kucing tu.",
+  "where": "tv_08 turn 15"
+ },
+ {
+  "i": 225,
+  "ko": "pindah = 이사하다",
+  "id": "Okey, aku pindah. Kau tinggal lah dengan lapan ekor kucing tu.",
+  "where": "tv_08 turn 15 note"
+ },
+ {
+  "i": 226,
+  "ko": "때를 나타내는 말 필수 회화 · 설거지는 아직",
+  "id": null,
+  "where": "tv_09 title"
+ },
+ {
+  "i": 227,
+  "ko": "집 부엌. 같이 사는 아미르가 며칠째 설거지를 미루고 있다.",
+  "id": null,
+  "where": "tv_09 scene"
+ },
+ {
+  "i": 228,
+  "ko": "말레이어 동사는 과거·현재·미래에 꼴이 안 바뀐다. dah·belum·tengah·akan·pernah 다섯 낱말이 시제를 다 한다.",
+  "id": null,
+  "where": "tv_09 topic_why"
+ },
+ {
+  "i": 229,
+  "ko": "아미르, 너 설거지했어?",
+  "id": "Amir, kau dah basuh pinggan?",
+  "where": "tv_09 turn 1"
+ },
+ {
+  "i": 230,
+  "ko": "dah(= sudah) + 동사 = 이미 ~했다. 동사 basuh(씻다)는 꼴이 안 바뀐다. pinggan = 접시",
+  "id": "Amir, kau dah basuh pinggan?",
+  "where": "tv_09 turn 1 note"
+ },
+ {
+  "i": 231,
+  "ko": "아직. 이따가 할게.",
+  "id": "Belum. Nanti aku basuh.",
+  "where": "tv_09 turn 2"
+ },
+ {
+  "i": 232,
+  "ko": "belum = 아직 안 했다. nanti = 이따가",
+  "id": "Belum. Nanti aku basuh.",
+  "where": "tv_09 turn 2 note"
+ },
+ {
+  "i": 233,
+  "ko": "어제도 '이따가'라고 했잖아. 지금 뭐 하는 중인데?",
+  "id": "Semalam pun kau kata \"nanti\". Sekarang kau tengah buat apa?",
+  "where": "tv_09 turn 3"
+ },
+ {
+  "i": 234,
+  "ko": "tengah(= sedang) + 동사 = ~하는 중",
+  "id": "Semalam pun kau kata \"nanti\". Sekarang kau tengah buat apa?",
+  "where": "tv_09 turn 3 note"
+ },
+ {
+  "i": 235,
+  "ko": "쉬는 중이야. 그 접시 생각을 하는 중이고.",
+  "id": "Aku tengah rehat. Tengah fikir pasal pinggan tu.",
+  "where": "tv_09 turn 4"
+ },
+ {
+  "i": 236,
+  "ko": "fikir = 생각하다",
+  "id": "Aku tengah rehat. Tengah fikir pasal pinggan tu.",
+  "where": "tv_09 turn 4 note"
+ },
+ {
+  "i": 237,
+  "ko": "생각만? 언제 씻을 건데?",
+  "id": "Fikir je? Bila kau akan basuh?",
+  "where": "tv_09 turn 5"
+ },
+ {
+  "i": 238,
+  "ko": "akan + 동사 = ~할 것이다. bila = 언제",
+  "id": "Fikir je? Bila kau akan basuh?",
+  "where": "tv_09 turn 5 note"
+ },
+ {
+  "i": 239,
+  "ko": "내일 씻을 거야. 아니면 모레.",
+  "id": "Aku akan basuh esok. Atau lusa.",
+  "where": "tv_09 turn 6"
+ },
+ {
+  "i": 240,
+  "ko": "너 이 집에서 설거지해 본 적은 있어?",
+  "id": "Kau pernah basuh pinggan tak di rumah ni?",
+  "where": "tv_09 turn 7"
+ },
+ {
+  "i": 241,
+  "ko": "pernah + 동사 = ~해 본 적이 있다",
+  "id": "Kau pernah basuh pinggan tak di rumah ni?",
+  "where": "tv_09 turn 7 note"
+ },
+ {
+  "i": 242,
+  "ko": "있지! 컵 한 개 씻어 본 적 있어. 작년에.",
+  "id": "Pernah! Aku pernah basuh sebiji cawan. Tahun lepas.",
+  "where": "tv_09 turn 8"
+ },
+ {
+  "i": 243,
+  "ko": "cawan = 컵. tahun lepas = 작년",
+  "id": "Pernah! Aku pernah basuh sebiji cawan. Tahun lepas.",
+  "where": "tv_09 turn 8 note"
+ },
+ {
+  "i": 244,
+  "ko": "컵 한 개? 나는 씻었고, 씻고 있고, 날마다 씻을 거라고!",
+  "id": "Sebiji cawan? Aku dah basuh, tengah basuh, dan akan basuh setiap hari!",
+  "where": "tv_09 turn 9"
+ },
+ {
+  "i": 245,
+  "ko": "dah basuh – tengah basuh – akan basuh: basuh 는 그대로, 앞 낱말만 바뀐다",
+  "id": "Sebiji cawan? Aku dah basuh, tengah basuh, dan akan basuh setiap hari!",
+  "where": "tv_09 turn 9 note"
+ },
+ {
+  "i": 246,
+  "ko": "진정해. 봐, 나 일어났어. 부엌으로 가는 중이야.",
+  "id": "Sabar. Tengok, aku dah bangun. Aku tengah jalan ke dapur.",
+  "where": "tv_09 turn 10"
+ },
+ {
+  "i": 247,
+  "ko": "dapur = 부엌",
+  "id": "Sabar. Tengok, aku dah bangun. Aku tengah jalan ke dapur.",
+  "where": "tv_09 turn 10 note"
+ },
+ {
+  "i": 248,
+  "ko": "좋아! 드디어 설거지하는구나!",
+  "id": "Bagus! Akhirnya kau akan basuh pinggan!",
+  "where": "tv_09 turn 11"
+ },
+ {
+  "i": 249,
+  "ko": "akhirnya = 드디어",
+  "id": "Bagus! Akhirnya kau akan basuh pinggan!",
+  "where": "tv_09 turn 11 note"
+ },
+ {
+  "i": 250,
+  "ko": "아직. 배고파서. 깨끗한 접시 아직 있어?",
+  "id": "Belum. Aku lapar. Pinggan bersih ada lagi tak?",
+  "where": "tv_09 turn 12"
+ },
+ {
+  "i": 251,
+  "ko": "bersih = 깨끗한",
+  "id": "Belum. Aku lapar. Pinggan bersih ada lagi tak?",
+  "where": "tv_09 turn 12 note"
+ },
+ {
+  "i": 252,
+  "ko": "없어! 접시 전부 아직 안 씻었다고!",
+  "id": "Tak ada! Semua pinggan belum basuh!",
+  "where": "tv_09 turn 13"
+ },
+ {
+  "i": 253,
+  "ko": "괜찮아. 나 냄비째로 먹어 본 적 있어.",
+  "id": "Tak apa. Aku pernah makan terus dari periuk.",
+  "where": "tv_09 turn 14"
+ },
+ {
+  "i": 254,
+  "ko": "periuk = 냄비. terus dari = ~에서 바로",
+  "id": "Tak apa. Aku pernah makan terus dari periuk.",
+  "where": "tv_09 turn 14 note"
+ },
+ {
+  "i": 255,
+  "ko": "부정 필수 회화 · 데이트가 '아직' 아니에요",
+  "id": null,
+  "where": "tv_10 title"
+ },
+ {
+  "i": 256,
+  "ko": "수업이 끝난 저녁, LRT 역 앞. 같은 반 소페아가 '나'에게 사테를 먹으러 가자고 한다.",
+  "id": null,
+  "where": "tv_10 scene"
+ },
+ {
+  "i": 257,
+  "ko": "'아니'가 넷이다 — 동사·형용사는 tak, 명사는 bukan, 하지 마는 jangan, 아직은 belum. 바꿔 쓰면 뜻이 달라진다.",
+  "id": null,
+  "where": "tv_10 topic_why"
+ },
+ {
+  "i": 258,
+  "ko": "{name}, 오늘 밤에 바빠요?",
+  "id": "{name}, malam ni awak sibuk tak?",
+  "where": "tv_10 turn 1"
+ },
+ {
+  "i": 259,
+  "ko": "tak(= tidak) = 안 ~. 문장 끝의 tak? = ~해요, 안 해요?",
+  "id": "{name}, malam ni awak sibuk tak?",
+  "where": "tv_10 turn 1 note"
+ },
+ {
+  "i": 260,
+  "ko": "안 바빠요. 오늘 밤엔 수업이 없어요.",
+  "id": "Tak sibuk. Malam ni saya tak ada kelas.",
+  "where": "tv_10 turn 2"
+ },
+ {
+  "i": 261,
+  "ko": "tak + 형용사·동사: tak sibuk(안 바쁘다), tak ada(없다)",
+  "id": "Tak sibuk. Malam ni saya tak ada kelas.",
+  "where": "tv_10 turn 2 note"
+ },
+ {
+  "i": 262,
+  "ko": "사테 먹으러 가요. 그런데 오해하지는 마세요.",
+  "id": "Jom makan satay. Tapi jangan salah faham, ya.",
+  "where": "tv_10 turn 3"
+ },
+ {
+  "i": 263,
+  "ko": "jangan + 동사 = ~하지 마. salah faham = 오해하다. jom = 가자·하자",
+  "id": "Jom makan satay. Tapi jangan salah faham, ya.",
+  "where": "tv_10 turn 3 note"
+ },
+ {
+  "i": 264,
+  "ko": "오해요? 무슨 뜻이에요?",
+  "id": "Salah faham? Maksud awak apa?",
+  "where": "tv_10 turn 4"
+ },
+ {
+  "i": 265,
+  "ko": "이건 데이트가 아니에요. 그냥 밥 먹는 거예요.",
+  "id": "Ini bukan temu janji. Makan biasa je.",
+  "where": "tv_10 turn 5"
+ },
+ {
+  "i": 266,
+  "ko": "bukan + 명사 = ~이 아니다. temu janji = 만날 약속·데이트",
+  "id": "Ini bukan temu janji. Makan biasa je.",
+  "where": "tv_10 turn 5 note"
+ },
+ {
+  "i": 267,
+  "ko": "아. 데이트가 아니군요. 오해 안 해요.",
+  "id": "Oh. Bukan temu janji. Saya tak salah faham.",
+  "where": "tv_10 turn 6"
+ },
+ {
+  "i": 268,
+  "ko": "좋아요. {name} 씨는 제 특별한 사람이 아니에요. 우리는 그냥 친구예요.",
+  "id": "Bagus. Awak bukan teman istimewa saya. Kita kawan je.",
+  "where": "tv_10 turn 7"
+ },
+ {
+  "i": 269,
+  "ko": "teman istimewa = 특별한 사람(애인)",
+  "id": "Bagus. Awak bukan teman istimewa saya. Kita kawan je.",
+  "where": "tv_10 turn 7 note"
+ },
+ {
+  "i": 270,
+  "ko": "알겠어요. 데이트가 아니면 저는 안 갈래요.",
+  "id": "Okey. Kalau bukan temu janji, saya tak nak pergi.",
+  "where": "tv_10 turn 8"
+ },
+ {
+  "i": 271,
+  "ko": "tak nak = 하고 싶지 않다",
+  "id": "Okey. Kalau bukan temu janji, saya tak nak pergi.",
+  "where": "tv_10 turn 8 note"
+ },
+ {
+  "i": 272,
+  "ko": "어, 안 돼요! 그렇게 말하지 마요!",
+  "id": "Eh, jangan! Jangan cakap macam tu!",
+  "where": "tv_10 turn 9"
+ },
+ {
+  "i": 273,
+  "ko": "왜요? 데이트가 아니라면서요.",
+  "id": "Kenapa? Awak kata ini bukan temu janji.",
+  "where": "tv_10 turn 10"
+ },
+ {
+  "i": 274,
+  "ko": "아니… 제 말은, 아직요. 아직은 데이트가 아니에요.",
+  "id": "Bukan… maksud saya, belum. Belum temu janji.",
+  "where": "tv_10 turn 11"
+ },
+ {
+  "i": 275,
+  "ko": "belum = 아직 아니다 — 앞으로 그렇게 될 수 있다는 뜻이 남는다. bukan·tak 은 그냥 아니다",
+  "id": "Bukan… maksud saya, belum. Belum temu janji.",
+  "where": "tv_10 turn 11 note"
+ },
+ {
+  "i": 276,
+  "ko": "그럼 저는 아직 특별한 사람이 아닌 거예요?",
+  "id": "Jadi saya belum jadi teman istimewa awak?",
+  "where": "tv_10 turn 12"
+ },
+ {
+  "i": 277,
+  "ko": "아직은요. 그래도… 오늘 밤에 늦지 마요.",
+  "id": "Belum. Tapi… jangan lambat malam ni, ya.",
+  "where": "tv_10 turn 13"
+ },
+ {
+  "i": 278,
+  "ko": "lambat = 늦다",
+  "id": "Belum. Tapi… jangan lambat malam ni, ya.",
+  "where": "tv_10 turn 13 note"
+ },
+ {
+  "i": 279,
+  "ko": "안 늦을게요. 이건 그냥 밥이 아니니까요.",
+  "id": "Saya tak akan lambat. Ini bukan makan biasa.",
+  "where": "tv_10 turn 14"
+ },
+ {
+  "i": 280,
+  "ko": "tak akan = ~하지 않을 것이다",
+  "id": "Saya tak akan lambat. Ini bukan makan biasa.",
+  "where": "tv_10 turn 14 note"
+ }
+]
