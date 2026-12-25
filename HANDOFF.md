@@ -5,6 +5,7 @@
 - **서버 rev 4**: 문화 점검 40편·상대역 판·언어감각·자주 쓰는 문장·20개 언어 묶음 128개 파일, 「빠짐」 0, 다시 읽어 대조함. 올리기 전 목록 `data/newdlg/server_backup_rev3/index.json`(그때 파일은 커밋 1eb865a). 보류 목록은 비움.
 - **번역**: `data/i18n/edit1225/`(263줄 × 20개 언어, Opus 5.6). 새 묶음은 `pack_content.py` 가 읽는다.
 - **서버 rev 5**: tv_01 전화번호를 여덟 자리까지만 말하게(사용자 결정, 대사 Fable·번역 Opus 5.6) — 끝 두 자리는 휴대폰 화면으로. 다음 빌드에는 저절로 들어감(빌드 14 는 서버에서 받음). 1편은 녹음 없음.
+- **앱 켜기(12-25 밤, 다음 빌드에 들어감 · 기기에서 안 켜 봄)**: 시작 화면(`BootScreen`)을 먼저 그리고 낱말 저장·서버 원고(3초까지)·그림 목록(10초까지)은 `lib/embed.dart` `_startupWork` 가 뒤에서 함께 함. 기기 시험은 `embedInit` 뒤에 `await startupDone`. 시험 `test/startup_*_test.dart`(망이 멈춘 상태, 단독·통합).
 - **아이폰**: uk 가 시작하라고 했으나 App Store Connect 에 앱 레코드가 없음(12-08·12-10 기록, 사이트에서 직접 확인은 안 함) → 「새로 만들지 말라」는 지시대로 빌드하지 않음. 사용자가 앱(번들 ID `com.talkverse.malayUniverse`)을 만들면 1493962 로 `tools/ios_release.sh`.
 - **남은 것**: 아이폰(위) · 다시 녹음 527줄(`~/talkverse/READY/rerecord/ms.tsv`, 사용자가 「PC 다시」 할 때) · 안드로이드 구독 바꾸기 실구매 확인.
 

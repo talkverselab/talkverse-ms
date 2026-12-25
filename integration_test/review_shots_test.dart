@@ -72,6 +72,7 @@ void main() {
 
   testWidgets('review shots', timeout: const Timeout(Duration(minutes: 20)), (t) async {
     await embedInit(standalone: true);
+    await startupDone;
     await t.pumpWidget(embedApp());
     await wait(t, 2500);
     final later = find.textContaining('나중에');

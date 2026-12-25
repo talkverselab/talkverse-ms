@@ -56,6 +56,12 @@ void main() {
     expect(again.rev, 3);
     expect(await again.load(a), newA);
 
+    // 상태를 읽는 도중에 함께 불러도 받아 둔 것을 준다(앱 안 옛 원고로 새지 않는다)
+    final both = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(2));
+    final first = both.init();
+    expect(await both.load(a), newA);
+    await first;
+
     // rev 3 을 실은 새 빌드를 깔면 받은 것을 버린다
     final newer = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(3));
     await newer.init();

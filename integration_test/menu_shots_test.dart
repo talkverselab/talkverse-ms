@@ -25,6 +25,7 @@ void main() {
 
   testWidgets('menu', timeout: const Timeout(Duration(minutes: 8)), (t) async {
     await embedInit(standalone: true); // 단독 앱과 같은 초기화(lib/embed.dart)
+    await startupDone;
     await t.pumpWidget(embedApp());
     await wait(t, 2000);
     // 새로 깐 기기는 그림 내려받기 화면이 먼저 — 「나중에」로 앱부터 연다

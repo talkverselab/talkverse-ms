@@ -38,6 +38,7 @@ void main() {
 
   testWidgets('l0 map shots', timeout: const Timeout(Duration(minutes: 10)), (t) async {
     await embedInit(standalone: true);
+    await startupDone;
     await t.pumpWidget(embedApp());
     await wait(t, 2500);
     final later = find.textContaining('나중에');
