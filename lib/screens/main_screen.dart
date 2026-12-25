@@ -79,7 +79,7 @@ class _MainScreenState extends State<MainScreen> {
                   unselectedIconTheme: const IconThemeData(color: AppColors.muted),
                   selectedLabelTextStyle: const TextStyle(color: AppColors.beni, fontSize: 11, fontWeight: FontWeight.w600),
                   unselectedLabelTextStyle: const TextStyle(color: AppColors.muted, fontSize: 11, fontWeight: FontWeight.w600),
-                  destinations: [for (final t in _tabs) NavigationRailDestination(icon: t.icon, selectedIcon: t.selectedIcon, label: Text(t.label))],
+                  destinations: [for (final t in _tabs) NavigationRailDestination(icon: t.icon, selectedIcon: t.selectedIcon, label: Text(UiLang.tr(t.label)))],
                   // 맨 아래 「앱 소개」 — 절벽구간 설명(사용자 지시 2026-11-07, 일본어앱과 같은 자리)
                   trailing: Expanded(
                     child: Align(
