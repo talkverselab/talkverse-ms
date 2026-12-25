@@ -1,0 +1,181 @@
+{
+ "id": "tv_10",
+ "lang": "ms",
+ "free": true,
+ "island": "love",
+ "kind": "short",
+ "title": "부정 필수 회화 · 데이트가 '아직' 아니에요",
+ "emoji": "🙅",
+ "scene": "수업이 끝난 저녁, LRT 역 앞. 같은 반 소페아가 '나'에게 사테를 먹으러 가자고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sofea"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know negation: tak (tidak) + verb/adjective, bukan + noun, jangan (don't), belum (not yet)",
+ "topic_why": "'아니'가 넷이다 — 동사·형용사는 tak, 명사는 bukan, 하지 마는 jangan, 아직은 belum. 바꿔 쓰면 뜻이 달라진다.",
+ "series": "토크버스 필수 회화",
+ "written_by": "fable",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, malam ni awak sibuk tak?",
+   "rd": "{name}, 말람 니 아왁 시북 딱?",
+   "ko": "{name}, 오늘 밤에 바빠요?",
+   "note": "tak(= tidak) = 안 ~. 문장 끝의 tak? = ~해요, 안 해요?",
+   "emotion": "shy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Tak sibuk. Malam ni saya tak ada kelas.",
+   "rd": "딱 시북. 말람 니 사야 딱 아다 끌라스.",
+   "ko": "안 바빠요. 오늘 밤엔 수업이 없어요.",
+   "note": "tak + 형용사·동사: tak sibuk(안 바쁘다), tak ada(없다)",
+   "emotion": "calm",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Jom makan satay. Tapi jangan salah faham, ya.",
+   "rd": "좀 마깐 사따이. 따삐 장안 살라흐 파함, 야.",
+   "ko": "사테 먹으러 가요. 그런데 오해하지는 마세요.",
+   "note": "jangan + 동사 = ~하지 마. salah faham = 오해하다. jom = 가자·하자",
+   "emotion": "nervous",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Salah faham? Maksud awak apa?",
+   "rd": "살라흐 파함? 막숫 아왁 아빠?",
+   "ko": "오해요? 무슨 뜻이에요?",
+   "emotion": "curious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Ini bukan date. Makan biasa je.",
+   "rd": "이니 부깐 다뜨. 마깐 비아사 제.",
+   "ko": "이건 데이트가 아니에요. 그냥 밥 먹는 거예요.",
+   "note": "bukan + 명사 = ~이 아니다. date = 데이트(영어에서 온 입말). temu janji 는 병원 예약 같은 공식 약속에도 쓰는 말",
+   "emotion": "flustered",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Oh. Bukan date. Saya tak salah faham.",
+   "rd": "오. 부깐 다뜨. 사야 딱 살라흐 파함.",
+   "ko": "아. 데이트가 아니군요. 오해 안 해요.",
+   "emotion": "calm",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bagus. Awak bukan teman istimewa saya. Kita kawan je.",
+   "rd": "바구스. 아왁 부깐 뜨만 이스띠므와 사야. 끼따 까완 제.",
+   "ko": "좋아요. {name} 씨는 제 특별한 사람이 아니에요. 우리는 그냥 친구예요.",
+   "note": "teman istimewa = 특별한 사람(애인)",
+   "emotion": "nervous",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Okey. Kalau bukan date, saya tak nak pergi.",
+   "rd": "오께이. 깔라우 부깐 다뜨, 사야 딱 낙 쁘르기.",
+   "ko": "알겠어요. 데이트가 아니면 저는 안 갈래요.",
+   "note": "tak nak = 하고 싶지 않다",
+   "emotion": "playful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Eh, jangan! Jangan cakap macam tu!",
+   "rd": "에, 장안! 장안 짜깝 마짬 뚜!",
+   "ko": "어, 안 돼요! 그렇게 말하지 마요!",
+   "emotion": "panicked",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kenapa? Awak kata ini bukan date.",
+   "rd": "끄나빠? 아왁 까따 이니 부깐 다뜨.",
+   "ko": "왜요? 데이트가 아니라면서요.",
+   "emotion": "teasing",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Bukan… maksud saya, belum. Belum date lagi.",
+   "rd": "부깐… 막숫 사야, 블룸. 블룸 다뜨 라기.",
+   "ko": "아니… 제 말은, 아직요. 아직은 데이트가 아니에요.",
+   "note": "belum = 아직 아니다 — 앞으로 그렇게 될 수 있다는 뜻이 남는다. bukan·tak 은 그냥 아니다",
+   "emotion": "blushing",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Jadi saya belum jadi teman istimewa awak?",
+   "rd": "자디 사야 블룸 자디 뜨만 이스띠므와 아왁?",
+   "ko": "그럼 저는 아직 특별한 사람이 아닌 거예요?",
+   "emotion": "teasing",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Belum. Tapi… jangan lambat malam ni, ya.",
+   "rd": "블룸. 따삐… 장안 람밧 말람 니, 야.",
+   "ko": "아직은요. 그래도… 오늘 밤에 늦지 마요.",
+   "note": "lambat = 늦다",
+   "emotion": "shy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Saya takkan lambat. Ini bukan makan biasa.",
+   "rd": "사야 딱깐 람밧. 이니 부깐 마깐 비아사.",
+   "ko": "안 늦을게요. 이건 그냥 밥이 아니니까요.",
+   "note": "takkan(= tak akan) = ~하지 않을 것이다",
+   "emotion": "warm",
+   "tags": [],
+   "lemmas": []
+  }
+ ]
+}

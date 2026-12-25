@@ -1,5 +1,12 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
+## ★ 12-25 저녁 필수 회화: 검수·20개 언어 번역·앱 코드 끝 — 서버 올림·빌드는 사용자 지시 대기
+- 제미나이 검수(5편씩 2번) → Opus 5.6 판정, 54곳 고침·27곳 기각(5504c28, 기록 `data/newdlg/TV/review/`). 아티팩트(이 계정) https://claude.ai/artifact/GwbYQDLve7Y2PZGkovCqMq
+- 번역 283줄 × 20개 언어 = Opus 5.6(`modelUsage` 전부 claude-opus-5-6), `check_tv` 전부 통과. en·it·lo 270번 줄 빠진 {name} 손으로 채움. `pack_content.py` 가 tv/out 도 묶음에 넣는다.
+- 앱 코드(vi b8ba227d 방식): 편 파일 `series` → 그 레벨 회화 홈 맨 위 「⭐ 토크버스 필수 회화」 줄 + 「★ 필수」 뱃지, 원래 주제 줄에서 빠짐. 편 id 를 코드에 박지 않음. 10편은 `assets/data/dialogues/R1/essential/`(review·draft 칸 뺀 사본, 원본 `data/newdlg/TV/`). 시험 `test/essential_dialogue_test.dart`.
+- 이용권 화면 무료 줄이 실제와 달랐음(왕초보 「절반」→ 실제 전부 무료, 초보 절반) → 「토크버스 필수 회화, 회화 왕초보 전부와 초보 절반, 중급·고급·최상급 다섯 편씩」, 20개 언어 Opus 5.6. 화면 목록 `tool/usage_catalog.json` 243개(+10) — uk 에 알림.
+- **남은 것**: 서버에 새 편으로 올리기(사용자 직접 승인 필요 — peer 전달은 승인 아님), 다음 일괄 빌드(사용자 「빌드」 지시 때). 음성·그림은 아직 없음.
+
 ## ★ 12-25 번역 정지 풀림 — ms 는 남은 번역 없음(필수 회화는 검수 전이라 보류)
 - 앱 안의 화면 문구·뜻풀이는 남은 것 없음(빈 칸은 한글 독음·내부 꼬리표 「가림:욕설·선정」·한 글자 낱말 「시」「독」뿐).
 - 필수 회화 10편 281줄(`data/i18n/tv/src.json`)은 **검수 전 밑글이라 번역 보류**(uk 12-25 덧붙임 2 ③). 제미나이(또는 원어민) 검수가 끝나면 번역: Opus 5.6 으로만 — 이 세션 Agent `opus` 는 5.5 로 뜬다 → NOTICES 12-25 덧붙임의 `claude -p --model claude-opus-5-6` 방법(결과 `modelUsage` 확인). 출력 `data/i18n/tv/out/<코드>.json`(src 와 같은 차례 목록), 검사 `python3 tools/i18n/check_tv.py <코드>`, 지침 `data/i18n/TRANSLATE_CONTENT_BRIEF.md`. 뱃지 두 문구는 vi 묶음 것.

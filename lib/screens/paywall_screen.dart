@@ -91,7 +91,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   _row(Icons.check_circle, trf('언어감각 익히기 {0}단계 이상', [CurriculumService.instance.freeSenseLevels + 1])),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
-                  _row(Icons.check_circle_outline, trf('무료: 자주 쓰는 문장 전부, 회화 왕초보 절반과 초보·중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본', [CurriculumService.instance.freeSenseLevels]), muted: true),
+                  _row(Icons.check_circle_outline, trf('무료: 자주 쓰는 문장 전부, 토크버스 필수 회화, 회화 왕초보 전부와 초보 절반, 중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본', [CurriculumService.instance.freeSenseLevels]), muted: true),
                   if (noStore) ...[
                     const SizedBox(height: 10),
                     Text(tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'), key: const ValueKey('paywall-nostore'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),

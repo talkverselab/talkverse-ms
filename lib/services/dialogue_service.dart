@@ -1,7 +1,7 @@
 import 'dart:convert';
 import '../core/embed_env.dart';
 
-import 'package:flutter/foundation.dart' show ValueNotifier;
+import 'package:flutter/foundation.dart' show ValueNotifier, visibleForTesting;
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import '../core/prefs.dart';
 
@@ -85,6 +85,11 @@ class Dialogue {
 
   /// 이용권 없이 열리는 편(편 파일의 `free`) — L0 전부 · L1 절반 · L2~L4 다섯 편씩. 서버 원고로 바꿀 수 있다(12-03).
   final bool free;
+
+  /// 묶음 이름(편 파일의 `series`). 값이 있는 편(「토크버스 필수 회화」)은 그 레벨 주제 목록 맨 위 줄로 모이고 「★ 필수」 뱃지가 붙는다.
+  /// 편 id 를 코드에 박지 않는다 — 서버 원고의 series 로 더하고 뺀다(vi b8ba227d 와 같은 방식, 2026-12-25).
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -98,6 +103,7 @@ class Dialogue {
     required this.turns,
     this.art,
     this.free = false,
+    this.series = '',
   });
 
   /// 화면에 보일 턴: 생성 음성이 있으면 그 음성이 읽는 본문(학습자 성별판, 이름이 들어간 글) — 듣는 말과 글이 같아야 한다.
@@ -129,7 +135,11 @@ class DialogueService {
   static final DialogueService instance = DialogueService._();
 
   static const islands = ['survival', 'friends', 'love', 'life', 'travel', 'culture', 'work', 'study'];
+  /// 필수 회화 묶음의 주제 키(회화 홈 줄 이름) — 편 파일의 island 가 아니라 series 로 모인다.
+  static const kEssential = 'essential';
+
   static const islandKo = {
+    kEssential: '토크버스 필수 회화',
     'survival': '서바이벌',
     'friends': '친구',
     'love': '사랑',
@@ -140,6 +150,7 @@ class DialogueService {
     'study': '학업',
   };
   static const islandEmoji = {
+    kEssential: '⭐',
     'survival': '🆘',
     'friends': '🤝',
     'love': '💘',
@@ -246,6 +257,7 @@ class DialogueService {
           id: m['id'] as String,
           region: m['region'] as String? ?? 'R1',
           free: m['free'] == true,
+          series: m['series'] as String? ?? '',
           island: m['island'] as String? ?? 'life',
           title: m['title'] as String? ?? '',
           emoji: m['emoji'] as String? ?? '💬',
@@ -265,6 +277,12 @@ class DialogueService {
     return out;
   }
 
+  /// 시험용: 편 목록을 바로 채운다.
+  @visibleForTesting
+  void debugSetAll(List<Dialogue> ds) => _all
+    ..clear()
+    ..addAll(ds);
+
   Dialogue? byId(String id) => _all.where((d) => d.id == id).firstOrNull;
   List<Dialogue> get all => List.unmodifiable(_all);
   /// 레벨 순서: R0~R4 먼저, 옛 이야기(L1)는 뒤.
@@ -281,6 +299,18 @@ class DialogueService {
     final has = _all.where((d) => d.region == region).map((d) => d.island).toSet();
     return islands.where(has.contains).toList();
   }
+
+  /// 회화 홈의 줄(주제 묶음) — 필수 회화가 있으면 맨 위, 그 편은 원래 주제 줄에서 뺀다.
+  List<String> bucketsOf(String region) {
+    final ds = _all.where((d) => d.region == region);
+    final has = ds.where((d) => !d.essential).map((d) => d.island).toSet();
+    return [if (ds.any((d) => d.essential)) kEssential, ...islands.where(has.contains)];
+  }
+
+  /// 회화 홈 줄 하나의 편 목록([bucketsOf] 의 키).
+  List<Dialogue> bucket(String region, String key) => key == kEssential
+      ? _all.where((d) => d.region == region && d.essential).toList()
+      : _all.where((d) => d.region == region && !d.essential && d.island == key).toList();
 
   int count(String region) => _all.where((d) => d.region == region).length;
 }

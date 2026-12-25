@@ -56,11 +56,11 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
                 for (final lv in svc.regions)
                   if (svc.count(lv) > 0) ...[
                     _LevelHeader(lv: lv, count: svc.count(lv)),
-                    for (final isl in svc.islandsOf(lv))
+                    for (final isl in svc.bucketsOf(lv))
                       _IslandRow(
                         lv: lv,
                         island: isl,
-                        count: svc.list(region: lv, island: isl).length,
+                        count: svc.bucket(lv, isl).length,
                         onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: isl)),
                       ),
                     const SizedBox(height: 10),
@@ -163,7 +163,7 @@ class DialogueListScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final list = DialogueService.instance.list(region: region, island: island);
+    final list = DialogueService.instance.bucket(region, island);
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
@@ -183,7 +183,10 @@ class DialogueListScreen extends StatelessWidget {
               child: ListTile(
                 onTap: () => openPane(context, (_) => DialogueScreen(dialogue: d)),
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
-                title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  if (d.essential) const EssentialBadge(),
+                  Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                ]),
                 subtitle: Text(d.sceneShown, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
                 trailing: dialogueLocked(d) ? const LockIcon() : Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
               ),
@@ -369,6 +372,22 @@ class _Bubble extends StatelessWidget {
           radius: 14,
           backgroundColor: AppColors.washiDeep,
           child: Text(name.isEmpty ? '?' : name.characters.first, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+        ),
+      );
+}
+
+/// 필수 회화 편 카드의 붉은 「★ 필수」 뱃지(vi 와 같은 모양).
+class EssentialBadge extends StatelessWidget {
+  const EssentialBadge({super.key});
+  @override
+  Widget build(BuildContext context) => Align(
+        alignment: AlignmentDirectional.centerStart,
+        child: Container(
+          key: const ValueKey('essential-badge'),
+          margin: const EdgeInsets.only(bottom: 3),
+          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
+          decoration: BoxDecoration(color: const Color(0xFFD64545), borderRadius: BorderRadius.circular(6)),
+          child: Text('★ ' + tr('필수'), style: const TextStyle(color: Colors.white, fontSize: 10.5, fontWeight: FontWeight.w800)),
         ),
       );
 }

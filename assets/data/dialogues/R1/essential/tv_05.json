@@ -1,0 +1,194 @@
+{
+ "id": "tv_05",
+ "lang": "ms",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "큰 숫자 필수 회화 · 백만 링깃의 꿈",
+ "emoji": "💰",
+ "scene": "찻집. 친구 아미르가 내년에 집을 사겠다며 큰 숫자를 늘어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Amir"
+ },
+ "register": "casual",
+ "twist": 13,
+ "twist_type": "ignore",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know big numbers: puluh, ratus, ribu, juta; sepuluh, seratus, seribu, sejuta; gaji, sewa, sebulan",
+ "topic_why": "월급·집세·물건값은 전부 ratus·ribu 로 말한다. 1 이 앞에 오면 se- 가 붙는다(seratus, seribu, sejuta).",
+ "series": "토크버스 필수 회화",
+ "written_by": "fable",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Tahun depan aku nak beli rumah. Harga sejuta ringgit.",
+   "rd": "따훈 드빤 아꾸 낙 블리 루마흐. 하르가 스주따 링깃.",
+   "ko": "내년에 집 살 거야. 값은 백만 링깃.",
+   "note": "juta = 백만 단위, sejuta = 1,000,000(se- = 하나). harga = 값",
+   "emotion": "dreamy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Sejuta? Gaji kau berapa sebulan?",
+   "rd": "스주따? 가지 까우 브라빠 스불란?",
+   "ko": "백만? 너 한 달 월급이 얼만데?",
+   "note": "gaji = 월급. sebulan = 한 달에",
+   "emotion": "doubtful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Tiga ribu lima ratus ringgit.",
+   "rd": "띠가 리부 리마 라뚜스 링깃.",
+   "ko": "3천5백 링깃.",
+   "note": "ribu = 천, ratus = 백. tiga ribu lima ratus = 3,500",
+   "emotion": "proud",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Sewa bilik kau pula berapa?",
+   "rd": "스와 빌릭 까우 뿔라 브라빠?",
+   "ko": "네 방세는 얼만데?",
+   "note": "sewa = 세·임대료. bilik = 방",
+   "emotion": "curious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Lapan ratus ringgit sebulan. Makan pula seribu.",
+   "rd": "라빤 라뚜스 링깃 스불란. 마깐 뿔라 스리부.",
+   "ko": "한 달에 8백 링깃. 밥값은 또 천.",
+   "note": "seribu = 1,000. 1 은 se- 로 붙여 쓴다: sepuluh 10, seratus 100, seribu 1,000, sejuta 1,000,000",
+   "emotion": "casual",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Jadi kau simpan berapa setiap bulan?",
+   "rd": "자디 까우 심빤 브라빠 스띠압 불란?",
+   "ko": "그럼 매달 얼마씩 모아?",
+   "note": "simpan = 모으다·저축하다",
+   "emotion": "curious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Lebih kurang seratus ringgit. Kadang-kadang lima puluh.",
+   "rd": "르비흐 꾸랑 스라뚜스 링깃. 까당-까당 리마 뿔루흐.",
+   "ko": "백 링깃쯤. 가끔은 오십.",
+   "note": "puluh = 십. lima puluh = 50. lebih kurang = 대략",
+   "emotion": "sheepish",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Seratus sebulan… sejuta tu sepuluh ribu bulan!",
+   "rd": "스라뚜스 스불란… 스주따 뚜 스뿔루흐 리부 불란!",
+   "ko": "한 달에 백… 백만이면 만 달이야!",
+   "note": "sepuluh ribu = 10 × 1,000 = 만",
+   "emotion": "shocked",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Sepuluh ribu bulan tu berapa tahun?",
+   "rd": "스뿔루흐 리부 불란 뚜 브라빠 따훈?",
+   "ko": "만 달이면 몇 년이야?",
+   "emotion": "innocent",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Lapan ratus tahun lebih. Kau sabar je lah.",
+   "rd": "라빤 라뚜스 따훈 르비흐. 까우 사바르 제 라흐.",
+   "ko": "8백 년 넘어. 그냥 참고 기다려.",
+   "note": "lebih = 넘게. sabar = 참다",
+   "emotion": "deadpan",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Tak apa. Aku beli kereta dulu. Lapan puluh ribu je.",
+   "rd": "딱 아빠. 아꾸 블리 끄르따 둘루. 라빤 뿔루흐 리부 제.",
+   "ko": "괜찮아. 차 먼저 살게. 8만밖에 안 해.",
+   "note": "lapan puluh ribu = 80 × 1,000 = 8만. kereta = 자동차",
+   "emotion": "carefree",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Sekarang dalam dompet kau ada berapa?",
+   "rd": "스까랑 달람 돔쁫 까우 아다 브라빠?",
+   "ko": "지금 네 지갑에 얼마 있는데?",
+   "note": "dompet = 지갑",
+   "emotion": "suspicious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Dua puluh ringgit. Eh, tunggu… dua ringgit.",
+   "rd": "두아 뿔루흐 링깃. 에, 뚱구… 두아 링깃.",
+   "ko": "20링깃. 어, 잠깐… 2링깃.",
+   "emotion": "embarrassed",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Dua ringgit? Tadi sejuta, sekarang dua ringgit?",
+   "rd": "두아 링깃? 따디 스주따, 스까랑 두아 링깃?",
+   "ko": "2링깃? 아까는 백만이더니 이제 2링깃?",
+   "emotion": "incredulous",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Ya. Jadi… kau belanja aku teh tarik, boleh?",
+   "rd": "야. 자디… 까우 블란자 아꾸 떼흐 따릭, 볼레흐?",
+   "ko": "응. 그러니까… 떼 따릭은 네가 사 주면 안 돼?",
+   "note": "belanja = 한턱내다",
+   "emotion": "shameless",
+   "tags": [],
+   "lemmas": []
+  }
+ ]
+}

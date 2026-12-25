@@ -1,0 +1,193 @@
+{
+ "id": "tv_08",
+ "lang": "ms",
+ "free": true,
+ "island": "life",
+ "kind": "short",
+ "title": "세는 말 필수 회화 · 고양이 한 마리였는데",
+ "emoji": "🐈",
+ "scene": "집 현관. 같이 사는 하피즈가 문 앞의 고양이를 보고 '나'에게 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hafiz"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know classifiers (penjodoh bilangan): orang, ekor, buah, biji, batang, helai, keping; seekor, sebiji, sebuah",
+ "topic_why": "말레이어는 숫자와 명사 사이에 세는 말을 넣는다(dua ekor kucing). 사람은 orang, 동물은 ekor — 한국어 '명·마리·개·장'과 같은 자리.",
+ "series": "토크버스 필수 회화",
+ "written_by": "fable",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Kenapa ada seekor kucing di depan pintu?",
+   "rd": "끄나빠 아다 스으꼬르 꾸찡 디 드빤 삔뚜?",
+   "ko": "왜 문 앞에 고양이가 한 마리 있어?",
+   "note": "ekor = 동물을 세는 말(본뜻 '꼬리'). se- = 하나: seekor kucing = 고양이 한 마리",
+   "emotion": "suspicious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aku bagi dia sekeping roti tadi. Seekor je!",
+   "rd": "아꾸 바기 디아 스끄삥 로띠 따디. 스으꼬르 제!",
+   "ko": "아까 빵 한 조각 줬어. 한 마리뿐이야!",
+   "note": "keping = 얇고 납작한 조각(빵·사진·피자). bagi = 주다",
+   "emotion": "defensive",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Seekor? Cuba kira lagi. Tu dua ekor.",
+   "rd": "스으꼬르? 쭈바 끼라 라기. 뚜 두아 에꼬르.",
+   "ko": "한 마리? 다시 세어 봐. 저거 두 마리야.",
+   "note": "숫자 + 세는 말 + 명사: dua ekor kucing. kira = 세다",
+   "emotion": "dry",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Eh, dua ekor? Tadi seekor je, betul!",
+   "rd": "에, 두아 에꼬르? 따디 스으꼬르 제, 브뚤!",
+   "ko": "어, 두 마리? 아까는 한 마리였어, 진짜야!",
+   "emotion": "surprised",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Kau bagi apa lagi selain roti?",
+   "rd": "까우 바기 아빠 라기 슬라인 로띠?",
+   "ko": "빵 말고 또 뭘 줬는데?",
+   "note": "selain = ~말고",
+   "emotion": "suspicious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Sebiji telur dan dua batang sosej.",
+   "rd": "스비지 뜰루르 단 두아 바땅 소스즈.",
+   "ko": "달걀 한 개랑 소시지 두 개.",
+   "note": "biji = 작고 둥근 것(달걀·과일·컵). batang = 길쭉한 것(소시지·펜·나무)",
+   "emotion": "guilty",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sosej aku?! Sekarang dah ada lima ekor kucing!",
+   "rd": "소스즈 아꾸?! 스까랑 다흐 아다 리마 에꼬르 꾸찡!",
+   "ko": "내 소시지?! 이제 고양이가 다섯 마리잖아!",
+   "emotion": "alarmed",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Seekor lagi tengah tidur atas sehelai baju kau.",
+   "rd": "스으꼬르 라기 뜽아흐 띠두르 아따스 스흘라이 바주 까우.",
+   "ko": "한 마리는 네 옷 한 벌 위에서 자고 있어.",
+   "note": "helai = 얇고 넓은 것(옷·종이·머리카락)",
+   "emotion": "sheepish",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Baju baru aku! Suruh semua kucing tu keluar!",
+   "rd": "바주 바루 아꾸! 수루흐 스무아 꾸찡 뚜 끌루아르!",
+   "ko": "내 새 옷! 고양이들 다 나가라고 해!",
+   "note": "suruh = 시키다",
+   "emotion": "upset",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Tak boleh. Ada dua orang budak tengah main dengan kucing.",
+   "rd": "딱 볼레흐. 아다 두아 오랑 부닥 뜽아흐 마인 등안 꾸찡.",
+   "ko": "안 돼. 아이 두 명이 고양이랑 놀고 있어.",
+   "note": "orang = 사람을 세는 말. budak = 아이",
+   "emotion": "calm",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Dua orang budak? Anak siapa pula tu?",
+   "rd": "두아 오랑 부닥? 아낙 시아빠 뿔라 뚜?",
+   "ko": "아이 두 명? 그건 또 누구 애야?",
+   "emotion": "bewildered",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Anak jiran. Mak mereka pun datang, bawa sebuah kerusi.",
+   "rd": "아낙 지란. 막 므르까 뿐 다땅, 바와 스부아흐 끄루시.",
+   "ko": "옆집 애들. 걔네 엄마도 왔어, 의자 하나 들고.",
+   "note": "buah = 큰 물건(의자·차·집·책). sebuah kerusi = 의자 하나",
+   "emotion": "casual",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Jadi rumah kita ada tiga orang tetamu dan lima ekor kucing?",
+   "rd": "자디 루마흐 끼따 아다 띠가 오랑 뜨따무 단 리마 에꼬르 꾸찡?",
+   "ko": "그럼 우리 집에 손님 세 명에 고양이 다섯 마리가 있다는 거야?",
+   "note": "tetamu = 손님",
+   "emotion": "exasperated",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Bukan lima. Lapan ekor. Mak kucing tu bawa tiga ekor anak.",
+   "rd": "부깐 리마. 라빤 에꼬르. 막 꾸찡 뚜 바와 띠가 에꼬르 아낙.",
+   "ko": "다섯이 아니야. 여덟 마리. 어미 고양이가 새끼 세 마리를 데려왔어.",
+   "emotion": "deadpan",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Okey, aku pindah. Kau tinggallah dengan lapan ekor kucing tu.",
+   "rd": "오께이, 아꾸 삔다흐. 까우 띵갈라흐 등안 라빤 에꼬르 꾸찡 뚜.",
+   "ko": "됐어, 내가 이사 갈게. 넌 그 고양이 여덟 마리랑 살아.",
+   "note": "pindah = 이사하다",
+   "emotion": "defeated",
+   "tags": [],
+   "lemmas": []
+  }
+ ]
+}
