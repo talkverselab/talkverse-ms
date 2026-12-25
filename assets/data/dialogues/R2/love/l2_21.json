@@ -418,5 +418,27 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Amir 와 사귀기로 한 다음 날 아침의 어색한 채팅",
+  "turns": {
+   "1": {
+    "id": "Selamat pagi, Amir. Eh... tidur nyenyak?",
+    "ko": "좋은 아침, Amir. 저... 잘 잤어?",
+    "rd": "슬라맛 빠기, 아미르. 에... 띠두르 느냑?"
+   },
+   "4": {
+    "id": "Amir je lah. Selain tu nak panggil apa?",
+    "ko": "그냥 Amir 라고 해. 그거 말고 뭐라고 부르려고?",
+    "rd": "아미르 제 라흐. 슬라인 뚜 낙 빵길 아빠?"
+   }
+  }
+ }
 }

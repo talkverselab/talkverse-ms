@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "죽보다 빠른 약",
  "emoji": "💘",
- "scene": "Hafiz 가 아프다는 말에 죽을 사 들고 찾아간 대화",
+ "scene": "Hafiz 가 아프다는 말에 죽을 사 들고, 어머니도 계신 집으로 찾아간 대화",
  "speakers": {
   "A": "{name}",
   "B": "Hafiz"
@@ -167,82 +167,82 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Demam sikit je. Masuklah dulu, ruang tamu bersepah.",
-   "rd": "드맘 시낏 제. 마숙라흐 둘루, 루앙 따무 브르스빠흐.",
-   "ko": "열 조금 나는 거야. 일단 들어와, 거실이 좀 엉망이지만.",
+   "id": "Demam sikit je. Masuklah, mak aku pun ada kat dapur.",
+   "rd": "드맘 시낏 제. 마숙라흐, 막 아꾸 뿐 아다 깟 다뿌르.",
+   "ko": "열 조금 나는 거야. 들어와, 우리 엄마도 부엌에 계셔.",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
      "Demam",
      "demam",
-     ""
+     "열이 나다"
     ],
     [
      "sikit",
      "sikit",
-     ""
+     "조금"
     ],
     [
-     "dulu",
-     "dulu",
-     ""
+     "Masuklah",
+     "masuk",
+     "들어오다"
     ],
     [
-     "ruang",
-     "ruang",
-     ""
+     "mak",
+     "mak",
+     "엄마"
     ],
     [
-     "tamu",
-     "tamu",
-     ""
+     "ada",
+     "ada",
+     "있다"
     ],
     [
-     "bersepah",
-     "sepah",
-     ""
+     "dapur",
+     "dapur",
+     "부엌"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "id": "Tak apa. Awak pakai baju nipis macam tu, patutlah sakit.",
-   "rd": "딱 아빠. 아왁 빠까이 바주 니삐스 마짬 뚜, 빠뚯라흐 사낏.",
-   "ko": "괜찮아. 옷을 그렇게 얇게 입으니까 아프지.",
+   "id": "Yalah. Awak pakai baju nipis macam tu, patutlah sakit.",
+   "rd": "얄라흐. 아왁 빠까이 바주 니삐스 마짬 뚜, 빠뚯라흐 사낏.",
+   "ko": "알았어. 옷을 그렇게 얇게 입으니까 아프지.",
    "tags": [],
    "emotion": "annoyed",
    "lemmas": [
     [
-     "apa",
-     "apa",
-     ""
+     "Yalah",
+     "yalah",
+     "알았어"
     ],
     [
      "pakai",
      "pakai",
-     ""
+     "입다"
     ],
     [
      "baju",
      "baju",
-     ""
+     "옷"
     ],
     [
      "nipis",
      "nipis",
-     ""
+     "얇다"
     ],
     [
      "patutlah",
      "patut",
-     ""
+     "그러니까 ~하지"
     ],
     [
      "sakit",
      "sakit",
-     ""
+     "아프다"
     ]
    ]
   },
@@ -394,34 +394,60 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Yalah, makan dulu... aku temankan.",
-   "rd": "얄라흐, 마깐 둘루... 아꾸 뜨만깐.",
-   "ko": "그럼 일단 먹어... 내가 옆에 있을게.",
+   "id": "Dahlah, makan dulu... aku temankan. Mak awak pun tengah tengok tu.",
+   "rd": "다흐라흐, 마깐 둘루... 아꾸 뜨만깐. 막 아왁 뿐 뜽아흐 뜽옥 뚜.",
+   "ko": "됐고, 일단 먹어... 내가 옆에 있을게. 너희 어머니도 지금 보고 계셔.",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
-     "Yalah",
-     "yalah",
-     ""
+     "Dahlah",
+     "dah",
+     "됐어"
     ],
     [
      "makan",
      "makan",
-     ""
+     "먹다"
     ],
     [
      "dulu",
      "dulu",
-     ""
+     "먼저"
     ],
     [
      "temankan",
      "teman",
-     ""
+     "곁에 있어 주다"
+    ],
+    [
+     "Mak",
+     "mak",
+     "엄마"
+    ],
+    [
+     "tengah",
+     "tengah",
+     "~하는 중"
+    ],
+    [
+     "tengok",
+     "tengok",
+     "보다"
     ]
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 가 아프다는 말에 죽을 사 들고, 어머니도 계신 집으로 찾아간 대화",
+  "turns": {}
+ }
 }

@@ -438,5 +438,27 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Hafiz 에게 마음을 전하려다 자꾸 말이 꼬이는 대화",
+  "turns": {
+   "1": {
+    "id": "Hafiz, aku... nak minta izin cakap sesuatu, boleh?",
+    "ko": "Hafiz, 나... 뭐 하나 말해도 될까?",
+    "rd": "하피즈, 아꾸... 낙 민따 이진 짜깝 스수아뚜, 볼레흐?"
+   },
+   "11": {
+    "id": "Jangan rakam! Aku suka kamu, Hafiz. Kamu.",
+    "ko": "녹음하지 마! 나 너 좋아해, Hafiz. 너.",
+    "rd": "장안 라깜! 아꾸 수까 까무, 하피즈. 까무."
+   }
+  }
+ }
 }

@@ -25,7 +25,7 @@
  ],
  "expressions": [
   "Nak pesan apa?",
-  "pedas sikit",
+  "Nak pedas atau tak",
   "ya",
   "Eh"
  ],
@@ -34,22 +34,27 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Kak, nak pesan apa?",
-   "rd": "깍, 낙 쁘산 아빠?",
+   "id": "Dik, nak pesan apa?",
+   "rd": "딕, 낙 쁘산 아빠?",
    "ko": "손님, 뭐 주문할래요?",
-   "note": "Kak = 손님을 부르는 말(언니·오빠 둘 다)",
+   "note": "Dik = 나이 어린 손님을 부르는 말(남녀 모두)",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s1_1.jpg",
    "lemmas": [
     [
+     "Dik",
+     "adik",
+     "동생(손아래를 부르는 말)"
+    ],
+    [
      "pesan",
      "pesan",
-     ""
+     "주문하다"
     ],
     [
      "apa",
      "apa",
-     ""
+     "무엇"
     ]
    ],
    "emotion": "neutral"
@@ -85,8 +90,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Nak pedas atau tak, Kak?",
-   "rd": "낙 뻬다스 아따우 딱, 깍?",
+   "id": "Nak pedas atau tak, dik?",
+   "rd": "낙 뻬다스 아따우 딱, 딕?",
    "ko": "맵게 할래요, 안 맵게 할래요?",
    "note": "tak = 아니(tidak 의 구어)",
    "tags": [],
@@ -95,7 +100,12 @@
     [
      "pedas",
      "pedas",
-     ""
+     "맵다"
+    ],
+    [
+     "dik",
+     "adik",
+     "동생(손아래를 부르는 말)"
     ]
    ],
    "emotion": "curious"

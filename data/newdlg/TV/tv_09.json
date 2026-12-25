@@ -183,5 +183,22 @@
    "lemmas": []
   }
  ],
- "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "집 부엌. 같이 사는 아유가 며칠째 설거지를 미루고 있다.",
+  "turns": {
+   "1": {
+    "id": "Ayu, kau dah basuh pinggan?",
+    "ko": "아유, 너 설거지했어?",
+    "rd": "아유, 까우 다흐 바수흐 삥간?"
+   }
+  }
+ }
 }

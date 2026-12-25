@@ -483,5 +483,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "약속을 잊은 것 때문에 Hafiz 에게 사과하는 통화",
+  "turns": {
+   "1": {
+    "id": "Hafiz, maaf sangat. Aku betul-betul terlupa tadi.",
+    "ko": "Hafiz, 정말 미안해. 나 진짜 깜빡했어.",
+    "rd": "하피즈, 마아프 상앗. 아꾸 브뚤-브뚤 뜨르루빠 따디."
+   }
+  }
+ }
 }

@@ -104,8 +104,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Tenang, Kak, stesennya dekat. Untuk siapa buah tangannya?",
-   "rd": "뜨낭, 깍, 스뜨슨냐 드깟. 운뚝 시아빠 부아흐 땅안냐?",
+   "id": "Tenang, dik, stesennya dekat. Untuk siapa buah tangannya?",
+   "rd": "뜨낭, 딕, 스뜨슨냐 드깟. 운뚝 시아빠 부아흐 땅안냐?",
    "ko": "걱정 마요, 역 가까워요. 누구 줄 선물이에요?",
    "tags": [],
    "emotion": "gentle",
@@ -113,27 +113,37 @@
     [
      "Tenang",
      "tenang",
-     ""
+     "진정하다, 침착하다"
+    ],
+    [
+     "dik",
+     "adik",
+     "손아랫사람을 부르는 말"
     ],
     [
      "stesennya",
-     "stesennya",
-     ""
+     "stesen",
+     "역"
+    ],
+    [
+     "dekat",
+     "dekat",
+     "가깝다"
     ],
     [
      "siapa",
      "siapa",
-     ""
+     "누구"
     ],
     [
      "buah",
      "buah",
-     ""
+     "열매(buah tangan: 기념 선물)"
     ],
     [
      "tangannya",
      "tangan",
-     ""
+     "손(buah tangan: 기념 선물)"
     ]
    ]
   },
@@ -548,8 +558,8 @@
   {
    "num": 16,
    "speaker": "B",
-   "id": "Belum, Kak, tu masih bayar ansuran.",
-   "rd": "블룸, 깍, 뚜 마시흐 바야르 안수란.",
+   "id": "Belum, dik, yang tu masih bayar ansuran.",
+   "rd": "블룸, 딕, 양 뚜 마시흐 바야르 안수란.",
    "ko": "아직이요, 그건 할부로 갚는 중이에요.",
    "tags": [],
    "emotion": "amused",
@@ -557,22 +567,27 @@
     [
      "Belum",
      "belum",
-     ""
+     "아직 아니다"
+    ],
+    [
+     "dik",
+     "adik",
+     "손아랫사람을 부르는 말"
     ],
     [
      "masih",
      "masih",
-     ""
+     "아직, 여전히"
     ],
     [
      "bayar",
      "bayar",
-     ""
+     "내다, 갚다"
     ],
     [
      "ansuran",
-     "ansuran",
-     ""
+     "ansur",
+     "할부"
     ]
    ]
   }

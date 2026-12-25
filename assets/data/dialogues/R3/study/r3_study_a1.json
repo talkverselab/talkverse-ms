@@ -5,10 +5,10 @@
  "kind": "short",
  "title": "논문 지도",
  "emoji": "🎓",
- "scene": "지도교수 면담. Puan Rosnah 교수가 초고를 빨간 펜으로 가득 채워 돌려준다",
+ "scene": "지도교수 면담. Rosnah 교수가 초고를 빨간 펜으로 가득 채워 돌려준다",
  "speakers": {
   "A": "{name}",
-  "B": "Puan Rosnah"
+  "B": "Prof. Rosnah"
  },
  "register": "polite",
  "twist": 6,
@@ -21,7 +21,7 @@
   "study"
  ],
  "expressions": [
-  "Menurut Puan",
+  "Menurut Prof.",
   "Perlu diperbaiki",
   "Kalau boleh saya jelaskan"
  ],
@@ -67,10 +67,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Menurut Puan, perlu diperbaiki banyak?",
-   "rd": "므누룻 뿌안, 쁘르루 디쁘르바이끼 바냑?",
-   "ko": "교수님 보시기에 많이 고쳐야 하나요?",
-   "note": "Menurut Puan = 교수님 생각에",
+   "id": "Menurut Prof., banyak yang perlu diperbaiki?",
+   "rd": "므누룻 쁘로프., 바냑 양 쁘르루 디쁘르바이끼?",
+   "ko": "교수님 보시기에 고쳐야 할 게 많나요?",
+   "note": "Menurut Prof. = 교수님 생각에 (대학에서는 Puan 대신 Prof.·Dr. 칭호로 부른다)",
    "emotion": "nervous",
    "tags": [
     "expr:Menurut Puan"
@@ -79,22 +79,27 @@
     [
      "Menurut",
      "turut",
-     ""
+     "~에 따르면"
+    ],
+    [
+     "Prof.",
+     "profesor",
+     "교수님"
+    ],
+    [
+     "banyak",
+     "banyak",
+     "많다"
     ],
     [
      "perlu",
      "perlu",
-     ""
+     "필요하다"
     ],
     [
      "diperbaiki",
      "baik",
-     ""
-    ],
-    [
-     "banyak",
-     "banyak",
-     ""
+     "고쳐지다"
     ]
    ]
   },
@@ -433,8 +438,8 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Kenapa, Puan?",
-   "rd": "끄나빠, 뿌안?",
+   "id": "Kenapa, Prof.?",
+   "rd": "끄나빠, 쁘로프.?",
    "ko": "왜요, 교수님?",
    "note": "kenapa = 왜",
    "emotion": "curious",
@@ -443,7 +448,12 @@
     [
      "Kenapa",
      "kenapa",
-     ""
+     "왜"
+    ],
+    [
+     "Prof.",
+     "profesor",
+     "교수님"
     ]
    ]
   },

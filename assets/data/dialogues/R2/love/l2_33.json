@@ -528,5 +528,101 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Hafiz 가 친구의 고백 소문을 전해 주다 들키는 속마음 채팅",
+  "turns": {
+   "3": {
+    "id": "Lelaki. Dulu budak lelaki pemalu, sekarang nekad sangat.",
+    "ko": "남자애. 옛날엔 수줍은 소년이었는데 지금은 완전 겁이 없어.",
+    "rd": "를라끼. 둘루 부닥 를라끼 쁘말루, 스까랑 느깟 상앗.",
+    "lemmas": [
+     [
+      "Lelaki",
+      "lelaki",
+      ""
+     ],
+     [
+      "Dulu",
+      "dulu",
+      ""
+     ],
+     [
+      "budak",
+      "budak",
+      ""
+     ],
+     [
+      "pemalu",
+      "malu",
+      ""
+     ],
+     [
+      "sekarang",
+      "sekarang",
+      ""
+     ],
+     [
+      "nekad",
+      "nekad",
+      ""
+     ],
+     [
+      "sangat",
+      "sangat",
+      ""
+     ]
+    ]
+   },
+   "4": {
+    "id": "Memang biasanya lelaki yang luah perasaan kat perempuan. Dia suka siapa?",
+    "ko": "하긴 보통은 남자가 여자한테 고백하지. 누굴 좋아하는데?",
+    "rd": "므망 비아사냐 를라끼 양 루아흐 쁘라사안 깟 쁘름뿌안. 디아 수까 시아빠?"
+   },
+   "5": {
+    "id": "Rahsia. Yang pasti bukan perempuan cantik kat pejabat dia.",
+    "ko": "비밀. 확실한 건 회사의 그 예쁜 여자는 아니야.",
+    "rd": "라흐시아. 양 빠스띠 부깐 쁘름뿌안 짠띡 깟 쁘자밧 디아.",
+    "lemmas": [
+     [
+      "Rahsia",
+      "rahsia",
+      ""
+     ],
+     [
+      "pasti",
+      "pasti",
+      ""
+     ],
+     [
+      "bukan",
+      "bukan",
+      ""
+     ],
+     [
+      "perempuan",
+      "perempuan",
+      ""
+     ],
+     [
+      "cantik",
+      "cantik",
+      ""
+     ],
+     [
+      "pejabat",
+      "jabat",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

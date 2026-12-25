@@ -219,5 +219,22 @@
    "emotion": "shy"
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "영화관 매표소 앞. Amir 가 먼저 「누구랑 왔어?」 하고 묻는데, 대답할 때마다 사람이 늘어난다",
+  "turns": {
+   "4": {
+    "id": "Hai, korang! Ayu, Nadia, Hafiz?",
+    "ko": "어, 너희! Ayu, Nadia, Hafiz?",
+    "rd": "하이, 꼬랑! 아유, 나디아, 하피즈?"
+   }
+  }
+ }
 }

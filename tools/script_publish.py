@@ -10,6 +10,8 @@
 
 서버: R2 `talkverse-art` 의 `script/ms/<경로>` · 앱이 읽는 주소 `https://auth.talkverse.uk/art/script/ms/<경로>`.
 앱은 서버 rev 가 앱 안 rev 보다 클 때만 받는다 — 올린 뒤에 만든 빌드는 같은 rev 를 싣고 나가므로 다시 받지 않는다.
+보류: `data/publish_hold.txt` 에 적은 경로(한 줄에 하나)는 바뀌어도 올리지 않고 서버의 옛 판을 그대로 둔다 — 녹음된 줄을 고친 편은
+  깔린 앱이 녹음 때의 글을 보여 주므로 다음 빌드나 재녹음 뒤에 올린다(uk 합의 2026-12-25). 올릴 때가 되면 줄을 지운다.
 편을 지우면 index 에서 빠져 앱에서 숨는다. 턴 번호·편 id 는 다시 매기지 말 것(tools/turn_lock.py).
 """
 import glob
@@ -26,6 +28,7 @@ DATA = ROOT / 'assets/data'
 BASE = DATA / 'script_rev.json'
 BUCKET = 'talkverse-art'
 PREFIX = 'script/ms'
+HOLD = ROOT / 'data/publish_hold.txt'
 
 
 def current():
@@ -72,6 +75,12 @@ def main():
         return
     base = json.loads(BASE.read_text(encoding='utf-8'))
     old = base['files']
+    held = {x.strip() for x in HOLD.read_text(encoding='utf-8').splitlines() if x.strip() and not x.startswith('#')} if HOLD.exists() else set()
+    for p in sorted(held & set(now)):
+        if now[p] == old.get(p): continue
+        print(f'  보류 {p}')
+        if p in old: now[p] = old[p]
+        else: now.pop(p)
     chg = sorted(p for p in now if p in old and old[p] != now[p])
     add = sorted(p for p in now if p not in old)
     rem = sorted(p for p in old if p not in now)

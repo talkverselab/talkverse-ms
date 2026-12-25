@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "마지막 탑승",
  "emoji": "🪖",
- "scene": "귀국 전날, 늘 타던 Pak Cik Hamid 의 오토바이를 마지막으로 탄다",
+ "scene": "귀국 전날, 늘 타던 Pak Cik Hamid 의 택시를 마지막으로 탄다",
  "speakers": {
   "A": "{name}",
   "B": "Pak Cik Hamid"
@@ -67,27 +67,26 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Eh, esok dah balik Korea?",
-   "rd": "에, 에속 다흐 발릭 꼬레아?",
-   "ko": "어, 내일 벌써 한국 가는 거야?",
-   "note": "",
+   "id": "Eh, esok dah balik negara awak?",
+   "rd": "에, 에속 다흐 발릭 느가라 아왁?",
+   "ko": "어, 내일 벌써 너희 나라로 가는 거야?",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a4_1.jpg",
    "lemmas": [
     [
      "esok",
      "esok",
-     ""
+     "내일"
     ],
     [
      "dah",
      "dah",
-     ""
+     "벌써"
     ],
     [
      "balik",
      "balik",
-     ""
+     "돌아가다"
     ]
    ],
    "emotion": "surprised"
@@ -174,32 +173,32 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Ambil topi keledar kesayangan pak cik ni.",
-   "rd": "암빌 또삐 끌르다르 끄사양안 빡 찍 니.",
-   "ko": "자, 이 아끼는 헬멧 가져가.",
-   "note": "kenang-kenangan = 기념품(중첩)",
+   "id": "Nah, ambil rantai kunci kesayangan pak cik ni.",
+   "rd": "나흐, 암빌 란따이 꾼찌 끄사양안 빡 찍 니.",
+   "ko": "자, 아저씨가 아끼는 이 열쇠고리 가져가.",
+   "note": "rantai kunci = 열쇠고리, kesayangan = 아끼는 것",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a4_3.jpg",
    "lemmas": [
     [
-     "Ambil",
      "ambil",
-     ""
+     "ambil",
+     "가져가다"
     ],
     [
-     "topi",
-     "topi",
-     ""
+     "rantai",
+     "rantai",
+     "사슬, 고리"
     ],
     [
-     "keledar",
-     "keledar",
-     ""
+     "kunci",
+     "kunci",
+     "열쇠"
     ],
     [
      "kesayangan",
      "sayang",
-     ""
+     "아끼는 것"
     ]
    ],
    "emotion": "warm"
@@ -207,32 +206,37 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Ni satu je! Pak cik nanti pakai apa?",
-   "rd": "니 사뚜 제! 빡 찍 난띠 빠까이 아빠?",
-   "ko": "아저씨, 이거 하나뿐이잖아요! 아저씨는 뭐 써요?",
-   "note": "satu je = 하나뿐",
+   "id": "Eh, kunci teksi pun ada! Pak cik nak pandu macam mana?",
+   "rd": "에, 꾼찌 떽시 뿐 아다! 빡 찍 낙 빤두 마짬 마나?",
+   "ko": "어, 택시 열쇠도 달려 있잖아요! 아저씨는 운전 어떻게 하시려고요?",
+   "note": "pun = ~도, pandu = 운전하다",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a4_4.jpg",
    "lemmas": [
     [
-     "satu",
-     "satu",
-     ""
+     "kunci",
+     "kunci",
+     "열쇠"
     ],
     [
-     "nanti",
-     "nanti",
-     ""
+     "teksi",
+     "teksi",
+     "택시"
     ],
     [
-     "pakai",
-     "pakai",
-     ""
+     "ada",
+     "ada",
+     "있다"
     ],
     [
-     "apa",
-     "apa",
-     ""
+     "pandu",
+     "pandu",
+     "운전하다"
+    ],
+    [
+     "mana",
+     "mana",
+     "어느(macam mana = 어떻게)"
     ]
    ],
    "emotion": "moved"

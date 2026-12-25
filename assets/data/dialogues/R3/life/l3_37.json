@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "샛길 끝에 같은 신호등",
  "emoji": "🏠",
- "scene": "Grab 오토바이 기사와 길이 막혀 나누는 대화",
+ "scene": "차량 호출 기사와 길이 막혀 나누는 대화",
  "speakers": {
   "A": "{name}",
   "B": "Azlan"
@@ -17,7 +17,7 @@
   "langsung tak bergerak",
   "Jem teruk",
   "jalan tikus",
-  "pegang kuat-kuat",
+  "pakai tali pinggang keledar",
   "jantung saya hampir luruh",
   "terus pecut"
  ],
@@ -84,8 +84,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Jem teruk, Kak, lampu merah kat depan lama gila.",
-   "rd": "즘 뜨룩, 깍, 람뿌 메라흐 깟 드빤 라마 길라.",
+   "id": "Jem teruk, lampu merah kat depan lama gila.",
+   "rd": "즘 뜨룩, 람뿌 메라흐 깟 드빤 라마 길라.",
    "ko": "완전 막혔어요, 앞에 빨간불이 엄청 길어요.",
    "tags": [],
    "emotion": "neutral",
@@ -93,37 +93,37 @@
     [
      "Jem",
      "jem",
-     ""
+     "교통 체증"
     ],
     [
      "teruk",
      "teruk",
-     ""
+     "심하다"
     ],
     [
      "lampu",
      "lampu",
-     ""
+     "등, 신호등"
     ],
     [
      "merah",
      "merah",
-     ""
+     "빨간색"
     ],
     [
      "depan",
      "depan",
-     ""
+     "앞"
     ],
     [
      "lama",
      "lama",
-     ""
+     "오래"
     ],
     [
      "gila",
      "gila",
-     ""
+     "엄청"
     ]
    ]
   },
@@ -176,8 +176,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Tenang, Kak, saya tahu jalan tikus kat hujung sana.",
-   "rd": "뜨낭, 깍, 사야 따후 잘란 띠꾸스 깟 후중 사나.",
+   "id": "Tenang, saya tahu jalan tikus kat hujung sana.",
+   "rd": "뜨낭, 사야 따후 잘란 띠꾸스 깟 후중 사나.",
    "ko": "걱정 마세요, 저 끝에 샛길을 알아요.",
    "tags": [],
    "emotion": "cheerful",
@@ -185,27 +185,27 @@
     [
      "Tenang",
      "tenang",
-     ""
+     "침착하다"
     ],
     [
      "tahu",
      "tahu",
-     ""
+     "알다"
     ],
     [
      "jalan",
      "jalan",
-     ""
+     "길"
     ],
     [
      "tikus",
      "tikus",
-     ""
+     "쥐"
     ],
     [
      "hujung",
      "hujung",
-     ""
+     "끝"
     ]
    ]
   },
@@ -243,26 +243,36 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Selamat, pegang kuat-kuat je, ya.",
-   "rd": "슬라맛, 쁘강 꾸앗-꾸앗 제, 야.",
-   "ko": "안전해요, 꽉만 잡으세요.",
+   "id": "Selamat, pakai tali pinggang keledar je, ya.",
+   "rd": "슬라맛, 빠까이 딸리 삥강 끌르다르 제, 야.",
+   "ko": "안전해요, 안전벨트만 매세요.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
     [
      "Selamat",
      "selamat",
-     ""
+     "안전하다"
     ],
     [
-     "pegang",
-     "pegang",
-     ""
+     "pakai",
+     "pakai",
+     "착용하다"
     ],
     [
-     "kuat-kuat",
-     "kuat",
-     ""
+     "tali",
+     "tali",
+     "끈"
+    ],
+    [
+     "pinggang",
+     "pinggang",
+     "허리"
+    ],
+    [
+     "keledar",
+     "keledar",
+     "안전 (벨트·헬멧에 쓰는 말)"
     ]
    ]
   },
@@ -305,31 +315,26 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Jangan menjerit kat telinga saya, Kak, terkejut saya.",
-   "rd": "장안 믄즈릿 깟 뜰링아 사야, 깍, 뜨르끄줏 사야.",
-   "ko": "귀에 대고 소리 지르지 마세요, 놀랐잖아요.",
+   "id": "Jangan menjerit, terkejut saya.",
+   "rd": "장안 믄즈릿, 뜨르끄줏 사야.",
+   "ko": "소리 지르지 마세요, 놀랐잖아요.",
    "tags": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [
      "Jangan",
      "jangan",
-     ""
+     "~하지 마"
     ],
     [
      "menjerit",
      "jerit",
-     ""
-    ],
-    [
-     "telinga",
-     "telinga",
-     ""
+     "소리 지르다"
     ],
     [
      "terkejut",
      "kejut",
-     ""
+     "깜짝 놀라다"
     ]
    ]
   },
@@ -501,31 +506,36 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Lima meter tu berharga, Kak, kalau waktu macam ni.",
-   "rd": "리마 므뜨르 뚜 브르하르가, 깍, 깔라우 왁뚜 마짬 니.",
-   "ko": "이 시간엔 그 오 미터가 귀한 거예요.",
+   "id": "Waktu macam ni, lima meter pun berharga.",
+   "rd": "왁뚜 마짬 니, 리마 므뜨르 뿐 브르하르가.",
+   "ko": "이런 시간엔 오 미터도 귀한 거예요.",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
     [
-     "Lima",
+     "Waktu",
+     "waktu",
+     "시간"
+    ],
+    [
+     "macam",
+     "macam",
+     "~같은"
+    ],
+    [
      "lima",
-     ""
+     "lima",
+     "다섯"
     ],
     [
      "meter",
      "meter",
-     ""
+     "미터"
     ],
     [
      "berharga",
      "harga",
-     ""
-    ],
-    [
-     "waktu",
-     "waktu",
-     ""
+     "귀하다"
     ]
    ]
   },

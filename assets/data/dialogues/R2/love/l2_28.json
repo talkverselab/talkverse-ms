@@ -428,5 +428,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "시차 때문에 엇갈리는 Nadia 와의 채팅",
+  "turns": {
+   "1": {
+    "id": "Nadia, awak belum tidur ke? Kat sana kan tengah malam.",
+    "ko": "Nadia, 아직 안 잤어? 거긴 한밤중이잖아.",
+    "rd": "나디아, 아왁 블룸 띠두르 끄? 깟 사나 깐 뜽아흐 말람."
+   }
+  }
+ }
 }

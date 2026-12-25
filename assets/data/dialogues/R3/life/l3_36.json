@@ -58,8 +58,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Selamat malam, Kak, nak pesan apa?",
-   "rd": "슬라맛 말람, 깍, 낙 쁘산 아빠?",
+   "id": "Selamat malam, nak pesan apa?",
+   "rd": "슬라맛 말람, 낙 쁘산 아빠?",
    "ko": "어서 오세요, 뭐 주문하시겠어요?",
    "tags": [],
    "emotion": "polite",
@@ -67,22 +67,22 @@
     [
      "Selamat",
      "selamat",
-     ""
+     "안녕한, 평안한"
     ],
     [
      "malam",
      "malam",
-     ""
+     "밤"
     ],
     [
      "pesan",
      "pesan",
-     ""
+     "주문하다"
     ],
     [
      "apa",
      "apa",
-     ""
+     "무엇"
     ]
    ]
   },
@@ -125,8 +125,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Betul ke, Kak? Tahap pedasnya ada satu sampai lima.",
-   "rd": "브뚤 끄, 깍? 따합 쁘다스냐 아다 사뚜 삼빠이 리마.",
+   "id": "Betul ke ni? Tahap pedasnya ada satu sampai lima.",
+   "rd": "브뚤 끄 니? 따합 쁘다스냐 아다 사뚜 삼빠이 리마.",
    "ko": "정말요? 맵기가 1단계부터 5단계까지 있어요.",
    "tags": [],
    "emotion": "worried",
@@ -134,27 +134,32 @@
     [
      "Betul",
      "betul",
-     ""
+     "정말이다, 맞다"
+    ],
+    [
+     "Tahap",
+     "tahap",
+     "단계"
     ],
     [
      "pedasnya",
      "pedas",
-     ""
+     "맵다"
     ],
     [
      "ada",
      "ada",
-     ""
+     "있다"
     ],
     [
      "satu",
      "satu",
-     ""
+     "하나, 1"
     ],
     [
      "lima",
      "lima",
-     ""
+     "다섯, 5"
     ]
    ]
   },
@@ -197,8 +202,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Tahap satu kat sini pun guna sepuluh biji cili padi, Kak.",
-   "rd": "따합 사뚜 깟 시니 뿐 구나 스뿔루흐 비지 찔리 빠디, 깍.",
+   "id": "Tahap satu kat sini pun guna sepuluh biji cili padi.",
+   "rd": "따합 사뚜 깟 시니 뿐 구나 스뿔루흐 비지 찔리 빠디.",
    "ko": "여기는 1단계만 해도 매운 고추가 열 개 들어가요.",
    "tags": [],
    "emotion": "stiff",
@@ -206,37 +211,37 @@
     [
      "Tahap",
      "tahap",
-     ""
+     "단계"
     ],
     [
      "satu",
      "satu",
-     ""
+     "하나, 1"
     ],
     [
      "guna",
      "guna",
-     ""
+     "쓰다, 사용하다"
     ],
     [
      "sepuluh",
      "puluh",
-     ""
+     "열, 10"
     ],
     [
      "biji",
      "biji",
-     ""
+     "~개(작은 것을 세는 말)"
     ],
     [
      "cili",
      "cili",
-     ""
+     "고추"
     ],
     [
      "padi",
      "padi",
-     ""
+     "벼(cili padi: 작고 매운 고추)"
     ]
    ]
   },
@@ -289,8 +294,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Lima puluh, Kak, itu menu utama warung ni.",
-   "rd": "리마 뿔루흐, 깍, 이뚜 므누 우따마 와룽 니.",
+   "id": "Lima puluh, itu menu utama warung ni.",
+   "rd": "리마 뿔루흐, 이뚜 므누 우따마 와룽 니.",
    "ko": "오십 개요, 그게 이 가게 간판 요리예요.",
    "tags": [],
    "emotion": "cheerful",
@@ -298,27 +303,27 @@
     [
      "Lima",
      "lima",
-     ""
+     "다섯, 5"
     ],
     [
      "puluh",
      "puluh",
-     ""
+     "십(10 단위)"
     ],
     [
      "menu",
      "menu",
-     ""
+     "메뉴"
     ],
     [
      "utama",
      "utama",
-     ""
+     "주된, 대표적인"
     ],
     [
      "warung",
      "warung",
-     ""
+     "작은 식당, 노점"
     ]
    ]
   },
@@ -428,8 +433,8 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Baik, Kak. Minumnya teh ais, nak ais banyak?",
-   "rd": "바익, 깍. 미눔냐 떼흐 아이스, 낙 아이스 바냑?",
+   "id": "Baik. Minumnya teh ais, nak ais banyak?",
+   "rd": "바익. 미눔냐 떼흐 아이스, 낙 아이스 바냑?",
    "ko": "네. 음료는 얼음 많이 넣은 아이스티로 드릴까요?",
    "tags": [],
    "emotion": "cheerful",
@@ -437,22 +442,27 @@
     [
      "Baik",
      "baik",
-     ""
+     "네, 좋다"
+    ],
+    [
+     "Minumnya",
+     "minum",
+     "마시다, 마실 것"
     ],
     [
      "teh",
      "teh",
-     ""
+     "차"
     ],
     [
      "ais",
      "ais",
-     ""
+     "얼음"
     ],
     [
      "banyak",
      "banyak",
-     ""
+     "많다"
     ]
    ]
   },
@@ -485,41 +495,46 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Kalau habis, gambar Kakak layak digantung di dinding juara.",
-   "rd": "깔라우 하비스, 감바르 까깍 라약 디간뚱 디 딘딩 주아라.",
-   "ko": "다 드시면 손님 사진이 챔피언 벽에 걸릴 자격이 생겨요.",
+   "id": "Siapa yang habiskan, gambarnya layak digantung di dinding juara.",
+   "rd": "시아빠 양 하비스깐, 감바르냐 라약 디간뚱 디 딘딩 주아라.",
+   "ko": "다 드시는 분은 사진이 챔피언 벽에 걸릴 자격이 생겨요.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
-     "habis",
-     "habis",
-     ""
+     "Siapa",
+     "siapa",
+     "누구"
     ],
     [
+     "habiskan",
+     "habis",
+     "다 먹다, 끝내다"
+    ],
+    [
+     "gambarnya",
      "gambar",
-     "gambar",
-     ""
+     "사진"
     ],
     [
      "layak",
      "layak",
-     ""
+     "자격이 있다"
     ],
     [
      "digantung",
      "gantung",
-     ""
+     "걸리다"
     ],
     [
      "dinding",
      "dinding",
-     ""
+     "벽"
     ],
     [
      "juara",
      "juara",
-     ""
+     "챔피언"
     ]
    ]
   },
@@ -567,8 +582,8 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Boleh, Kak, sampai sekarang dindingnya masih kosong.",
-   "rd": "볼레흐, 깍, 삼빠이 스까랑 딘딩냐 마시흐 꼬송.",
+   "id": "Boleh, sampai sekarang dindingnya masih kosong.",
+   "rd": "볼레흐, 삼빠이 스까랑 딘딩냐 마시흐 꼬송.",
    "ko": "네, 지금까지 그 벽이 텅 비어 있거든요.",
    "tags": [],
    "emotion": "amused",
@@ -576,27 +591,27 @@
     [
      "Boleh",
      "boleh",
-     ""
+     "되다, 가능하다"
     ],
     [
      "sekarang",
      "sekarang",
-     ""
+     "지금"
     ],
     [
      "dindingnya",
      "dinding",
-     ""
+     "벽"
     ],
     [
      "masih",
      "masih",
-     ""
+     "아직, 여전히"
     ],
     [
      "kosong",
      "kosong",
-     ""
+     "비어 있다"
     ]
    ]
   }

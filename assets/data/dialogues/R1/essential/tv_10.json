@@ -177,5 +177,16 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Danial"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "수업이 끝난 저녁, LRT 역 앞. 같은 반 다니알이 '나'에게 사테를 먹으러 가자고 한다.",
+  "turns": {}
+ }
 }

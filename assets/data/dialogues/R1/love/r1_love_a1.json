@@ -26,7 +26,7 @@
  ],
  "expressions": [
   "kosong?",
-  "Silakan",
+  "Duduklah",
   "Terima kasih",
   "lah"
  ],
@@ -35,22 +35,22 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Kerusi ni kosong tak, Kak?",
-   "rd": "끄루시 니 꼬송 딱, 깍?",
+   "id": "Kerusi ni kosong tak?",
+   "rd": "끄루시 니 꼬송 딱?",
    "ko": "이 자리 비었어요?",
-   "note": "kosong = 비어 있다",
+   "note": "kosong = 비어 있다 · 문장 끝 tak? = ~예요, 아니에요?",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a1_1.jpg",
    "lemmas": [
     [
      "Kerusi",
      "kerusi",
-     ""
+     "의자·자리"
     ],
     [
      "kosong",
      "kosong",
-     ""
+     "비어 있다"
     ]
    ],
    "emotion": "shy"
@@ -58,17 +58,22 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Ya, kosong. Silakan, Kak.",
-   "rd": "야, 꼬송. 실라깐, 깍.",
+   "id": "Ya, kosong. Duduklah.",
+   "rd": "야, 꼬송. 두둑라흐.",
    "ko": "네, 비었어요. 앉으세요.",
-   "note": "silakan = 어서 ~하세요(권유)",
+   "note": "duduklah = 앉으세요(-lah 는 부드러운 권유)",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a1_1.jpg",
    "lemmas": [
     [
      "kosong",
      "kosong",
-     ""
+     "비어 있다"
+    ],
+    [
+     "Duduklah",
+     "duduk",
+     "앉다"
     ]
    ],
    "emotion": "gentle"
@@ -76,22 +81,32 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Terima kasih, Kak. Sering ke sini?",
-   "rd": "뜨리마 까시흐, 깍. 스링 끄 시니?",
+   "id": "Terima kasih. Selalu datang sini?",
+   "rd": "뜨리마 까시흐. 슬랄루 다땅 시니?",
    "ko": "고마워요. 여기 자주 와요?",
-   "note": "terima kasih = 고마워요",
+   "note": "terima kasih = 고마워요 · selalu = 자주·늘",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a1_2.jpg",
    "lemmas": [
     [
      "Terima",
      "terima",
-     ""
+     "받다"
     ],
     [
      "kasih",
      "kasih",
-     ""
+     "애정(terima kasih = 고마워요)"
+    ],
+    [
+     "Selalu",
+     "selalu",
+     "자주·늘"
+    ],
+    [
+     "datang",
+     "datang",
+     "오다"
     ]
    ],
    "emotion": "curious"
@@ -209,5 +224,16 @@
    "emotion": "amused"
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "단골 카페, Amir 가 먼저 옆자리에 앉으며 말을 건다",
+  "turns": {}
+ }
 }

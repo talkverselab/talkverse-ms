@@ -205,106 +205,106 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Pagi tadi saya ingat beliau pekerja parkir.",
-   "rd": "빠기 따디 사야 잉앗 블리아우 쁘끄르자 빠르끼르.",
-   "ko": "아침에 그분을 주차 요원으로 착각했어요.",
-   "note": "pekerja parkir = 주차 요원",
+   "id": "Pagi tadi saya ingat beliau pekerja baru juga.",
+   "rd": "빠기 따디 사야 잉앗 블리아우 쁘끄르자 바루 주가.",
+   "ko": "아침에 그분도 신입 사원인 줄 알았어요.",
+   "note": "pekerja baru = 신입 사원",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
     [
      "Pagi",
      "pagi",
-     ""
+     "아침"
     ],
     [
      "tadi",
      "tadi",
-     ""
+     "아까"
     ],
     [
      "ingat",
      "ingat",
-     ""
+     "~인 줄 알다, 생각하다"
     ],
     [
      "beliau",
      "beliau",
-     ""
+     "그분"
     ],
     [
      "pekerja",
      "kerja",
-     ""
+     "직원"
     ],
     [
-     "parkir",
-     "parkir",
-     ""
+     "baru",
+     "baru",
+     "새로운"
     ]
    ]
   },
   {
    "num": 7,
    "speaker": "B",
-   "id": "Anda sempat bagi duit parkir kat beliau?",
-   "rd": "안다 슴빳 바기 두잇 빠르끼르 깟 블리아우?",
-   "ko": "그분께 주차비 드린 거예요?",
-   "note": "duit parkir = 주차비",
+   "id": "Anda sempat berbual dengan beliau?",
+   "rd": "안다 슴빳 브르부알 등안 블리아우?",
+   "ko": "그분이랑 얘기도 나누셨어요?",
+   "note": "berbual = 이야기를 나누다",
    "emotion": "worried",
    "tags": [],
    "lemmas": [
     [
      "sempat",
      "sempat",
-     ""
+     "~할 틈이 있다"
     ],
     [
-     "bagi",
-     "bagi",
-     ""
-    ],
-    [
-     "duit",
-     "duit",
-     ""
-    ],
-    [
-     "parkir",
-     "parkir",
-     ""
+     "berbual",
+     "bual",
+     "이야기를 나누다"
     ],
     [
      "beliau",
      "beliau",
-     ""
+     "그분"
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "A",
-   "id": "Ya, saya bagi untuk parkir motosikal.",
-   "rd": "야, 사야 바기 운뚝 빠르끼르 모또시깔.",
-   "ko": "네, 오토바이 주차비로 드렸어요.",
-   "note": "parkir motosikal = 오토바이 주차",
+   "id": "Ya, saya siap pesan, \"Jangan takut dengan ketua.\"",
+   "rd": "야, 사야 시압 쁘산, \"장안 따꿋 등안 끄뚜아.\"",
+   "ko": "네, \"팀장님 무서워하지 마세요\" 하고 당부까지 했어요.",
+   "note": "siap pesan = 당부까지 하다",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
     [
-     "bagi",
-     "bagi",
-     ""
+     "siap",
+     "siap",
+     "~까지 하다"
     ],
     [
-     "parkir",
-     "parkir",
-     ""
+     "pesan",
+     "pesan",
+     "당부하다"
     ],
     [
-     "motosikal",
-     "motosikal",
-     ""
+     "Jangan",
+     "jangan",
+     "~하지 마"
+    ],
+    [
+     "takut",
+     "takut",
+     "무서워하다"
+    ],
+    [
+     "ketua",
+     "ketua",
+     "팀장, 우두머리"
     ]
    ]
   },

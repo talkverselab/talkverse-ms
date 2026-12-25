@@ -58,8 +58,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Selamat tengah hari, Kak, tengah cari laptop yang macam mana?",
-   "rd": "슬라맛 뜽아흐 하리, 깍, 뜽아흐 짜리 랍똡 양 마짬 마나?",
+   "id": "Selamat tengah hari, tengah cari laptop yang macam mana?",
+   "rd": "슬라맛 뜽아흐 하리, 뜽아흐 짜리 랍똡 양 마짬 마나?",
    "ko": "안녕하세요, 어떤 노트북 찾으세요?",
    "tags": [],
    "emotion": "polite",
@@ -67,32 +67,32 @@
     [
      "Selamat",
      "selamat",
-     ""
+     "안녕한, 평안한"
     ],
     [
      "tengah",
      "tengah",
-     ""
+     "가운데; ~하는 중"
     ],
     [
      "hari",
      "hari",
-     ""
+     "날, 낮"
     ],
     [
      "cari",
      "cari",
-     ""
+     "찾다"
     ],
     [
      "laptop",
      "laptop",
-     ""
+     "노트북"
     ],
     [
      "mana",
      "mana",
-     ""
+     "어느, 어떤"
     ]
    ]
   },
@@ -274,8 +274,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Kalau macam tu yang murah je, Kak, lagipun sama-sama tahan lama.",
-   "rd": "깔라우 마짬 뚜 양 무라흐 제, 깍, 라기뿐 사마-사마 따한 라마.",
+   "id": "Kalau macam tu yang murah je, lagipun sama-sama tahan lama.",
+   "rd": "깔라우 마짬 뚜 양 무라흐 제, 라기뿐 사마-사마 따한 라마.",
    "ko": "그럼 싼 걸로 하세요, 어차피 둘 다 오래 써요.",
    "tags": [],
    "emotion": "gentle",
@@ -283,22 +283,22 @@
     [
      "murah",
      "murah",
-     ""
+     "싸다"
     ],
     [
      "lagipun",
      "lagi",
-     ""
+     "게다가, 어차피"
     ],
     [
      "tahan",
      "tahan",
-     ""
+     "견디다, 버티다"
     ],
     [
      "lama",
      "lama",
-     ""
+     "오래"
     ]
    ]
   },
@@ -341,8 +341,8 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Saya dulu pernah kena tipu, Kak, jadi tak sampai hati.",
-   "rd": "사야 둘루 쁘르나흐 끄나 띠뿌, 깍, 자디 딱 삼빠이 하띠.",
+   "id": "Saya dulu pernah kena tipu, jadi tak sampai hati.",
+   "rd": "사야 둘루 쁘르나흐 끄나 띠뿌, 자디 딱 삼빠이 하띠.",
    "ko": "저도 예전에 속아서 사 본 적이 있어서, 차마 못 그러겠어요.",
    "tags": [],
    "emotion": "gentle",
@@ -350,32 +350,32 @@
     [
      "dulu",
      "dulu",
-     ""
+     "예전에"
     ],
     [
      "pernah",
      "pernah",
-     ""
+     "~한 적 있다"
     ],
     [
      "kena",
      "kena",
-     ""
+     "당하다"
     ],
     [
      "tipu",
      "tipu",
-     ""
+     "속이다"
     ],
     [
      "jadi",
      "jadi",
-     ""
+     "그래서"
     ],
     [
      "hati",
      "hati",
-     ""
+     "마음"
     ]
    ]
   },
@@ -413,8 +413,8 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Eh, tunggu dulu, Kak, jangan beli hari ini.",
-   "rd": "에, 뚱구 둘루, 깍, 장안 블리 하리 이니.",
+   "id": "Eh, tunggu dulu, jangan beli hari ini.",
+   "rd": "에, 뚱구 둘루, 장안 블리 하리 이니.",
    "ko": "어, 잠깐만요, 오늘은 사지 마세요.",
    "tags": [],
    "emotion": "flustered",
@@ -422,27 +422,27 @@
     [
      "tunggu",
      "tunggu",
-     ""
+     "기다리다"
     ],
     [
      "dulu",
      "dulu",
-     ""
+     "먼저, 잠깐"
     ],
     [
      "jangan",
      "jangan",
-     ""
+     "~하지 마세요"
     ],
     [
      "beli",
      "beli",
-     ""
+     "사다"
     ],
     [
      "hari",
      "hari",
-     ""
+     "날"
     ]
    ]
   },
@@ -552,8 +552,8 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Asalkan Isnin Kakak cari saya, bonusnya tetap masuk.",
-   "rd": "아살깐 이스닌 까깍 짜리 사야, 보누스냐 뜨땁 마숙.",
+   "id": "Asalkan Isnin nanti cari saya, bonusnya tetap masuk.",
+   "rd": "아살깐 이스닌 난띠 짜리 사야, 보누스냐 뜨땁 마숙.",
    "ko": "월요일에 저만 찾아 주시면 보너스는 그대로 들어와요.",
    "tags": [],
    "emotion": "teasing",
@@ -561,27 +561,37 @@
     [
      "Asalkan",
      "asal",
-     ""
+     "~하기만 하면"
+    ],
+    [
+     "Isnin",
+     "isnin",
+     "월요일"
+    ],
+    [
+     "nanti",
+     "nanti",
+     "이따가, 나중에"
     ],
     [
      "cari",
      "cari",
-     ""
+     "찾다"
     ],
     [
      "bonusnya",
      "bonus",
-     ""
+     "보너스"
     ],
     [
      "tetap",
      "tetap",
-     ""
+     "그대로, 여전히"
     ],
     [
      "masuk",
      "masuk",
-     ""
+     "들어오다"
     ]
    ]
   },

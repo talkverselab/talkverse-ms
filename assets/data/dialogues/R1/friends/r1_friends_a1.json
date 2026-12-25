@@ -25,7 +25,7 @@
   "Jom",
   "Senyum",
   "Siapa?",
-  "Satu lagi"
+  "jadi seleb"
  ],
  "region": "R1",
  "turns": [
@@ -144,32 +144,37 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Entah! Anjing pun ada, seratus orang!",
-   "rd": "은따흐! 안징 뿐 아다, 스라뚜스 오랑!",
-   "ko": "몰라! 강아지에 백 명까지!",
-   "note": "anjing = 개",
+   "id": "Entah! Kucing pun ada, seratus orang!",
+   "rd": "은따흐! 꾸찡 뿐 아다, 스라뚜스 오랑!",
+   "ko": "몰라! 고양이에 백 명까지!",
+   "note": "kucing = 고양이 · pun = ~도",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a1_3.jpg",
    "lemmas": [
     [
      "Entah",
      "entah",
-     ""
+     "몰라·글쎄"
+    ],
+    [
+     "Kucing",
+     "kucing",
+     "고양이"
     ],
     [
      "ada",
      "ada",
-     ""
+     "있다"
     ],
     [
      "seratus",
      "ratus",
-     ""
+     "백"
     ],
     [
      "orang",
      "orang",
-     ""
+     "사람·명"
     ]
    ],
    "emotion": "excited"
@@ -213,24 +218,24 @@
    "id": "Kita dah jadi seleb!",
    "rd": "끼따 다흐 자디 슬릅!",
    "ko": "우리 갑자기 셀럽 됐어!",
-   "note": "minta = 달라고 하다",
+   "note": "dah = 이미·벌써(sudah 의 구어) · seleb = 셀럽·유명인",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a1_4.jpg",
    "lemmas": [
     [
      "dah",
      "dah",
-     ""
+     "이미·벌써"
     ],
     [
      "jadi",
      "jadi",
-     ""
+     "되다"
     ],
     [
      "seleb",
      "seleb",
-     ""
+     "셀럽·유명인"
     ]
    ],
    "emotion": "laughing"

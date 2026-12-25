@@ -14,7 +14,7 @@
  "register": "casual",
  "kick": "늦게 들어와 혼나던 중 아주머니 손의 금지된 야식을 발견하고, 무르타박 세 조각에 평화 협정을 맺는다",
  "expressions": [
-  "baru balik pukul segini",
+  "dah lewat macam ni baru balik",
   "dari mana je",
   "beri khabar",
   "yang penting",
@@ -58,31 +58,36 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Eh, {name}, baru balik pukul segini?",
-   "rd": "에, {name}, 바루 발릭 뿌꿀 스기니?",
-   "ko": "어, {name}, 이 시간에 이제 들어와?",
+   "id": "Eh, {name}, dah lewat macam ni baru balik?",
+   "rd": "에, {name}, 다흐 르왓 마짬 니 바루 발릭?",
+   "ko": "어, {name}, 이렇게 늦게 이제 들어와?",
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
     [
+     "dah",
+     "dah",
+     "이미"
+    ],
+    [
+     "lewat",
+     "lewat",
+     "늦다"
+    ],
+    [
+     "macam",
+     "macam",
+     "~처럼"
+    ],
+    [
      "baru",
      "baru",
-     ""
+     "이제야"
     ],
     [
      "balik",
      "balik",
-     ""
-    ],
-    [
-     "pukul",
-     "pukul",
-     ""
-    ],
-    [
-     "segini",
-     "gin",
-     ""
+     "돌아오다"
     ]
    ]
   },
@@ -362,31 +367,31 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Lepas tu yang dalam tangan Mak Cik tu murtabak manis, kan?",
-   "rd": "르빠스 뚜 양 달람 땅안 막 찍 뚜 무르따박 마니스, 깐?",
-   "ko": "그럼 손에 든 건 달콤한 무르타박이죠?",
+   "id": "Lepas tu yang dalam tangan Mak Cik tu apam balik, kan?",
+   "rd": "르빠스 뚜 양 달람 땅안 막 찍 뚜 아빰 발릭, 깐?",
+   "ko": "그럼 손에 든 건 아팜 발릭이죠?",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
     [
      "Lepas",
      "lepas",
-     ""
+     "~한 뒤"
+    ],
+    [
+     "dalam",
+     "dalam",
+     "안"
     ],
     [
      "tangan",
      "tangan",
-     ""
+     "손"
     ],
     [
-     "murtabak",
-     "murtabak",
-     ""
-    ],
-    [
-     "manis",
-     "manis",
-     ""
+     "apam balik",
+     "apam balik",
+     "아팜 발릭 (땅콩·설탕을 넣어 접은 달콤한 팬케이크)"
     ]
    ]
   },

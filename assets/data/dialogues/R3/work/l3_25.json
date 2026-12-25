@@ -4,9 +4,9 @@
  "free": false,
  "island": "work",
  "kind": "short",
- "title": "한잔의 정체",
+ "title": "커피가 아니라 첸돌",
  "emoji": "💼",
- "scene": "퇴근 뒤 한잔하자는 Hafiz 와의 대화",
+ "scene": "퇴근 뒤 뭐 좀 마시러 가자는 Hafiz 와의 대화",
  "speakers": {
   "A": "{name}",
   "B": "Hafiz"
@@ -14,7 +14,7 @@
  "register": "casual",
  "kick": "한잔은 술이 아니라 첸돌이었고, 하피즈는 내 입사 한 달째 날을 혼자 기억하고 있었다",
  "expressions": [
-  "tak tahan minum",
+  "tak tahan kopi",
   "Cakaplah dari tadi",
   "kau pergi dulu je",
   "aku menyusul",
@@ -58,175 +58,200 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "{name}, balik kerja jom minum dulu!",
-   "rd": "{name}, 발릭 끄르자 좀 미눔 둘루!",
-   "ko": "{name}, 퇴근하고 한잔하자!",
+   "id": "{name}, balik kerja nanti jom pergi minum!",
+   "rd": "{name}, 발릭 끄르자 난띠 좀 쁘르기 미눔!",
+   "ko": "{name}, 이따 퇴근하고 뭐 좀 마시러 가자!",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
     [
      "balik",
      "balik",
-     ""
+     "돌아가다"
     ],
     [
      "kerja",
      "kerja",
-     ""
+     "일"
+    ],
+    [
+     "nanti",
+     "nanti",
+     "이따가"
+    ],
+    [
+     "jom",
+     "jom",
+     "~하자"
+    ],
+    [
+     "pergi",
+     "pergi",
+     "가다"
     ],
     [
      "minum",
      "minum",
-     ""
-    ],
-    [
-     "dulu",
-     "dulu",
-     ""
+     "마시다"
     ]
    ]
   },
   {
    "num": 2,
    "speaker": "A",
-   "id": "Aduh, aku tak tahan minum, segelas je dah mabuk.",
-   "rd": "아두흐, 아꾸 딱 따한 미눔, 스글라스 제 다흐 마북.",
-   "ko": "아이고, 나 술 못 해, 한 잔만 마셔도 취해.",
+   "id": "Aduh, aku tak tahan kopi, minum petang-petang mesti tak boleh tidur.",
+   "rd": "아두흐, 아꾸 딱 따한 꼬삐, 미눔 쁘땅-쁘땅 므스띠 딱 볼레흐 띠두르.",
+   "ko": "아이고, 나 커피 약해, 오후에 마시면 꼭 잠을 못 자.",
    "tags": [],
    "emotion": "flustered",
    "lemmas": [
     [
      "tahan",
      "tahan",
-     ""
+     "견디다"
+    ],
+    [
+     "kopi",
+     "kopi",
+     "커피"
     ],
     [
      "minum",
      "minum",
-     ""
+     "마시다"
     ],
     [
-     "segelas",
-     "gelas",
-     ""
+     "petang-petang",
+     "petang",
+     "오후 늦게"
     ],
     [
-     "dah",
-     "dah",
-     ""
+     "mesti",
+     "mesti",
+     "틀림없이"
     ],
     [
-     "mabuk",
-     "mabuk",
-     ""
+     "boleh",
+     "boleh",
+     "~할 수 있다"
+    ],
+    [
+     "tidur",
+     "tidur",
+     "자다"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "B",
-   "id": "Mabuk apa pulak, kita minum ais cendol depan pejabat.",
-   "rd": "마북 아빠 뿔락, 끼따 미눔 아이스 쯘돌 드빤 쁘자밧.",
-   "ko": "취하긴 뭘 취해, 회사 앞에서 첸돌 마시자는 거야.",
+   "id": "Kopi apa pulak, kita minum cendol depan pejabat.",
+   "rd": "꼬삐 아빠 뿔락, 끼따 미눔 쯘돌 드빤 쁘자밧.",
+   "ko": "커피는 무슨, 회사 앞에서 첸돌 마시자는 거야.",
    "tags": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Mabuk",
-     "mabuk",
-     ""
+     "Kopi",
+     "kopi",
+     "커피"
     ],
     [
      "apa",
      "apa",
-     ""
+     "무슨"
     ],
     [
      "pulak",
      "pulak",
-     ""
+     "(반문 강조)"
     ],
     [
      "minum",
      "minum",
-     ""
-    ],
-    [
-     "ais",
-     "ais",
-     ""
+     "마시다"
     ],
     [
      "cendol",
      "cendol",
-     ""
+     "첸돌"
     ],
     [
      "depan",
      "depan",
-     ""
+     "앞"
     ],
     [
      "pejabat",
      "jabat",
-     ""
+     "사무실"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "A",
-   "id": "Oh, ais cendol! Cakaplah dari tadi.",
-   "rd": "오, 아이스 쯘돌! 짜깝라흐 다리 따디.",
+   "id": "Oh, cendol! Cakaplah dari tadi.",
+   "rd": "오, 쯘돌! 짜깝라흐 다리 따디.",
    "ko": "아, 첸돌! 진작 그렇게 말하지.",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
     [
-     "ais",
-     "ais",
-     ""
+     "cendol",
+     "cendol",
+     "첸돌"
     ],
     [
-     "cendol",
-     "cendol",
-     ""
+     "Cakaplah",
+     "cakap",
+     "말하다"
     ],
     [
      "tadi",
      "tadi",
-     ""
+     "아까"
     ]
    ]
   },
   {
    "num": 5,
    "speaker": "B",
-   "id": "Sebab tu jangan fikir yang pelik-pelik dulu.",
-   "rd": "스밥 뚜 장안 피끼르 양 쁠릭-쁠릭 둘루.",
-   "ko": "그러니까 이상한 생각부터 하지 마.",
+   "id": "Tulah, lain kali dengar sampai habis dulu.",
+   "rd": "뚤라흐, 라인 깔리 등아르 삼빠이 하비스 둘루.",
+   "ko": "그러게, 다음엔 끝까지 먼저 들어 봐.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
-     "jangan",
-     "jangan",
-     ""
+     "lain",
+     "lain",
+     "다른"
     ],
     [
-     "fikir",
-     "fikir",
-     ""
+     "kali",
+     "kali",
+     "번, 때"
     ],
     [
-     "pelik-pelik",
-     "pelik",
-     ""
+     "dengar",
+     "dengar",
+     "듣다"
+    ],
+    [
+     "sampai",
+     "sampai",
+     "~까지"
+    ],
+    [
+     "habis",
+     "habis",
+     "끝나다"
     ],
     [
      "dulu",
      "dulu",
-     ""
+     "먼저"
     ]
    ]
   },

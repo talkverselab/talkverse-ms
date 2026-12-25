@@ -311,41 +311,41 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Nombor satu, peluk awak perlahan-lahan kat lapangan terbang.",
-   "rd": "놈보르 사뚜, 쁠룩 아왁 쁘르라한-라한 깟 라빵안 뜨르방.",
-   "ko": "일 번, 공항에서 너를 천천히 안아 주기.",
+   "id": "Nombor satu, sambut awak dengan bunga kat lapangan terbang.",
+   "rd": "놈보르 사뚜, 삼붓 아왁 등안 붕아 깟 라빵안 뜨르방.",
+   "ko": "일 번, 공항에서 꽃 들고 너를 맞이하기.",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
      "Nombor",
      "nombor",
-     ""
+     "번호"
     ],
     [
      "satu",
      "satu",
-     ""
+     "하나, 일"
     ],
     [
-     "peluk",
-     "peluk",
-     ""
+     "sambut",
+     "sambut",
+     "맞이하다"
     ],
     [
-     "perlahan-lahan",
-     "perlahan",
-     ""
+     "bunga",
+     "bunga",
+     "꽃"
     ],
     [
      "lapangan",
      "lapang",
-     ""
+     "넓은 터(lapangan terbang = 공항)"
     ],
     [
      "terbang",
      "terbang",
-     ""
+     "날다"
     ]
    ]
   },
@@ -438,5 +438,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "다시 만날 날짜를 정하는 Ayu 와의 채팅",
+  "turns": {}
+ }
 }

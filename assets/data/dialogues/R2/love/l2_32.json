@@ -498,5 +498,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 의 고향 마을에 처음 같이 가는 길의 대화",
+  "turns": {
+   "12": {
+    "id": "Berita apa, Nadia? Jawab dulu!",
+    "ko": "무슨 소식인데, Nadia? 대답부터 해!",
+    "rd": "브리따 아빠, 나디아? 자왑 둘루!"
+   }
+  }
+ }
 }

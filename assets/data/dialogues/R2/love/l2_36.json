@@ -310,39 +310,39 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Patutlah awak bangga sangat dengan bangsa awak.",
-   "rd": "빠뚯라흐 아왁 방가 상앗 등안 방사 아왁.",
-   "ko": "어쩐지 너는 너희 민족을 엄청 자랑스러워하더라.",
+   "id": "Patutlah awak bangga sangat dengan negara awak.",
+   "rd": "빠뚯라흐 아왁 방가 상앗 등안 느가라 아왁.",
+   "ko": "어쩐지 너는 너희 나라를 엄청 자랑스러워하더라.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
     [
      "Patutlah",
      "patut",
-     ""
+     "어쩐지"
     ],
     [
      "bangga",
      "bangga",
-     ""
+     "자랑스럽다"
     ],
     [
      "sangat",
      "sangat",
-     ""
+     "엄청"
     ],
     [
-     "bangsa",
-     "bangsa",
-     ""
+     "negara",
+     "negara",
+     "나라"
     ]
    ]
   },
   {
    "num": 9,
    "speaker": "B",
-   "id": "Sekarang giliran kita. Kalau menang, hadiahnya sekaleng keropok.",
-   "rd": "스까랑 길리란 끼따. 깔라우 므낭, 하디아흐냐 스깔릉 끄로뽁.",
+   "id": "Sekarang giliran kita. Kalau menang, hadiahnya setin keropok.",
+   "rd": "스까랑 길리란 끼따. 깔라우 므낭, 하디아흐냐 스띤 끄로뽁.",
    "ko": "이제 우리 차례야. 이기면 상품이 크로폭(과자) 한 통이야.",
    "tags": [],
    "emotion": "excited",
@@ -350,32 +350,32 @@
     [
      "Sekarang",
      "sekarang",
-     ""
+     "이제"
     ],
     [
      "giliran",
      "gilir",
-     ""
+     "차례"
     ],
     [
      "menang",
      "menang",
-     ""
+     "이기다"
     ],
     [
      "hadiahnya",
      "hadiah",
-     ""
+     "상품"
     ],
     [
-     "sekaleng",
-     "kaleng",
-     ""
+     "setin",
+     "tin",
+     "한 통"
     ],
     [
      "keropok",
      "keropok",
-     ""
+     "크로폭(과자)"
     ]
    ]
   },
@@ -458,5 +458,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "독립기념일 동네 행사에서 Nadia 와 나누는 대화",
+  "turns": {}
+ }
 }

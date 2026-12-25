@@ -24,7 +24,7 @@
  "expressions": [
   "Giliran aku",
   "Satu lagu lagi",
-  "Suaramu"
+  "suara kau sedap"
  ],
  "region": "R2",
  "turns": [
@@ -194,27 +194,32 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Liriknya semua bahasa Jawa",
-   "rd": "리릭냐 스무아 바하사 자와",
-   "ko": "가사가 전부 자바어야",
-   "note": "Jawa = 자바",
+   "id": "Liriknya semua bahasa Sepanyol",
+   "rd": "리릭냐 스무아 바하사 스빠뇰",
+   "ko": "가사가 전부 스페인어야",
+   "note": "Sepanyol = 스페인",
    "emotion": "surprised",
    "tags": [],
    "lemmas": [
     [
      "Liriknya",
      "lirik",
-     ""
+     "가사"
     ],
     [
      "semua",
      "semua",
-     ""
+     "전부"
     ],
     [
      "bahasa",
      "bahasa",
-     ""
+     "언어"
+    ],
+    [
+     "Sepanyol",
+     "Sepanyol",
+     "스페인"
     ]
    ]
   },

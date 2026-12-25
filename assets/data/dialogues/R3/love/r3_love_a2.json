@@ -457,5 +457,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "처음 Amir의 집에 인사 가는 날. 문 앞에서 Amir가 마지막 주의를 준다",
+  "turns": {}
+ }
 }

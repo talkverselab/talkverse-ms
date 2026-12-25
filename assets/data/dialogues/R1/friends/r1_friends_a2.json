@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "한 곡 더",
  "emoji": "🎤",
- "scene": "Amir 네 원룸에서 둘이 노래방 앱을 켰다. 벽이 얇다",
+ "scene": "Amir, Hafiz, Nadia 와 넷이 노래방에 왔다. Amir 가 마이크를 놓지 않고, 방 사이 벽은 얇다",
  "speakers": {
   "A": "{name}",
   "B": "Amir"
@@ -32,22 +32,22 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Jom nyanyi duet dengan aku!",
-   "rd": "좀 냐니 두읏 등안 아꾸!",
-   "ko": "자, 나랑 듀엣 노래하자!",
-   "note": "jom = 자·하자 · dengan = ~와",
+   "id": "Jom duet! Hafiz, Nadia, dengar ni!",
+   "rd": "좀 두읏! 하피즈, 나디아, 등아르 니!",
+   "ko": "자, 듀엣 하자! Hafiz, Nadia, 들어 봐!",
+   "note": "jom = 자·하자 · ni = 이거(ini 의 구어)",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_1.jpg",
    "lemmas": [
     [
-     "nyanyi",
-     "nyanyi",
-     ""
+     "duet",
+     "duet",
+     "듀엣"
     ],
     [
-     "duet",
-     "duet",
-     ""
+     "dengar",
+     "dengar",
+     "듣다"
     ]
    ],
    "emotion": "excited"
@@ -134,32 +134,42 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kenapa jiran asyik ketuk?",
-   "rd": "끄나빠 지란 아식 끄뚝?",
-   "ko": "왜 이웃이 계속 두드려?",
-   "note": "",
+   "id": "Kenapa bilik sebelah asyik ketuk dinding?",
+   "rd": "끄나빠 빌릭 스블라흐 아식 끄뚝 딘딩?",
+   "ko": "왜 옆방에서 계속 벽을 두드려?",
+   "note": "bilik sebelah = 옆방 · asyik = 계속·자꾸",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_3.jpg",
    "lemmas": [
     [
      "Kenapa",
      "kenapa",
-     ""
+     "왜"
     ],
     [
-     "jiran",
-     "jiran",
-     ""
+     "bilik",
+     "bilik",
+     "방"
+    ],
+    [
+     "sebelah",
+     "sebelah",
+     "옆"
     ],
     [
      "asyik",
      "asyik",
-     ""
+     "계속·자꾸"
     ],
     [
      "ketuk",
      "ketuk",
-     ""
+     "두드리다"
+    ],
+    [
+     "dinding",
+     "dinding",
+     "벽"
     ]
    ],
    "emotion": "confused"
@@ -167,27 +177,27 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Diorang kata kami mesti diam.",
-   "rd": "디오랑 까따 까미 므스띠 디암.",
+   "id": "Diorang kata kita mesti diam.",
+   "rd": "디오랑 까따 끼따 므스띠 디암.",
    "ko": "우리 조용히 하래.",
-   "note": "diorang = 그들(구어) · kami = 우리(상대 제외) · mesti = ~해야 한다",
+   "note": "diorang = 그들(구어) · kita = 우리(상대 포함) · mesti = ~해야 한다",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_3.jpg",
    "lemmas": [
     [
      "kata",
      "kata",
-     ""
+     "말하다"
     ],
     [
      "mesti",
      "mesti",
-     ""
+     "~해야 한다"
     ],
     [
      "diam",
      "diam",
-     ""
+     "조용히 하다"
     ]
    ],
    "emotion": "embarrassed"
@@ -195,27 +205,32 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Tak boleh! Lagi kuat!",
-   "rd": "딱 볼레흐! 라기 꾸앗!",
-   "ko": "안 돼! 더 크게!",
-   "note": "boleh = 할 수 있다",
+   "id": "Tak boleh! Satu lagi! Lagi kuat!",
+   "rd": "딱 볼레흐! 사뚜 라기! 라기 꾸앗!",
+   "ko": "안 돼! 한 곡 더! 더 크게!",
+   "note": "satu lagi = 하나 더 · lagi kuat = 더 크게",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_4.jpg",
    "lemmas": [
     [
      "boleh",
      "boleh",
-     ""
+     "할 수 있다·되다"
     ],
     [
-     "Lagi",
+     "Satu",
+     "satu",
+     "하나"
+    ],
+    [
      "lagi",
-     ""
+     "lagi",
+     "더"
     ],
     [
      "kuat",
      "kuat",
-     ""
+     "(소리가) 크다"
     ]
    ],
    "emotion": "teasing"

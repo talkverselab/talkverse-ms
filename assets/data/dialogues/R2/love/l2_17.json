@@ -443,5 +443,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Amir 생일 선물을 고르려고 슬쩍 떠보는 채팅",
+  "turns": {
+   "1": {
+    "id": "Amir, kalau dapat hadiah, awak suka apa?",
+    "ko": "Amir, 넌 선물 받는다면 뭐가 좋아?",
+    "rd": "아미르, 깔라우 다빳 하디아흐, 아왁 수까 아빠?"
+   }
+  }
+ }
 }

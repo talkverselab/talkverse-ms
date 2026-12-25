@@ -224,36 +224,31 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Mari sini, aku peluk dulu, kawan seperjuanganku!",
-   "rd": "마리 시니, 아꾸 쁠룩 둘루, 까완 스쁘르주앙안꾸!",
-   "ko": "이리 와, 한번 안아 보자, 내 전우여!",
+   "id": "Hebat! Kita memang kawan seperjuangan!",
+   "rd": "헤밧! 끼따 므망 까완 스쁘르주앙안!",
+   "ko": "대단해! 우린 역시 전우야!",
    "tags": [],
    "emotion": "excited",
    "lemmas": [
     [
-     "Mari",
-     "mari",
-     ""
+     "Hebat",
+     "hebat",
+     "대단하다"
     ],
     [
-     "peluk",
-     "peluk",
-     ""
-    ],
-    [
-     "dulu",
-     "dulu",
-     ""
+     "memang",
+     "memang",
+     "역시, 정말로"
     ],
     [
      "kawan",
      "kawan",
-     ""
+     "친구"
     ],
     [
-     "seperjuanganku",
+     "seperjuangan",
      "juang",
-     ""
+     "함께 싸우는"
     ]
    ]
   },
@@ -481,70 +476,97 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Aku pulangkan pelukan tadi, ye, untuk memujuk.",
-   "rd": "아꾸 뿔랑깐 쁠루깐 따디, 예, 운뚝 므무죽.",
-   "ko": "아까 그 포옹 돌려줄게, 위로하는 셈 치고.",
+   "id": "Jom, aku belanja teh ais, nak pujuk kau.",
+   "rd": "좀, 아꾸 블란자 떼흐 아이스, 낙 뿌죽 까우.",
+   "ko": "가자, 내가 아이스 밀크티 살게, 너 달래 주려고.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
     [
-     "pulangkan",
-     "pulang",
-     ""
+     "Jom",
+     "jom",
+     "가자"
     ],
     [
-     "pelukan",
-     "peluk",
-     ""
+     "belanja",
+     "belanja",
+     "한턱내다"
     ],
     [
-     "tadi",
-     "tadi",
-     ""
+     "teh",
+     "teh",
+     "차"
     ],
     [
-     "memujuk",
+     "ais",
+     "ais",
+     "얼음"
+    ],
+    [
      "pujuk",
-     ""
+     "pujuk",
+     "달래다"
     ]
    ]
   },
   {
    "num": 15,
    "speaker": "B",
-   "id": "Peluk lama sikit, aku memang perlu.",
-   "rd": "쁠룩 라마 시낏, 아꾸 므망 쁘르루.",
-   "ko": "오래 안아 줘, 나 지금 필요해.",
+   "id": "Dua gelas, satu untuk muka surat belakang.",
+   "rd": "두아 글라스, 사뚜 운뚝 무까 수랏 블라깡.",
+   "ko": "두 잔, 한 잔은 뒷장 몫이야.",
    "tags": [],
    "emotion": "sad",
    "lemmas": [
     [
-     "Peluk",
-     "peluk",
-     ""
+     "Dua",
+     "dua",
+     "둘"
     ],
     [
-     "lama",
-     "lama",
-     ""
+     "gelas",
+     "gelas",
+     "잔"
     ],
     [
-     "sikit",
-     "sikit",
-     ""
+     "satu",
+     "satu",
+     "하나"
     ],
     [
-     "memang",
-     "memang",
-     ""
+     "muka",
+     "muka",
+     "면, 얼굴"
     ],
     [
-     "perlu",
-     "perlu",
-     ""
+     "surat",
+     "surat",
+     "종이, 편지"
+    ],
+    [
+     "belakang",
+     "belakang",
+     "뒤"
     ]
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "시험이 끝나고 Nadia 와 답을 맞춰 보는 대화",
+  "turns": {
+   "12": {
+    "id": "Ada, markahnya tiga puluh peratus, Nadia.",
+    "ko": "있었지, 배점이 삼십 퍼센트야, Nadia.",
+    "rd": "아다, 마르까흐냐 띠가 뿔루흐 쁘라뚜스, 나디아."
+   }
+  }
+ }
 }

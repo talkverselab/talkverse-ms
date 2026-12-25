@@ -89,8 +89,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Boleh, Kak, terlalu kecil ke terlalu besar?",
-   "rd": "볼레흐, 깍, 뜨르랄루 끄찔 끄 뜨르랄루 브사르?",
+   "id": "Boleh, terlalu kecil ke terlalu besar?",
+   "rd": "볼레흐, 뜨르랄루 끄찔 끄 뜨르랄루 브사르?",
    "ko": "네, 작으세요, 크세요?",
    "tags": [],
    "emotion": "polite",
@@ -98,22 +98,22 @@
     [
      "Boleh",
      "boleh",
-     ""
+     "되다, 가능하다"
     ],
     [
      "terlalu",
      "terlalu",
-     ""
+     "너무"
     ],
     [
      "kecil",
      "kecil",
-     ""
+     "작다"
     ],
     [
      "besar",
      "besar",
-     ""
+     "크다"
     ]
    ]
   },
@@ -151,8 +151,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Ada resit, Kak? Syaratnya mesti ada resit.",
-   "rd": "아다 르싯, 깍? 샤랏냐 므스띠 아다 르싯.",
+   "id": "Ada resit tak? Syaratnya mesti ada resit.",
+   "rd": "아다 르싯 딱? 샤랏냐 므스띠 아다 르싯.",
    "ko": "영수증 있으세요? 영수증이 있어야 해요.",
    "tags": [],
    "emotion": "polite",
@@ -160,17 +160,22 @@
     [
      "Ada",
      "ada",
-     ""
+     "있다"
     ],
     [
      "resit",
      "resit",
-     ""
+     "영수증"
+    ],
+    [
+     "Syaratnya",
+     "syarat",
+     "조건"
     ],
     [
      "mesti",
      "mesti",
-     ""
+     "반드시 ~해야 하다"
     ]
    ]
   },
@@ -228,8 +233,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Sekejap, ya, Kak, saya semak dulu.",
-   "rd": "스끄잡, 야, 깍, 사야 스막 둘루.",
+   "id": "Sekejap, ya, saya semak dulu.",
+   "rd": "스끄잡, 야, 사야 스막 둘루.",
    "ko": "잠시만요, 확인해 볼게요.",
    "tags": [],
    "emotion": "polite",
@@ -237,17 +242,17 @@
     [
      "Sekejap",
      "kejap",
-     ""
+     "잠시"
     ],
     [
      "semak",
      "semak",
-     ""
+     "확인하다"
     ],
     [
      "dulu",
      "dulu",
-     ""
+     "먼저"
     ]
    ]
   },
@@ -300,8 +305,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Maaf, Kak, tapi baju ni bukan dari kedai kami.",
-   "rd": "마아프, 깍, 따삐 바주 니 부깐 다리 끄다이 까미.",
+   "id": "Maaf, ya, tapi baju ni bukan dari kedai kami.",
+   "rd": "마아프, 야, 따삐 바주 니 부깐 다리 끄다이 까미.",
    "ko": "죄송한데요, 이 옷은 저희 매장 게 아니에요.",
    "tags": [],
    "emotion": "flustered",
@@ -309,22 +314,22 @@
     [
      "Maaf",
      "maaf",
-     ""
+     "죄송하다"
     ],
     [
      "baju",
      "baju",
-     ""
+     "옷"
     ],
     [
      "bukan",
      "bukan",
-     ""
+     "~이 아니다"
     ],
     [
      "kedai",
      "kedai",
-     ""
+     "가게"
     ]
    ]
   },
@@ -352,8 +357,8 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Dalam resit tertulis nama kedai sebelah, Kak.",
-   "rd": "달람 르싯 뜨르뚤리스 나마 끄다이 스블라흐, 깍.",
+   "id": "Dalam resit ni tertulis nama kedai sebelah.",
+   "rd": "달람 르싯 니 뜨르뚤리스 나마 끄다이 스블라흐.",
    "ko": "영수증에 옆 가게 이름이 적혀 있어요.",
    "tags": [],
    "emotion": "gentle",
@@ -361,27 +366,27 @@
     [
      "resit",
      "resit",
-     ""
+     "영수증"
     ],
     [
      "tertulis",
      "tulis",
-     ""
+     "적혀 있다"
     ],
     [
      "nama",
      "nama",
-     ""
+     "이름"
     ],
     [
      "kedai",
      "kedai",
-     ""
+     "가게"
     ],
     [
      "sebelah",
      "belah",
-     ""
+     "옆"
     ]
    ]
   },
@@ -419,8 +424,8 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Tak apa, Kak, selalu je ada yang tersalah masuk.",
-   "rd": "딱 아빠, 깍, 슬랄루 제 아다 양 뜨르살라흐 마숙.",
+   "id": "Tak apa, selalu je ada yang tersalah masuk.",
+   "rd": "딱 아빠, 슬랄루 제 아다 양 뜨르살라흐 마숙.",
    "ko": "괜찮아요, 잘못 들어오시는 분 많아요.",
    "tags": [],
    "emotion": "gentle",
@@ -428,27 +433,27 @@
     [
      "apa",
      "apa",
-     ""
+     "무엇(tak apa: 괜찮다)"
     ],
     [
      "selalu",
      "selalu",
-     ""
+     "늘, 자주"
     ],
     [
      "ada",
      "ada",
-     ""
+     "있다"
     ],
     [
      "tersalah",
      "salah",
-     ""
+     "실수로 잘못 ~하다"
     ],
     [
      "masuk",
      "masuk",
-     ""
+     "들어오다"
     ]
    ]
   },
@@ -491,8 +496,8 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Maaf, Kak. Tapi kat sini modelnya serupa dan lebih murah.",
-   "rd": "마아프, 깍. 따삐 깟 시니 모들냐 스루빠 단 르비흐 무라흐.",
+   "id": "Maaf, ya. Tapi kat sini modelnya serupa dan lebih murah.",
+   "rd": "마아프, 야. 따삐 깟 시니 모들냐 스루빠 단 르비흐 무라흐.",
    "ko": "죄송해요. 근데 저희 건 비슷한데 더 싸요.",
    "tags": [],
    "emotion": "teasing",
@@ -500,27 +505,27 @@
     [
      "Maaf",
      "maaf",
-     ""
+     "죄송하다"
     ],
     [
      "modelnya",
      "model",
-     ""
+     "모델, 디자인"
     ],
     [
      "serupa",
      "rupa",
-     ""
+     "비슷하다"
     ],
     [
      "lebih",
      "lebih",
-     ""
+     "더"
     ],
     [
      "murah",
      "murah",
-     ""
+     "싸다"
     ]
    ]
   },

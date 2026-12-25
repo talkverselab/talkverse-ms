@@ -438,5 +438,81 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Amir 가 보낸 셀카에 뭐라고 답할지 망설이다 보낸 채팅",
+  "turns": {
+   "8": {
+    "id": "Lepas tu aku menaip kacak, tapi takut awak terkejut.",
+    "ko": "그다음엔 멋있다고 썼는데, 네가 놀랄까 봐.",
+    "rd": "르빠스 뚜 아꾸 므나입 까짝, 따삐 따꿋 아왁 뜨르끄줏.",
+    "lemmas": [
+     [
+      "Lepas",
+      "lepas",
+      ""
+     ],
+     [
+      "menaip",
+      "menaip",
+      ""
+     ],
+     [
+      "kacak",
+      "kacak",
+      ""
+     ],
+     [
+      "takut",
+      "takut",
+      ""
+     ],
+     [
+      "terkejut",
+      "kejut",
+      ""
+     ]
+    ]
+   },
+   "10": {
+    "id": "Alamak... Okey. Awak kacak sangat, macam bintang.",
+    "ko": "큰일 났네... 알았어. 너 진짜 멋있어, 별 같아.",
+    "rd": "알라막... 오께이. 아왁 까짝 상앗, 마짬 빈땅.",
+    "lemmas": [
+     [
+      "Alamak",
+      "alamak",
+      ""
+     ],
+     [
+      "Okey",
+      "okey",
+      ""
+     ],
+     [
+      "kacak",
+      "kacak",
+      ""
+     ],
+     [
+      "sangat",
+      "sangat",
+      ""
+     ],
+     [
+      "bintang",
+      "bintang",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

@@ -498,5 +498,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 와 같이 뉴스를 보며 티격태격하는 대화",
+  "turns": {
+   "12": {
+    "id": "Awak sendiri yang suruh simpan, Cik Saksi!",
+    "ko": "네가 직접 맡겼잖아, 목격자 아가씨!",
+    "rd": "아왁 슨디리 양 수루흐 심빤, 찍 삭시!"
+   }
+  }
+ }
 }

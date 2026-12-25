@@ -100,87 +100,87 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Lama gila. Eh, kenapa kulit kau gelap sangat ni?",
-   "rd": "라마 길라. 에, 끄나빠 꿀릿 까우 글랍 상앗 니?",
-   "ko": "진짜 오래됐지. 근데 너 피부가 왜 이렇게 탔어?",
+   "id": "Lama gila. Eh, kau nampak lain sekarang, macam atlet!",
+   "rd": "라마 길라. 에, 까우 남빡 라인 스까랑, 마짬 앗릇!",
+   "ko": "진짜 오래됐지. 근데 너 좀 달라 보인다, 운동선수 같아!",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
     [
      "Lama",
      "lama",
-     ""
+     "오래되다"
     ],
     [
      "gila",
      "gila",
-     ""
+     "엄청, 미친 듯이"
     ],
     [
-     "kenapa",
-     "kenapa",
-     ""
+     "nampak",
+     "nampak",
+     "보이다"
     ],
     [
-     "kulit",
-     "kulit",
-     ""
+     "lain",
+     "lain",
+     "다르다"
     ],
     [
-     "gelap",
-     "gelap",
-     ""
+     "sekarang",
+     "sekarang",
+     "지금"
     ],
     [
-     "sangat",
-     "sangat",
-     ""
+     "atlet",
+     "atlet",
+     "운동선수"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "id": "Aku sekarang tinggal di kawasan pantai, hari-hari kena matahari.",
-   "rd": "아꾸 스까랑 띵갈 디 까와산 빤따이, 하리-하리 끄나 마따하리.",
-   "ko": "나 지금 바닷가 동네 살아. 날마다 햇볕 쬐거든.",
+   "id": "Aku sekarang tinggal di kawasan pantai, hari-hari kerja kat luar.",
+   "rd": "아꾸 스까랑 띵갈 디 까와산 빤따이, 하리-하리 끄르자 깟 루아르.",
+   "ko": "나 지금 바닷가 동네 살아. 날마다 밖에서 일하거든.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
     [
      "sekarang",
      "sekarang",
-     ""
+     "지금"
     ],
     [
      "tinggal",
      "tinggal",
-     ""
+     "살다"
     ],
     [
      "kawasan",
      "kawasan",
-     ""
+     "지역, 동네"
     ],
     [
      "pantai",
      "pantai",
-     ""
+     "바닷가"
     ],
     [
      "hari-hari",
      "hari",
-     ""
+     "날마다"
     ],
     [
-     "kena",
-     "kena",
-     ""
+     "kerja",
+     "kerja",
+     "일하다"
     ],
     [
-     "matahari",
-     "matahari",
-     ""
+     "luar",
+     "luar",
+     "밖"
     ]
    ]
   },

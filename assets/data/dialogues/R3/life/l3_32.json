@@ -18,7 +18,7 @@
   "belum balik modal",
   "saya tak tawar lagi",
   "Sebab itulah",
-  "buat penglaris",
+  "untuk pelanggan pertama",
   "kenapa pula",
   "intipatinya memang itu"
  ],
@@ -94,8 +94,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Yang besar tu tujuh puluh lima ringgit, Kak.",
-   "rd": "양 브사르 뚜 뚜주흐 뿔루흐 리마 링깃, 깍.",
+   "id": "Yang besar tu tujuh puluh lima ringgit, dik.",
+   "rd": "양 브사르 뚜 뚜주흐 뿔루흐 리마 링깃, 딕.",
    "ko": "큰 건 칠십오 링깃이에요.",
    "tags": [],
    "emotion": "cheerful",
@@ -103,27 +103,32 @@
     [
      "besar",
      "besar",
-     ""
+     "크다"
     ],
     [
      "tujuh",
      "tujuh",
-     ""
+     "일곱"
     ],
     [
      "puluh",
      "puluh",
-     ""
+     "십"
     ],
     [
      "lima",
      "lima",
-     ""
+     "다섯"
     ],
     [
      "ringgit",
      "ringgit",
-     ""
+     "링깃"
+    ],
+    [
+     "dik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ]
    ]
   },
@@ -156,8 +161,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Ni batik tulis, Kak, bukan cetakan kilang.",
-   "rd": "니 바띡 뚤리스, 깍, 부깐 쯔따깐 낄랑.",
+   "id": "Ni batik tulis, dik, bukan cetakan kilang.",
+   "rd": "니 바띡 뚤리스, 딕, 부깐 쯔따깐 낄랑.",
    "ko": "이건 손으로 그린 바틱이에요, 공장에서 찍은 게 아니라.",
    "tags": [],
    "emotion": "stiff",
@@ -165,27 +170,32 @@
     [
      "batik",
      "batik",
-     ""
+     "바틱"
     ],
     [
      "tulis",
      "tulis",
-     ""
+     "손으로 그린, 쓰다"
+    ],
+    [
+     "dik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ],
     [
      "bukan",
      "bukan",
-     ""
+     "아니다"
     ],
     [
      "cetakan",
      "cetak",
-     ""
+     "인쇄물"
     ],
     [
      "kilang",
      "kilang",
-     ""
+     "공장"
     ]
    ]
   },
@@ -233,8 +243,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Aduh, belum balik modal tu, Kak.",
-   "rd": "아두흐, 블룸 발릭 모달 뚜, 깍.",
+   "id": "Aduh, belum balik modal tu, dik.",
+   "rd": "아두흐, 블룸 발릭 모달 뚜, 딕.",
    "ko": "아이고, 그럼 본전도 안 나와요.",
    "tags": [],
    "emotion": "tsukkomi",
@@ -242,17 +252,22 @@
     [
      "belum",
      "belum",
-     ""
+     "아직 아니다"
     ],
     [
      "balik",
      "balik",
-     ""
+     "돌아오다"
     ],
     [
      "modal",
      "modal",
-     ""
+     "본전"
+    ],
+    [
+     "dik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ]
    ]
   },
@@ -295,41 +310,41 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Kakak ni pembeli pertama yang datang hari ni, tau.",
-   "rd": "까깍 니 쁨블리 쁘르따마 양 다땅 하리 니, 따우.",
+   "id": "Adik ni pembeli pertama yang datang hari ni, tau.",
+   "rd": "아딕 니 쁨블리 쁘르따마 양 다땅 하리 니, 따우.",
    "ko": "손님이 오늘 온 첫 손님이에요.",
    "tags": [],
    "emotion": "neutral",
    "lemmas": [
     [
-     "Kakak",
-     "kakak",
-     ""
+     "Adik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ],
     [
      "pembeli",
      "beli",
-     ""
+     "사는 사람"
     ],
     [
      "pertama",
      "pertama",
-     ""
+     "첫 번째"
     ],
     [
      "datang",
      "datang",
-     ""
+     "오다"
     ],
     [
      "hari",
      "hari",
-     ""
+     "날"
     ],
     [
      "tau",
      "tau",
-     ""
+     "알지"
     ]
    ]
   },
@@ -362,36 +377,46 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Sebab itulah, buat penglaris Mak Cik bagi empat puluh ringgit.",
-   "rd": "스밥 이뚤라흐, 부앗 쁭라리스 막 찍 바기 음빳 뿔루흐 링깃.",
-   "ko": "오히려 그래서, 마수걸이로 사십 링깃에 줄게요.",
+   "id": "Sebab itulah, untuk pelanggan pertama Mak Cik bagi empat puluh ringgit.",
+   "rd": "스밥 이뚤라흐, 운뚝 쁠랑간 쁘르따마 막 찍 바기 음빳 뿔루흐 링깃.",
+   "ko": "오히려 그래서, 첫 손님이니까 사십 링깃에 줄게요.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
     [
-     "penglaris",
-     "laris",
-     ""
+     "Sebab",
+     "sebab",
+     "이유, 때문"
+    ],
+    [
+     "pelanggan",
+     "langgan",
+     "손님"
+    ],
+    [
+     "pertama",
+     "pertama",
+     "첫 번째"
     ],
     [
      "bagi",
      "bagi",
-     ""
+     "주다"
     ],
     [
      "empat",
      "empat",
-     ""
+     "넷"
     ],
     [
      "puluh",
      "puluh",
-     ""
+     "십"
     ],
     [
      "ringgit",
      "ringgit",
-     ""
+     "링깃"
     ]
    ]
   },
@@ -434,36 +459,36 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Kakak tawar dengan sopan, Mak Cik jadi gembira.",
-   "rd": "까깍 따와르 등안 소빤, 막 찍 자디 금비라.",
+   "id": "Adik tawar dengan sopan, Mak Cik jadi gembira.",
+   "rd": "아딕 따와르 등안 소빤, 막 찍 자디 금비라.",
    "ko": "손님이 예의 바르게 깎으니까 내 기분이 좋아서요.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
     [
-     "Kakak",
-     "kakak",
-     ""
+     "Adik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ],
     [
      "tawar",
      "tawar",
-     ""
+     "흥정하다"
     ],
     [
      "sopan",
      "sopan",
-     ""
+     "예의 바르다"
     ],
     [
      "jadi",
      "jadi",
-     ""
+     "되다"
     ],
     [
      "gembira",
      "gembira",
-     ""
+     "기쁘다"
     ]
    ]
   },
@@ -501,8 +526,8 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Nah, intipatinya memang itu, Kak.",
-   "rd": "나흐, 인띠빠띠냐 므망 이뚜, 깍.",
+   "id": "Nah, intipatinya memang itu, dik.",
+   "rd": "나흐, 인띠빠띠냐 므망 이뚜, 딕.",
    "ko": "그렇지, 핵심이 바로 그거예요.",
    "tags": [],
    "emotion": "amused",
@@ -510,12 +535,17 @@
     [
      "intipatinya",
      "intipati",
-     ""
+     "핵심"
     ],
     [
      "memang",
      "memang",
-     ""
+     "바로, 정말로"
+    ],
+    [
+     "dik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ]
    ]
   },

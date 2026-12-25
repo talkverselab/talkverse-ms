@@ -418,5 +418,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "보고 싶다는 말을 처음 꺼내는 Amir 와의 영상 통화",
+  "turns": {
+   "1": {
+    "id": "Amir, kenapa diam je? Selesema belum sembuh?",
+    "ko": "Amir, 왜 말이 없어? 감기 아직 안 나았어?",
+    "rd": "아미르, 끄나빠 디암 제? 슬르스마 블룸 슴부흐?"
+   }
+  }
+ }
 }

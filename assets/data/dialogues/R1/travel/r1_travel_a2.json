@@ -4,9 +4,9 @@
  "free": true,
  "island": "travel",
  "kind": "short",
- "title": "비옷",
+ "title": "우산",
  "emoji": "🌧️",
- "scene": "비가 쏟아지는 길, Pak Cik Hamid 의 오토바이 택시 뒷자리",
+ "scene": "비가 쏟아지는 길, Pak Cik Hamid 의 택시 안",
  "speakers": {
   "A": "{name}",
   "B": "Pak Cik Hamid"
@@ -22,9 +22,9 @@
   "travel"
  ],
  "expressions": [
-  "Hujan",
-  "Pakai ini",
-  "Hati-hati",
+  "Hujan lebat",
+  "Ambil payung",
+  "macam itik",
   "Tak payah"
  ],
  "region": "R1",
@@ -88,27 +88,22 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Nah, pakai baju hujan pak cik ni.",
-   "rd": "나흐, 빠까이 바주 후잔 빡 찍 니.",
-   "ko": "자, 제 비옷 입어요.",
-   "note": "baju hujan = 비옷",
+   "id": "Nah, ambil payung pak cik ni.",
+   "rd": "나흐, 암빌 빠융 빡 찍 니.",
+   "ko": "자, 이 아저씨 우산 가져가.",
+   "note": "nah = 자(물건을 건넬 때), ambil = 가져가다",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a2_2.jpg",
    "lemmas": [
     [
-     "pakai",
-     "pakai",
-     ""
+     "ambil",
+     "ambil",
+     "가져가다"
     ],
     [
-     "baju",
-     "baju",
-     ""
-    ],
-    [
-     "hujan",
-     "hujan",
-     ""
+     "payung",
+     "payung",
+     "우산"
     ]
    ],
    "emotion": "warm"
@@ -116,27 +111,27 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Habis tu pak cik pakai apa?",
-   "rd": "하비스 뚜 빡 찍 빠까이 아빠?",
-   "ko": "그럼 아저씨는 뭐 입어요?",
-   "note": "",
+   "id": "Habis tu pak cik guna apa?",
+   "rd": "하비스 뚜 빡 찍 구나 아빠?",
+   "ko": "그럼 아저씨는 뭐 써요?",
+   "note": "habis tu = 그럼, guna = 쓰다·사용하다",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a2_2.jpg",
    "lemmas": [
     [
      "Habis",
      "habis",
-     ""
+     "끝나다(habis tu = 그럼)"
     ],
     [
-     "pakai",
-     "pakai",
-     ""
+     "guna",
+     "guna",
+     "사용하다"
     ],
     [
      "apa",
      "apa",
-     ""
+     "무엇"
     ]
    ],
    "emotion": "worried"

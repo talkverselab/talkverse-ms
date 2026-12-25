@@ -18,7 +18,7 @@
   "Aku tahu aku salah",
   "sampai hati",
   "Jangan main-main",
-  "Bukakan lah"
+  "Cepatlah keluar"
  ],
  "expression_notes": [
   {
@@ -353,70 +353,97 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Bukakan lah. Kat luar ada anjing garang ni.",
-   "rd": "부까깐 라흐. 깟 루아르 아다 안징 가랑 니.",
-   "ko": "문 좀 열어 줘. 밖에 사나운 개가 있어.",
+   "id": "Cepatlah keluar. Kat luar ni banyak nyamuk.",
+   "rd": "쯔빳라흐 끌루아르. 깟 루아르 니 바냑 냐묵.",
+   "ko": "빨리 나와. 여기 밖에 모기 많단 말이야.",
    "tags": [],
    "emotion": "worried",
    "lemmas": [
     [
-     "Bukakan",
-     "buka",
-     ""
+     "Cepatlah",
+     "cepat",
+     "빠르다, 빨리"
+    ],
+    [
+     "keluar",
+     "keluar",
+     "나가다, 나오다"
     ],
     [
      "luar",
      "luar",
-     ""
+     "밖"
     ],
     [
-     "ada",
-     "ada",
-     ""
+     "banyak",
+     "banyak",
+     "많다"
     ],
     [
-     "anjing",
-     "anjing",
-     ""
-    ],
-    [
-     "garang",
-     "garang",
-     ""
+     "nyamuk",
+     "nyamuk",
+     "모기"
     ]
    ]
   },
   {
    "num": 12,
    "speaker": "A",
-   "id": "Masuk cepat! Tapi murtabak masuk dulu ya.",
-   "rd": "마숙 쯔빳! 따삐 무르따박 마숙 둘루 야.",
-   "ko": "빨리 들어와! 근데 무르타박이 먼저 들어오는 거야.",
+   "id": "Kejap, aku keluar! Kita makan kat beranda, awak halau nyamuk.",
+   "rd": "끄잡, 아꾸 끌루아르! 끼따 마깐 깟 브란다, 아왁 할라우 냐묵.",
+   "ko": "잠깐, 내가 나갈게! 베란다에서 먹자, 넌 모기 쫓아.",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
     [
-     "Masuk",
-     "masuk",
-     ""
+     "Kejap",
+     "kejap",
+     "잠깐"
     ],
     [
-     "cepat",
-     "cepat",
-     ""
+     "keluar",
+     "keluar",
+     "나가다"
     ],
     [
-     "murtabak",
-     "murtabak",
-     ""
+     "makan",
+     "makan",
+     "먹다"
     ],
     [
-     "dulu",
-     "dulu",
-     ""
+     "beranda",
+     "beranda",
+     "베란다"
+    ],
+    [
+     "halau",
+     "halau",
+     "쫓다"
+    ],
+    [
+     "nyamuk",
+     "nyamuk",
+     "모기"
     ]
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "다툰 뒤 Ayu 가 먼저 화해하자고 보내는 채팅",
+  "turns": {
+   "2": {
+    "id": "Pada pendapat awak sendiri macam mana, Ayu?",
+    "ko": "네가 보기엔 어떨 것 같아, Ayu?",
+    "rd": "빠다 쁜다빳 아왁 슨디리 마짬 마나, 아유?"
+   }
+  }
+ }
 }

@@ -33,27 +33,32 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Hari ini nak makan apa, Kak?",
-   "rd": "하리 이니 낙 마깐 아빠, 깍?",
+   "id": "Hari ini nak makan apa, dik?",
+   "rd": "하리 이니 낙 마깐 아빠, 딕?",
    "ko": "오늘은 뭐 먹을래요?",
-   "note": "hari ini = 오늘",
+   "note": "hari ini = 오늘 · dik = 손아래 사람을 부르는 말(남녀 모두)",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a2_1.jpg",
    "lemmas": [
     [
      "Hari",
      "hari",
-     ""
+     "날"
     ],
     [
      "makan",
      "makan",
-     ""
+     "먹다"
     ],
     [
      "apa",
      "apa",
-     ""
+     "무엇"
+    ],
+    [
+     "dik",
+     "adik",
+     "동생(손아래를 부르는 말)"
     ]
    ],
    "emotion": "warm"

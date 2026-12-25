@@ -29,11 +29,12 @@ def main():
     for d in sorted((ROOT / 'data/i18n/content_out').iterdir()):
         if not d.is_dir(): continue
         s, t, cw, empty, han, ph, todo = {}, [], {}, 0, 0, 0, 0
-        # 묶음 = 뜻풀이 조각들 + 필수 회화(data/i18n/tv/src.json ↔ tv/out/<코드>.json, 12-25)
+        # 묶음 = 뜻풀이 조각들 + 필수 회화(data/i18n/tv/src.json ↔ tv/out/<코드>.json, 12-25) + 문화 점검·상대역 판(data/i18n/edit1225, 같은 꼴)
         pairs = [(json.loads(c.read_text(encoding='utf-8')), d / c.name) for c in sorted((ROOT / 'data/i18n/content_chunks').glob('*.json'))]
-        tv = ROOT / 'data/i18n/tv/src.json'
-        if tv.exists():
-            pairs.append((json.loads(tv.read_text(encoding='utf-8')), ROOT / 'data/i18n/tv/out' / f'{d.name}.json'))
+        for x in ('tv', 'edit1225'):
+            tv = ROOT / f'data/i18n/{x}/src.json'
+            if tv.exists():
+                pairs.append((json.loads(tv.read_text(encoding='utf-8')), ROOT / f'data/i18n/{x}/out' / f'{d.name}.json'))
         for src, p in pairs:
             if not p.exists(): todo += len(src); continue
             out = json.loads(p.read_text(encoding='utf-8'))

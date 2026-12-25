@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "그거 청혼이야?",
  "emoji": "🎬",
- "scene": "요리를 잘하는 Hafiz 와 늘 사 먹는 내가 나누는 대화",
+ "scene": "요리를 잘하는 Hafiz 가 늘 사 먹는 나를, 어머니도 계신 자기 집으로 낮에 불러 나누는 대화",
  "speakers": {
   "A": "{name}",
   "B": "Hafiz"
@@ -58,77 +58,97 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Aduh, pesanan aku dibatalkan lagi. Dah tiga kali malam ni.",
-   "rd": "아두흐, 쁘사난 아꾸 디바딸깐 라기. 다흐 띠가 깔리 말람 니.",
-   "ko": "아, 주문이 또 취소됐어. 오늘 밤만 벌써 세 번째야.",
+   "id": "Aduh, pesanan aku dibatalkan lagi. Dah tiga kali tengah hari ni.",
+   "rd": "아두흐, 쁘사난 아꾸 디바딸깐 라기. 다흐 띠가 깔리 뜽아흐 하리 니.",
+   "ko": "아, 주문이 또 취소됐어. 오늘 점심에만 벌써 세 번째야.",
    "tags": [],
    "emotion": "annoyed",
    "lemmas": [
     [
      "pesanan",
      "pesan",
-     ""
+     "주문"
     ],
     [
      "dibatalkan",
      "batal",
-     ""
+     "취소되다"
     ],
     [
      "lagi",
      "lagi",
-     ""
+     "또"
     ],
     [
      "Dah",
      "dah",
-     ""
+     "벌써"
     ],
     [
      "tiga",
      "tiga",
-     ""
+     "셋"
     ],
     [
      "kali",
      "kali",
-     ""
+     "번"
     ],
     [
-     "malam",
-     "malam",
-     ""
+     "tengah",
+     "tengah",
+     "가운데"
+    ],
+    [
+     "hari",
+     "hari",
+     "날(tengah hari = 한낮)"
     ]
    ]
   },
   {
    "num": 2,
    "speaker": "B",
-   "id": "Sebab tu jangan asyik beli. Sini, aku masakkan je.",
-   "rd": "스밥 뚜 장안 아식 블리. 시니, 아꾸 마삭깐 제.",
-   "ko": "그러니까 맨날 사 먹지 마. 이리 와, 내가 해 줄게.",
+   "id": "Sebab tu jangan asyik beli. Jom rumah aku, mak aku pun ada. Aku masakkan je.",
+   "rd": "스밥 뚜 장안 아식 블리. 좀 루마흐 아꾸, 막 아꾸 뿐 아다. 아꾸 마삭깐 제.",
+   "ko": "그러니까 맨날 사 먹지 마. 우리 집 가자, 엄마도 계셔. 내가 해 줄게.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
     [
      "jangan",
      "jangan",
-     ""
+     "~하지 마"
     ],
     [
      "asyik",
      "asyik",
-     ""
+     "맨날, 계속"
     ],
     [
      "beli",
      "beli",
-     ""
+     "사다"
+    ],
+    [
+     "rumah",
+     "rumah",
+     "집"
+    ],
+    [
+     "mak",
+     "mak",
+     "엄마"
+    ],
+    [
+     "ada",
+     "ada",
+     "있다"
     ],
     [
      "masakkan",
      "masak",
-     ""
+     "요리해 주다"
     ]
    ]
   },
@@ -459,31 +479,41 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Dari jauh macam mana? Sini, potong bawang tu.",
-   "rd": "다리 자우흐 마짬 마나? 시니, 뽀똥 바왕 뚜.",
-   "ko": "멀리서는 무슨. 이리 와서 양파 썰어.",
+   "id": "Dari jauh macam mana? Sini, mak aku pun tunggu kau potong bawang.",
+   "rd": "다리 자우흐 마짬 마나? 시니, 막 아꾸 뿐 뚱구 까우 뽀똥 바왕.",
+   "ko": "멀리서는 무슨. 이리 와, 우리 엄마도 네가 양파 썰기만 기다리셔.",
    "tags": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [
      "jauh",
      "jauh",
-     ""
+     "멀다"
     ],
     [
      "mana",
      "mana",
-     ""
+     "어느(macam mana = 어떻게)"
+    ],
+    [
+     "mak",
+     "mak",
+     "엄마"
+    ],
+    [
+     "tunggu",
+     "tunggu",
+     "기다리다"
     ],
     [
      "potong",
      "potong",
-     ""
+     "썰다"
     ],
     [
      "bawang",
      "bawang",
-     ""
+     "양파"
     ]
    ]
   },
@@ -598,26 +628,41 @@
   {
    "num": 16,
    "speaker": "B",
-   "id": "Tu pinangan ke? Aku fikir dulu, ya.",
-   "rd": "뚜 삐낭안 끄? 아꾸 피끼르 둘루, 야.",
-   "ko": "그거 청혼이야? 생각 좀 해 볼게.",
+   "id": "Tu pinangan ke? Aku fikir dulu, tapi mak aku dah senyum tu.",
+   "rd": "뚜 삐낭안 끄? 아꾸 피끼르 둘루, 따삐 막 아꾸 다흐 스늄 뚜.",
+   "ko": "그거 청혼이야? 난 생각 좀 해 볼게, 근데 우리 엄마는 벌써 웃고 계셔.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
      "pinangan",
      "pinang",
-     ""
+     "청혼"
     ],
     [
      "fikir",
      "fikir",
-     ""
+     "생각하다"
     ],
     [
      "dulu",
      "dulu",
-     ""
+     "먼저"
+    ],
+    [
+     "mak",
+     "mak",
+     "엄마"
+    ],
+    [
+     "dah",
+     "dah",
+     "벌써"
+    ],
+    [
+     "senyum",
+     "senyum",
+     "미소 짓다"
     ]
    ]
   }

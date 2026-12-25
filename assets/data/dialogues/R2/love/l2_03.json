@@ -513,5 +513,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Hafiz 와 밤늦게까지 이어지는, 끊기 아쉬운 채팅",
+  "turns": {
+   "1": {
+    "id": "Hafiz, dah pukul satu, awak belum tidur?",
+    "ko": "Hafiz, 벌써 한 시야. 아직 안 자?",
+    "rd": "하피즈, 다흐 뿌꿀 사뚜, 아왁 블룸 띠두르?"
+   }
+  }
+ }
 }

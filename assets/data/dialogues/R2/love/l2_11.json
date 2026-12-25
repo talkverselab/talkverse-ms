@@ -413,5 +413,21 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "turns": {
+   "8": {
+    "id": "Okey. Eh, Hafiz, tadi tu... aku seronok sangat.",
+    "ko": "응. 저기, Hafiz, 오늘... 나 진짜 좋았어.",
+    "rd": "오께이. 에, 하피즈, 따디 뚜... 아꾸 스로녹 상앗."
+   }
+  }
+ }
 }

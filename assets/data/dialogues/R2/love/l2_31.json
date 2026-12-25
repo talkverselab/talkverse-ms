@@ -413,5 +413,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Amir 가 명절에 모인 대가족을 한 명씩 소개하는 대화",
+  "turns": {
+   "10": {
+    "id": "Helo, Dik. Aku {name}, kawan baik Abang Amir.",
+    "ko": "안녕, 얘. 난 {name}, Amir 오빠랑 친한 친구야.",
+    "rd": "헬로, 딕. 아꾸 {name}, 까완 바익 아방 아미르."
+   }
+  }
+ }
 }

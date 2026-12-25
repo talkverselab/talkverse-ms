@@ -458,5 +458,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Amir 의 그림 전시와 밴드 공연에 초대받은 날의 대화",
+  "turns": {}
+ }
 }

@@ -162,5 +162,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "대학 앞 노점. Amir가 먼저 음료를 고르고 묻는다",
+  "turns": {}
+ }
 }

@@ -458,5 +458,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "채팅만 하던 Hafiz 를 카페에서 처음 만난 날의 대화",
+  "turns": {
+   "2": {
+    "id": "Hafiz! Maaf lambat, tadi hujan lebat sangat.",
+    "ko": "Hafiz! 늦어서 미안, 아까 비가 엄청 왔어.",
+    "rd": "하피즈! 마아프 람밧, 따디 후잔 르밧 상앗."
+   }
+  }
+ }
 }

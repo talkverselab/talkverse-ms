@@ -4,9 +4,9 @@
  "free": true,
  "island": "culture",
  "kind": "short",
- "title": "오른손 주의",
+ "title": "왼손잡이 손님",
  "emoji": "🤝",
- "scene": "이웃집 방문. Pak Cik Hamid가 차를 내준다",
+ "scene": "이웃집 방문. Pak Cik Hamid가 차와 kuih(전통 과자)를 내준다",
  "speakers": {
   "A": "{name}",
   "B": "Pak Cik Hamid"
@@ -111,10 +111,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Maaf, tangan kiri lagi",
-   "rd": "마아프, 땅안 끼리 라기",
-   "ko": "죄송, 또 왼손이에요",
-   "note": "maaf = 미안합니다",
+   "id": "Maaf, Pak Cik. Saya kidal",
+   "rd": "마아프, 빡 찍. 사야 끼달",
+   "ko": "죄송해요, 아저씨. 제가 왼손잡이라서요",
+   "note": "maaf = 미안합니다 · kidal = 왼손잡이",
    "emotion": "embarrassed",
    "tags": [
     "expr:Maaf",
@@ -124,61 +124,66 @@
     [
      "Maaf",
      "maaf",
-     ""
+     "미안합니다"
     ],
     [
-     "tangan",
-     "tangan",
-     ""
-    ],
-    [
-     "kiri",
-     "kiri",
-     ""
-    ],
-    [
-     "lagi",
-     "lagi",
-     ""
+     "kidal",
+     "kidal",
+     "왼손잡이"
     ]
    ]
   },
   {
    "num": 5,
    "speaker": "B",
-   "id": "Masih salah ya, hehe",
-   "rd": "마시흐 살라흐 야, 헤헤",
-   "ko": "또 틀리셨네요, 헤헤",
-   "note": "masih = 아직",
+   "id": "Oh, kidal! Tak apa, pak cik faham",
+   "rd": "오, 끼달! 딱 아빠, 빡 찍 파함",
+   "ko": "아, 왼손잡이군요! 괜찮아요, 이해해요",
+   "note": "tak apa = 괜찮아요 · pak cik = 여기서는 '나'(아저씨가 자신을 가리키는 말)",
    "emotion": "laughing",
    "tags": [],
    "lemmas": [
     [
-     "Masih",
-     "masih",
-     ""
+     "kidal",
+     "kidal",
+     "왼손잡이"
     ],
     [
-     "salah",
-     "salah",
-     ""
+     "faham",
+     "faham",
+     "이해하다"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "id": "Saya kidal, Pak Cik",
-   "rd": "사야 끼달, 빡 찍",
-   "ko": "저 왼손잡이에요, 아저씨",
-   "note": "kidal = 왼손잡이",
+   "id": "Tangan kanan saya nak ambil kuih!",
+   "rd": "땅안 까난 사야 낙 암빌 꾸이흐!",
+   "ko": "제 오른손은 과자 집을 거예요!",
+   "note": "nak = ~하려고 하다 · kuih = 말레이 전통 과자·떡",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
     [
-     "kidal",
-     "kidal",
-     ""
+     "Tangan",
+     "tangan",
+     "손"
+    ],
+    [
+     "kanan",
+     "kanan",
+     "오른쪽"
+    ],
+    [
+     "ambil",
+     "ambil",
+     "집다·가져가다"
+    ],
+    [
+     "kuih",
+     "kuih",
+     "전통 과자"
     ]
    ]
   }

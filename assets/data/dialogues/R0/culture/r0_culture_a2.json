@@ -4,9 +4,9 @@
  "free": true,
  "island": "culture",
  "kind": "short",
- "title": "금요일 바틱 데이",
+ "title": "목요일 바틱 데이",
  "emoji": "👕",
- "scene": "금요일 아침 사무실 입구. Hafiz가 바틱 셔츠를 입고 있다",
+ "scene": "목요일 아침 사무실 입구. Hafiz가 바틱 셔츠를 입고 있다",
  "speakers": {
   "A": "{name}",
   "B": "Hafiz"
@@ -24,7 +24,7 @@
  "expressions": [
   "Bagus",
   "Beli di mana?",
-  "Hari Jumaat"
+  "Hari Khamis"
  ],
  "region": "R0",
  "turns": [
@@ -65,10 +65,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Ini batik, Hari Jumaat",
-   "rd": "이니 바띡, 하리 주마앗",
-   "ko": "이거 바틱이야, 금요일에",
-   "note": "batik = 바틱",
+   "id": "Ini batik, hari Khamis",
+   "rd": "이니 바띡, 하리 하미스",
+   "ko": "이거 바틱이야, 목요일이잖아",
+   "note": "batik = 바틱 · hari Khamis = 목요일",
    "emotion": "proud",
    "tags": [
     "expr:Hari Jumaat"
@@ -77,21 +77,26 @@
     [
      "batik",
      "batik",
-     ""
+     "바틱"
     ],
     [
-     "Hari",
      "hari",
-     ""
+     "hari",
+     "날·요일"
+    ],
+    [
+     "Khamis",
+     "Khamis",
+     "목요일"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "A",
-   "id": "Kenapa Hari Jumaat?",
-   "rd": "끄나빠 하리 주마앗?",
-   "ko": "왜 하필 금요일?",
+   "id": "Kenapa hari Khamis?",
+   "rd": "끄나빠 하리 하미스?",
+   "ko": "왜 하필 목요일?",
    "note": "kenapa = 왜",
    "emotion": "curious",
    "tags": [
@@ -101,21 +106,26 @@
     [
      "Kenapa",
      "kenapa",
-     ""
+     "왜"
     ],
     [
-     "Hari",
      "hari",
-     ""
+     "hari",
+     "날·요일"
+    ],
+    [
+     "Khamis",
+     "Khamis",
+     "목요일"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "id": "Semua pakai batik hari Jumaat",
-   "rd": "스무아 빠까이 바띡 하리 주마앗",
-   "ko": "금요일엔 다 바틱 입어",
+   "id": "Semua pakai batik hari Khamis",
+   "rd": "스무아 빠까이 바띡 하리 하미스",
+   "ko": "목요일엔 다 바틱 입어",
    "note": "semua = 모두",
    "emotion": "neutral",
    "tags": [
@@ -125,22 +135,27 @@
     [
      "Semua",
      "semua",
-     ""
+     "모두"
     ],
     [
      "pakai",
      "pakai",
-     ""
+     "입다"
     ],
     [
      "batik",
      "batik",
-     ""
+     "바틱"
     ],
     [
      "hari",
      "hari",
-     ""
+     "날·요일"
+    ],
+    [
+     "Khamis",
+     "Khamis",
+     "목요일"
     ]
    ]
   },

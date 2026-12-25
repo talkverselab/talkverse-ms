@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """필수 회화 번역 검사 — data/i18n/tv/out/<코드>.json(목록) 이 data/i18n/tv/src.json 과 개수·자리표가 맞고 한글이 남지 않았는지.
-  python3 tools/i18n/check_tv.py <코드>"""
+  python3 tools/i18n/check_tv.py <코드> [묶음 폴더 = tv]"""
 import json, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
-code = sys.argv[1]
-src = json.loads((R / 'data/i18n/tv/src.json').read_text(encoding='utf-8'))
-out = json.loads((R / f'data/i18n/tv/out/{code}.json').read_text(encoding='utf-8'))
+code = sys.argv[1]; pack = sys.argv[2] if len(sys.argv) > 2 else 'tv'
+src = json.loads((R / f'data/i18n/{pack}/src.json').read_text(encoding='utf-8'))
+out = json.loads((R / f'data/i18n/{pack}/out/{code}.json').read_text(encoding='utf-8'))
 PH = re.compile(r'\{[^{}]*\}'); HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 bad = []
 if len(out) != len(src): bad.append(f'개수 {len(out)} ≠ {len(src)}')

@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "오후 다섯 시, 개인 일정",
  "emoji": "🤝",
- "scene": "Nadia 와 같이 갈 여행 계획을 짜는 대화",
+ "scene": "Nadia 와 친구들끼리 갈 여행 계획을 짜는 대화",
  "speakers": {
   "A": "{name}",
   "B": "Nadia"
@@ -58,26 +58,41 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "{name}, tengok ni. Jadual percutian kita aku dah buat.",
-   "rd": "{name}, 뜽옥 니. 자두알 쁘르쭈띠안 끼따 아꾸 다흐 부앗.",
-   "ko": "{name}, 이것 좀 봐. 우리 여행 일정표 다 짰어.",
+   "id": "{name}, tengok ni. Jadual percutian geng kita aku dah buat.",
+   "rd": "{name}, 뜽옥 니. 자두알 쁘르쭈띠안 긍 끼따 아꾸 다흐 부앗.",
+   "ko": "{name}, 이것 좀 봐. 우리 친구들 여행 일정표 다 짰어.",
    "tags": [],
    "emotion": "excited",
    "lemmas": [
     [
      "tengok",
      "tengok",
-     ""
+     "보다"
+    ],
+    [
+     "Jadual",
+     "jadual",
+     "일정표"
     ],
     [
      "percutian",
      "cuti",
-     ""
+     "휴가, 여행"
+    ],
+    [
+     "geng",
+     "geng",
+     "친구 무리"
     ],
     [
      "dah",
      "dah",
-     ""
+     "이미"
+    ],
+    [
+     "buat",
+     "buat",
+     "만들다"
     ]
    ]
   },
@@ -453,93 +468,108 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Bukan. Tu acara kita berdua.",
-   "rd": "부깐. 뚜 아짜라 끼따 브르두아.",
-   "ko": "아니. 그건 우리 둘의 일정이야.",
+   "id": "Bukan. Tu acara kita semua.",
+   "rd": "부깐. 뚜 아짜라 끼따 스무아.",
+   "ko": "아니. 그건 우리 모두의 일정이야.",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
      "Bukan",
      "bukan",
-     ""
+     "아니다"
     ],
     [
      "acara",
      "acara",
-     ""
+     "일정, 행사"
     ],
     [
-     "berdua",
-     "dua",
-     ""
+     "semua",
+     "semua",
+     "모두"
     ]
    ]
   },
   {
    "num": 12,
    "speaker": "A",
-   "id": "Kita berdua? Nak buat apa?",
-   "rd": "끼따 브르두아? 낙 부앗 아빠?",
-   "ko": "우리 둘? 뭐 할 건데?",
+   "id": "Kita semua? Nak buat apa?",
+   "rd": "끼따 스무아? 낙 부앗 아빠?",
+   "ko": "우리 모두? 뭐 할 건데?",
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
     [
-     "berdua",
-     "dua",
-     ""
+     "semua",
+     "semua",
+     "모두"
+    ],
+    [
+     "buat",
+     "buat",
+     "하다"
     ],
     [
      "apa",
      "apa",
-     ""
+     "무엇"
     ]
    ]
   },
   {
    "num": 13,
    "speaker": "B",
-   "id": "Tengok matahari terbenam. Tak boleh ada yang main telefon.",
-   "rd": "뜽옥 마따하리 뜨르브남. 딱 볼레흐 아다 양 마인 뜰르폰.",
-   "ko": "노을 보기. 휴대폰 만지기 없기.",
+   "id": "Lepak kat pantai sampai matahari terbenam. Tak boleh ada yang main telefon.",
+   "rd": "르빡 깟 빤따이 삼빠이 마따하리 뜨르브남. 딱 볼레흐 아다 양 마인 뜰르폰.",
+   "ko": "해 질 때까지 바닷가에서 놀기. 휴대폰 만지기 없기.",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
-     "Tengok",
-     "tengok",
-     ""
+     "Lepak",
+     "lepak",
+     "느긋하게 놀다"
+    ],
+    [
+     "pantai",
+     "pantai",
+     "바닷가"
+    ],
+    [
+     "sampai",
+     "sampai",
+     "~까지"
     ],
     [
      "matahari",
      "matahari",
-     ""
+     "해"
     ],
     [
      "terbenam",
      "benam",
-     ""
+     "(해가) 지다"
     ],
     [
      "boleh",
      "boleh",
-     ""
+     "~해도 되다"
     ],
     [
      "ada",
      "ada",
-     ""
+     "있다"
     ],
     [
      "main",
      "main",
-     ""
+     "만지작거리다, 놀다"
     ],
     [
      "telefon",
      "telefon",
-     ""
+     "전화기"
     ]
    ]
   },
@@ -637,5 +667,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Hafiz 와 친구들끼리 갈 여행 계획을 짜는 대화",
+  "turns": {
+   "4": {
+    "id": "Hafiz, ini percutian, bukan latihan tentera.",
+    "ko": "Hafiz, 이건 휴가야, 군사 훈련이 아니라.",
+    "rd": "하피즈, 이니 쁘르쭈띠안, 부깐 라띠한 뜬뜨라."
+   }
+  }
+ }
 }

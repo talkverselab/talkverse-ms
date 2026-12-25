@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "줄거리 누설 금지",
  "emoji": "💘",
- "scene": "옛날 사극 드라마를 같이 보다 Nadia 와 다투는 대화",
+ "scene": "부잣집 복수극 드라마를 같이 보다 Nadia 와 다투는 대화",
  "speakers": {
   "A": "{name}",
   "B": "Nadia"
@@ -48,113 +48,133 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Jahat betul! Raja nak ceraikan Permaisuri demi kuasa.",
-   "rd": "자핫 브뚤! 라자 낙 쯔라이깐 쁘르마이수리 드미 꾸아사.",
-   "ko": "진짜 나쁘다! 왕이 권력 때문에 왕비랑 이혼하려고 해.",
+   "id": "Jahat betul! Jutawan tu nak ceraikan isteri dia demi harta.",
+   "rd": "자핫 브뚤! 주따완 뚜 낙 쯔라이깐 이스뜨리 디아 드미 하르따.",
+   "ko": "진짜 나쁘다! 저 백만장자가 재산 때문에 아내랑 이혼하려고 해.",
    "tags": [],
    "emotion": "annoyed",
    "lemmas": [
     [
      "Jahat",
      "jahat",
-     ""
+     "나쁘다"
     ],
     [
      "betul",
      "betul",
-     ""
+     "정말"
+    ],
+    [
+     "Jutawan",
+     "juta",
+     "백만장자"
     ],
     [
      "ceraikan",
      "cerai",
-     ""
+     "이혼하다"
+    ],
+    [
+     "isteri",
+     "isteri",
+     "아내"
     ],
     [
      "demi",
      "demi",
-     ""
+     "~을 위해"
     ],
     [
-     "kuasa",
-     "kuasa",
-     ""
+     "harta",
+     "harta",
+     "재산"
     ]
    ]
   },
   {
    "num": 2,
    "speaker": "A",
-   "id": "Walhal Permaisuri tengah mengandung. Aku amat benci raja ni.",
-   "rd": "왈할 쁘르마이수리 뜽아흐 믕안둥. 아꾸 아맛 븐찌 라자 니.",
-   "ko": "왕비는 임신 중인데. 난 이 왕이 몹시 싫어.",
+   "id": "Walhal isteri dia tengah mengandung. Aku amat benci watak ni.",
+   "rd": "왈할 이스뜨리 디아 뜽아흐 믕안둥. 아꾸 아맛 븐찌 와딱 니.",
+   "ko": "아내는 임신 중인데. 난 이 인물이 몹시 싫어.",
    "tags": [],
    "emotion": "annoyed",
    "lemmas": [
     [
      "Walhal",
      "walhal",
-     ""
+     "~인데도"
+    ],
+    [
+     "isteri",
+     "isteri",
+     "아내"
     ],
     [
      "tengah",
      "tengah",
-     ""
+     "~하는 중"
     ],
     [
      "mengandung",
      "kandung",
-     ""
+     "임신하다"
     ],
     [
      "amat",
      "amat",
-     ""
+     "몹시"
     ],
     [
      "benci",
      "benci",
-     ""
+     "싫어하다"
     ],
     [
-     "raja",
-     "raja",
-     ""
+     "watak",
+     "watak",
+     "등장인물"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "B",
-   "id": "Tunggu je, nanti Permaisuri balas dendam perlahan-perlahan.",
-   "rd": "뚱구 제, 난띠 쁘르마이수리 발라스 든담 쁘르라한-쁘르라한.",
-   "ko": "기다려 봐, 나중에 왕비가 천천히 복수해.",
+   "id": "Tunggu je, nanti isteri dia balas dendam perlahan-lahan.",
+   "rd": "뚱구 제, 난띠 이스뜨리 디아 발라스 든담 쁘르라한-라한.",
+   "ko": "기다려 봐, 나중에 아내가 천천히 복수해.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
      "Tunggu",
      "tunggu",
-     ""
+     "기다리다"
     ],
     [
      "nanti",
      "nanti",
-     ""
+     "나중에"
+    ],
+    [
+     "isteri",
+     "isteri",
+     "아내"
     ],
     [
      "balas",
      "balas",
-     ""
+     "갚다"
     ],
     [
      "dendam",
      "dendam",
-     ""
+     "원한"
     ],
     [
-     "perlahan-perlahan",
+     "perlahan-lahan",
      "perlahan",
-     ""
+     "천천히"
     ]
    ]
   },
@@ -202,51 +222,46 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Sikit je. Nanti ada perintah mengebumikan mayat palsu, tau.",
-   "rd": "시낏 제. 난띠 아다 쁘린따흐 믕으부미깐 마얏 빨수, 따우.",
-   "ko": "조금만. 나중에 가짜 시신을 묻으라는 명령이 내려와.",
+   "id": "Sikit je. Nanti ada babak mati palsu, tau.",
+   "rd": "시낏 제. 난띠 아다 바박 마띠 빨수, 따우.",
+   "ko": "조금만. 나중에 죽은 척하는 장면이 나와.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
      "Sikit",
      "sikit",
-     ""
+     "조금"
     ],
     [
      "Nanti",
      "nanti",
-     ""
+     "나중에"
     ],
     [
      "ada",
      "ada",
-     ""
+     "있다"
     ],
     [
-     "perintah",
-     "perintah",
-     ""
+     "babak",
+     "babak",
+     "장면"
     ],
     [
-     "mengebumikan",
-     "bumi",
-     ""
-    ],
-    [
-     "mayat",
-     "mayat",
-     ""
+     "mati",
+     "mati",
+     "죽다"
     ],
     [
      "palsu",
      "palsu",
-     ""
+     "가짜"
     ],
     [
      "tau",
      "tau",
-     ""
+     "알지"
     ]
    ]
   },
@@ -289,46 +304,51 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Maaf. Tapi jiwa Raja tak tenang, tubuhnya makin lemah, lepas tu…",
-   "rd": "마아프. 따삐 지와 라자 딱 뜨낭, 뚜부흐냐 마낀 르마흐, 르빠스 뚜…",
-   "ko": "미안. 근데 왕의 영혼이 편치 않아서 몸이 점점 약해지고, 그러다가…",
+   "id": "Maaf. Tapi jiwa lelaki tu tak tenang, badan dia makin lemah, lepas tu…",
+   "rd": "마아프. 따삐 지와 를라끼 뚜 딱 뜨낭, 바단 디아 마낀 르마흐, 르빠스 뚜…",
+   "ko": "미안. 근데 그 남자가 마음이 편치 않아서 몸이 점점 약해지고, 그러다가…",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
     [
      "Maaf",
      "maaf",
-     ""
+     "미안"
     ],
     [
      "jiwa",
      "jiwa",
-     ""
+     "마음, 영혼"
+    ],
+    [
+     "lelaki",
+     "lelaki",
+     "남자"
     ],
     [
      "tenang",
      "tenang",
-     ""
+     "편안하다"
     ],
     [
-     "tubuhnya",
-     "tubuh",
-     ""
+     "badan",
+     "badan",
+     "몸"
     ],
     [
      "makin",
      "makin",
-     ""
+     "점점"
     ],
     [
      "lemah",
      "lemah",
-     ""
+     "약하다"
     ],
     [
      "lepas",
      "lepas",
-     ""
+     "~ 후에"
     ]
    ]
   },
@@ -483,5 +503,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "부잣집 복수극 드라마를 같이 보다 Hafiz 와 다투는 대화",
+  "turns": {
+   "6": {
+    "id": "Hafiz! Sekarang aku dah tahu semua ceritanya.",
+    "ko": "Hafiz! 이제 나 줄거리 다 알아 버렸잖아.",
+    "rd": "하피즈! 스까랑 아꾸 다흐 따후 스무아 쯔리따냐."
+   }
+  }
+ }
 }

@@ -478,5 +478,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "출국 전날 Hafiz 와 나누는 대화",
+  "turns": {
+   "6": {
+    "id": "Hafiz... Jangan macam tu, nanti berat hati aku nak pergi.",
+    "ko": "Hafiz... 그러지 마, 발이 안 떨어지잖아.",
+    "rd": "하피즈... 장안 마짬 뚜, 난띠 브랏 하띠 아꾸 낙 쁘르기."
+   }
+  }
+ }
 }

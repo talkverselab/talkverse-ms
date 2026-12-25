@@ -393,5 +393,27 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 가 할 말이 있다며 뜸을 들이는 통화",
+  "turns": {
+   "4": {
+    "id": "Ayu, bukan tu kan yang awak nak cakap?",
+    "ko": "Ayu, 하려던 말이 그건 아니잖아?",
+    "rd": "아유, 부깐 뚜 깐 양 아왁 낙 짜깝?"
+   },
+   "8": {
+    "id": "Ayu! Kalau macam tu aku blah dulu ya, mengantuk ni.",
+    "ko": "Ayu! 그럼 나 그만 끊는다, 졸려.",
+    "rd": "아유! 깔라우 마짬 뚜 아꾸 브라흐 둘루 야, 믕안뚝 니."
+   }
+  }
+ }
 }

@@ -271,165 +271,185 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Isteri saya balik kampung tiga bulan.",
-   "rd": "이스뜨리 사야 발릭 깜뿡 띠가 불란.",
-   "ko": "아내가 석 달 동안 고향에 가요.",
-   "note": "balik kampung = 고향에 가다",
+   "id": "Isteri saya nak buka kedai makan, tapi tak cukup tangan.",
+   "rd": "이스뜨리 사야 낙 부까 끄다이 마깐, 따삐 딱 쭈꿉 땅안.",
+   "ko": "아내가 식당을 열려는데 일손이 모자라요.",
+   "note": "tak cukup tangan = 일손이 모자라다",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
     [
      "Isteri",
      "isteri",
-     ""
+     "아내"
     ],
     [
-     "balik",
-     "balik",
-     ""
+     "buka",
+     "buka",
+     "열다"
     ],
     [
-     "kampung",
-     "kampung",
-     ""
+     "kedai",
+     "kedai",
+     "가게"
     ],
     [
-     "tiga",
-     "tiga",
-     ""
+     "makan",
+     "makan",
+     "먹다(kedai makan = 식당)"
     ],
     [
-     "bulan",
-     "bulan",
-     ""
+     "cukup",
+     "cukup",
+     "충분하다"
+    ],
+    [
+     "tangan",
+     "tangan",
+     "손, 일손"
     ]
    ]
   },
   {
    "num": 10,
    "speaker": "A",
-   "id": "Pak Cik perlukan makan malam ye?",
-   "rd": "빡 찍 쁘르루깐 마깐 말람 예?",
-   "ko": "저녁밥이 필요하신 거예요?",
-   "note": "makan malam = 저녁밥",
+   "id": "Pak Cik nak saya tolong di kedai ye?",
+   "rd": "빡 찍 낙 사야 똘롱 디 끄다이 예?",
+   "ko": "제가 가게 일을 도와드리면 되는 거예요?",
+   "note": "tolong = 돕다",
    "emotion": "amused",
    "tags": [],
    "lemmas": [
     [
-     "perlukan",
-     "perlu",
-     ""
+     "nak",
+     "nak",
+     "원하다"
     ],
     [
-     "makan",
-     "makan",
-     ""
+     "tolong",
+     "tolong",
+     "돕다"
     ],
     [
-     "malam",
-     "malam",
-     ""
+     "kedai",
+     "kedai",
+     "가게"
     ]
    ]
   },
   {
    "num": 11,
    "speaker": "B",
-   "id": "Tiga kali seminggu, sewa tak naik.",
-   "rd": "띠가 깔리 스밍구, 스와 딱 나익.",
-   "ko": "일주일에 세 번 해 주면 월세 안 올릴게요.",
+   "id": "Tolong kami di kedai tiga kali seminggu, sewa tak naik.",
+   "rd": "똘롱 까미 디 끄다이 띠가 깔리 스밍구, 스와 딱 나익.",
+   "ko": "일주일에 세 번 우리 가게를 도와주면 월세 안 올릴게요.",
    "note": "tiga kali seminggu = 주 3회",
    "emotion": "warm",
    "tags": [],
    "lemmas": [
     [
-     "Tiga",
+     "Tolong",
+     "tolong",
+     "돕다"
+    ],
+    [
+     "kedai",
+     "kedai",
+     "가게"
+    ],
+    [
      "tiga",
-     ""
+     "tiga",
+     "셋"
     ],
     [
      "kali",
      "kali",
-     ""
+     "번, 회"
     ],
     [
      "seminggu",
      "minggu",
-     ""
+     "일주일"
     ],
     [
      "sewa",
      "sewa",
-     ""
+     "월세"
     ],
     [
      "naik",
      "naik",
-     ""
+     "오르다"
     ]
    ]
   },
   {
    "num": 12,
    "speaker": "A",
-   "id": "Menu saya yang tentukan ye, Pak Cik.",
-   "rd": "므누 사야 양 뜬뚜깐 예, 빡 찍.",
-   "ko": "메뉴는 제가 정할게요.",
-   "note": "tentukan = 정하다",
+   "id": "Boleh, tapi saya cuma pandai masak mi segera.",
+   "rd": "볼레흐, 따삐 사야 쭈마 빤다이 마삭 미 스그라.",
+   "ko": "좋아요, 근데 저 라면밖에 못 끓여요.",
+   "note": "mi segera = 라면",
    "emotion": "proud",
    "tags": [],
    "lemmas": [
     [
-     "Menu",
-     "menu",
-     ""
+     "Boleh",
+     "boleh",
+     "되다, 좋다"
     ],
     [
-     "tentukan",
-     "tentu",
-     ""
+     "cuma",
+     "cuma",
+     "단지, ~만"
+    ],
+    [
+     "pandai",
+     "pandai",
+     "잘하다, 할 줄 알다"
+    ],
+    [
+     "masak",
+     "masak",
+     "요리하다"
+    ],
+    [
+     "mi",
+     "mi",
+     "면"
+    ],
+    [
+     "segera",
+     "segera",
+     "즉석의, 즉시"
     ]
    ]
   },
   {
    "num": 13,
    "speaker": "B",
-   "id": "Asalkan bukan mi segera setiap hari.",
-   "rd": "아살깐 부깐 미 스그라 스띠압 하리.",
-   "ko": "매일 라면만 아니면 돼요.",
-   "note": "mi segera = 라면",
+   "id": "Kalau macam tu, tolong basuh pinggan jelah.",
+   "rd": "깔라우 마짬 뚜, 똘롱 바수흐 삥간 즐라흐.",
+   "ko": "그럼 그냥 설거지나 도와줘요.",
+   "note": "basuh pinggan = 설거지하다",
    "emotion": "laughing",
    "tags": [],
    "lemmas": [
     [
-     "Asalkan",
-     "asal",
-     ""
+     "tolong",
+     "tolong",
+     "돕다"
     ],
     [
-     "bukan",
-     "bukan",
-     ""
+     "basuh",
+     "basuh",
+     "씻다"
     ],
     [
-     "mi",
-     "mi",
-     ""
-    ],
-    [
-     "segera",
-     "segera",
-     ""
-    ],
-    [
-     "setiap",
-     "tiap",
-     ""
-    ],
-    [
-     "hari",
-     "hari",
-     ""
+     "pinggan",
+     "pinggan",
+     "접시"
     ]
    ]
   }

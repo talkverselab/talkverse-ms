@@ -448,5 +448,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "사소한 말에 토라진 Amir 를 달래는 대화",
+  "turns": {
+   "1": {
+    "id": "Amir, tunggu! Jangan jalan laju-laju lah.",
+    "ko": "Amir, 기다려! 그렇게 빨리 걷지 마.",
+    "rd": "아미르, 뚱구! 장안 잘란 라주-라주 라흐."
+   }
+  }
+ }
 }

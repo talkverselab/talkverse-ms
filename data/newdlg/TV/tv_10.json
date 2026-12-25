@@ -179,5 +179,16 @@
    "lemmas": []
   }
  ],
- "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/"
+ "review": "gemini 2026-12-25 (판단 claude-opus-5-6) · data/newdlg/TV/review/",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Danial"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "수업이 끝난 저녁, LRT 역 앞. 같은 반 다니알이 '나'에게 사테를 먹으러 가자고 한다.",
+  "turns": {}
+ }
 }

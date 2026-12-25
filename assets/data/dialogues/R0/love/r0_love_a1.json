@@ -177,5 +177,45 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "동네 카페. 옆자리 Ayu가 자꾸 쳐다보다 말을 건다",
+  "turns": {
+   "3": {
+    "id": "Nama awak menarik sangat",
+    "ko": "이름 완전 멋있다",
+    "note": "menarik = 멋지다·매력 있다",
+    "rd": "나마 아왁 므나릭 상앗",
+    "lemmas": [
+     [
+      "Nama",
+      "nama",
+      ""
+     ],
+     [
+      "menarik",
+      "menarik",
+      ""
+     ],
+     [
+      "sangat",
+      "sangat",
+      ""
+     ]
+    ]
+   },
+   "5": {
+    "id": "Ayu, jiran sebelah",
+    "ko": "아유, 바로 옆집이야",
+    "rd": "아유, 지란 스블라흐"
+   }
+  }
+ }
 }

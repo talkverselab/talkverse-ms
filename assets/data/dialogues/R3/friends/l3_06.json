@@ -58,8 +58,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Maaf, Kak. Tumpang tanya, stesen ke arah mana, ya?",
-   "rd": "마아프, 깍. 뚬빵 따냐, 스뜨슨 끄 아라흐 마나, 야?",
+   "id": "Maaf, dik. Tumpang tanya, stesen ke arah mana, ya?",
+   "rd": "마아프, 딕. 뚬빵 따냐, 스뜨슨 끄 아라흐 마나, 야?",
    "ko": "실례합니다. 말씀 좀 물을게요, 역이 어느 쪽이죠?",
    "tags": [],
    "emotion": "polite",
@@ -67,27 +67,37 @@
     [
      "Maaf",
      "maaf",
-     ""
+     "미안하다, 실례하다"
+    ],
+    [
+     "dik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
+    ],
+    [
+     "Tumpang",
+     "tumpang",
+     "(부탁할 때) 잠시 ~하다"
     ],
     [
      "tanya",
      "tanya",
-     ""
+     "묻다"
     ],
     [
      "stesen",
      "stesen",
-     ""
+     "역"
     ],
     [
      "arah",
      "arah",
-     ""
+     "방향"
     ],
     [
      "mana",
      "mana",
-     ""
+     "어느"
     ]
    ]
   },
@@ -135,8 +145,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Kira-kira jauh tak, Kak? Saya agak tergesa-gesa.",
-   "rd": "끼라-끼라 자우흐 딱, 깍? 사야 아각 뜨르그사-그사.",
+   "id": "Kira-kira jauh tak, dik? Saya agak tergesa-gesa.",
+   "rd": "끼라-끼라 자우흐 딱, 딕? 사야 아각 뜨르그사-그사.",
    "ko": "많이 먼가요? 제가 좀 급해서요.",
    "tags": [],
    "emotion": "worried",
@@ -144,22 +154,27 @@
     [
      "Kira-kira",
      "kira",
-     ""
+     "대략"
     ],
     [
      "jauh",
      "jauh",
-     ""
+     "멀다"
+    ],
+    [
+     "dik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ],
     [
      "agak",
      "agak",
-     ""
+     "꽤, 좀"
     ],
     [
      "tergesa-gesa",
      "gesa",
-     ""
+     "서두르다"
     ]
    ]
   },
@@ -443,26 +458,36 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Begitulah jodoh, Kak. Aduh, saya kena cepat.",
-   "rd": "브기뚤라흐 조도흐, 깍. 아두흐, 사야 끄나 쯔빳.",
+   "id": "Begitulah jodoh, dik. Aduh, saya kena cepat.",
+   "rd": "브기뚤라흐 조도흐, 딕. 아두흐, 사야 끄나 쯔빳.",
    "ko": "인연이 다 그런 거죠. 아이고, 서둘러야겠네.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
     [
+     "Begitulah",
+     "begitu",
+     "그러하다"
+    ],
+    [
      "jodoh",
      "jodoh",
-     ""
+     "인연, 배필"
+    ],
+    [
+     "dik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ],
     [
      "kena",
      "kena",
-     ""
+     "~해야 하다"
     ],
     [
      "cepat",
      "cepat",
-     ""
+     "빠르다"
     ]
    ]
   },
@@ -500,8 +525,8 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Wah, terima kasih banyak. Kakak baik sangat.",
-   "rd": "와, 뜨리마 까시흐 바냑. 까깍 바익 상앗.",
+   "id": "Wah, terima kasih banyak. Adik baik sangat.",
+   "rd": "와, 뜨리마 까시흐 바냑. 아딕 바익 상앗.",
    "ko": "아이고, 정말 고맙습니다. 참 친절하시네요.",
    "tags": [],
    "emotion": "gentle",
@@ -509,27 +534,32 @@
     [
      "terima",
      "terima",
-     ""
+     "받다"
     ],
     [
      "kasih",
      "kasih",
-     ""
+     "사랑, 정"
     ],
     [
      "banyak",
      "banyak",
-     ""
+     "많다"
+    ],
+    [
+     "Adik",
+     "adik",
+     "(손아랫사람을 부르는 말)"
     ],
     [
      "baik",
      "baik",
-     ""
+     "착하다, 친절하다"
     ],
     [
      "sangat",
      "sangat",
-     ""
+     "매우"
     ]
    ]
   },

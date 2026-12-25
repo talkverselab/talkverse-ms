@@ -189,5 +189,16 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "집 현관. 같이 사는 나디아가 문 앞의 고양이를 보고 '나'에게 묻는다.",
+  "turns": {}
+ }
 }

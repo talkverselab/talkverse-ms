@@ -4,7 +4,7 @@
  "free": false,
  "island": "love",
  "kind": "short",
- "title": "등 뒤에서 들리는 소리",
+ "title": "어쩐지 덜덜 떨리더라",
  "emoji": "💘",
  "scene": "Hafiz 의 오토바이 뒤에 처음 타는 날의 대화",
  "speakers": {
@@ -187,62 +187,72 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Kat pinggang aku je, supaya selamat.",
-   "rd": "깟 삥강 아꾸 제, 수빠야 슬라맛.",
-   "ko": "그냥 내 허리 잡아, 그게 안전해.",
+   "id": "Ya, pegang pemegang kat belakang tu, supaya selamat.",
+   "rd": "야, 쁘강 쁘므강 깟 블라깡 뚜, 수빠야 슬라맛.",
+   "ko": "응, 뒤에 있는 손잡이 잡아, 그래야 안전해.",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
-     "pinggang",
-     "pinggang",
-     ""
+     "pegang",
+     "pegang",
+     "잡다"
+    ],
+    [
+     "pemegang",
+     "pegang",
+     "손잡이"
+    ],
+    [
+     "belakang",
+     "belakang",
+     "뒤"
     ],
     [
      "selamat",
      "selamat",
-     ""
+     "안전하다"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "id": "Aduh, malu... Jangan bawa laju-laju, jangan lawan arus ya.",
-   "rd": "아두흐, 말루... 장안 바와 라주-라주, 장안 라완 아루스 야.",
-   "ko": "아, 쑥스러운데... 과속하지 말고 역주행도 하지 마.",
+   "id": "Okey... Jangan bawa laju-laju, jangan lawan arus ya.",
+   "rd": "오께이... 장안 바와 라주-라주, 장안 라완 아루스 야.",
+   "ko": "알았어... 과속하지 말고 역주행도 하지 마.",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
-     "malu",
-     "malu",
-     ""
+     "Okey",
+     "okey",
+     "알았어, 좋아"
     ],
     [
      "Jangan",
      "jangan",
-     ""
+     "~하지 마"
     ],
     [
      "bawa",
      "bawa",
-     ""
+     "몰다, 운전하다"
     ],
     [
      "laju-laju",
      "laju",
-     ""
+     "빠르게"
     ],
     [
      "lawan",
      "lawan",
-     ""
+     "거스르다"
     ],
     [
      "arus",
      "arus",
-     ""
+     "흐름"
     ]
    ]
   },
@@ -331,42 +341,57 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Sebab tu pegang kuat-kuat, supaya hangat.",
-   "rd": "스밥 뚜 쁘강 꾸앗-꾸앗, 수빠야 항앗.",
-   "ko": "그러니까 꽉 잡아, 따뜻하게.",
+   "id": "Sebab tu aku bawa perlahan je, supaya awak tak sejuk.",
+   "rd": "스밥 뚜 아꾸 바와 쁘르라한 제, 수빠야 아왁 딱 스죽.",
+   "ko": "그래서 천천히 몰잖아, 너 춥지 말라고.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
-     "pegang",
-     "pegang",
-     ""
+     "Sebab",
+     "sebab",
+     "이유, 때문"
     ],
     [
-     "kuat-kuat",
-     "kuat",
-     ""
+     "bawa",
+     "bawa",
+     "몰다, 운전하다"
     ],
     [
-     "hangat",
-     "hangat",
-     ""
+     "perlahan",
+     "perlahan",
+     "천천히"
+    ],
+    [
+     "sejuk",
+     "sejuk",
+     "춥다, 차다"
     ]
    ]
   },
   {
    "num": 10,
    "speaker": "A",
-   "id": "Tu alasan awak je kan?",
-   "rd": "뚜 알라산 아왁 제 깐?",
-   "ko": "그거 그냥 네 핑계지?",
+   "id": "Tu alasan je kan? Awak nak lama-lama dengan aku.",
+   "rd": "뚜 알라산 제 깐? 아왁 낙 라마-라마 등안 아꾸.",
+   "ko": "그거 핑계지? 나랑 오래 있고 싶은 거잖아.",
    "tags": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [
      "alasan",
-     "alas",
-     ""
+     "alasan",
+     "핑계, 이유"
+    ],
+    [
+     "nak",
+     "nak",
+     "~하고 싶다"
+    ],
+    [
+     "lama-lama",
+     "lama",
+     "오래"
     ]
    ]
   },
@@ -409,24 +434,40 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Terasa... dari belakang ni.",
-   "rd": "뜨라사... 다리 블라깡 니.",
-   "ko": "느껴져... 여기 뒤에서도.",
+   "id": "Patutlah motosikal ni bergegar!",
+   "rd": "빠뚯라흐 모또시깔 니 브르그가르!",
+   "ko": "어쩐지 오토바이가 덜덜 떨리더라!",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
-     "Terasa",
-     "asa",
-     ""
+     "Patutlah",
+     "patut",
+     "어쩐지"
     ],
     [
-     "belakang",
-     "belakang",
-     ""
+     "motosikal",
+     "motosikal",
+     "오토바이"
+    ],
+    [
+     "bergegar",
+     "gegar",
+     "흔들리다, 떨리다"
     ]
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 의 오토바이 뒤에 처음 타는 날의 대화",
+  "turns": {}
+ }
 }

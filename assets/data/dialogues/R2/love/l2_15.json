@@ -255,31 +255,36 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Hmm... Aduh, pedas! Ini sambal setan ke?",
-   "rd": "흐므므... 아두흐, 뻬다스! 이니 삼발 스딴 끄?",
-   "ko": "음... 아, 매워! 이거 악마 삼발이야?",
+   "id": "Hmm... Aduh, pedas! Berapa banyak cili awak letak ni?",
+   "rd": "흐므므... 아두흐, 뻬다스! 브라빠 바냑 찔리 아왁 르딱 니?",
+   "ko": "음... 아, 매워! 고추를 얼마나 넣은 거야?",
    "tags": [],
    "emotion": "shout",
    "lemmas": [
     [
-     "Hmm",
-     "hmm",
-     ""
-    ],
-    [
      "pedas",
      "pedas",
-     ""
+     "맵다"
     ],
     [
-     "sambal",
-     "sambal",
-     ""
+     "Berapa",
+     "berapa",
+     "얼마, 몇"
     ],
     [
-     "setan",
-     "setan",
-     ""
+     "banyak",
+     "banyak",
+     "많다"
+    ],
+    [
+     "cili",
+     "cili",
+     "고추"
+    ],
+    [
+     "letak",
+     "letak",
+     "넣다, 놓다"
     ]
    ]
   },
@@ -423,5 +428,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Hafiz 가 직접 만든 음식을 처음 맛보는 대화",
+  "turns": {}
+ }
 }

@@ -433,5 +433,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 가 우리 무슨 사이냐고 묻는 채팅",
+  "turns": {}
+ }
 }

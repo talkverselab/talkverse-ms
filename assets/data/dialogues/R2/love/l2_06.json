@@ -463,5 +463,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 가 어떤 사람이 좋으냐고 묻는 채팅",
+  "turns": {
+   "12": {
+    "id": "Ayu... awak cakap apa tadi?",
+    "ko": "Ayu... 너 방금 뭐라고 했어?",
+    "rd": "아유... 아왁 짜깝 아빠 따디?"
+   }
+  }
+ }
 }

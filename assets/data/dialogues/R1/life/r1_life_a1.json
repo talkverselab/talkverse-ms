@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Nak guna beg tak, Kak?",
-   "rd": "낙 구나 븍 딱, 깍?",
+   "id": "Nak guna beg tak?",
+   "rd": "낙 구나 븍 딱?",
    "ko": "봉투 필요하세요?",
    "note": "guna = 쓰다·사용하다",
    "tags": [],
@@ -43,12 +43,12 @@
     [
      "guna",
      "guna",
-     ""
+     "쓰다·사용하다"
     ],
     [
      "beg",
      "beg",
-     ""
+     "봉투·가방"
     ]
    ],
    "emotion": "neutral"
@@ -68,22 +68,17 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Resitnya nak diambil, Kak?",
-   "rd": "르싯냐 낙 디암빌, 깍?",
-   "ko": "영수증도 드릴까요?",
+   "id": "Nak resit tak?",
+   "rd": "낙 르싯 딱?",
+   "ko": "영수증 드릴까요?",
    "note": "resit = 영수증",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a1_2.jpg",
    "lemmas": [
     [
-     "Resitnya",
-     "resitnya",
-     ""
-    ],
-    [
-     "diambil",
-     "ambil",
-     ""
+     "resit",
+     "resit",
+     "영수증"
     ]
    ],
    "emotion": "neutral"
@@ -169,8 +164,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Jumlahnya lima puluh ringgit, Kak.",
-   "rd": "줌라흐냐 리마 뿔루흐 링깃, 깍.",
+   "id": "Jumlahnya lima puluh ringgit.",
+   "rd": "줌라흐냐 리마 뿔루흐 링깃.",
    "ko": "총 50링깃이에요.",
    "note": "lima puluh ringgit = 오십 링깃",
    "tags": [],
@@ -179,22 +174,22 @@
     [
      "Jumlahnya",
      "jumlah",
-     ""
+     "합계"
     ],
     [
      "lima",
      "lima",
-     ""
+     "다섯"
     ],
     [
      "puluh",
      "puluh",
-     ""
+     "십"
     ],
     [
      "ringgit",
      "ringgit",
-     ""
+     "링깃"
     ]
    ],
    "emotion": "neutral"

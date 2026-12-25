@@ -10,7 +10,7 @@ def voices(nat, extra):
 
 LC = 'ms'; TK = 'id'; WL = 'ms'; WHISPER = True; PASS = 0.80; CHW = 1.0; END = '.'; REFLEN = (35, 95)
 KEEP = r'[^a-z0-9]'
-CAST = {'Ayu': 'ayu', 'Hafiz': 'hafiz', 'Nadia': 'nadia', 'Amir': 'amir', 'Mak Cik Rosnah': 'rosnah', 'Puan Rosnah': 'rosnah', 'Pak Cik Hamid': 'hamid'}
+CAST = {'Ayu': 'ayu', 'Hafiz': 'hafiz', 'Nadia': 'nadia', 'Amir': 'amir', 'Mak Cik Rosnah': 'rosnah', 'Puan Rosnah': 'rosnah', 'Prof. Rosnah': 'rosnah', 'Pak Cik Hamid': 'hamid'}
 TITLES = [(r'^(Mak Cik|Puan|Kak)', 'woman_m'), (r'^(Pak Cik|Encik|Abang|Tauke)', 'man_m'), (r'^(Tok|Atuk)', 'man_o'), (r'^(Nenek|Opah)', 'woman_o')]
 GENDER = {'Pelayan': 'm', 'Pemandu': 'm', 'Peniaga': 'f', 'Rakan sekerja': 'm', 'Pegawai': 'm', 'Juruwang': 'f', 'Ahli farmasi': 'f', 'Pelancong': 'm'}
 VOICES = voices('Malaysian Malay', {'ayu': 'A Malaysian woman in her early twenties, bright, sweet and playful voice', 'hafiz': 'A Malaysian man in his mid twenties, relaxed, friendly and slightly deep voice',

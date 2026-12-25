@@ -383,5 +383,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Amir 가 자기 친구들에게 나를 소개하는 자리의 대화",
+  "turns": {
+   "12": {
+    "id": "Kecewa? Amir, maksudnya apa, jelaskan lah!",
+    "ko": "서운해? Amir, 그게 무슨 뜻이야, 말해 봐!",
+    "rd": "끄쯔와? 아미르, 막숫냐 아빠, 즐라스깐 라흐!"
+   }
+  }
+ }
 }

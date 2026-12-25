@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "이미 끝난 결승전",
  "emoji": "💼",
- "scene": "축구 결승을 두고 Amir 와 내기하는 대화",
+ "scene": "축구 결승을 두고 Amir 와 점수 맞히기를 하는 대화",
  "speakers": {
   "A": "{name}",
   "B": "Amir"
@@ -16,7 +16,7 @@
  "expressions": [
   "sokong pasukan mana",
   "jarang kalah",
-  "berani bertaruh tak",
+  "berani teka skor tak",
   "Jangan menyesal, tau",
   "Tak akan",
   "senyum-senyum sendiri",
@@ -268,108 +268,118 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Yakin gila kau, berani bertaruh tak?",
-   "rd": "야낀 길라 까우, 브라니 브르따루흐 딱?",
-   "ko": "자신만만하네, 내기할 자신 있어?",
+   "id": "Yakin gila kau, berani teka skor tak?",
+   "rd": "야낀 길라 까우, 브라니 뜨까 스꼬르 딱?",
+   "ko": "자신만만하네, 점수 맞혀 볼 자신 있어?",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
      "Yakin",
      "yakin",
-     ""
+     "확신하다"
     ],
     [
      "gila",
      "gila",
-     ""
+     "엄청"
     ],
     [
      "berani",
      "berani",
-     ""
+     "용기 있다"
     ],
     [
-     "bertaruh",
-     "taruh",
-     ""
+     "teka",
+     "teka",
+     "알아맞히다"
+    ],
+    [
+     "skor",
+     "skor",
+     "점수"
     ]
    ]
   },
   {
    "num": 7,
    "speaker": "B",
-   "id": "Berani! Yang kalah belanja mi bebola seminggu.",
-   "rd": "브라니! 양 깔라흐 블란자 미 브볼라 스밍구.",
-   "ko": "있지! 지는 사람이 일주일 동안 미 버볼라 사기.",
+   "id": "Berani! Aku teka biru menang dua kosong.",
+   "rd": "브라니! 아꾸 뜨까 비루 므낭 두아 꼬송.",
+   "ko": "있지! 난 파란 팀이 이 대 영으로 이긴다고 봐.",
    "tags": [],
    "emotion": "excited",
    "lemmas": [
     [
      "Berani",
      "berani",
-     ""
+     "용기 있다"
     ],
     [
-     "kalah",
-     "kalah",
-     ""
+     "teka",
+     "teka",
+     "알아맞히다"
     ],
     [
-     "belanja",
-     "belanja",
-     ""
+     "biru",
+     "biru",
+     "파란색"
     ],
     [
-     "mi",
-     "mi",
-     ""
+     "menang",
+     "menang",
+     "이기다"
     ],
     [
-     "bebola",
-     "bebola",
-     ""
+     "dua",
+     "dua",
+     "둘"
     ],
     [
-     "seminggu",
-     "minggu",
-     ""
+     "kosong",
+     "kosong",
+     "영"
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "A",
-   "id": "Seminggu penuh, ye? Jangan menyesal, tau.",
-   "rd": "스밍구 쁘누흐, 예? 장안 므느살, 따우.",
-   "ko": "일주일 꼬박이다? 후회하지 마.",
+   "id": "Yakin dua kosong, ye? Jangan menyesal, tau.",
+   "rd": "야낀 두아 꼬송, 예? 장안 므느살, 따우.",
+   "ko": "이 대 영 확실하지? 후회하지 마.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
-     "Seminggu",
-     "minggu",
-     ""
+     "Yakin",
+     "yakin",
+     "확신하다"
     ],
     [
-     "penuh",
-     "penuh",
-     ""
+     "dua",
+     "dua",
+     "둘"
+    ],
+    [
+     "kosong",
+     "kosong",
+     "영"
     ],
     [
      "Jangan",
      "jangan",
-     ""
+     "~하지 마"
     ],
     [
      "menyesal",
      "sesal",
-     ""
+     "후회하다"
     ],
     [
      "tau",
      "tau",
-     ""
+     "알지"
     ]
    ]
   },
@@ -407,31 +417,46 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Okey, setuju, kita bersalam dulu.",
-   "rd": "오께이, 스뚜주, 끼따 브르살람 둘루.",
-   "ko": "좋아, 합의, 악수부터 하자.",
+   "id": "Okey, aku pula teka merah menang dua kosong.",
+   "rd": "오께이, 아꾸 뿔라 뜨까 메라흐 므낭 두아 꼬송.",
+   "ko": "좋아, 그럼 난 빨간 팀이 이 대 영으로 이긴다에 한 표.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
     [
      "Okey",
      "okey",
-     ""
+     "좋아"
     ],
     [
-     "setuju",
-     "tuju",
-     ""
+     "pula",
+     "pula",
+     "(나는) 또, 한편"
     ],
     [
-     "bersalam",
-     "salam",
-     ""
+     "teka",
+     "teka",
+     "알아맞히다"
     ],
     [
-     "dulu",
-     "dulu",
-     ""
+     "merah",
+     "merah",
+     "빨간색"
+    ],
+    [
+     "menang",
+     "menang",
+     "이기다"
+    ],
+    [
+     "dua",
+     "dua",
+     "둘"
+    ],
+    [
+     "kosong",
+     "kosong",
+     "영"
     ]
    ]
   },
@@ -608,41 +633,46 @@
   {
    "num": 16,
    "speaker": "A",
-   "id": "Mi bebola mulai esok tengah hari, ye.",
-   "rd": "미 브볼라 물라이 에속 뜽아흐 하리, 예.",
-   "ko": "미 버볼라는 내일 점심부터다.",
+   "id": "Mana ada curang? Aku cuma teka lepas tengok.",
+   "rd": "마나 아다 쭈랑? 아꾸 쭈마 뜨까 르빠스 뜽옥.",
+   "ko": "반칙은 무슨? 난 그냥 보고 나서 맞힌 것뿐이야.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
     [
-     "Mi",
-     "mi",
-     ""
+     "Mana",
+     "mana",
+     "어디"
     ],
     [
-     "bebola",
-     "bebola",
-     ""
+     "ada",
+     "ada",
+     "있다"
     ],
     [
-     "mulai",
-     "mulai",
-     ""
+     "curang",
+     "curang",
+     "반칙하다, 속이다"
     ],
     [
-     "esok",
-     "esok",
-     ""
+     "cuma",
+     "cuma",
+     "단지"
     ],
     [
-     "tengah",
-     "tengah",
-     ""
+     "teka",
+     "teka",
+     "알아맞히다"
     ],
     [
-     "hari",
-     "hari",
-     ""
+     "lepas",
+     "lepas",
+     "~한 뒤"
+    ],
+    [
+     "tengok",
+     "tengok",
+     "보다"
     ]
    ]
   }

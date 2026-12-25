@@ -443,5 +443,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "비가 와서 Ayu 와 한 우산을 쓰고 걷는 대화",
+  "turns": {
+   "1": {
+    "id": "Ayu, payung ni kecil sangat, bahu awak basah tu.",
+    "ko": "Ayu, 우산이 너무 작아. 네 어깨 다 젖잖아.",
+    "rd": "아유, 빠융 니 끄찔 상앗, 바후 아왁 바사흐 뚜."
+   }
+  }
+ }
 }

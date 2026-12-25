@@ -403,5 +403,27 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 와 처음 만나 야시장을 같이 걷는 대화",
+  "turns": {
+   "4": {
+    "id": "Aduh, hampir kena. Terima kasih, Nadia.",
+    "ko": "아이고, 부딪힐 뻔했네. 고마워, Nadia.",
+    "rd": "아두흐, 함삐르 끄나. 뜨리마 까시흐, 나디아."
+   },
+   "10": {
+    "id": "Nadia, yang awak pegang tu tangan aku, tau.",
+    "ko": "Nadia, 지금 네가 잡은 거 내 손이야.",
+    "rd": "나디아, 양 아왁 쁘강 뚜 땅안 아꾸, 따우."
+   }
+  }
+ }
 }

@@ -179,5 +179,32 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Hafiz"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "저녁, 메시지. 친구 하피즈에게 주말 계획을 묻는다. 평소에는 서로 aku·kau 로 말하는 사이다.",
+  "turns": {
+   "1": {
+    "id": "Hafiz, hujung minggu ni kau buat apa?",
+    "ko": "하피즈, 이번 주말에 너 뭐 해?",
+    "rd": "하피즈, 후중 밍구 니 까우 부앗 아빠?"
+   },
+   "2": {
+    "id": "Kami nak tengok wayang. Aku, Amir dan Danial.",
+    "ko": "우리 영화 보러 가. 나, 아미르, 다니알.",
+    "rd": "까미 낙 뜽옥 와양. 아꾸, 아미르 단 다니알."
+   },
+   "8": {
+    "id": "Sekejap… Amir dan Danial kata mereka tak jadi pergi.",
+    "ko": "잠깐만… 아미르랑 다니알이 못 가게 됐대.",
+    "rd": "스끄잡… 아미르 단 다니알 까따 므르까 딱 자디 쁘르기."
+   }
+  }
+ }
 }

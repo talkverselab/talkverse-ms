@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "넌 내 거야",
  "emoji": "📺",
- "scene": "Ayu 네 거실에서 드라마를 보는데 Ayu 가 대사를 따라 해 보라고 한다",
+ "scene": "사람 많은 쇼핑몰 카페에서 휴대폰으로 드라마를 보는데 Ayu 가 대사를 따라 해 보라고 한다",
  "speakers": {
   "A": "{name}",
   "B": "Ayu"
@@ -26,7 +26,7 @@
   "Kau milikku",
   "macam dalam drama",
   "Cuba",
-  "-lah"
+  "Dah, tengok drama je"
  ],
  "keep": [
   "kau",
@@ -172,36 +172,47 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Bukan sakit, bodoh. Diamlah, tengok je!",
-   "rd": "부깐 사낏, 보도흐. 디암라흐, 뜽옥 제!",
-   "ko": "아픈 거 아니야, 바보야. 조용히 보기나 해!",
-   "note": "-lah = (권유·강조)",
+   "id": "Bukan sakitlah! Dah, tengok drama je!",
+   "rd": "부깐 사낏라흐! 다흐, 뜽옥 드라마 제!",
+   "ko": "아픈 거 아니라니까! 됐어, 드라마나 봐!",
+   "note": "-lah = (강조) · dah = 됐어·이제 그만 · je = 그냥·~만",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a3_4.jpg",
    "lemmas": [
     [
      "Bukan",
      "bukan",
-     ""
+     "아니다"
     ],
     [
+     "sakitlah",
      "sakit",
-     "sakit",
-     ""
-    ],
-    [
-     "bodoh",
-     "bodoh",
-     ""
+     "아프다"
     ],
     [
      "tengok",
      "tengok",
-     ""
+     "보다"
+    ],
+    [
+     "drama",
+     "drama",
+     "드라마"
     ]
    ],
    "emotion": "annoyed"
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "사람 많은 쇼핑몰 카페에서 휴대폰으로 드라마를 보는데 Amir 가 대사를 따라 해 보라고 한다",
+  "turns": {}
+ }
 }

@@ -433,5 +433,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "답장이 늦었다고 Ayu 가 서운해하는 채팅",
+  "turns": {
+   "2": {
+    "id": "Maaf, Ayu. Tadi aku ada kuliah, lepas tu tertidur.",
+    "ko": "미안해, Ayu. 수업 듣고 와서 그대로 잠들어 버렸어.",
+    "rd": "마아프, 아유. 따디 아꾸 아다 꿀리아흐, 르빠스 뚜 뜨르띠두르."
+   }
+  }
+ }
 }

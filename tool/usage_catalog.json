@@ -8,12 +8,12 @@
   {
    "page": "r0_culture_a2",
    "tier": "free",
-   "title": "금요일 바틱 데이"
+   "title": "목요일 바틱 데이"
   },
   {
    "page": "r0_culture_a3",
    "tier": "free",
-   "title": "오른손 주의"
+   "title": "왼손잡이 손님"
   },
   {
    "page": "r0_friends_a1",
@@ -458,12 +458,12 @@
   {
    "page": "r1_travel_a2",
    "tier": "free",
-   "title": "비옷"
+   "title": "우산"
   },
   {
    "page": "r1_travel_a3",
    "tier": "pro",
-   "title": "지름길"
+   "title": "맛있는 지름길"
   },
   {
    "page": "r1_travel_a4",
@@ -608,7 +608,7 @@
   {
    "page": "l2_16",
    "tier": "pro",
-   "title": "등 뒤에서 들리는 소리"
+   "title": "어쩐지 덜덜 떨리더라"
   },
   {
    "page": "l2_17",
@@ -1018,7 +1018,7 @@
   {
    "page": "l3_25",
    "tier": "pro",
-   "title": "한잔의 정체"
+   "title": "커피가 아니라 첸돌"
   },
   {
    "page": "l3_26",

@@ -535,5 +535,49 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "결혼식 전날 밤. 오래 사귄 Ayu가 처음 만난 날 썼던 편지를 꺼낸다",
+  "turns": {
+   "15": {
+    "id": "Esok awak pula tunggu aku kat hujung lorong.",
+    "ko": "내일은 네가 식장 복도 끝에서 나를 기다려 줘.",
+    "rd": "에속 아왁 뿔라 뚱구 아꾸 깟 후중 로롱.",
+    "lemmas": [
+     [
+      "Esok",
+      "esok",
+      ""
+     ],
+     [
+      "tunggu",
+      "tunggu",
+      ""
+     ],
+     [
+      "pula",
+      "pula",
+      ""
+     ],
+     [
+      "hujung",
+      "hujung",
+      ""
+     ],
+     [
+      "lorong",
+      "lorong",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

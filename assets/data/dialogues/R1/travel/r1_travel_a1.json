@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "지름길",
  "emoji": "🛵",
- "scene": "오토바이 택시를 탔는데 Pak Cik Hamid 가 「지름길」을 안다고 한다",
+ "scene": "택시를 탔는데 Pak Cik Hamid 가 「지름길」을 안다더니 길가 과일 노점 앞에 잠깐 선다",
  "speakers": {
   "A": "{name}",
   "B": "Pak Cik Hamid"
@@ -116,27 +116,32 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Sepuluh. Eh, rumah mak! Jom masuk!",
-   "rd": "스뿔루흐. 에, 루마흐 막! 좀 마숙!",
-   "ko": "10분. 어, 엄마 집이야! 들어가자!",
-   "note": "eh = 어(갑자기 생각났을 때)",
+   "id": "Sepuluh. Eh, tu gerai buah mak pak cik!",
+   "rd": "스뿔루흐. 에, 뚜 그라이 부아흐 막 빡 찍!",
+   "ko": "10분. 어, 저기 우리 엄마 과일 노점이네!",
+   "note": "gerai = 노점, eh = 어(갑자기 생각났을 때)",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_2.jpg",
    "lemmas": [
     [
      "Sepuluh",
      "puluh",
-     ""
+     "열, 10"
     ],
     [
-     "rumah",
-     "rumah",
-     ""
+     "gerai",
+     "gerai",
+     "노점"
     ],
     [
-     "masuk",
-     "masuk",
-     ""
+     "buah",
+     "buah",
+     "과일"
+    ],
+    [
+     "mak",
+     "mak",
+     "엄마"
     ]
    ],
    "emotion": "excited"
@@ -167,27 +172,42 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Sekejap! Mak bagi awak pisang.",
-   "rd": "스끄잡! 막 바기 아왁 삐상.",
-   "ko": "잠깐만! 엄마가 바나나 주신대.",
-   "note": "sekejap = 잠깐만",
+   "id": "Sekejap! Mak bagi awak pisang ikut tingkap.",
+   "rd": "스끄잡! 막 바기 아왁 삐상 이꿋 띵깝.",
+   "ko": "잠깐만! 엄마가 창문으로 바나나 주신대.",
+   "note": "sekejap = 잠깐만, ikut tingkap = 창문으로",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_3.jpg",
    "lemmas": [
     [
      "Sekejap",
      "kejap",
-     ""
+     "잠깐"
+    ],
+    [
+     "Mak",
+     "mak",
+     "엄마"
     ],
     [
      "bagi",
      "bagi",
-     ""
+     "주다"
     ],
     [
      "pisang",
      "pisang",
-     ""
+     "바나나"
+    ],
+    [
+     "ikut",
+     "ikut",
+     "~을 통해"
+    ],
+    [
+     "tingkap",
+     "tingkap",
+     "창문"
     ]
    ],
    "emotion": "cheerful"
@@ -195,17 +215,37 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Saya nak ke stesen je…",
-   "rd": "사야 낙 끄 스뜨슨 제…",
-   "ko": "저 그냥 역에 가고 싶은데요…",
-   "note": "je = 그냥·~만",
+   "id": "Terima kasih, nek! Sekarang ke stesen, ya?",
+   "rd": "뜨리마 까시흐, 늑! 스까랑 끄 스뜨슨, 야?",
+   "ko": "할머니, 고맙습니다! 이제 역으로 가는 거죠?",
+   "note": "nek = 할머니(nenek 의 줄임, 부르는 말)",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_4.jpg",
    "lemmas": [
     [
+     "Terima",
+     "terima",
+     "받다"
+    ],
+    [
+     "kasih",
+     "kasih",
+     "애정(terima kasih = 고맙다)"
+    ],
+    [
+     "nek",
+     "nenek",
+     "할머니"
+    ],
+    [
+     "Sekarang",
+     "sekarang",
+     "지금"
+    ],
+    [
      "stesen",
      "stesen",
-     ""
+     "역"
     ]
    ],
    "emotion": "tired"
@@ -213,27 +253,37 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Dah! Sekarang awak keluarga kami.",
-   "rd": "다흐! 스까랑 아왁 끌루아르가 까미.",
-   "ko": "됐어! 이제 너 가족이야.",
-   "note": "rilek = 진정해·걱정 마",
+   "id": "Rilek, kita jalan! Tadi jalan pintas ke pisang.",
+   "rd": "릴륵, 끼따 잘란! 따디 잘란 삔따스 끄 삐상.",
+   "ko": "걱정 마, 출발! 아까 그건 바나나로 가는 지름길이었어.",
+   "note": "rilek = 진정해·걱정 마, 앞의 jalan = 출발하다, 뒤의 jalan = 길",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_4.jpg",
    "lemmas": [
     [
-     "Dah",
-     "dah",
-     ""
+     "Rilek",
+     "rilek",
+     "진정하다"
     ],
     [
-     "Sekarang",
-     "sekarang",
-     ""
+     "jalan",
+     "jalan",
+     "출발하다, 길"
     ],
     [
-     "keluarga",
-     "keluarga",
-     ""
+     "Tadi",
+     "tadi",
+     "아까"
+    ],
+    [
+     "pintas",
+     "pintas",
+     "질러가다"
+    ],
+    [
+     "pisang",
+     "pisang",
+     "바나나"
     ]
    ],
    "emotion": "warm"

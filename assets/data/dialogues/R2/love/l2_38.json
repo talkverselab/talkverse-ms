@@ -453,5 +453,91 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 가 모스크 강연을 듣고 온 뒤 삶과 믿음 얘기를 꺼내는 긴 통화",
+  "turns": {
+   "1": {
+    "id": "Helo, aku baru balik dengar ceramah kat masjid. Awak tengah buat apa?",
+    "ko": "여보세요, 나 모스크에서 강연 듣고 막 왔어. 넌 뭐 해?",
+    "rd": "헬로, 아꾸 바루 발릭 등아르 쯔라마흐 깟 마스짓. 아왁 뜽아흐 부앗 아빠?",
+    "lemmas": [
+     [
+      "Helo",
+      "helo",
+      ""
+     ],
+     [
+      "baru",
+      "baru",
+      ""
+     ],
+     [
+      "balik",
+      "balik",
+      ""
+     ],
+     [
+      "ceramah",
+      "ceramah",
+      ""
+     ],
+     [
+      "tengah",
+      "tengah",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ]
+    ]
+   },
+   "2": {
+    "id": "Baru habis kelas. Tadi ceramah tentang apa?",
+    "ko": "수업이 막 끝났어. 오늘 강연은 무슨 내용이었어?",
+    "rd": "바루 하비스 끌라스. 따디 쯔라마흐 뜬땅 아빠?",
+    "lemmas": [
+     [
+      "Baru",
+      "baru",
+      ""
+     ],
+     [
+      "habis",
+      "habis",
+      ""
+     ],
+     [
+      "kelas",
+      "kelas",
+      ""
+     ],
+     [
+      "Tadi",
+      "tadi",
+      ""
+     ],
+     [
+      "ceramah",
+      "ceramah",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

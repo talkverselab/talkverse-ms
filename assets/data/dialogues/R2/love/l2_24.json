@@ -423,5 +423,22 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 의 SNS 에 뜬 낯선 사람 사진 때문에 묻는 채팅",
+  "turns": {
+   "1": {
+    "id": "Nadia, gambar yang awak pos tadi tu siapa?",
+    "ko": "Nadia, 아까 올린 사진 속 그 사람 누구야?",
+    "rd": "나디아, 감바르 양 아왁 뽀스 따디 뚜 시아빠?"
+   }
+  }
+ }
 }

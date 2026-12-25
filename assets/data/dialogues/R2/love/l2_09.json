@@ -254,41 +254,31 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Ish, bodoh! Aku benci muka aku bila menangis.",
-   "rd": "이스흐, 보도흐! 아꾸 븐찌 무까 아꾸 빌라 므낭이스.",
-   "ko": "어휴, 바보! 난 우는 내 얼굴 진짜 싫단 말이야.",
+   "id": "Ish, awak ni! Aku tak suka muka aku bila menangis.",
+   "rd": "이스흐, 아왁 니! 아꾸 딱 수까 무까 아꾸 빌라 므낭이스.",
+   "ko": "어휴, 너도 참! 난 우는 내 얼굴 싫단 말이야.",
    "tags": [],
    "emotion": "flustered",
    "lemmas": [
     [
-     "Ish",
-     "ish",
-     ""
-    ],
-    [
-     "bodoh",
-     "bodoh",
-     ""
-    ],
-    [
-     "benci",
-     "benci",
-     ""
+     "suka",
+     "suka",
+     "좋아하다"
     ],
     [
      "muka",
      "muka",
-     ""
+     "얼굴"
     ],
     [
      "bila",
      "bila",
-     ""
+     "~할 때"
     ],
     [
      "menangis",
-     "menangis",
-     ""
+     "tangis",
+     "울다"
     ]
    ]
   },
@@ -448,5 +438,20 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Amir 와 영화를 보고 나와서 나누는 대화",
+  "turns": {
+   "6": {
+    "ko": "네가 우는 게 귀여워서 집중이 안 됐어."
+   }
+  }
+ }
 }

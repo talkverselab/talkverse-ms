@@ -3,9 +3,9 @@
  "id": "r1_travel_a3",
  "island": "travel",
  "kind": "short",
- "title": "지름길",
+ "title": "맛있는 지름길",
  "emoji": "🛵",
- "scene": "늦어서 Pak Cik Hamid 의 오토바이 택시를 탔는데 지름길이 이상하다",
+ "scene": "늦어서 Pak Cik Hamid 의 택시를 탔는데 지름길 끝에 단골 식당이 나온다",
  "speakers": {
   "A": "{name}",
   "B": "Pak Cik Hamid"
@@ -21,9 +21,10 @@
   "travel"
  ],
  "expressions": [
-  "terlambat",
-  "Pegang kuat",
-  "singgah dulu",
+  "lambat sangat",
+  "Pakai tali pinggang keledar",
+  "Singgah dulu",
+  "Tak sempat",
   "masih ada"
  ],
  "region": "R1",
@@ -59,27 +60,37 @@
   {
    "num": 2,
    "speaker": "B",
-   "id": "Okey! Pegang kuat-kuat lah!",
-   "rd": "오께이! 쁘강 꾸앗-꾸앗 라흐!",
-   "ko": "알았어! 꽉 잡아!",
-   "note": "dengan = ~하게·~와",
+   "id": "Okey! Pakai tali pinggang keledar!",
+   "rd": "오께이! 빠까이 딸리 삥강 끌르다르!",
+   "ko": "알았어! 안전벨트 매!",
+   "note": "tali pinggang keledar = 안전벨트",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a3_1.jpg",
    "lemmas": [
     [
      "Okey",
      "okey",
-     ""
+     "알았어"
     ],
     [
-     "Pegang",
-     "pegang",
-     ""
+     "Pakai",
+     "pakai",
+     "매다, 착용하다"
     ],
     [
-     "kuat-kuat",
-     "kuat",
-     ""
+     "tali",
+     "tali",
+     "끈"
+    ],
+    [
+     "pinggang",
+     "pinggang",
+     "허리"
+    ],
+    [
+     "keledar",
+     "keledar",
+     "안전(장비)"
     ]
    ],
    "emotion": "excited"
@@ -87,27 +98,27 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Pak Cik, kenapa kita masuk lorong?",
-   "rd": "빡 찍, 끄나빠 끼따 마숙 로롱?",
-   "ko": "아저씨, 왜 골목으로 들어가요?",
-   "note": "kenapa = 왜",
+   "id": "Pak Cik, kenapa kita belok sini?",
+   "rd": "빡 찍, 끄나빠 끼따 블록 시니?",
+   "ko": "아저씨, 왜 여기서 꺾어요?",
+   "note": "kenapa = 왜, belok = 꺾다",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a3_2.jpg",
    "lemmas": [
     [
      "kenapa",
      "kenapa",
-     ""
+     "왜"
     ],
     [
-     "masuk",
-     "masuk",
-     ""
+     "belok",
+     "belok",
+     "꺾다"
     ],
     [
-     "lorong",
-     "lorong",
-     ""
+     "sini",
+     "sini",
+     "여기"
     ]
    ],
    "emotion": "worried"
@@ -148,17 +159,22 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Pak Cik, ni rumah pak cik ke?",
-   "rd": "빡 찍, 니 루마흐 빡 찍 끄?",
-   "ko": "아저씨, 여기 아저씨 집이에요?",
-   "note": "",
+   "id": "Pak Cik, ni kedai makan, kan?",
+   "rd": "빡 찍, 니 끄다이 마깐, 깐?",
+   "ko": "아저씨, 여기 식당이잖아요?",
+   "note": "kedai makan = 식당",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a3_3.jpg",
    "lemmas": [
     [
-     "rumah",
-     "rumah",
-     ""
+     "kedai",
+     "kedai",
+     "가게"
+    ],
+    [
+     "makan",
+     "makan",
+     "먹다"
     ]
    ],
    "emotion": "confused"
@@ -166,32 +182,47 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Ya! Rumah pak cik! Singgahlah, isteri masak banyak!",
-   "rd": "야! 루마흐 빡 찍! 싱가흐라흐, 이스뜨리 마삭 바냑!",
-   "ko": "응! 우리 집이야! 들렀다 가, 아내가 요리 잔뜩 했어!",
-   "note": "singgah = 들르다",
+   "id": "Ya! Kedai kegemaran pak cik! Singgah dulu, nasi lemaknya sedap!",
+   "rd": "야! 끄다이 끄그마란 빡 찍! 싱가흐 둘루, 나시 르막냐 스답!",
+   "ko": "응! 아저씨 단골집이야! 들렀다 가, 나시르막이 맛있어!",
+   "note": "singgah = 들르다, kegemaran = 아주 좋아하는 것",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a3_3.jpg",
    "lemmas": [
     [
-     "Rumah",
-     "rumah",
-     ""
+     "Kedai",
+     "kedai",
+     "가게"
     ],
     [
-     "isteri",
-     "isteri",
-     ""
+     "kegemaran",
+     "gemar",
+     "좋아하는 것"
     ],
     [
-     "masak",
-     "masak",
-     ""
+     "Singgah",
+     "singgah",
+     "들르다"
     ],
     [
-     "banyak",
-     "banyak",
-     ""
+     "dulu",
+     "dulu",
+     "먼저"
+    ],
+    [
+     "nasi",
+     "nasi",
+     "밥"
+    ],
+    [
+     "lemaknya",
+     "lemak",
+     "기름진, 고소한"
+    ],
+    [
+     "sedap",
+     "sedap",
+     "맛있다"
     ]
    ],
    "emotion": "excited"
@@ -199,22 +230,27 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Pak Cik! Tren saya macam mana?",
-   "rd": "빡 찍! 뜨른 사야 마짬 마나?",
-   "ko": "아저씨! 제 기차는요?",
-   "note": "macam mana = 어떻게",
+   "id": "Tak sempat, Pak Cik! Tren saya macam mana?",
+   "rd": "딱 슴빳, 빡 찍! 뜨른 사야 마짬 마나?",
+   "ko": "시간 없어요, 아저씨! 제 기차는요?",
+   "note": "tak sempat = 시간이 안 되다, macam mana = 어떻게",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a3_4.jpg",
    "lemmas": [
     [
+     "sempat",
+     "sempat",
+     "시간이 되다"
+    ],
+    [
      "Tren",
      "tren",
-     ""
+     "기차"
     ],
     [
      "mana",
      "mana",
-     ""
+     "어느(macam mana = 어떻게)"
     ]
    ],
    "emotion": "panicked"
@@ -222,37 +258,57 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Makan dulu lah, tren masih ada!",
-   "rd": "마깐 둘루 라흐, 뜨른 마시흐 아다!",
-   "ko": "밥부터 먹어, 기차는 아직 있어!",
-   "note": "masih = 아직",
+   "id": "Okey, jalan! Tren masih ada, nasi lemak yang cepat habis!",
+   "rd": "오께이, 잘란! 뜨른 마시흐 아다, 나시 르막 양 쯔빳 하비스!",
+   "ko": "알았어, 출발! 기차는 아직 있어, 빨리 떨어지는 건 나시르막이지!",
+   "note": "masih = 아직, habis = 다 떨어지다",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a3_4.jpg",
    "lemmas": [
     [
-     "Makan",
-     "makan",
-     ""
+     "Okey",
+     "okey",
+     "알았어"
     ],
     [
-     "dulu",
-     "dulu",
-     ""
+     "jalan",
+     "jalan",
+     "출발하다"
     ],
     [
+     "Tren",
      "tren",
-     "tren",
-     ""
+     "기차"
     ],
     [
      "masih",
      "masih",
-     ""
+     "아직"
     ],
     [
      "ada",
      "ada",
-     ""
+     "있다"
+    ],
+    [
+     "nasi",
+     "nasi",
+     "밥"
+    ],
+    [
+     "lemak",
+     "lemak",
+     "기름진, 고소한"
+    ],
+    [
+     "cepat",
+     "cepat",
+     "빨리"
+    ],
+    [
+     "habis",
+     "habis",
+     "다 떨어지다"
     ]
    ],
    "emotion": "cheerful"

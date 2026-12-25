@@ -241,5 +241,16 @@
    "emotion": "teasing"
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Amir"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "단골 카페. Amir 가 먼저 「애인 있어?」 하고 묻더니 말이 꼬인다",
+  "turns": {}
+ }
 }
