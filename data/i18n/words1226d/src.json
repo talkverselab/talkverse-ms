@@ -1,0 +1,128 @@
+[
+ {
+  "i": 0,
+  "ko": "촘촘하다·가깝다·꽉",
+  "id": "rapat",
+  "where": "word gloss",
+  "sense": "close together, dense; tightly (tutup rapat = shut tight). NOT meeting"
+ },
+ {
+  "i": 1,
+  "ko": "떨어져 나오다·빠지다",
+  "id": "tanggal",
+  "where": "word gloss",
+  "sense": "(of a tooth, button, clothes) to come off, fall out. NOT date"
+ },
+ {
+  "i": 2,
+  "ko": "방해하다·귀찮게 하다·엉망이다",
+  "id": "kacau",
+  "where": "word gloss",
+  "sense": "Malaysian: to disturb, bother, pester; also messy, chaotic"
+ },
+ {
+  "i": 3,
+  "ko": "초대하다·마중 가다",
+  "id": "jemput",
+  "where": "word gloss",
+  "sense": "to invite; to pick someone up"
+ },
+ {
+  "i": 4,
+  "ko": "패거리(입말)",
+  "id": "gang",
+  "where": "word gloss",
+  "sense": "gang, bunch of people (colloquial loan from English). NOT alley"
+ },
+ {
+  "i": 5,
+  "ko": "천천히(perlahan-lahan)",
+  "id": "lahan",
+  "where": "word gloss",
+  "sense": "slowly; the word only appears as part of \"perlahan-lahan\""
+ },
+ {
+  "i": 6,
+  "ko": "전시하다·내보이다",
+  "id": "pamer",
+  "where": "word gloss",
+  "sense": "to exhibit, put on display"
+ },
+ {
+  "i": 7,
+  "ko": "청혼하다",
+  "id": "lamar",
+  "where": "word gloss",
+  "sense": "to propose marriage"
+ },
+ {
+  "i": 8,
+  "ko": "중독되다·조르다",
+  "id": "tagih",
+  "where": "word gloss",
+  "sense": "to be addicted, crave; to press for something owed or promised"
+ },
+ {
+  "i": 9,
+  "ko": "유리(깨지는 것)",
+  "id": "kaca",
+  "where": "word gloss",
+  "sense": "glass (the material)"
+ },
+ {
+  "i": 10,
+  "ko": "침입하다·함부로 굴다",
+  "id": "ceroboh",
+  "where": "word gloss",
+  "sense": "to trespass, intrude; to act rudely. NOT careless"
+ },
+ {
+  "i": 11,
+  "ko": "특별한·전용의",
+  "id": "khas",
+  "where": "word gloss",
+  "sense": "special; reserved for a particular use"
+ },
+ {
+  "i": 12,
+  "ko": "분명하다·현실의",
+  "id": "nyata",
+  "where": "word gloss",
+  "sense": "clear, evident; real"
+ },
+ {
+  "i": 13,
+  "ko": "능력·수단",
+  "id": "upaya",
+  "where": "word gloss",
+  "sense": "ability, capacity, means. NOT effort"
+ },
+ {
+  "i": 14,
+  "ko": "도시·성(요새)",
+  "id": "kota",
+  "where": "word gloss",
+  "sense": "city; also fort, fortified town"
+ },
+ {
+  "i": 15,
+  "ko": "평화롭다·안전하다",
+  "id": "aman",
+  "where": "word gloss",
+  "sense": "peaceful; safe"
+ },
+ {
+  "i": 16,
+  "ko": "생각하다(보통 fikir)",
+  "id": "pikir",
+  "where": "word gloss",
+  "sense": "to think (usual Malay spelling: fikir)"
+ },
+ {
+  "i": 17,
+  "ko": "이해하다(보통 faham)",
+  "id": "paham",
+  "where": "word gloss",
+  "sense": "to understand (usual Malay spelling: faham)"
+ }
+]

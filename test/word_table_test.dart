@@ -13,7 +13,7 @@ void main() {
   final shown = {for (final r in rows) if (r[7] != 'hidden') '${r[1]}': '${r[6]}'};
 
   test('거친 말은 단어 카드에 없다', () {
-    const rough = {'jahanam', 'bedebah', 'bangsat', 'jalang', 'lacur', 'rogol', 'seks'};
+    const rough = {'jahanam', 'bedebah', 'bangsat', 'jalang', 'lacur', 'rogol', 'seks', 'sial', 'celaka'};
     expect(shown.keys.toSet().intersection(rough), isEmpty);
   });
 
@@ -37,5 +37,13 @@ void main() {
     expect(en[shown['tangki']], contains('storage'));
     expect(en[shown['mimpi']], contains('sleep'));
     expect(en['(일이) 일어나다'], contains('to happen'));
+  });
+
+  test('인도네시아식 뜻이 아니라 말레이시아 뜻이다', () {
+    const indo = {'rapat': '회의', 'tanggal': '날짜', 'gang': '골목', 'khas': '특유의', 'kaca': '거울', 'pamer': '자랑', 'lamar': '지원', 'upaya': '노력', 'ceroboh': '경솔'};
+    for (final e in indo.entries) {
+      expect(shown[e.key], isNot(contains(e.value)), reason: e.key);
+    }
+    expect(shown['jemput'], startsWith('초대하다'));
   });
 }
