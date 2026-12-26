@@ -45,5 +45,7 @@ void main() {
       expect(shown[e.key], isNot(contains(e.value)), reason: e.key);
     }
     expect(shown['jemput'], startsWith('초대하다'));
+    expect(shown['tahi'], '점(tahi lalat)');
+    expect(shown['aji'], startsWith('하지('));
   });
 }

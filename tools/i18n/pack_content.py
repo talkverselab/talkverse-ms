@@ -36,7 +36,7 @@ def main():
         s, t, cw, empty, han, ph, todo = {}, {}, {}, 0, 0, 0, 0
         # 묶음 = 뜻풀이 조각들 + 필수 회화(data/i18n/tv/src.json ↔ tv/out/<코드>.json, 12-25) + 문화 점검·상대역 판(data/i18n/edit1225, 같은 꼴) + 고친 낱말 뜻(words1226 · 가른 뜻 words1226b · 이름 든 문장 names1226 · 굳은 말 words1226c)
         pairs = [(json.loads(c.read_text(encoding='utf-8')), d / c.name) for c in sorted((ROOT / 'data/i18n/content_chunks').glob('*.json'))]
-        for x in ('tv', 'edit1225', 'words1226', 'words1226b', 'names1226', 'words1226c', 'notes1226', 'words1226d'):
+        for x in ('tv', 'edit1225', 'words1226', 'words1226b', 'names1226', 'words1226c', 'notes1226', 'words1226d', 'words1226e'):
             tv = ROOT / f'data/i18n/{x}/src.json'
             if tv.exists():
                 pairs.append((json.loads(tv.read_text(encoding='utf-8')), ROOT / f'data/i18n/{x}/out' / f'{d.name}.json'))
