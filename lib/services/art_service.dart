@@ -22,27 +22,33 @@ Widget artImage(String url, {BoxFit fit = BoxFit.contain, required Widget Functi
     ? Image.asset(assetPath(url), fit: BoxFit.cover, errorBuilder: (_, _, _) => fallback())
     : Image(image: artProvider(url), fit: url.contains('/scene/') ? BoxFit.cover : fit, errorBuilder: (_, _, _) => fallback()); // 기기에 받아 둔 그림 우선(ContentSync, 2026-11-04)
 
-/// 턴의 `art`(앱 에셋 경로) → 실제로 보여 줄 컷. 그림 저장소에 올라온 컷을 먼저 쓰고(2026-11-05), 없거나 오프라인 첫 실행이면 앱에 넣어 둔 컷.
-/// 프로필 성별이 여자면 여자판(`<편id>_f`)을 먼저, 없으면 기본 컷 — 일본어앱과 같은 규칙.
+/// 대사 [turnNum](1부터)에 보일 컷 번호 — 대사 [total] 줄을 컷 [cuts] 장으로 고르게 나눈다(vi·fr 와 같은 규칙, 2026-12-26).
+/// 두 줄에 한 컷씩 넘기면 9줄이 넘는 편은 그림이 대사보다 앞서간다. 8줄·4컷은 두 줄에 한 컷 그대로.
+int cutNo(int turnNum, int total, int cuts) => ((turnNum - 1) * cuts ~/ total + 1).clamp(1, cuts);
+
+/// 대사에 보일 장면 컷. 그림 저장소에 올라온 컷을 먼저 쓰고(턴에 `art` 가 없어도), 없거나 오프라인 첫 실행이면 앱에 넣어 둔 컷([art]).
+/// 프로필 성별이 여자면 여자판(`<편id>_f`)을 먼저(컷 수도 여자판으로 센다), 없으면 기본 컷. 아무 그림도 없으면 null.
 Set<String>? _assetSet;
-Future<String> sceneVariant(String path) async {
-  final m = RegExp(r'^assets/images/scenes/(.+)_(\d+)\.(jpg|webp|png)$').firstMatch(path);
-  if (m == null) return path;
-  final ep = m[1]!, n = int.parse(m[2]!);
+Future<String?> sceneFor(String ep, int turnNum, int total, {String? art}) async {
   final sync = ContentSync.instance;
   String? server(String id) {
-    final k = sync.sceneIndex[id]?[n];
-    return k == null ? null : '${sync.base}/$k';
+    final cuts = sync.sceneIndex[id];
+    if (cuts == null || cuts.isEmpty) return null;
+    final n = cutNo(turnNum, total, cuts.keys.reduce((a, b) => a > b ? a : b));
+    return '${sync.base}/${cuts[n] ?? cuts[cuts.keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)]}'; // 빠진 컷은 가장 가까운 컷
   }
 
   if (LearnerPrefs.isFemale) {
     final f = server('${ep}_f');
     if (f != null) return f;
-    _assetSet ??= (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets().map(stripAssetPrefix).toSet();
-    final local = 'assets/images/scenes/${ep}_f_$n.${m[3]}';
-    if (_assetSet!.contains(local)) return local;
+    final m = art == null ? null : RegExp(r'^assets/images/scenes/(.+)_(\d+)\.(jpg|webp|png)$').firstMatch(art);
+    if (m != null) {
+      _assetSet ??= (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets().map(stripAssetPrefix).toSet();
+      final local = 'assets/images/scenes/${m[1]}_f_${m[2]}.${m[3]}';
+      if (_assetSet!.contains(local)) return local;
+    }
   }
-  return server(ep) ?? path;
+  return server(ep) ?? art;
 }
 
 class ArtService {

@@ -462,7 +462,8 @@ class SceneCut extends StatelessWidget {
   const SceneCut({super.key, required this.dialogue, required this.turn, this.bubble = false});
 
   Future<_ArtPick?> _pick() async {
-    if (turn.art != null) return _ArtPick(await sceneVariant(turn.art!), null);
+    final scene = await sceneFor(dialogue.id, turn.num, dialogue.turns.length, art: turn.art);
+    if (scene != null) return _ArtPick(scene, null);
     for (final w in turn.pictureWords) {
       final u = await ArtService.instance.urlFor(w);
       if (u != null) return _ArtPick(u, w);

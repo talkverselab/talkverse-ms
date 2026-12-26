@@ -17,7 +17,7 @@ import '../core/prefs.dart';
 /// - 파일은 앱 지원 폴더 `art/<키>` 에 두고, 색인 `art/index.json`(키 → v) 으로 관리한다.
 /// - 회화 음성(mp4, `/art/ms/audio/manifest`)도 같은 목록·버전에 들어가 같은 폴더에 받는다(2026-11-07, 일본어앱과 같음). 재생은 `DialogueAudio`.
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
-/// - 장면 컷은 그림 저장소에 있고(2026-11-05) `sceneVariant` 가 [sceneIndex] 로 찾는다. 앱에 넣어 둔 `assets/images/scenes/` 는 오프라인 첫 실행용 예비.
+/// - 장면 컷은 그림 저장소에 있고(2026-11-05) `sceneFor` 가 [sceneIndex] 로 찾는다. 앱에 넣어 둔 `assets/images/scenes/` 는 오프라인 첫 실행용 예비.
 /// - 회화·단어 DB 버전은 번들 `assets/data/version.json` 의 `db` 번호(SeedLoader 가 비교).
 class SyncProgress {
   final String phase; // idle | manifest | download | done | offline

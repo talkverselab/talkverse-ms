@@ -118,7 +118,8 @@ class _CardArt extends StatelessWidget {
   const _CardArt({super.key, required this.d, required this.t});
 
   Future<String?> _url() async {
-    if (t.art != null) return sceneVariant(t.art!);
+    final scene = await sceneFor(d.id, t.num, d.turns.length, art: t.art);
+    if (scene != null) return scene;
     for (final w in t.pictureWords) {
       final u = await ArtService.instance.urlFor(w);
       if (u != null) return u;

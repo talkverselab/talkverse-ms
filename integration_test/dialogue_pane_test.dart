@@ -33,7 +33,7 @@ void main() {
     await embedInit(standalone: true); // 단독 앱과 같은 초기화(lib/embed.dart)
     await startupDone;
     await ContentSync.instance.init(large: true); // 저장소 장면 컷 쓰는지 확인
-    print('SCENE_URL:${await sceneVariant('assets/images/scenes/r1_friends_a1_1.jpg')}');
+    print('SCENE_URL:${await sceneFor('r1_friends_a1', 1, 8, art: 'assets/images/scenes/r1_friends_a1_1.jpg')}');
     await t.pumpWidget(embedApp());
     await wait(t, 1500);
     await shot(t, '01_home_wide');
