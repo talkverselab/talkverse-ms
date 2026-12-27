@@ -74,7 +74,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_1.jpg"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "bangun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_1.jpg"
   },
   {
    "num": 3,
@@ -141,7 +143,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_1.jpg"
   },
   {
    "num": 4,
@@ -172,7 +175,8 @@
      "masa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_2.jpg"
   },
   {
    "num": 5,
@@ -208,7 +212,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_2.jpg"
   },
   {
    "num": 6,
@@ -234,7 +239,8 @@
      "bukan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_2.jpg"
   },
   {
    "num": 7,
@@ -270,7 +276,8 @@
      "masa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_3.jpg"
   },
   {
    "num": 8,
@@ -306,7 +313,8 @@
      "belah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_3.jpg"
   },
   {
    "num": 9,
@@ -327,7 +335,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_3.jpg"
   },
   {
    "num": 10,
@@ -363,7 +372,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_4.jpg"
   },
   {
    "num": 11,
@@ -389,7 +399,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_4.jpg"
   },
   {
    "num": 12,
@@ -425,7 +436,8 @@
      "satu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_28_4.jpg"
   }
  ],
  "written_by": "c",
@@ -442,7 +454,41 @@
    "1": {
     "id": "Nadia, awak belum tidur ke? Kat sana kan tengah malam.",
     "ko": "Nadia, 아직 안 잤어? 거긴 한밤중이잖아.",
-    "rd": "나디아, 아왁 블룸 띠두르 끄? 깟 사나 깐 뜽아흐 말람."
+    "rd": "나디아, 아왁 블룸 띠두르 끄? 깟 사나 깐 뜽아흐 말람.",
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

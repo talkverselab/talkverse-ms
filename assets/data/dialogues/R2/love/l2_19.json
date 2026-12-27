@@ -465,43 +465,43 @@
     "id": "Hafiz, aku... nak minta izin cakap sesuatu, boleh?",
     "ko": "Hafiz, 나... 뭐 하나 말해도 될까?",
     "rd": "하피즈, 아꾸... 낙 민따 이진 짜깝 스수아뚜, 볼레흐?",
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_1.jpg"
    },
    "11": {
     "id": "Jangan rakam! Aku suka kamu, Hafiz. Kamu.",
     "ko": "녹음하지 마! 나 너 좋아해, Hafiz. 너.",
     "rd": "장안 라깜! 아꾸 수까 까무, 하피즈. 까무.",
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_4.jpg"
    },
    "2": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_1.jpg"
    },
    "3": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_1.jpg"
    },
    "4": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_2.jpg"
    },
    "5": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_2.jpg"
    },
    "6": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_2.jpg"
    },
    "7": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_3.jpg"
    },
    "8": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_3.jpg"
    },
    "9": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_3.jpg"
    },
    "10": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_4.jpg"
    },
    "12": {
-    "art": null
+    "art": "assets/images/scenes/l2_19_swap_4.jpg"
    }
   }
  }

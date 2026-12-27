@@ -74,7 +74,8 @@
      "best",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_1.jpg"
   },
   {
    "num": 2,
@@ -110,7 +111,8 @@
      "pisah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_1.jpg"
   },
   {
    "num": 3,
@@ -141,7 +143,8 @@
      "motosikal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_1.jpg"
   },
   {
    "num": 4,
@@ -172,7 +175,8 @@
      "kasih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_2.jpg"
   },
   {
    "num": 5,
@@ -198,7 +202,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_2.jpg"
   },
   {
    "num": 6,
@@ -229,7 +234,8 @@
      "selesa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_2.jpg"
   },
   {
    "num": 7,
@@ -260,7 +266,8 @@
      "tingkah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_3.jpg"
   },
   {
    "num": 8,
@@ -291,7 +298,8 @@
      "cuba",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_3.jpg"
   },
   {
    "num": 9,
@@ -317,7 +325,8 @@
      "pergi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_3.jpg"
   },
   {
    "num": 10,
@@ -343,7 +352,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_4.jpg"
   },
   {
    "num": 11,
@@ -374,7 +384,8 @@
      "pegang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_4.jpg"
   },
   {
    "num": 12,
@@ -400,7 +411,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_08_4.jpg"
   }
  ],
  "written_by": "c",
@@ -417,12 +429,44 @@
    "4": {
     "id": "Aduh, hampir kena. Terima kasih, Nadia.",
     "ko": "아이고, 부딪힐 뻔했네. 고마워, Nadia.",
-    "rd": "아두흐, 함삐르 끄나. 뜨리마 까시흐, 나디아."
+    "rd": "아두흐, 함삐르 끄나. 뜨리마 까시흐, 나디아.",
+    "art": null
    },
    "10": {
     "id": "Nadia, yang awak pegang tu tangan aku, tau.",
     "ko": "Nadia, 지금 네가 잡은 거 내 손이야.",
-    "rd": "나디아, 양 아왁 쁘강 뚜 땅안 아꾸, 따우."
+    "rd": "나디아, 양 아왁 쁘강 뚜 땅안 아꾸, 따우.",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }
