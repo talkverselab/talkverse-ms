@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Text;
@@ -137,7 +138,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in SenseCourse.levels(d)) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${sensePos(d, lv)}  ${tr(lv['title'] as String)}',
+        child: Text('${sensePos(d, lv)}  ${UiLang.tr('${lv['title']}')}', // 머리를 붙여 그리면 번역을 못 찾는다(uk 12-10 영어 화면)
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -176,12 +177,13 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
-                  ConstrainedBox(
-                    constraints: const BoxConstraints(minWidth: 44),
-                    child: Padding(
-                      padding: const EdgeInsets.only(right: 8),
-                      child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                          softWrap: false, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                  SizedBox(
+                    width: 44,
+                    child: FittedBox( // 영어 「Session 1」·「Reference」가 44폭에서 두 줄로 끊겼다(12-10 영어 화면)
+                      fit: BoxFit.scaleDown,
+                      alignment: Alignment.centerLeft,
+                      child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]), maxLines: 1,
+                          style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
                     ),
                   ),
                   Expanded(
@@ -272,7 +274,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${_data == null ? senseLabel('${lv['id']}') : sensePos(_data!, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${tr(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
+        title: Text('${_data == null ? senseLabel('${lv['id']}') : sensePos(_data!, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${UiLang.tr('${ls['title']}')}', overflow: TextOverflow.ellipsis),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
@@ -314,7 +316,7 @@ class _Point extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(8)),
-          child: Text('💡 ${tr(point['tip'] as String)}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
+          child: Text('💡 ${UiLang.tr('${point['tip'] ?? ''}')}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
         ),
         const SizedBox(height: 6),
         for (final s in sentences)
@@ -344,7 +346,7 @@ class _Point extends StatelessWidget {
 }
 
 /// 「외울 대화」 회차 — 영상 → 안내 한 줄 → 문장만(규칙 설명은 아래 각주에만).
-/// 문장 표시 `{글자|번호}` = 견줄 자리. 같은 번호는 말레이어·한국어에서 같은 색(일본어앱과 같은 규칙).
+/// 문장 표시 `{글자|번호}` = 견줄 자리. 같은 번호는 배우는 말·한국어에서 같은 색(일본어앱과 같은 규칙).
 const _kMarkColors = [
   Color(0xFFD83A3A), Color(0xFF2F6FDB), Color(0xFF1E9E5A), Color(0xFFE08A00), Color(0xFF8E44AD),
   Color(0xFF00897B), Color(0xFFC2185B), Color(0xFF5D4037), Color(0xFF3949AB), Color(0xFF7CB342),
@@ -388,7 +390,7 @@ class _Memorize extends StatelessWidget {
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${tr('${lesson['note'] ?? ''}')}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
+        child: Text('💡 ${UiLang.tr('${lesson['note'] ?? ''}')}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -439,13 +441,13 @@ class _Memorize extends StatelessWidget {
   }
 }
 
-/// 서버의 정해진 자리(`video/ms/sense_L<급>.mp4`)에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
+/// 서버의 정해진 자리(`video/<코드>/sense_L<급>.mp4`)에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
 class ServerLessonVideo extends StatefulWidget {
   final String lessonId; // 'L3-talk'
   final String video; // 원고의 video — 서버 파일 이름 또는 전체 주소(비면 id 에서)
   const ServerLessonVideo({super.key, required this.lessonId, this.video = ''});
 
-  static const root = 'https://auth.talkverse.uk/art/video/ms/';
+  static const root = 'https://auth.talkverse.uk/art/video/${Lang.code}/';
 
   /// 테스트에서 갈아 끼우는 확인 함수 — 주소를 주면 (있음, 지문).
   static Future<(bool, String)> Function(String url) probe = _head;
@@ -490,18 +492,11 @@ class _ServerLessonVideoState extends State<ServerLessonVideo> {
   Widget build(BuildContext context) {
     final url = _url;
     if (url == null) return const SizedBox.shrink();
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 12),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        LessonVideo(url: url),
-        // 영상 자막은 한국어로 박혀 있다 — 다른 화면 언어에서는 한 줄 알림(uk EN_SCREEN_CHECK 12-10, it 방식)
-        if (UiLang.code != 'ko')
-          Padding(
-            padding: const EdgeInsets.only(top: 6),
-            child: Text(tr('영상 자막은 한국어예요'), style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
-          ),
-      ]),
-    );
+    return Padding(padding: const EdgeInsets.only(bottom: 12), child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      LessonVideo(url: url),
+      // 영상은 한국어판뿐 — 다른 화면 언어에서는 한 줄로 알린다(uk 12-10, it 본보기)
+      if (UiLang.code != 'ko') Padding(padding: const EdgeInsets.only(top: 4), child: Text(UiLang.tr('영상은 한국어로 나옵니다'), style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight))),
+    ]));
   }
 }
 
@@ -513,7 +508,7 @@ class LessonVideo extends StatefulWidget {
   State<LessonVideo> createState() => _LessonVideoState();
 }
 
-class _LessonVideoState extends State<LessonVideo> {
+class _LessonVideoState extends State<LessonVideo> with WidgetsBindingObserver {
   VideoPlayerController? _c;
   bool _failed = false;
 
@@ -521,6 +516,7 @@ class _LessonVideoState extends State<LessonVideo> {
   void initState() {
     super.initState();
     if (widget.url.isEmpty) return;
+    WidgetsBinding.instance.addObserver(this);
     final c = VideoPlayerController.networkUrl(Uri.parse(widget.url));
     _c = c;
     c.initialize().then((_) {
@@ -534,8 +530,15 @@ class _LessonVideoState extends State<LessonVideo> {
     });
   }
 
+  // 앱이 뒤로 가면 영상을 멈춘다(외부 리뷰 12-13)
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused || state == AppLifecycleState.hidden) _c?.pause();
+  }
+
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _c?.dispose();
     super.dispose();
   }

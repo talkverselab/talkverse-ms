@@ -84,7 +84,8 @@
      "keluar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_1.jpg"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "bila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_1.jpg"
   },
   {
    "num": 3,
@@ -151,7 +153,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_1.jpg"
   },
   {
    "num": 4,
@@ -182,7 +185,8 @@
      "nampaknya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_1.jpg"
   },
   {
    "num": 5,
@@ -203,7 +207,8 @@
      "bocor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_2.jpg"
   },
   {
    "num": 6,
@@ -244,7 +249,8 @@
      "lengkap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_2.jpg"
   },
   {
    "num": 7,
@@ -275,7 +281,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_2.jpg"
   },
   {
    "num": 8,
@@ -306,7 +313,8 @@
      "tugas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_2.jpg"
   },
   {
    "num": 9,
@@ -332,7 +340,8 @@
      "teruk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_3.jpg"
   },
   {
    "num": 10,
@@ -373,7 +382,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_3.jpg"
   },
   {
    "num": 11,
@@ -409,7 +419,8 @@
      "bising",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_3.jpg"
   },
   {
    "num": 12,
@@ -440,7 +451,8 @@
      "injap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_3.jpg"
   },
   {
    "num": 13,
@@ -461,7 +473,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_4.jpg"
   },
   {
    "num": 14,
@@ -502,7 +515,8 @@
      "kecil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_4.jpg"
   },
   {
    "num": 15,
@@ -528,7 +542,8 @@
      "teladan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_4.jpg"
   },
   {
    "num": 16,
@@ -569,7 +584,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_38_4.jpg"
   }
  ],
  "written_by": "c"

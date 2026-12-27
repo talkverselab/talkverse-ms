@@ -48,7 +48,8 @@
      "pedas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a1_1.jpg"
   },
   {
    "num": 2,
@@ -67,7 +68,8 @@
      "sedikit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a1_1.jpg"
   },
   {
    "num": 3,
@@ -89,7 +91,8 @@
      "cuba",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a1_2.jpg"
   },
   {
    "num": 4,
@@ -111,7 +114,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a1_2.jpg"
   },
   {
    "num": 5,
@@ -130,7 +134,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a1_3.jpg"
   },
   {
    "num": 6,
@@ -147,7 +152,8 @@
      "air",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a1_4.jpg"
   }
  ],
  "written_by": "x"

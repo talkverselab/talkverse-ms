@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -7,7 +8,7 @@ import '../data/repositories/variant_repository.dart';
 import '../services/tts_service.dart';
 import '../widgets/indo_decor.dart';
 
-/// 말레이어 ↔ 말레이어 차이 — zh 의 north/south dialect 비교에 대응.
+/// 인도네시아어 ↔ 말레이어 차이 — zh 의 north/south dialect 비교에 대응.
 class VariantsScreen extends StatefulWidget {
   const VariantsScreen({super.key});
 
@@ -50,7 +51,7 @@ class _VariantsScreenState extends State<VariantsScreen> {
     final list = _cat == '전체' ? repo.all : repo.byCategory(_cat);
     return Scaffold(
       backgroundColor: AppColors.gading,
-      appBar: AppBar(title: const Text('ID ↔ MS · 변이')),
+      appBar: AppBar(title: const Text('${Lang.variantTitle} · 변이')),
       body: !_loaded
           ? const Center(child: CircularProgressIndicator())
           : Column(
@@ -112,7 +113,7 @@ class _PairCard extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 4),
-            Text(pair.ko, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+            Text(glossTr(pair.id, pair.ko), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
             if (pair.note.isNotEmpty)
               Text(pair.note, style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
           ],

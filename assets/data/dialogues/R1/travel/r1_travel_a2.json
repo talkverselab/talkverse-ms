@@ -37,7 +37,6 @@
    "ko": "아, 비가 엄청 세게 오네!",
    "note": "aduh = 아이고",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a2_1.jpg",
    "lemmas": [
     [
      "hujan",
@@ -65,7 +64,6 @@
    "ko": "아저씨, 저 우산 놓고 왔어요.",
    "note": "payung = 우산",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a2_1.jpg",
    "lemmas": [
     [
      "lupa",
@@ -93,7 +91,6 @@
    "ko": "자, 이 아저씨 우산 가져가.",
    "note": "nah = 자(물건을 건넬 때), ambil = 가져가다",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a2_2.jpg",
    "lemmas": [
     [
      "ambil",
@@ -116,7 +113,6 @@
    "ko": "그럼 아저씨는 뭐 써요?",
    "note": "habis tu = 그럼, guna = 쓰다·사용하다",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a2_2.jpg",
    "lemmas": [
     [
      "Habis",
@@ -144,7 +140,6 @@
    "ko": "아저씨는 오리 같아서 젖는 거 익숙해! 헤헤.",
    "note": "basah = 젖다",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a2_3.jpg",
    "lemmas": [
     [
      "itik",
@@ -177,7 +172,6 @@
    "ko": "아저씨… 정말 고마워요.",
    "note": "",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a2_3.jpg",
    "lemmas": [
     [
      "terima",
@@ -205,7 +199,6 @@
    "ko": "됐어. 요금은 두 배야!",
    "note": "tak payah = 괜찮아·안 해도 돼",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a2_4.jpg",
    "lemmas": [
     [
      "payah",

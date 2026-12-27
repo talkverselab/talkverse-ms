@@ -89,7 +89,8 @@
      "nanti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_1.jpg"
   },
   {
    "num": 2,
@@ -120,7 +121,8 @@
      "lelaki",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_1.jpg"
   },
   {
    "num": 3,
@@ -166,7 +168,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_1.jpg"
   },
   {
    "num": 4,
@@ -212,7 +215,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 5,
@@ -253,7 +257,8 @@
      "pejabat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 6,
@@ -289,7 +294,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 7,
@@ -335,7 +341,8 @@
      "terima",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 8,
@@ -366,7 +373,8 @@
      "majlisnya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 9,
@@ -407,7 +415,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 10,
@@ -448,7 +457,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_3.jpg"
   },
   {
    "num": 11,
@@ -494,7 +504,8 @@
      "baru",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_3.jpg"
   },
   {
    "num": 12,
@@ -525,7 +536,8 @@
      "datang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_4.jpg"
   }
  ],
  "written_by": "c",
@@ -579,12 +591,14 @@
       "sangat",
       ""
      ]
-    ]
+    ],
+    "art": null
    },
    "4": {
     "id": "Memang biasanya lelaki yang luah perasaan kat perempuan. Dia suka siapa?",
     "ko": "하긴 보통은 남자가 여자한테 고백하지. 누굴 좋아하는데?",
-    "rd": "므망 비아사냐 를라끼 양 루아흐 쁘라사안 깟 쁘름뿌안. 디아 수까 시아빠?"
+    "rd": "므망 비아사냐 를라끼 양 루아흐 쁘라사안 깟 쁘름뿌안. 디아 수까 시아빠?",
+    "art": null
    },
    "5": {
     "id": "Rahsia. Yang pasti bukan perempuan cantik kat pejabat dia.",
@@ -621,7 +635,35 @@
       "pejabat",
       ""
      ]
-    ]
+    ],
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

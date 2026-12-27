@@ -121,7 +121,8 @@
      "cemburu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_29_2.jpg"
   },
   {
    "num": 4,
@@ -142,7 +143,8 @@
      "gambar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_29_2.jpg"
   },
   {
    "num": 5,
@@ -163,7 +165,8 @@
      "sepah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_29_3.jpg"
   },
   {
    "num": 6,
@@ -199,7 +202,8 @@
      "kamera",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_29_3.jpg"
   },
   {
    "num": 7,
@@ -235,7 +239,8 @@
      "cermin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_29_4.jpg"
   },
   {
    "num": 8,
@@ -256,7 +261,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_29_4.jpg"
   }
  ],
  "written_by": "c"

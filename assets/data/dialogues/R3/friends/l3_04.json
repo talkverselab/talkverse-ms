@@ -64,7 +64,8 @@
      "betul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "jumpa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_1.jpg"
   },
   {
    "num": 3,
@@ -136,7 +138,8 @@
      "atlet",
      "운동선수"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_1.jpg"
   },
   {
    "num": 4,
@@ -182,7 +185,8 @@
      "luar",
      "밖"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_1.jpg"
   },
   {
    "num": 5,
@@ -208,7 +212,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_2.jpg"
   },
   {
    "num": 6,
@@ -254,7 +259,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_2.jpg"
   },
   {
    "num": 7,
@@ -300,7 +306,8 @@
      "pucat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_2.jpg"
   },
   {
    "num": 8,
@@ -331,7 +338,8 @@
      "selancar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_2.jpg"
   },
   {
    "num": 9,
@@ -362,7 +370,8 @@
      "air",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_3.jpg"
   },
   {
    "num": 10,
@@ -408,7 +417,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_3.jpg"
   },
   {
    "num": 11,
@@ -449,7 +459,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_3.jpg"
   },
   {
    "num": 12,
@@ -495,7 +506,8 @@
      "capai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_3.jpg"
   },
   {
    "num": 13,
@@ -531,7 +543,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_4.jpg"
   },
   {
    "num": 14,
@@ -567,7 +580,8 @@
      "air",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_4.jpg"
   },
   {
    "num": 15,
@@ -598,7 +612,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_4.jpg"
   },
   {
    "num": 16,
@@ -624,7 +639,8 @@
      "lupa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_04_4.jpg"
   }
  ],
  "written_by": "c"

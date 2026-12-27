@@ -89,7 +89,8 @@
      "gila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_1.jpg"
   },
   {
    "num": 2,
@@ -115,7 +116,8 @@
      "semput",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_1.jpg"
   },
   {
    "num": 3,
@@ -146,7 +148,8 @@
      "pernah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_1.jpg"
   },
   {
    "num": 4,
@@ -187,7 +190,8 @@
      "yatim",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_1.jpg"
   },
   {
    "num": 5,
@@ -223,7 +227,8 @@
      "pergi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_2.jpg"
   },
   {
    "num": 6,
@@ -254,7 +259,8 @@
      "gila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_2.jpg"
   },
   {
    "num": 7,
@@ -290,7 +296,8 @@
      "menang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_2.jpg"
   },
   {
    "num": 8,
@@ -341,7 +348,8 @@
      "minit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_2.jpg"
   },
   {
    "num": 9,
@@ -382,7 +390,8 @@
      "rendah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_3.jpg"
   },
   {
    "num": 10,
@@ -428,7 +437,8 @@
      "langgar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_3.jpg"
   },
   {
    "num": 11,
@@ -464,7 +474,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_3.jpg"
   },
   {
    "num": 12,
@@ -505,7 +516,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_3.jpg"
   },
   {
    "num": 13,
@@ -546,7 +558,8 @@
      "minit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_4.jpg"
   },
   {
    "num": 14,
@@ -582,7 +595,8 @@
      "taruh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_4.jpg"
   },
   {
    "num": 15,
@@ -608,7 +622,8 @@
      "bungkus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_4.jpg"
   },
   {
    "num": 16,
@@ -639,7 +654,8 @@
      "bungkus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_4.jpg"
   }
  ],
  "written_by": "c"

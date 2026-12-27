@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/foundation.dart';
 import '../core/prefs.dart';
 import '../core/ui_lang.dart';
@@ -44,17 +45,18 @@ class LearnerPrefs {
   /// 이름을 정하지 않았을 때 쓰는 학습자 이름 — 전 언어 Alex(남)·Stella(여)(사용자 12-02, 한국 이름·출신 문장 쓰지 않음).
   static String get displayName => name.value.isNotEmpty ? name.value : (isFemale ? 'Stella' : 'Alex');
 
-  /// 꼬리표·안내에 보일 이름 — 한국어 화면에서는 기본 이름을 한글로(알렉스·스텔라, uk 리뷰 12-10). 대사 본문은 [displayName] 그대로.
-  static String get tagName {
-    final n = displayName;
-    if (UiLang.code != 'ko' || name.value.isNotEmpty) return n;
-    return isFemale ? '스텔라' : '알렉스';
+  /// 한국어 화면에 쓰는 이름 — 기본 이름·등장인물 이름은 한글로(배우는 말 본문은 로마자 그대로, uk 리뷰 12-10).
+  /// 다른 화면 언어는 번역 묶음에 그 글자 표기가 있으면 그것(ja·th·hi·kk·mn), 없으면 로마자 그대로.
+  static String koName(String latin) {
+    final ko = Lang.koNames[latin];
+    if (ko == null || UiLang.code == 'ko') return ko ?? latin;
+    return UiLang.gloss(ko) ?? latin;
   }
 
   /// 본문의 `{name}` 치환. 이름이 없으면 Alex·Stella.
   static String fill(String text, {bool ko = false}) {
     if (!text.contains('{')) return text;
-    final n = ko ? tagName : displayName; // 한국어 뜻·독음 줄은 꼬리표와 같은 이름(한국어 화면 = 알렉스)
+    final n = ko ? koName(displayName) : displayName;
     return text.replaceAll('{name}', n).replaceAll(RegExp(r'\{(country|city|lang)\}'), '○○');
   }
 }

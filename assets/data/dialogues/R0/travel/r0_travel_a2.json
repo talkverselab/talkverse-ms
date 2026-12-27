@@ -43,7 +43,8 @@
      "check",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a2_1.jpg"
   },
   {
    "num": 2,
@@ -72,7 +73,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a2_1.jpg"
   },
   {
    "num": 3,
@@ -96,7 +98,8 @@
      "nama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a2_2.jpg"
   },
   {
    "num": 4,
@@ -118,7 +121,8 @@
      "nombor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a2_3.jpg"
   },
   {
    "num": 5,
@@ -137,7 +141,8 @@
      "hotel",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a2_3.jpg"
   },
   {
    "num": 6,
@@ -159,7 +164,8 @@
      "belah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a2_4.jpg"
   }
  ],
  "written_by": "x"

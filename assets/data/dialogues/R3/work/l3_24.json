@@ -84,7 +84,8 @@
      "duduk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_1.jpg"
   },
   {
    "num": 2,
@@ -115,7 +116,8 @@
      "duduk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_1.jpg"
   },
   {
    "num": 3,
@@ -151,7 +153,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_1.jpg"
   },
   {
    "num": 4,
@@ -192,7 +195,8 @@
      "pakai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_1.jpg"
   },
   {
    "num": 5,
@@ -223,7 +227,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_2.jpg"
   },
   {
    "num": 6,
@@ -249,7 +254,8 @@
      "baik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_2.jpg"
   },
   {
    "num": 7,
@@ -285,7 +291,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_2.jpg"
   },
   {
    "num": 8,
@@ -306,7 +313,8 @@
      "cakap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_2.jpg"
   },
   {
    "num": 9,
@@ -352,7 +360,8 @@
      "tegur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_3.jpg"
   },
   {
    "num": 10,
@@ -388,7 +397,8 @@
      "katanya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_3.jpg"
   },
   {
    "num": 11,
@@ -439,7 +449,8 @@
      "biru",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_3.jpg"
   },
   {
    "num": 12,
@@ -449,7 +460,8 @@
    "ko": "그럼 저 같네요?",
    "tags": [],
    "emotion": "teasing",
-   "lemmas": []
+   "lemmas": [],
+   "art": "assets/images/scenes/l3_24_3.jpg"
   },
   {
    "num": 13,
@@ -470,7 +482,8 @@
      "bos",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_4.jpg"
   },
   {
    "num": 14,
@@ -501,7 +514,8 @@
      "pasukan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_4.jpg"
   },
   {
    "num": 15,
@@ -522,7 +536,8 @@
      "tahu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_4.jpg"
   },
   {
    "num": 16,
@@ -548,7 +563,8 @@
      "lewat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_24_4.jpg"
   }
  ],
  "written_by": "c",

@@ -59,7 +59,8 @@
      "letak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_1.jpg"
   },
   {
    "num": 2,
@@ -90,7 +91,8 @@
      "sedap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_1.jpg"
   },
   {
    "num": 3,
@@ -126,7 +128,8 @@
      "betul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_1.jpg"
   },
   {
    "num": 4,
@@ -157,7 +160,8 @@
      "elok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_1.jpg"
   },
   {
    "num": 5,
@@ -183,7 +187,8 @@
      "darah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_1.jpg"
   },
   {
    "num": 6,
@@ -214,7 +219,8 @@
      "jari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_1.jpg"
   },
   {
    "num": 7,
@@ -250,7 +256,8 @@
      "debar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_3.jpg"
   },
   {
    "num": 8,
@@ -286,7 +293,8 @@
      "letak",
      "넣다, 놓다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_3.jpg"
   },
   {
    "num": 9,
@@ -322,7 +330,8 @@
      "air",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_3.jpg"
   },
   {
    "num": 10,
@@ -353,7 +362,8 @@
      "suka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_4.jpg"
   },
   {
    "num": 11,
@@ -394,7 +404,8 @@
      "lain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_4.jpg"
   },
   {
    "num": 12,
@@ -425,7 +436,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_15_4.jpg"
   }
  ],
  "written_by": "c",
@@ -438,6 +450,43 @@
    "B": "male"
   },
   "scene": "Hafiz 가 직접 만든 음식을 처음 맛보는 대화",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   }
+  }
  }
 }

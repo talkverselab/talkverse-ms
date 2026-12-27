@@ -84,7 +84,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_1.jpg"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "ikut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_1.jpg"
   },
   {
    "num": 3,
@@ -136,7 +138,8 @@
      "cakap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_1.jpg"
   },
   {
    "num": 4,
@@ -177,7 +180,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_1.jpg"
   },
   {
    "num": 5,
@@ -218,7 +222,8 @@
      "panjang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_2.jpg"
   },
   {
    "num": 6,
@@ -249,7 +254,8 @@
      "buka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_2.jpg"
   },
   {
    "num": 7,
@@ -290,7 +296,8 @@
      "nipis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_2.jpg"
   },
   {
    "num": 8,
@@ -321,7 +328,8 @@
      "kenyang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_2.jpg"
   },
   {
    "num": 9,
@@ -362,7 +370,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_3.jpg"
   },
   {
    "num": 10,
@@ -393,7 +402,8 @@
      "tolak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_3.jpg"
   },
   {
    "num": 11,
@@ -419,7 +429,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_3.jpg"
   },
   {
    "num": 12,
@@ -455,7 +466,8 @@
      "pilih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_3.jpg"
   },
   {
    "num": 13,
@@ -496,7 +508,8 @@
      "pantri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_4.jpg"
   },
   {
    "num": 14,
@@ -537,7 +550,8 @@
      "minit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_4.jpg"
   },
   {
    "num": 15,
@@ -563,7 +577,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_4.jpg"
   },
   {
    "num": 16,
@@ -594,7 +609,8 @@
      "cepat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_35_4.jpg"
   }
  ],
  "written_by": "c"

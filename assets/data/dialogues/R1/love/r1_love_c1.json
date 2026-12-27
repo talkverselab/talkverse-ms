@@ -237,6 +237,31 @@
    "B": "male"
   },
   "scene": "Amir 와의 채팅. 「잘 자」에 하트를 보내려다 엉뚱한 방에 하트 세 개를 보냈다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   }
+  }
  }
 }

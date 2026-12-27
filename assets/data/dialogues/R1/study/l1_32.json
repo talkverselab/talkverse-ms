@@ -59,7 +59,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "kata",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_1.jpg"
   },
   {
    "num": 3,
@@ -116,7 +118,8 @@
      "semalam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_2.jpg"
   },
   {
    "num": 4,
@@ -137,7 +140,8 @@
      "hantar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_2.jpg"
   },
   {
    "num": 5,
@@ -163,7 +167,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_3.jpg"
   },
   {
    "num": 6,
@@ -189,7 +194,8 @@
      "kawan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_3.jpg"
   },
   {
    "num": 7,
@@ -225,7 +231,8 @@
      "simpan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_4.jpg"
   },
   {
    "num": 8,
@@ -251,7 +258,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_4.jpg"
   }
  ],
  "written_by": "c"

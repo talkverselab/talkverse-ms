@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart' hide Text;
@@ -22,8 +23,8 @@ import 'word_analysis_sheet.dart';
 
 /// 「모든 문장 듣기」 재생 패널 — 일본어앱 Grok UXUI 시안 02 「만화책 읽기형」을 옮김(2026-11-02, 일본어앱 `data/review/uxui/sian_02.md`).
 ///
-/// 장면 컷이 주인공. 아이패드(가로 720 이상): 왼쪽 = 대화 스크립트 목록(번호·화자·말레이어·한국어), 오른쪽 = 큰 장면 컷(말풍선) + 현재 문장 캡션.
-/// 폰: 장면 컷이 위(화면 대부분), 스크립트가 아래. 하단 고정 컨트롤 = ▶ 재생 · 진행 슬라이더 · 속도 · 자막 단계(말레이어/단어 뜻/독음/한국어).
+/// 장면 컷이 주인공. 아이패드(가로 720 이상): 왼쪽 = 대화 스크립트 목록(번호·화자·배우는 말·한국어), 오른쪽 = 큰 장면 컷(말풍선) + 현재 문장 캡션.
+/// 폰: 장면 컷이 위(화면 대부분), 스크립트가 아래. 하단 고정 컨트롤 = ▶ 재생 · 진행 슬라이더 · 속도 · 자막 단계(배우는 말/단어 뜻/독음/한국어).
 /// 컷 전환은 400ms 페이드. 그림: 턴 `art`(장면 그림) → 핵심 단어 그림 → 장면 카드. 장면 그림은 나중에 JSON `art` 에 채운다.
 /// `autoPlay: false` 면 편 화면(읽기 모드)으로도 쓴다 — 같은 레이아웃에서 ▶ 를 누르면 순차 재생.
 class EpisodePlayPane extends StatefulWidget {
@@ -253,9 +254,9 @@ class _Script extends StatelessWidget {
                         else
                           Text(LearnerPrefs.fill(t.tl), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
                         if (showGloss && t.gloss.isNotEmpty && t.gloss != t.tl) Text(t.gloss, style: const TextStyle(fontSize: 11, color: AppColors.ai, fontWeight: FontWeight.w600)),
-                        if (showRd && t.rd.isNotEmpty) Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 11.5, color: AppColors.muted)),
+                        if (showRd && t.rd.isNotEmpty && UiLang.code == 'ko') Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 11.5, color: AppColors.muted)),
                         if (showKo) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight, height: 1.35)),
-                        if (on && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${t.note}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35))),
+                        if (on && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${tr(t.note)}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35))),
                       ]),
                     ),
                     IconButton(
@@ -345,7 +346,7 @@ class _Caption extends StatelessWidget {
               // 단어를 누르면 「단어 분석」 시트(시안 02-2)
               AffixText(LearnerPrefs.fill(turn.tl), fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, colorize: false, highlight: turn.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p)),
               if (showGloss && turn.gloss.isNotEmpty && turn.gloss != turn.tl) Text(turn.gloss, style: const TextStyle(fontSize: 12, color: AppColors.ai, fontWeight: FontWeight.w600)),
-              if (showRd && turn.rd.isNotEmpty) Text(LearnerPrefs.fill(turn.rd, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+              if (showRd && turn.rd.isNotEmpty && UiLang.code == 'ko') Text(LearnerPrefs.fill(turn.rd, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
               if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(LearnerPrefs.fill(turn.ko, ko: true), style: const TextStyle(fontSize: 13.5, color: AppColors.sumiLight, height: 1.35))),
               if (turn.lemmas.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 8), child: LemmaChips(turn: turn, compact: !wide)),
             ]),
@@ -423,7 +424,7 @@ class _ControlBar extends StatelessWidget {
     final subs = Row(mainAxisSize: MainAxisSize.min, children: [
       Text(tr('자막'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       const SizedBox(width: 4),
-      chip('Melayu', true, null, fixed: true),
+      chip(Lang.subtitleChip, true, null, fixed: true),
       chip('단어 뜻', showGloss, onGloss),
       if (hasRd) chip('독음', showRd, onRd),
       chip(UiLang.code == 'ko' ? '한국어' : '한국어 뜻', showKo, onKo),
@@ -462,8 +463,7 @@ class SceneCut extends StatelessWidget {
   const SceneCut({super.key, required this.dialogue, required this.turn, this.bubble = false});
 
   Future<_ArtPick?> _pick() async {
-    final scene = await sceneFor(dialogue.id, turn.num, dialogue.turns.length, art: turn.art);
-    if (scene != null) return _ArtPick(scene, null);
+    if (turn.art != null) return _ArtPick(await sceneVariant(turn.art!), null);
     for (final w in turn.pictureWords) {
       final u = await ArtService.instance.urlFor(w);
       if (u != null) return _ArtPick(u, w);

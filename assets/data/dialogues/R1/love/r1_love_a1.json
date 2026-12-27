@@ -234,6 +234,28 @@
    "B": "male"
   },
   "scene": "단골 카페, Amir 가 먼저 옆자리에 앉으며 말을 건다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   }
+  }
  }
 }

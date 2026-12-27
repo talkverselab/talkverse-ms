@@ -94,7 +94,8 @@
      "mana",
      "어느, 어떤"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_1.jpg"
   },
   {
    "num": 2,
@@ -125,7 +126,8 @@
      "ringan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_1.jpg"
   },
   {
    "num": 3,
@@ -166,7 +168,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_1.jpg"
   },
   {
    "num": 4,
@@ -197,7 +200,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_1.jpg"
   },
   {
    "num": 5,
@@ -238,7 +242,8 @@
      "video",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_2.jpg"
   },
   {
    "num": 6,
@@ -269,7 +274,8 @@
      "timbun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_2.jpg"
   },
   {
    "num": 7,
@@ -300,7 +306,8 @@
      "lama",
      "오래"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_2.jpg"
   },
   {
    "num": 8,
@@ -336,7 +343,8 @@
      "murah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_2.jpg"
   },
   {
    "num": 9,
@@ -377,7 +385,8 @@
      "hati",
      "마음"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_3.jpg"
   },
   {
    "num": 10,
@@ -408,7 +417,8 @@
      "murah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_3.jpg"
   },
   {
    "num": 11,
@@ -444,7 +454,8 @@
      "hari",
      "날"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_3.jpg"
   },
   {
    "num": 12,
@@ -470,7 +481,8 @@
      "halau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_3.jpg"
   },
   {
    "num": 13,
@@ -516,7 +528,8 @@
      "ringgit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_4.jpg"
   },
   {
    "num": 14,
@@ -547,7 +560,8 @@
      "bos",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_4.jpg"
   },
   {
    "num": 15,
@@ -593,7 +607,8 @@
      "masuk",
      "들어오다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_4.jpg"
   },
   {
    "num": 16,
@@ -614,7 +629,8 @@
      "jumpa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_29_4.jpg"
   }
  ],
  "written_by": "c",

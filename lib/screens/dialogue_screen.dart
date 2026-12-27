@@ -38,8 +38,11 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
     });
   }
 
+  // 원고가 뒤늦게 서버 판으로 바뀌면 열려 있는 채로 다시 그린다(12-25)
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _body(context));
+
+  Widget _body(BuildContext context) {
     final svc = DialogueService.instance;
     return Scaffold(
       backgroundColor: AppColors.washi,
@@ -53,16 +56,23 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
               children: [
                 const TodayCutCard(),
                 const SizedBox(height: 10),
+                // 맨 위 줄 = 「토크버스 필수 회화」(서버 원고의 series 태그가 있는 편, uk 12-14). 아래 주제 줄에서는 뺀다.
+                if (svc.essentials.isNotEmpty) ...[
+                  _EssentialHeader(count: svc.essentials.length),
+                  for (final (i, d) in svc.essentials.indexed) _EssentialTile(no: i + 1, d: d),
+                  const SizedBox(height: 10),
+                ],
                 for (final lv in svc.regions)
-                  if (svc.count(lv) > 0) ...[
-                    _LevelHeader(lv: lv, count: svc.count(lv)),
-                    for (final isl in svc.bucketsOf(lv))
-                      _IslandRow(
-                        lv: lv,
-                        island: isl,
-                        count: svc.bucket(lv, isl).length,
-                        onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: isl)),
-                      ),
+                  if (_regular(lv).isNotEmpty) ...[
+                    _LevelHeader(lv: lv, count: _regular(lv).length),
+                    for (final isl in svc.islandsOf(lv))
+                      if (_regular(lv, isl).isNotEmpty)
+                        _IslandRow(
+                          lv: lv,
+                          island: isl,
+                          count: _regular(lv, isl).length,
+                          onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: isl)),
+                        ),
                     const SizedBox(height: 10),
                   ],
               ],
@@ -71,13 +81,65 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
   }
 }
 
+/// 주제 줄에 놓는 편 — 「토크버스 필수 회화」 편은 맨 위 줄에만.
+List<Dialogue> _regular(String region, [String? island]) =>
+    DialogueService.instance.list(region: region, island: island).where((d) => !d.essential).toList();
+
+class _EssentialHeader extends StatelessWidget {
+  final int count;
+  const _EssentialHeader({required this.count});
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.fromLTRB(4, 6, 4, 6),
+        child: Row(children: [
+          Flexible(child: Text('⭐  ${tr('토크버스 필수 회화')}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+          const SizedBox(width: 8),
+          Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+        ]),
+      );
+}
+
+class _EssentialTile extends StatelessWidget {
+  final int no;
+  final Dialogue d;
+  const _EssentialTile({required this.no, required this.d});
+  @override
+  Widget build(BuildContext context) => Container(
+        key: ValueKey('essential-${d.id}'),
+        margin: const EdgeInsets.only(bottom: 8),
+        decoration: BoxDecoration(color: AppColors.washi, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(14), boxShadow: kCardShadow),
+        child: Material(
+          color: Colors.transparent,
+          child: ListTile(
+            onTap: () => openPane(context, (_) => DialogueScreen(dialogue: d)),
+            leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
+            title: Text(tr(d.title), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 14.5, height: 1.25, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+            subtitle: Padding(
+              padding: const EdgeInsets.only(top: 4),
+              child: Row(children: [
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                  decoration: BoxDecoration(color: const Color(0xFFC44536), borderRadius: BorderRadius.circular(10)),
+                  child: Text('★ ${tr('필수')} $no', style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
+                ),
+              ]),
+            ),
+            trailing: dialogueLocked(d) ? const LockIcon() : Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+          ),
+        ),
+      );
+}
+
 /// 「오늘의 컷」 — 마지막으로 열었던 편(없으면 현재 레벨 첫 편)의 장면 컷 + 읽기 시작(시안 02 홈).
 /// 홈·회화 홈 공용(시안 02-1).
 class TodayCutCard extends StatelessWidget {
   const TodayCutCard({super.key});
 
+  // 원고가 뒤늦게 서버 판으로 바뀌면 열려 있는 채로 다시 그린다(12-25)
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _body(context));
+
+  Widget _body(BuildContext context) {
     final svc = DialogueService.instance;
     final last = svc.lastOpenedId != null ? svc.byId(svc.lastOpenedId!) : null;
     final d = last ?? (svc.all.isNotEmpty ? svc.all.first : null);
@@ -87,7 +149,7 @@ class TodayCutCard extends StatelessWidget {
     final info = Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
       Text(tr(last == null ? '오늘의 컷' : '이어서 읽기'), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.beni, letterSpacing: 1)),
       const SizedBox(height: 4),
-      Text('${d.emoji} ${d.title}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.sumi)),
+      Text('${d.emoji} ${tr(d.title)}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.sumi)),
       const SizedBox(height: 2),
       Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}턴', [d.turns.length])}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
       const SizedBox(height: 6),
@@ -123,9 +185,8 @@ class _LevelHeader extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.fromLTRB(4, 10, 4, 6),
         child: Row(children: [
-          GradText(lv.replaceFirst(RegExp(r'^R(?=\d$)'), 'L'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
-          const SizedBox(width: 8),
-          Text(tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+          // 「R0」 같은 안쪽 키는 빼고 이름만(uk 리뷰 12-10)
+          Text(tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           const SizedBox(width: 8),
           Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
         ]),
@@ -161,9 +222,12 @@ class DialogueListScreen extends StatelessWidget {
   final String island;
   const DialogueListScreen({super.key, required this.region, required this.island});
 
+  // 원고가 뒤늦게 서버 판으로 바뀌면 열려 있는 채로 다시 그린다(12-25)
   @override
-  Widget build(BuildContext context) {
-    final list = DialogueService.instance.bucket(region, island);
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _body(context));
+
+  Widget _body(BuildContext context) {
+    final list = _regular(region, island);
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
@@ -183,10 +247,7 @@ class DialogueListScreen extends StatelessWidget {
               child: ListTile(
                 onTap: () => openPane(context, (_) => DialogueScreen(dialogue: d)),
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
-                title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  if (d.essential) const EssentialBadge(),
-                  Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                ]),
+                title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 subtitle: Text(d.sceneShown, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
                 trailing: dialogueLocked(d) ? const LockIcon() : Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
               ),
@@ -228,7 +289,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   Widget build(BuildContext context) => ListenableBuilder(
         listenable: premiumChanged,
         builder: (context, _) => dialogueLocked(d)
-            ? Scaffold(backgroundColor: AppColors.washi, appBar: AppBar(title: Text('${d.emoji} ${d.title}')), body: LockedView(what: trf('{0} 회화는 이용권으로 열려요', [tr(DialogueService.levelKo[d.region] ?? d.region)])))
+            ? Scaffold(backgroundColor: AppColors.washi, appBar: AppBar(title: Text('${d.emoji} ${tr(d.title)}')), body: LockedView(what: trf('{0} 회화는 이용권으로 열려요', [tr(DialogueService.levelKo[d.region] ?? d.region)])))
             : _open(context),
       );
 
@@ -244,9 +305,9 @@ class _DialogueScreenState extends State<DialogueScreen> {
       backgroundColor: AppColors.washi,
       appBar: AppBar(
         title: Column(mainAxisSize: MainAxisSize.min, children: [
-          Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
+          Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 2),
-          Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}턴', [d.turns.length])}',
+          Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}줄', [d.turns.length])}',
               style: const TextStyle(color: AppColors.muted, fontSize: 10, letterSpacing: 1)),
         ]),
         actions: [
@@ -298,7 +359,7 @@ class _PlayFull extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: AppColors.washi,
-        appBar: AppBar(title: Text('${dialogue.emoji} ${dialogue.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)), actions: const [ReadingToggle()]),
+        appBar: AppBar(title: Text('${dialogue.emoji} ${tr(dialogue.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)), actions: const [ReadingToggle()]),
         body: EpisodePlayPane(dialogue: dialogue, initialIndex: at),
       );
 }
@@ -345,17 +406,17 @@ class _Bubble extends StatelessWidget {
                   InkWell(onTap: onPlayFrom, child: const Icon(Icons.play_circle_outline, size: 16, color: AppColors.ai)),
                 ]),
                 const SizedBox(height: 4),
-                AffixText(LearnerPrefs.fill(t.tl), fontSize: 17, fontWeight: FontWeight.w800, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p)),
+                AffixText(LearnerPrefs.fill(t.tl), fontSize: 17, fontWeight: FontWeight.w800, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p, lemmas: t.lemmas)),
                 if (t.gloss.isNotEmpty) Text(t.gloss, style: const TextStyle(fontSize: 11.5, color: AppColors.ai, fontWeight: FontWeight.w600)),
                 ValueListenableBuilder<bool>(
                   valueListenable: LearnerPrefs.reading,
-                  builder: (_, on, _) => on && t.rd.isNotEmpty ? Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 12, color: AppColors.muted)) : const SizedBox.shrink(),
+                  builder: (_, on, _) => on && t.rd.isNotEmpty && UiLang.code == 'ko' ? Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 12, color: AppColors.muted)) : const SizedBox.shrink(),
                 ),
                 const SizedBox(height: 3),
                 Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.35)),
                 if (t.note.isNotEmpty) ...[
                   const SizedBox(height: 4),
-                  Text('💡 ${t.note}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35)),
+                  Text('💡 ${tr(t.note)}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35)),
                 ],
               ]),
             ),
@@ -372,22 +433,6 @@ class _Bubble extends StatelessWidget {
           radius: 14,
           backgroundColor: AppColors.washiDeep,
           child: Text(name.isEmpty ? '?' : name.characters.first, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-        ),
-      );
-}
-
-/// 필수 회화 편 카드의 붉은 「★ 필수」 뱃지(vi 와 같은 모양).
-class EssentialBadge extends StatelessWidget {
-  const EssentialBadge({super.key});
-  @override
-  Widget build(BuildContext context) => Align(
-        alignment: AlignmentDirectional.centerStart,
-        child: Container(
-          key: const ValueKey('essential-badge'),
-          margin: const EdgeInsets.only(bottom: 3),
-          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
-          decoration: BoxDecoration(color: const Color(0xFFD64545), borderRadius: BorderRadius.circular(6)),
-          child: Text('★ ' + tr('필수'), style: const TextStyle(color: Colors.white, fontSize: 10.5, fontWeight: FontWeight.w800)),
         ),
       );
 }

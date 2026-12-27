@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 import '../core/embed_env.dart';
 import 'dart:io' show Platform;
@@ -13,15 +14,15 @@ import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 import '../usage_log.dart';
 
 /// Talkverse ID — 언어앱·talkverse.uk 와 같은 공용 계정(auth.talkverse.uk, 2026-11-02).
-/// 로그인은 선택: 안 해도 앱 전체가 동작한다. 로그인하면 이용권(lang = 'ms')을 서버에서 받는다.
-/// 앱: 브라우저(ASWebAuthenticationSession/Custom Tabs)로 /oauth/<p>/start(PKCE) → talkverse.ms://auth?code= → POST /token.
+/// 로그인은 선택: 안 해도 앱 전체가 동작한다. 로그인하면 이용권([Lang.code])을 서버에서 받는다.
+/// 앱: 브라우저(ASWebAuthenticationSession/Custom Tabs)로 /oauth/<p>/start(PKCE) → talkverse.<코드>://auth?code= → POST /token.
 /// iOS 의 Apple 로그인은 네이티브(심사 지침 4.8) → identityToken 을 POST /token grant apple_native.
 class Account {
   Account._();
   static const base = 'https://auth.talkverse.uk';
-  /// 통합 앱(Talkverse) 안에서는 공용 클라이언트 'talkverse', 단독 앱은 'id'(2026-11-09 EMBED_GUIDE §4).
-  static String get clientId => embedded ? 'talkverse' : 'ms';
-  static const scheme = 'talkverse.ms'; // 서버 clients 표 ms = talkverse.ms://auth (외부 리뷰 12-13, 인도네시아어앱과 겹치지 않게)
+  /// 통합 앱(Talkverse) 안에서는 공용 클라이언트 'talkverse', 단독 앱은 언어 코드(2026-11-09 EMBED_GUIDE §4).
+  static String get clientId => embedded ? 'talkverse' : Lang.code;
+  static const scheme = 'talkverse.${Lang.code}'; // 서버 clients 표와 같아야 한다
   static const _redirect = '$scheme://auth';
 
   static const _store = FlutterSecureStorage();
@@ -111,7 +112,7 @@ class Account {
   static Future<void> _token(Map<String, dynamic> body) async {
     final r = await http.post(Uri.parse('$base/token'),
         headers: {'Content-Type': 'application/json', 'X-Device': _device},
-        body: jsonEncode({...body, 'client_id': clientId})).timeout(const Duration(seconds: 15)); // 로그인 마무리 시간 제한(외부 리뷰 12-13)
+        body: jsonEncode({...body, 'client_id': clientId})).timeout(const Duration(seconds: 20)); // 로그인 마무리 시간 제한(외부 리뷰 12-13)
     final j = jsonDecode(r.body) as Map<String, dynamic>;
     if (r.statusCode != 200) throw AccountError(j['error']?.toString() ?? 'http_${r.statusCode}');
     await _save(j);
@@ -166,7 +167,7 @@ class Account {
   static Future<void> deleteAccount() async {
     final at = await accessToken();
     if (at == null) throw AccountError('no_session');
-    final r = await http.delete(Uri.parse('$base/me'), headers: {'Authorization': 'Bearer $at'}).timeout(const Duration(seconds: 15));
+    final r = await http.delete(Uri.parse('$base/me'), headers: {'Authorization': 'Bearer $at'}).timeout(const Duration(seconds: 20));
     if (r.statusCode != 200 && r.statusCode != 204) throw AccountError('http_${r.statusCode}'); // 서버는 200 {ok:true}, 204 도 허용
     await _clear();
   }
@@ -175,14 +176,14 @@ class Account {
     _access = null;
     user.value = null;
     entitlements.value = const [];
-    await UsageLog.clear(); // 로그아웃·탈퇴 — 보내지 못한 이용 기록도 지운다(외부 리뷰 12-13)
+    await UsageLog.clear(); // 로그아웃·탈퇴 — 보내지 않은 이용 기록도 지운다
     // 우리 키만 지운다 — 통합 앱에서는 키체인을 다른 언어 패키지와 같이 쓴다. tv_* 는 Talkverse 계정 공용 키.
     for (final k in const ['tv_refresh', 'tv_user', 'tv_ent']) {
       await _store.delete(key: k);
     }
   }
 
-  static String get _device => 'ms ${kIsWeb ? 'web' : Platform.operatingSystem}';
+  static String get _device => '${Lang.code} ${kIsWeb ? 'web' : Platform.operatingSystem}';
   static String _random(int n) {
     final r = Random.secure();
     return base64Url.encode(List<int>.generate(n, (_) => r.nextInt(256))).replaceAll('=', '');

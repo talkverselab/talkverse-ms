@@ -16,6 +16,16 @@ ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 
 
+def lang_values():
+    """lib/core/lang.dart 의 글자 값 {이름: 값} — 문구 속 `${Lang.ko}` 를 이 앱의 말로 바꿔 뽑는다(두 앱이 같은 코드를 쓰므로, 2026-12-27)."""
+    src = (ROOT / 'lib/core/lang.dart').read_text(encoding='utf-8')
+    return dict(re.findall(r"\b(\w+) = '([^']*)'", src))
+
+
+def source(p, vals):
+    return re.sub(r'\$\{Lang\.(\w+)\}', lambda m: vals.get(m[1], m[0]), Path(p).read_text(encoding='utf-8'))
+
+
 def literals(src):
     """(문자열 조각 목록)들을 낸다 — 붙여 쓴 것끼리 한 묶음."""
     i, n, group, out = 0, len(src), [], []
@@ -76,9 +86,9 @@ def literals(src):
 
 
 def main():
-    S, T = {}, {}
+    S, T, vals = {}, {}, lang_values()
     for p in sorted(glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)):
-        for g in literals(Path(p).read_text(encoding='utf-8')):
+        for g in literals(source(p, vals)):
             flat = [x for parts in g for x in parts]
             text = ''.join('\0' if x is None else x for x in flat)
             if not HAN.search(text): continue
@@ -90,24 +100,30 @@ def main():
                     nonlocal k; k += 1; return '{%d}' % (k - 1)
                 tpl = re.sub('\0', rep, text)
                 if HAN.search(re.sub(r'\{\d+\}', '', tpl)): T.setdefault(tpl, Path(p).name)
-        # 다른 문자열의 `${…}` 안에 든 tr('…')·trf('…') — literals() 는 식 안의 문자열을 건너뛰므로 따로(12-25, 내려받기 화면 「그림 {0}장 · 약 {1}MB」가 빠졌던 것)
-        code = re.sub(r'^\s*//.*$', '', Path(p).read_text(encoding='utf-8'), flags=re.M)
-        for m in re.finditer(r"""\btrf?\(\s*'((?:[^'\\$]|\\.)*)'""", code):
-            v = re.sub(r'\\(.)', lambda x: {'n': '\n', 't': '\t'}.get(x[1], x[1]), m[1])
-            if HAN.search(v): S.setdefault(v, Path(p).name)
-    # 커리큘럼 단계 제목·설명(assets/curriculum_*.json) — 코드 밖 문구라 따로 넣는다(uk 공지 12-10 10:55)
+    # 다른 문자열의 ${…} 안에 든 tr('…')·trf('…') 는 위 훑기가 건너뛴다 — 따로 찾아 문장으로 넣는다(12-08: 9개가 빠져 있었음)
+    inner = re.compile(r"\btrf?\(\s*'((?:[^'\\$]|\\.)*)'")
+    for p in sorted(glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)):
+        for m in inner.finditer(source(p, vals)):
+            k = re.sub(r"\\(.)", lambda x: {"n": "\n", "t": "\t"}.get(x[1], x[1]), m.group(1))
+            if HAN.search(k) and k not in T: S.setdefault(k, Path(p).name)
+    # 커리큘럼 단계 제목·설명(assets/curriculum_*.json) — 코드 밖 파일이라 따로(NOTICES 12-10 10:55)
     for p in sorted(glob.glob(str(ROOT / 'assets/curriculum_*.json'))):
         for st in json.loads(Path(p).read_text(encoding='utf-8')).get('stages', []):
             for k in ('title', 'desc'):
                 v = st.get(k)
-                if isinstance(v, str) and HAN.search(v): S.setdefault(v, Path(p).name)
-    # L0 상황 묶음 제목·동네 지도 장소 이름 — 코드 밖 문구(uk L0_MAP_GUIDE 12-13, 장소 이름은 화면 언어로)
-    for rel, arr, k in (('assets/data/sentences/id_l0_bundles.json', 'sets', 'title'), ('assets/data/map_places.json', 'places', 'name')):
+                if isinstance(v, str) and HAN.search(v) and not re.fullmatch(r'\d+단계', v): S.setdefault(v, Path(p).name)
+    # L0 동네 지도 장소 이름·상황 묶음 제목(외부 리뷰 12-13 L0 지도) — 코드 밖 파일
+    for rel, key, field in (('assets/data/map_places.json', 'places', 'name'), ('assets/data/sentences/id_l0_bundles.json', 'sets', 'title')):
         f = ROOT / rel
         if f.exists():
-            for it in json.loads(f.read_text(encoding='utf-8')).get(arr, []):
-                v = it.get(k)
+            for it in json.loads(f.read_text(encoding='utf-8')).get(key, []):
+                v = it.get(field)
                 if isinstance(v, str) and HAN.search(v): S.setdefault(v, f.name)
+    # 「토크버스 필수 회화」 편 제목(회화 목록 맨 위 줄, uk 12-14) — series 가 달린 편 파일
+    for p in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
+        ep = json.loads(Path(p).read_text(encoding='utf-8'))
+        if ep.get('series') and HAN.search(ep.get('title', '')): S.setdefault(ep['title'], Path(p).name)
+    S = {k: v for k, v in S.items() if '[가-힣' not in k}  # 한글 정규식은 문구가 아니다
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

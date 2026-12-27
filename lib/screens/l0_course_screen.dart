@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Text;
@@ -222,7 +223,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
       body: all == null
           ? const Center(child: CircularProgressIndicator())
           : ListView(padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)), children: [
-              Text(tr('말레이시아 사람들이 정말 많이 쓰는 문장을 상황별 묶음으로 익혀요. 둘째 묶음부터는 앞 묶음까지 배운 문장을 먼저 복습해요.'),
+              Text(tr('${Lang.nation} 사람들이 정말 많이 쓰는 문장을 상황별 묶음으로 익혀요. 둘째 묶음부터는 앞 묶음까지 배운 문장을 먼저 복습해요.'),
                   style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
               const SizedBox(height: 4),
               Text(trf('{0}/{1}묶음 마침 · 문장 {2}개', [List.generate(L0Data.dayCount(all), (i) => i + 1).where(_isDone).length, L0Data.dayCount(all), all.length]),
@@ -428,7 +429,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Text(trf('{0}/{1} · 아는 문장 {2}개', [_i + 1, _deck.length, _known.length]), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
         const SizedBox(height: 4),
-        Text(tr('뜻을 보고 말레이어로 말해 본 뒤 카드를 뒤집어요.'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
+        Text(tr('뜻을 보고 ${Lang.ko}로 말해 본 뒤 카드를 뒤집어요.'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
         const SizedBox(height: 12),
         Expanded(
           child: Material(

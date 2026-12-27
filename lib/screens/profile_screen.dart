@@ -1,6 +1,8 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import '../core/l10n.dart';
 import '../embed.dart' show switchLanguage;
 import '../widgets/legal_links.dart';
 
@@ -8,6 +10,7 @@ import 'about_screen.dart';
 import '../widgets/usage_rate_tile.dart';
 import 'ui_lang_select_screen.dart';
 import 'login_screen.dart';
+import 'sync_screen.dart';
 
 import '../core/constants.dart';
 import '../core/pane.dart';
@@ -15,8 +18,8 @@ import '../core/theme.dart';
 import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
+import '../services/content_sync.dart';
 import '../services/learner_prefs.dart';
-import '../widgets/art_download_tile.dart';
 import '../widgets/indo_decor.dart';
 import '../widgets/reading_toggle.dart';
 
@@ -28,6 +31,16 @@ class ProfileScreen extends StatefulWidget {
 }
 
 class _ProfileScreenState extends State<ProfileScreen> {
+  String _version = '';
+
+  @override
+  void initState() {
+    super.initState();
+    PackageInfo.fromPlatform().then((i) {
+      if (mounted) setState(() => _version = '${i.version} · ${trf('빌드 {0}', [i.buildNumber])}');
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -47,7 +60,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
             child: const Row(
               children: [
-                BadgeStamp(text: 'MS', size: 60),
+                BadgeStamp(text: Lang.badge, size: 60),
                 SizedBox(width: 14),
                 Expanded(
                   child: Column(
@@ -61,7 +74,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             letterSpacing: 2,
                           )),
                       SizedBox(height: 4),
-                      Text('말레이어',
+                      Text(Lang.ko,
                           style: TextStyle(
                             color: AppColors.emasBright,
                             fontSize: 13,
@@ -87,7 +100,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   ListTile(
                     leading: _leadIcon(Icons.badge_outlined),
                     title: const Text('이름', style: TextStyle(fontWeight: FontWeight.w700)),
-                    subtitle: Text(name.isNotEmpty ? '$name — 회화 속 「나」로 나와요' : '정하지 않음 — 회화에서 「${LearnerPrefs.tagName}」로 보여요',
+                    subtitle: Text(name.isNotEmpty ? '$name — 회화 속 「나」로 나와요' : '정하지 않음 — 회화에서 「${LearnerPrefs.koName(LearnerPrefs.displayName)}」로 보여요',
                         style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
                     trailing: const Icon(Icons.edit_outlined, color: AppColors.merah, size: 18),
                     onTap: () => _editName(context),
@@ -168,7 +181,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
           ),
           const SizedBox(height: 8),
-          ArtDownloadTile(leading: _leadIcon(Icons.image_outlined), frame: (c) => Padding(padding: const EdgeInsets.only(bottom: 8), child: _Box(child: c))),
           ValueListenableBuilder<bool>(
             valueListenable: LearnerPrefs.reading,
             builder: (context, on, _) => _Box(
@@ -181,6 +193,23 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
             ),
           ),
+          // 「나중에」로 남은 그림·음성 이어 받기 — 다 받았으면 안 보인다(uk 12-25)
+          if (ContentSync.instance.estimate case (final n, final mb) when n > 0) ...[
+            const SizedBox(height: 8),
+            _Box(
+              child: ListTile(
+                key: const ValueKey('art-download'),
+                leading: _leadIcon(Icons.download_outlined),
+                title: const Text('그림·음성 내려받기', style: TextStyle(fontWeight: FontWeight.w700)),
+                subtitle: Text(trf('그림·음성 {0}개 · 약 {1}MB', [n, mb]), style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
+                trailing: const Icon(Icons.chevron_right, color: AppColors.merah, size: 18),
+                onTap: () async {
+                  await Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const SyncScreen()));
+                  if (mounted) setState(() {});
+                },
+              ),
+            ),
+          ],
           const SizedBox(height: 16),
           const _SectionTitle('정보'),
           const SizedBox(height: 8),
@@ -206,7 +235,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ListTile(
                   leading: _leadIcon(Icons.privacy_tip_outlined),
                   title: const Text('개인정보처리방침', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.kayu)),
-                  subtitle: const Text('talkverse.uk/talkverse/ms/privacy', style: TextStyle(color: AppColors.kayuLight, fontSize: 11)),
+                  subtitle: const Text('talkverse.uk/talkverse/${Lang.code}/privacy', style: TextStyle(color: AppColors.kayuLight, fontSize: 11)),
                   trailing: const Icon(Icons.open_in_new, color: AppColors.merah, size: 16),
                   onTap: () => Legal.open(Legal.privacy),
                 ),
@@ -219,11 +248,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   onTap: () => showLicensePage(context: context, applicationName: AppInfo.appName),
                 ),
                 Container(height: 0.5, color: AppColors.emas.withValues(alpha: 0.3)),
-                FutureBuilder<PackageInfo>(
-                  future: PackageInfo.fromPlatform(),
-                  builder: (_, snap) => _infoTile(Icons.info_outline, '앱 버전',
-                      snap.data == null ? '' : '${snap.data!.version} · 빌드 ${snap.data!.buildNumber}'),
-                ),
+                _infoTile(Icons.info_outline, '앱 버전', _version), // 개발용 「scaffold」 대신 실제 버전·빌드 번호(uk 리뷰 12-10)
                 Container(height: 0.5, color: AppColors.emas.withValues(alpha: 0.3)),
                 _infoTile(Icons.copyright, '저작권', '${AppInfo.appName} · ${AppInfo.year}'),
               ],
@@ -307,8 +332,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
       context: context,
       builder: (c) => AlertDialog(
         title: const Text('계정을 삭제할까요?'),
-        content: const Text(
-            'Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다. 구독은 계정을 삭제해도 해지되지 않으니 App Store · Google Play 에서 따로 해지해 주세요.'),
+        content: const Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text('Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다.'),
+          SizedBox(height: 10),
+          // 외부 리뷰 12-13 — 계정을 지워도 스토어 구독은 이어진다
+          Text('계정을 지워도 구독은 해지되지 않습니다. 구독은 App Store·Google Play 에서 따로 해지해 주세요.', style: TextStyle(fontWeight: FontWeight.w700)),
+        ]),
         actions: [
           TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('취소')),
           TextButton(onPressed: () => Navigator.pop(c, true), child: const Text('삭제', style: TextStyle(color: Colors.redAccent))),

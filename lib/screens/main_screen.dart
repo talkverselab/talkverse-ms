@@ -1,12 +1,12 @@
+import '../services/curriculum_service.dart';
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
-import '../core/ui_lang.dart';
 import '../core/tr_text.dart';
 
 import '../core/constants.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
-import '../services/curriculum_service.dart';
 import '../services/dialogue_service.dart';
 import '../widgets/indo_decor.dart';
 import 'about_screen.dart';
@@ -37,11 +37,12 @@ class _MainScreenState extends State<MainScreen> {
 
   static const List<Widget> _screens = [HomeScreen(), LearnScreen(), ProgressScreen(), ProfileScreen()];
 
-  static const List<NavigationDestination> _tabs = [
-    NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: '홈'),
-    NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: '학습'),
-    NavigationDestination(icon: Icon(Icons.bar_chart_outlined), selectedIcon: Icon(Icons.bar_chart), label: '진행'),
-    NavigationDestination(icon: Icon(Icons.person_outline), selectedIcon: Icon(Icons.person), label: '프로필'),
+  // 탭 이름은 화면 언어로 — const 로 두면 번역 없이 한국어로 나왔다(12-10 영어 화면 찍기에서 발견)
+  static List<NavigationDestination> get _tabs => [
+    NavigationDestination(icon: const Icon(Icons.home_outlined), selectedIcon: const Icon(Icons.home), label: UiLang.tr('홈')),
+    NavigationDestination(icon: const Icon(Icons.menu_book_outlined), selectedIcon: const Icon(Icons.menu_book), label: UiLang.tr('학습')),
+    NavigationDestination(icon: const Icon(Icons.bar_chart_outlined), selectedIcon: const Icon(Icons.bar_chart), label: UiLang.tr('진행')),
+    NavigationDestination(icon: const Icon(Icons.person_outline), selectedIcon: const Icon(Icons.person), label: UiLang.tr('프로필')),
   ];
 
   final _pane = GlobalKey<NavigatorState>();
@@ -53,7 +54,7 @@ class _MainScreenState extends State<MainScreen> {
     if (!isWide(context)) {
       return Scaffold(
         body: stack,
-        bottomNavigationBar: NavigationBar(selectedIndex: _index, onDestinationSelected: (i) => setState(() => _index = i), destinations: [for (final t in _tabs) NavigationDestination(icon: t.icon, selectedIcon: t.selectedIcon, label: UiLang.tr(t.label))]),
+        bottomNavigationBar: NavigationBar(selectedIndex: _index, onDestinationSelected: (i) => setState(() => _index = i), destinations: _tabs),
       );
     }
     // 넓은 화면(아이패드·태블릿·폴드 펼침): 레일 + 왼쪽 칸(탭 화면) | 오른쪽 칸(연 화면) — 일본어앱 main_screen 과 같은 구조(2026-11-02).
@@ -79,7 +80,7 @@ class _MainScreenState extends State<MainScreen> {
                   unselectedIconTheme: const IconThemeData(color: AppColors.muted),
                   selectedLabelTextStyle: const TextStyle(color: AppColors.beni, fontSize: 11, fontWeight: FontWeight.w600),
                   unselectedLabelTextStyle: const TextStyle(color: AppColors.muted, fontSize: 11, fontWeight: FontWeight.w600),
-                  destinations: [for (final t in _tabs) NavigationRailDestination(icon: t.icon, selectedIcon: t.selectedIcon, label: Text(UiLang.tr(t.label)))],
+                  destinations: [for (final t in _tabs) NavigationRailDestination(icon: t.icon, selectedIcon: t.selectedIcon, label: Text(t.label))],
                   // 맨 아래 「앱 소개」 — 절벽구간 설명(사용자 지시 2026-11-07, 일본어앱과 같은 자리)
                   trailing: Expanded(
                     child: Align(
@@ -154,7 +155,7 @@ class HomeScreen extends StatelessWidget {
                           const Row(
                             children: [
                               Text(
-                                'Helo!',
+                                Lang.hello,
                                 style: TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: AppColors.kayu, letterSpacing: -1),
                               ),
                               SizedBox(width: 6),
@@ -203,7 +204,7 @@ class HomeScreen extends StatelessWidget {
                 const SizedBox(height: 22),
                 const Row(
                   children: [
-                    BadgeStamp(text: 'MS', size: 22),
+                    BadgeStamp(text: Lang.badge, size: 22),
                     SizedBox(width: 8),
                     Text(
                       '메인 메뉴',
@@ -235,12 +236,17 @@ class _MenuGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final items = <_MenuItem>[
-      _MenuItem(icon: Icons.chat_bubble_rounded, label: '회화', sub: '대화 스크립트', seal: 'L1', color: AppColors.merah, builder: (_) => const DialogueHomeScreen()),
-      _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: 'meN- / ber- / -kan', seal: 'AFX', color: AppColors.affixMe, builder: (_) => const AffixScreen()),
-      _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: '파생어 가족', seal: '√', color: AppColors.sogan, builder: (_) => const RootsScreen()),
-      _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: '절벽 단어 L0~L3', seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
-      _MenuItem(icon: Icons.compare_arrows_rounded, label: 'MS ↔ ID', sub: '말레이어·인니어 차이', seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
-      _MenuItem(icon: Icons.style_rounded, label: '복습', sub: '복습 플래시카드', seal: 'ULG', color: AppColors.emasDeep, builder: (_) => const FlashcardScreen()),
+      // 학습 탭과 같은 메뉴(L0·언어감각이 홈에 없던 것을 채움, 앱 비교 12-25). 자주 쓰는 것부터.
+      _MenuItem(icon: Icons.record_voice_over_rounded, label: 'L0 자주 쓰는 문장', sub: Lang.subL0, seal: 'L0', color: AppColors.ai, builder: (_) => const L0CourseScreen()),
+      _MenuItem(icon: Icons.chat_bubble_rounded, label: '회화', sub: Lang.subDialogue, seal: 'L1', color: AppColors.merah, builder: (_) => const DialogueHomeScreen()),
+      _MenuItem(icon: Icons.psychology_rounded, label: '언어감각 익히기', sub: Lang.subSense, seal: 'RSA', color: AppColors.ai, builder: (_) => const SenseCourseScreen()),
+      _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: Lang.subWords, seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
+      _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: Lang.subAffix, seal: 'AFX', color: AppColors.affixMe, builder: (_) => const AffixScreen()),
+      _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: Lang.subRoots, seal: '√', color: AppColors.sogan, builder: (_) => const RootsScreen()),
+      _MenuItem(icon: Icons.abc_rounded, label: '알파벳과 발음', sub: Lang.subAlphabet, seal: 'ABC', color: AppColors.beni, builder: (_) => const AlphabetScreen()),
+      _MenuItem(icon: Icons.translate_rounded, label: '외국어에서 온 말', sub: Lang.subLoan, seal: 'SRP', color: AppColors.laut, builder: (_) => const LoanwordScreen()),
+      _MenuItem(icon: Icons.style_rounded, label: '복습', sub: Lang.subReview, seal: 'ULG', color: AppColors.emasDeep, builder: (_) => const FlashcardScreen()),
+      _MenuItem(icon: Icons.compare_arrows_rounded, label: Lang.variantTitle, sub: Lang.variantMenu, seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
       // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(kCustomScriptLive=false, 일본어앱과 같게 2026-11-22)
       if (kCustomScriptLive) _MenuItem(icon: Icons.auto_awesome, label: 'AI 회화', sub: '맞춤 회화 만들기', seal: 'AI', color: AppColors.kinDeep, builder: (_) => const CustomScriptScreen()),
     ];
@@ -295,9 +301,13 @@ class _MenuTile extends StatelessWidget {
             children: [
               Icon(item.icon, size: 34, color: item.color), // 시안 02-1: 도장 대신 아이콘
               const SizedBox(height: 8),
-              Text(
-                item.label,
-                style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.kayu),
+              FittedBox( // 긴 낱말은 끊지 말고 글자를 줄인다(NOTICES 12-10 00:40)
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  item.label,
+                  maxLines: 1,
+                  style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.kayu),
+                ),
               ),
               const SizedBox(height: 2),
               Text(
@@ -323,7 +333,7 @@ class LearnScreen extends StatelessWidget {
 
   static final List<_LessonItem> _lessons = [
     _LessonItem('기초', '알파벳과 발음', '모음·자음·겹글자·끝소리 · 탭하면 IPA·입모양·한국어 비교', Icons.abc, AppColors.beni, (_) => const AlphabetScreen()),
-    _LessonItem('기초', 'L0 자주 쓰는 문장', '정말 많이 쓰는 문장 200개 · 하루 20문장 · 누적 복습', Icons.record_voice_over_outlined, AppColors.ai, (_) => const L0CourseScreen()),
+    _LessonItem('기초', 'L0 자주 쓰는 문장', '정말 많이 쓰는 문장 200개 · 상황 묶음 · 동네 지도', Icons.record_voice_over_outlined, AppColors.ai, (_) => const L0CourseScreen()),
     _LessonItem('기초', '어근 core', 'kata dasar → 파생어 가족', Icons.spa_outlined, AppColors.sogan, (_) => const RootsScreen()),
     _LessonItem('문법', '언어감각 익히기', '급마다 영상 → 외울 대화 10줄 + 참고', Icons.psychology_outlined, AppColors.ai, (_) => const SenseCourseScreen()),
     _LessonItem('문법', '접사 체계', 'meN- / ber- / di- / ter- / -kan / -i / -an / ke-an', Icons.account_tree_outlined, AppColors.affixMe, (_) => const AffixScreen()),
@@ -331,7 +341,7 @@ class LearnScreen extends StatelessWidget {
     _LessonItem('회화', '만화책 읽기 회화', '장면 컷 + 대화 스크립트 · 모든 문장 듣기 · 그림 카드', Icons.auto_stories_outlined, AppColors.beni, (_) => const DialogueHomeScreen()),
     _LessonItem('단어', '절벽 단어 L0~L3', '빈도 2,000 · 20어 단원 · 회화 단어 포함', Icons.format_list_numbered, AppColors.laut, (_) => const WordFreqScreen()),
     _LessonItem('복습', '복습 플래시카드', '학습한 문장 랜덤 복습', Icons.style_outlined, AppColors.emasDeep, (_) => const FlashcardScreen()),
-    _LessonItem('참고', '말레이어 ↔ 인니어', '어휘·철자·대명사 차이', Icons.compare_arrows, AppColors.biruMs, (_) => const VariantsScreen()),
+    _LessonItem('참고', Lang.variantLesson, '어휘·철자·대명사 차이', Icons.compare_arrows, AppColors.biruMs, (_) => const VariantsScreen()),
   ];
 
   @override
@@ -406,7 +416,6 @@ class _HomeTodayCutState extends State<_HomeTodayCut> {
   void initState() {
     super.initState();
     DialogueService.instance.ensureLoaded().then((_) => mounted ? setState(() => _loaded = true) : null);
-    CurriculumService.instance.ensureLoaded().then((_) => CurriculumService.instance.changed.value++); // 홈 연속 학습 칩이 저장된 기록을 읽게
   }
 
   // const 로 두면 불러온 뒤에도 다시 그려지지 않는다 → 불러온 상태를 키로

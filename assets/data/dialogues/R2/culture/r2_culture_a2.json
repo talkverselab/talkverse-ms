@@ -61,7 +61,8 @@
      "datang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_1.jpg"
   },
   {
    "num": 2,
@@ -88,7 +89,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_1.jpg"
   },
   {
    "num": 3,
@@ -125,7 +127,8 @@
      "ratus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_1.jpg"
   },
   {
    "num": 4,
@@ -154,7 +157,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_2.jpg"
   },
   {
    "num": 5,
@@ -181,7 +185,8 @@
      "bapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_2.jpg"
   },
   {
    "num": 6,
@@ -210,7 +215,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_3.jpg"
   },
   {
    "num": 7,
@@ -242,7 +248,8 @@
      "putih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_3.jpg"
   },
   {
    "num": 8,
@@ -269,7 +276,8 @@
      "bagus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_4.jpg"
   },
   {
    "num": 9,
@@ -311,7 +319,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a2_4.jpg"
   }
  ],
  "written_by": "x"

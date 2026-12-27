@@ -59,7 +59,8 @@
      "sakit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_1.jpg"
   },
   {
    "num": 2,
@@ -86,7 +87,8 @@
      "demam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_1.jpg"
   },
   {
    "num": 3,
@@ -120,7 +122,8 @@
      "rasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_1.jpg"
   },
   {
    "num": 4,
@@ -162,7 +165,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_1.jpg"
   },
   {
    "num": 5,
@@ -196,7 +200,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_2.jpg"
   },
   {
    "num": 6,
@@ -243,7 +248,8 @@
      "siomai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_2.jpg"
   },
   {
    "num": 7,
@@ -275,7 +281,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_2.jpg"
   },
   {
    "num": 8,
@@ -312,7 +319,8 @@
      "had",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_3.jpg"
   },
   {
    "num": 9,
@@ -346,7 +354,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_3.jpg"
   },
   {
    "num": 10,
@@ -378,7 +387,8 @@
      "wad",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_3.jpg"
   },
   {
    "num": 11,
@@ -425,7 +435,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_4.jpg"
   },
   {
    "num": 12,
@@ -457,7 +468,8 @@
      "kosong",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_4.jpg"
   },
   {
    "num": 13,
@@ -494,7 +506,8 @@
      "cukup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a2_4.jpg"
   }
  ],
  "written_by": "x"

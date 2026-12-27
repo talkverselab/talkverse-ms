@@ -94,7 +94,8 @@
      "guna",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_1.jpg"
   },
   {
    "num": 2,
@@ -125,7 +126,8 @@
      "bab",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_1.jpg"
   },
   {
    "num": 3,
@@ -161,7 +163,8 @@
      "awam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_1.jpg"
   },
   {
    "num": 4,
@@ -207,7 +210,8 @@
      "ada",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_1.jpg"
   },
   {
    "num": 5,
@@ -238,7 +242,8 @@
      "poket",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_2.jpg"
   },
   {
    "num": 6,
@@ -289,7 +294,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_2.jpg"
   },
   {
    "num": 7,
@@ -325,7 +331,8 @@
      "tengok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_2.jpg"
   },
   {
    "num": 8,
@@ -356,7 +363,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_2.jpg"
   },
   {
    "num": 9,
@@ -392,7 +400,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_3.jpg"
   },
   {
    "num": 10,
@@ -428,7 +437,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_3.jpg"
   },
   {
    "num": 11,
@@ -459,7 +469,8 @@
      "cuti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_3.jpg"
   },
   {
    "num": 12,
@@ -505,7 +516,8 @@
      "ajar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_3.jpg"
   },
   {
    "num": 13,
@@ -536,7 +548,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_4.jpg"
   },
   {
    "num": 14,
@@ -577,7 +590,8 @@
      "telefon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_4.jpg"
   },
   {
    "num": 15,
@@ -603,7 +617,8 @@
      "lama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_4.jpg"
   },
   {
    "num": 16,
@@ -629,7 +644,8 @@
      "bas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_4.jpg"
   }
  ],
  "written_by": "c"

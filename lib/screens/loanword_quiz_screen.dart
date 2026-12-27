@@ -1,3 +1,5 @@
+import '../widgets/quit_guard.dart';
+import '../core/lang.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart' hide Text;
@@ -7,12 +9,11 @@ import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
-import '../widgets/quit_guard.dart';
 import '../services/tts_service.dart';
 
 /// 외국어에서 온 말(kata serapan) 퀴즈 복습 — 일본어앱 빌드 110 `gairaigo_quiz_screen.dart` 와 같은 꼴(2026-11-18 이식).
-/// 두 꼴 — 표기(바르게 쓴 말레이어 철자 고르기)와 뜻 고르기, 보기 1~4, 10문제. 틀린 단어는 다음 복습에 먼저.
-/// 표기 문제의 틀린 보기는 규칙을 되돌린 꼴(k→c, -si→-tion, f→ph, ks→x, -ti→-ty·-tas …)로 만든다.
+/// 두 꼴 — 표기(바르게 쓴 철자 고르기)와 뜻 고르기, 보기 1~4, 10문제. 틀린 단어는 다음 복습에 먼저.
+/// 표기 문제의 틀린 보기는 규칙을 되돌린 꼴(k→c, -si→-tion, f→ph, ks→x, -tas→-ty …)로 만든다.
 const int kLoanQuizSize = 10;
 const String _kWrong = 'loanword_quiz_wrong';
 
@@ -33,18 +34,16 @@ List<String> loanMisspellings(String w, Set<String> real) {
   sub(RegExp(r'si$'), 'sie');
   sub(RegExp(r'tas$'), 'ty');
   sub(RegExp(r'tas$'), 'tet');
-  // 말레이어 철자(2026-12-08): -ti(universiti) · -syen(televisyen) · z(muzik) — 인도네시아어 꼴(-tas·-si·s)도 틀린 보기로
-  sub(RegExp(r'ti$'), 'ty');
-  sub(RegExp(r'ti$'), 'tas');
-  sub(RegExp(r'syen$'), 'sion');
-  sub(RegExp(r'syen$'), 'si');
-  sub('z', 's');
   sub(RegExp(r'ik$'), 'ic');
   sub(RegExp(r'is$'), 'ic');
   sub(RegExp(r'if$'), 'ive');
   sub(RegExp(r'ur$'), 'ure');
   sub(RegExp(r'en$'), 'ent');
   sub(RegExp(r'an$'), 'ant');
+  for (final (end, to) in Lang.loanEndings) {
+    sub(RegExp('$end\$'), to);
+  }
+  sub('z', 's');
   sub('k', 'c');
   sub('ks', 'x');
   sub('f', 'ph');
@@ -155,7 +154,7 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
               for (final w in _missed)
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 2),
-                  child: Text('${w.id}  ${w.en} · ${UiLang.trWord(w.ko)}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
+                  child: Text('${w.id}  ${w.en} · ${glossTr(w.id, w.ko)}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                 ),
             ],
             const SizedBox(height: 16),
@@ -176,12 +175,12 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
         Text('${tr(q.spelling ? '표기' : '뜻')} · ${_i + 1} / $n', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
         const SizedBox(height: 14),
         Text(
-          q.spelling ? '${w.en} · ${UiLang.trWord(w.ko)}' : w.id,
+          q.spelling ? '${w.en} · ${glossTr(w.id, w.ko)}' : w.id,
           key: const ValueKey('lq-stem'),
           style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900, color: AppColors.sumi, decoration: TextDecoration.underline, decorationColor: AppColors.sumiLight),
         ),
         const SizedBox(height: 8),
-        Text(tr(q.spelling ? '말레이어로 바르게 쓴 것을 고르세요.' : '뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 14, color: AppColors.sumi)),
+        Text(tr(q.spelling ? '${Lang.ko}로 바르게 쓴 것을 고르세요.' : '뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 14, color: AppColors.sumi)),
         if (_picked != null && !q.spelling) ...[
           const SizedBox(height: 4),
           Text(w.en, style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w700)),
@@ -211,7 +210,7 @@ class _LoanwordQuizScreenState extends State<LoanwordQuizScreen> {
                     },
               child: Row(children: [
                 SizedBox(width: 26, child: Text('${k + 1}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumiLight))),
-                Expanded(child: Text(q.spelling ? q.options[k] : UiLang.trWord(q.options[k]), style: TextStyle(fontSize: q.spelling ? 19 : 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+                Expanded(child: Text(q.options[k], style: TextStyle(fontSize: q.spelling ? 19 : 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
               ]),
             ),
           ),

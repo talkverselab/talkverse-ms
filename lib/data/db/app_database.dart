@@ -1,3 +1,4 @@
+import '../../core/lang.dart';
 import 'dart:io';
 
 import 'package:drift/drift.dart';
@@ -11,7 +12,7 @@ part 'app_database.g.dart';
 // ─── Tables ─────────────────────────────────────────────────────────────────
 
 /// 대화 턴. zh 의 Turns 와 동일 구조 — zh/pinyin/tones 대신
-/// body(말레이어) / ms(말레이어 변이) / gloss(단어별 뜻).
+/// body(배우는 말) / ms(말레이어 변이) / gloss(단어별 뜻).
 @DataClassName('TurnRow')
 class Turns extends Table {
   IntColumn get id => integer().autoIncrement()();
@@ -20,7 +21,7 @@ class Turns extends Table {
   TextColumn get episodeId => text().nullable()(); // 'ep1' .. 'ep5'
   IntColumn get num => integer()();
   TextColumn get speaker => text()(); // 'A' | 'B'
-  TextColumn get body => text()(); // 말레이어 원문
+  TextColumn get body => text()(); // 배우는 말 원문
   TextColumn get ms => text().nullable()(); // 말레이어 대응문 (있을 때만)
   TextColumn get ko => text().nullable()();
   TextColumn get gloss => text().nullable()(); // "Nama=이름 saya=나의 Mark"
@@ -136,21 +137,19 @@ class AppDatabase extends _$AppDatabase {
   int get schemaVersion => 1;
 
   static QueryExecutor _openConnection() {
-    // 인도네시아어앱과 DB 이름이 같았다(indo_universe) — 통합 앱에서 서로 덮지 않게 malay_universe 로(외부 리뷰 12-13).
-    return driftDatabase(name: 'malay_universe', native: DriftNativeOptions(databaseDirectory: _dbDir));
+    return driftDatabase(name: Lang.dbName, native: DriftNativeOptions(databaseDirectory: _dbDir));
   }
 
-  /// 단독 앱에 남은 옛 파일(indo_universe.sqlite·-wal·-shm)을 새 이름으로 옮긴다. 통합 앱의 옛 파일은 인도네시아어 것일 수 있어 건드리지 않는다.
+  /// 단독 앱에 옛 이름의 파일([Lang.oldDbName])이 남아 있으면 새 이름으로 옮긴다. 통합 앱의 옛 파일은 다른 언어 것일 수 있어 건드리지 않는다.
   static Future<Directory> _dbDir() async {
     final d = await getApplicationDocumentsDirectory();
-    if (embedded) return d;
+    const old = Lang.oldDbName;
+    if (embedded || old == null) return d;
     try {
-      final neu = File('${d.path}/malay_universe.sqlite');
-      final old = File('${d.path}/indo_universe.sqlite');
-      if (!neu.existsSync() && old.existsSync()) {
+      if (!File('${d.path}/${Lang.dbName}.sqlite').existsSync() && File('${d.path}/$old.sqlite').existsSync()) {
         for (final ext in const ['', '-wal', '-shm']) {
-          final f = File('${d.path}/indo_universe.sqlite$ext');
-          if (f.existsSync()) f.renameSync('${d.path}/malay_universe.sqlite$ext');
+          final f = File('${d.path}/$old.sqlite$ext');
+          if (f.existsSync()) f.renameSync('${d.path}/${Lang.dbName}.sqlite$ext');
         }
       }
     } catch (_) {}

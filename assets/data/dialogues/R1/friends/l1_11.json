@@ -59,7 +59,8 @@
      "sakit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_11_1.jpg"
   },
   {
    "num": 2,
@@ -90,7 +91,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_11_1.jpg"
   },
   {
    "num": 3,
@@ -121,7 +123,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_11_2.jpg"
   },
   {
    "num": 4,
@@ -152,7 +155,8 @@
      "banyak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_11_2.jpg"
   },
   {
    "num": 5,
@@ -183,7 +187,8 @@
      "sembuh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_11_3.jpg"
   },
   {
    "num": 6,
@@ -204,7 +209,8 @@
      "ingat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_11_3.jpg"
   },
   {
    "num": 7,
@@ -235,7 +241,8 @@
      "online",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_11_4.jpg"
   },
   {
    "num": 8,
@@ -256,7 +263,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_11_4.jpg"
   }
  ],
  "written_by": "c"

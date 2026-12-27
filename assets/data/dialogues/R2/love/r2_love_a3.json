@@ -52,7 +52,8 @@
      "sedap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_1.jpg"
   },
   {
    "num": 2,
@@ -69,7 +70,8 @@
      "sering",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_1.jpg"
   },
   {
    "num": 3,
@@ -103,7 +105,8 @@
      "pilih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_1.jpg"
   },
   {
    "num": 4,
@@ -122,7 +125,8 @@
      "cadang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_2.jpg"
   },
   {
    "num": 5,
@@ -149,7 +153,8 @@
      "sup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_2.jpg"
   },
   {
    "num": 6,
@@ -189,7 +194,8 @@
      "sup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_3.jpg"
   },
   {
    "num": 7,
@@ -221,7 +227,8 @@
      "asing",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_3.jpg"
   },
   {
    "num": 8,
@@ -243,7 +250,8 @@
      "tengok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_4.jpg"
   },
   {
    "num": 9,
@@ -265,7 +273,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a3_4.jpg"
   }
  ],
  "written_by": "x",
@@ -278,6 +287,34 @@
    "B": "female"
   },
   "scene": "첫 데이트. Nadia가 고른 식당은 그녀의 어머니 가게였다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   }
+  }
  }
 }

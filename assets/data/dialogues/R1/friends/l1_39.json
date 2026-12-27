@@ -69,7 +69,8 @@
      "gila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_39_1.jpg"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "khabar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_39_1.jpg"
   },
   {
    "num": 3,
@@ -131,7 +133,8 @@
      "sibuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_39_2.jpg"
   },
   {
    "num": 4,
@@ -167,7 +170,8 @@
      "bahasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_39_2.jpg"
   },
   {
    "num": 5,
@@ -198,7 +202,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_39_3.jpg"
   },
   {
    "num": 6,
@@ -234,7 +239,8 @@
      "cikgu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_39_3.jpg"
   },
   {
    "num": 7,
@@ -255,7 +261,8 @@
      "pertama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_39_4.jpg"
   },
   {
    "num": 8,
@@ -281,7 +288,8 @@
      "minum",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_39_4.jpg"
   }
  ],
  "written_by": "c"

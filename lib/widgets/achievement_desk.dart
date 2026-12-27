@@ -22,12 +22,14 @@ class _AchievementDeskState extends State<AchievementDesk> {
   void initState() {
     super.initState();
     _a.changes.addListener(_reload);
+    DialogueService.instance.revision.addListener(_reload); // 원고가 바뀌면 편 수도 다시
     _reload();
   }
 
   @override
   void dispose() {
     _a.changes.removeListener(_reload);
+    DialogueService.instance.revision.removeListener(_reload);
     super.dispose();
   }
 
@@ -143,7 +145,7 @@ class _IslandGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final svc = DialogueService.instance;
     final islands = DialogueService.islands.where((i) => svc.regions.any((r) => svc.list(region: r, island: i).isNotEmpty)).toList();
-    // 단계 줄이 많은 주제(5~6줄)가 있으면 카드 높이를 늘린다 — 고정 182 는 4줄까지만 들어간다
+    // 단계 줄이 많은 주제(5~6줄)가 있으면 카드 높이를 늘린다 — 196 은 4줄까지만 들어간다
     var maxRows = 0;
     for (final i in islands) {
       final n = svc.regions.where((r) => svc.list(region: r, island: i).isNotEmpty).length;
@@ -152,7 +154,7 @@ class _IslandGrid extends StatelessWidget {
     return GridView.builder(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
-      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: 182 + (maxRows > 4 ? (maxRows - 4) * 22.0 : 0)),
+      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: 196 + (maxRows > 4 ? (maxRows - 4) * 22.0 : 0)),
       itemCount: islands.length,
       itemBuilder: (context, i) {
         final isl = islands[i];
@@ -250,7 +252,7 @@ class _EpisodeDoneOverlayState extends State<EpisodeDoneOverlay> with SingleTick
                     Expanded(child: GradText(tr('한 장면을 마쳤어요'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900))),
                   ]),
                   const SizedBox(height: 8),
-                  Text('${d.emoji} ${d.title}', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   const SizedBox(height: 4),
                   Text(
                     widget.firstTime ? trf('{0} · {1} 첫 완주', [tr(DialogueService.islandKo[d.island] ?? d.island), tr(DialogueService.levelKo[d.region] ?? d.region)]) : tr('다시 들었어요 — 핵심 표현이 더 또렷해져요'),

@@ -1,6 +1,8 @@
 import '../core/ui_lang.dart';
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../core/l10n.dart';
 
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
@@ -62,7 +64,7 @@ class _RootsScreenState extends State<RootsScreen> {
                 for (final p in phases) ...[
                   const SizedBox(width: 6),
                   ChoiceChip(
-                    label: Text('$p단계'),
+                    label: Text(trf('{0}단계', [p])),
                     selected: _phase == p,
                     onSelected: (_) => setState(() => _phase = p),
                   ),
@@ -122,7 +124,7 @@ class _RootCard extends StatelessWidget {
           ],
         ),
         subtitle: Text(
-          '${UiLang.trWord(root.meaningKo ?? '')}${root.msForm != null ? '   ·  ≈ ${root.msForm}' : ''}',
+          '${glossTr(root.root, root.meaningKo ?? '')}${root.msForm != null ? '   ·  ${Lang.otherFormMark} ${root.msForm}' : ''}',
           style: const TextStyle(fontSize: 12),
         ),
         trailing: Row(
@@ -155,7 +157,7 @@ class _RootCard extends StatelessWidget {
                           style: const TextStyle(fontSize: 11, color: AppColors.kayuLight, fontWeight: FontWeight.w700)),
                     ),
                     Expanded(child: AffixText(f.word, fontSize: 15)),
-                    Text(UiLang.trWord(f.ko), style: const TextStyle(fontSize: 12)),
+                    Text(glossTr(f.word, f.ko), style: const TextStyle(fontSize: 12)),
                     IconButton(
                       icon: const Icon(Icons.volume_up, size: 16, color: AppColors.merah),
                       onPressed: () => TtsService.instance.speak(f.word),

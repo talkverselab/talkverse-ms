@@ -1,4 +1,4 @@
-import '../core/ui_lang.dart';
+import '../core/lang.dart';
 import 'dart:convert';
 import '../core/embed_env.dart';
 
@@ -15,7 +15,7 @@ import '../services/tts_service.dart';
 import '../widgets/indo_decor.dart';
 
 /// 절벽 단어 — 빈도 1~2,000위를 절벽구간(R1~R5)별 **20어 단원**으로, 단어는 **네모 타일**로 보여 준다(사용자 지시 2026-11-07, 일본어앱과 같은 구조).
-/// 위 버튼 「절벽구간 단어만 / 회화 단어 포함」 — 포함이면 회화에 나오지만 2,000위 밖인 말(assets/data/freq/conv_words_ms.json)이
+/// 위 버튼 「절벽구간 단어만 / 회화 단어 포함」 — 포함이면 회화에 나오지만 2,000위 밖인 말(assets/data/freq/conv_words_<코드>.json)이
 /// 「회화」 구간으로 뒤에 붙는다. DB 는 합치지 않고 화면에서만 합친다. 탭 = 발음, 길게 누름 = 외움 표시.
 class WordFreqScreen extends StatefulWidget {
   const WordFreqScreen({super.key});
@@ -24,7 +24,7 @@ class WordFreqScreen extends StatefulWidget {
   State<WordFreqScreen> createState() => _WordFreqScreenState();
 }
 
-/// 절벽 절대 기준(누적 55/60/70/80%) · 말레이어 R5 는 표 끝 1,922위(누적 96.7%).
+/// 절벽 v2 절대 기준(누적 55/60/70/80%) · 숫자는 [Lang.wordCliffs].
 const int kWordCap = 2000;
 const int kUnit = 20;
 
@@ -47,12 +47,12 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   bool _withConv = false;
   String _filter = 'ALL';
 
-  static const Map<String, _Region> _regions = {
+  static final Map<String, _Region> _regions = {
     'ALL': _Region('전체', AppColors.sumi),
-    'R1': _Region('L0 · 1-112', AppColors.beni),
-    'R3': _Region('L1 · 113-186', AppColors.kinDeep),
-    'R4': _Region('L2 · 187-345', AppColors.matcha),
-    'R5': _Region('L3 · 346-1922', AppColors.muted),
+    'R1': _Region('L0 · 1-${Lang.wordCliffs[1]}', AppColors.beni),
+    'R3': _Region('L1 · ${Lang.wordCliffs[1] + 1}-${Lang.wordCliffs[2]}', AppColors.kinDeep),
+    'R4': _Region('L2 · ${Lang.wordCliffs[2] + 1}-${Lang.wordCliffs[3]}', AppColors.matcha),
+    'R5': _Region('L3 · ${Lang.wordCliffs[3] + 1}-${Lang.wordCap}', AppColors.muted),
     'C': _Region('회화', AppColors.ai),
   };
 
@@ -64,7 +64,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   Future<void> _load() async {
     await MemorizedStore.load();
-    final raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_ms_cliff2000.csv'));
+    final raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_${Lang.code}_cliff2000.csv'));
     final rows = const CsvToListConverter(eol: '\n', shouldParseNumbers: false).convert(raw);
     final entries = <WordEntry>[];
     for (var i = 1; i < rows.length; i++) {
@@ -74,7 +74,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     }
     final conv = <WordEntry>[];
     try {
-      final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_ms.json'))) as Map<String, dynamic>;
+      final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_${Lang.code}.json'))) as Map<String, dynamic>;
       var n = 0;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
         conv.add(WordEntry(rank: ++n, word: w['word'] as String, region: 'C', ko: (w['ko'] as String?) ?? ''));
@@ -108,7 +108,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           children: [
             Text('절벽 단어', style: TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
             SizedBox(height: 2),
-            Text('회화 빈도 1,922위 · 20어 단원 · 탭하면 발음', style: TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1)),
+            Text(Lang.wordFreqNote, style: TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1)),
           ],
         ),
       ),
@@ -254,7 +254,7 @@ class _UnitBlock extends StatelessWidget {
   }
 }
 
-/// 네모 타일 — 순위 · 그림(있으면) · 단어 · 뜻 한 줄. 탭 = 발음(접사·중첩 표지는 소리 없음), 길게 누름 = 외움 표시.
+/// 네모 타일 — 순위 · 그림(있으면) · 단어 · 뜻 한 줄. 탭 = 발음(접사는 소리 없음), 길게 누름 = 외움 표시.
 class _WordTile extends StatelessWidget {
   final WordEntry w;
   final Color color;
@@ -275,7 +275,7 @@ class _WordTile extends StatelessWidget {
         padding: const EdgeInsets.all(6),
         child: LayoutBuilder(
           builder: (context, c) {
-            final art = (c.maxHeight * 0.42).clamp(24.0, 72.0);
+            final art = (c.maxHeight * 0.34).clamp(20.0, 72.0); // 좁은 화면에서 칸 아래로 3~5px 넘치던 것을 줄임(12-08 화면 찍기에서 발견)
             return Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -300,7 +300,7 @@ class _WordTile extends StatelessWidget {
                   child: Text(w.word == 'RED' ? '중첩' : w.word, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
                 if (w.ko.isNotEmpty)
-                  Text(UiLang.trWord(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center,
+                  Text(glossTr(w.word, w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
               ],
             );

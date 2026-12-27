@@ -55,7 +55,8 @@
      "lama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_1.jpg"
   },
   {
    "num": 2,
@@ -89,7 +90,8 @@
      "favorit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_1.jpg"
   },
   {
    "num": 3,
@@ -116,7 +118,8 @@
      "lima",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_1.jpg"
   },
   {
    "num": 4,
@@ -133,7 +136,8 @@
      "nyanyi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_2.jpg"
   },
   {
    "num": 5,
@@ -157,7 +161,8 @@
      "lagu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_2.jpg"
   },
   {
    "num": 6,
@@ -189,7 +194,8 @@
      "sedap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_3.jpg"
   },
   {
    "num": 7,
@@ -221,7 +227,8 @@
      "Sepanyol",
      "스페인"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_3.jpg"
   },
   {
    "num": 8,
@@ -243,7 +250,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_4.jpg"
   },
   {
    "num": 9,
@@ -270,7 +278,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a1_4.jpg"
   }
  ],
  "written_by": "x"

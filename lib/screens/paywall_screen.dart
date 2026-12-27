@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -14,7 +15,7 @@ import 'custom_script_screen.dart' show kCustomScriptLive;
 import '../core/embed_env.dart' show embedded;
 
 /// 스토어에 보이는 앱 이름 — 통합 앱이면 Talkverse(출시 심사 점검 11-23).
-String get _storeName => embedded ? 'Talkverse' : tr('말레이어유니버스');
+String get _storeName => embedded ? 'Talkverse' : tr(Lang.appName);
 
 /// 이용권 시트 — 상품 고르기 + 인앱 결제(일본어앱 출시 점검판을 옮김, 가격 = ~/talkverse/PRICING.md 2026-11-09).
 /// 스토어 규정: 가격·기간·자동 갱신·해지 방법을 구매 버튼 가까이, 평생은 「서비스 운영 기간 동안」, 구매 복원, 미리 선택된 상품 없음,
@@ -24,6 +25,7 @@ class PaywallScreen extends StatefulWidget {
 
   static Future<void> show(BuildContext context) {
     Purchase.status.value = null;
+    if (Purchase.products.value.isEmpty) Purchase.requery(); // 창을 열 때 상품이 없으면 그때 받기(NOTICES 12-10 04:30)
     return showModalBottomSheet(
       context: context,
       isScrollControlled: true,
@@ -50,13 +52,14 @@ class _PaywallScreenState extends State<PaywallScreen> {
         (true, _) => tr('종합 패키지 평생 — 모든 언어(서비스 운영 기간 동안)'),
       };
 
-  String _terms(Plan p) {
-    if (p.lifetime) return tr('한 번 결제 · 자동 갱신 없음');
-    // 1개월·1년은 「매월·매년」 문구를 따로 둔다(영어 「every 1 months」 방지)
-    if (p.months == 1) return tr('매월 자동 갱신 · 언제든 해지');
-    if (p.months == 12) return tr('매년 자동 갱신 · 언제든 해지');
-    return trf('{0}마다 자동 갱신 · 언제든 해지', [trf('{0}개월', [p.months])]);
-  }
+  String _terms(Plan p) => p.lifetime
+      ? tr('한 번 결제 · 자동 갱신 없음')
+      : switch (p.months) {
+          1 => tr('매달 자동 갱신 · 언제든 해지'),
+          3 => tr('3개월마다 자동 갱신 · 언제든 해지'),
+          12 => tr('매년 자동 갱신 · 언제든 해지'),
+          _ => trf('{0}마다 자동 갱신 · 언제든 해지', [trf('{0}개월', [p.months])]),
+        }; // 「every 1 months」 같은 숫자 틀 대신 기간마다 한 문장(uk 리뷰 12-10)
 
   @override
   Widget build(BuildContext context) {
@@ -75,8 +78,10 @@ class _PaywallScreenState extends State<PaywallScreen> {
             final sel = _sel == null ? null : Purchase.plan(_sel!);
             final selPrice = sel == null ? null : Purchase.price(sel.id);
             final noStore = Purchase.queried.value && Purchase.products.value.isEmpty;
+            // 스토어 가격을 받은 상품만 보인다 — 상품이 없는 묶음은 제목도 그리지 않는다(외부 리뷰 12-13)
             final langPlans = Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null).toList();
             final bundlePlans = Purchase.plans.where((x) => x.bundle && Purchase.price(x.id) != null).toList();
+            final anyPlan = langPlans.isNotEmpty || bundlePlans.isNotEmpty;
             return SafeArea(
               top: false,
               child: Stack(children: [
@@ -97,20 +102,19 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     Text(tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'), key: const ValueKey('paywall-nostore'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
                     const SizedBox(height: 6),
                     Row(children: [
-                      Expanded(child: OutlinedButton(key: const ValueKey('paywall-retry'), onPressed: () => Purchase.reloadProducts(), child: Text(tr('다시 시도')))),
+                      Expanded(child: FilledButton(key: const ValueKey('paywall-retry'), onPressed: Purchase.requery, child: Text(tr('다시 시도')))),
                       const SizedBox(width: 8),
                       Expanded(child: OutlinedButton(onPressed: () => Navigator.maybePop(context), child: Text(tr('닫기')))),
                     ]),
                   ],
-                  // 스토어 가격을 받은 상품만, 상품이 없는 묶음은 제목도 그리지 않는다(외부 리뷰 12-13)
+                  const SizedBox(height: 10),
                   if (langPlans.isNotEmpty) ...[
-                    const SizedBox(height: 10),
-                    Text(tr('말레이어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+                    Text(tr(Lang.ko), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                     const SizedBox(height: 6),
                     for (final p in langPlans) _planTile(p, busy),
+                    const SizedBox(height: 8),
                   ],
                   if (bundlePlans.isNotEmpty) ...[
-                    const SizedBox(height: 8),
                     Text(tr('종합 패키지 — Talkverse 모든 언어 앱'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                     const SizedBox(height: 6),
                     for (final p in bundlePlans) _planTile(p, busy),
@@ -129,7 +133,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                         style: const TextStyle(fontSize: 12, color: AppColors.sumi, height: 1.45, fontWeight: FontWeight.w600),
                       ),
                     ),
-                  if (langPlans.isNotEmpty || bundlePlans.isNotEmpty) FilledButton(
+                  if (anyPlan) FilledButton(
                     style: FilledButton.styleFrom(backgroundColor: AppColors.beni, foregroundColor: Colors.white, minimumSize: const Size.fromHeight(54), textStyle: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900), shape: const StadiumBorder()),
                     onPressed: busy || sel == null || selPrice == null ? null : () => Purchase.buy(sel.id),
                     child: busy

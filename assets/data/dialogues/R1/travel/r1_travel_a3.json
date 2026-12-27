@@ -37,7 +37,6 @@
    "ko": "아저씨, 역으로요. 저 엄청 늦었어요!",
    "note": "lambat = 늦다",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_1.jpg",
    "lemmas": [
     [
      "stesen",
@@ -65,7 +64,6 @@
    "ko": "알았어! 안전벨트 매!",
    "note": "tali pinggang keledar = 안전벨트",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_1.jpg",
    "lemmas": [
     [
      "Okey",
@@ -103,7 +101,6 @@
    "ko": "아저씨, 왜 여기서 꺾어요?",
    "note": "kenapa = 왜, belok = 꺾다",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_2.jpg",
    "lemmas": [
     [
      "kenapa",
@@ -131,7 +128,6 @@
    "ko": "지름길이야. 아저씨는 다 알아!",
    "note": "",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_2.jpg",
    "lemmas": [
     [
      "Jalan",
@@ -164,7 +160,6 @@
    "ko": "아저씨, 여기 식당이잖아요?",
    "note": "kedai makan = 식당",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_3.jpg",
    "lemmas": [
     [
      "kedai",
@@ -187,7 +182,6 @@
    "ko": "응! 아저씨 단골집이야! 들렀다 가, 나시르막이 맛있어!",
    "note": "singgah = 들르다, kegemaran = 아주 좋아하는 것",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_3.jpg",
    "lemmas": [
     [
      "Kedai",
@@ -235,7 +229,6 @@
    "ko": "시간 없어요, 아저씨! 제 기차는요?",
    "note": "tak sempat = 시간이 안 되다, macam mana = 어떻게",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_4.jpg",
    "lemmas": [
     [
      "sempat",
@@ -263,7 +256,6 @@
    "ko": "알았어, 출발! 기차는 아직 있어, 빨리 떨어지는 건 나시르막이지!",
    "note": "masih = 아직, habis = 다 떨어지다",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_4.jpg",
    "lemmas": [
     [
      "Okey",

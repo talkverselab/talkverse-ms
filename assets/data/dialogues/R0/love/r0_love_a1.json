@@ -50,7 +50,8 @@
      "nama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_1.jpg"
   },
   {
    "num": 2,
@@ -69,7 +70,8 @@
      "nama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_1.jpg"
   },
   {
    "num": 3,
@@ -96,7 +98,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_2.jpg"
   },
   {
    "num": 4,
@@ -123,7 +126,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_3.jpg"
   },
   {
    "num": 5,
@@ -145,7 +149,8 @@
      "belah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_3.jpg"
   },
   {
    "num": 6,
@@ -174,7 +179,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_4.jpg"
   }
  ],
  "written_by": "x",
@@ -209,12 +215,26 @@
       "sangat",
       ""
      ]
-    ]
+    ],
+    "art": null
    },
    "5": {
     "id": "Ayu, jiran sebelah",
     "ko": "아유, 바로 옆집이야",
-    "rd": "아유, 지란 스블라흐"
+    "rd": "아유, 지란 스블라흐",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "6": {
+    "art": null
    }
   }
  }

@@ -74,7 +74,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_1.jpg"
   },
   {
    "num": 2,
@@ -115,7 +116,8 @@
      "awal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_1.jpg"
   },
   {
    "num": 3,
@@ -141,7 +143,8 @@
      "bahasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_1.jpg"
   },
   {
    "num": 4,
@@ -187,7 +190,8 @@
      "skrin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_2.jpg"
   },
   {
    "num": 5,
@@ -213,7 +217,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_2.jpg"
   },
   {
    "num": 6,
@@ -249,7 +254,8 @@
      "fokus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_2.jpg"
   },
   {
    "num": 7,
@@ -280,7 +286,8 @@
      "tangis",
      "울다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_3.jpg"
   },
   {
    "num": 8,
@@ -311,7 +318,8 @@
      "bayar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_3.jpg"
   },
   {
    "num": 9,
@@ -332,7 +340,8 @@
      "hutang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_3.jpg"
   },
   {
    "num": 10,
@@ -368,7 +377,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_4.jpg"
   },
   {
    "num": 11,
@@ -414,7 +424,8 @@
      "depan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_4.jpg"
   },
   {
    "num": 12,
@@ -435,7 +446,8 @@
      "suka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_09_4.jpg"
   }
  ],
  "written_by": "c",
@@ -450,7 +462,41 @@
   "scene": "Amir 와 영화를 보고 나와서 나누는 대화",
   "turns": {
    "6": {
-    "ko": "네가 우는 게 귀여워서 집중이 안 됐어."
+    "ko": "네가 우는 게 귀여워서 집중이 안 됐어.",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

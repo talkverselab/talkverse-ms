@@ -74,7 +74,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_1.jpg"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_1.jpg"
   },
   {
    "num": 3,
@@ -136,7 +138,8 @@
      "tahu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_1.jpg"
   },
   {
    "num": 4,
@@ -177,7 +180,8 @@
      "tolak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_2.jpg"
   },
   {
    "num": 5,
@@ -208,7 +212,8 @@
      "goreng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_2.jpg"
   },
   {
    "num": 6,
@@ -244,7 +249,8 @@
      "gembira",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_2.jpg"
   },
   {
    "num": 7,
@@ -275,7 +281,8 @@
      "bunga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_3.jpg"
   },
   {
    "num": 8,
@@ -306,7 +313,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_3.jpg"
   },
   {
    "num": 9,
@@ -342,7 +350,8 @@
      "puluh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_3.jpg"
   },
   {
    "num": 10,
@@ -368,7 +377,8 @@
      "jadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_4.jpg"
   },
   {
    "num": 11,
@@ -399,7 +409,8 @@
      "serius",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_4.jpg"
   },
   {
    "num": 12,
@@ -440,7 +451,8 @@
      "goreng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_17_4.jpg"
   }
  ],
  "written_by": "c",
@@ -457,7 +469,41 @@
    "1": {
     "id": "Amir, kalau dapat hadiah, awak suka apa?",
     "ko": "Amir, 넌 선물 받는다면 뭐가 좋아?",
-    "rd": "아미르, 깔라우 다빳 하디아흐, 아왁 수까 아빠?"
+    "rd": "아미르, 깔라우 다빳 하디아흐, 아왁 수까 아빠?",
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

@@ -79,7 +79,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_1.jpg"
   },
   {
    "num": 2,
@@ -110,7 +111,8 @@
      "gelap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_1.jpg"
   },
   {
    "num": 3,
@@ -151,7 +153,8 @@
      "tengok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_1.jpg"
   },
   {
    "num": 4,
@@ -187,7 +190,8 @@
      "hubung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_2.jpg"
   },
   {
    "num": 5,
@@ -223,7 +227,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_2.jpg"
   },
   {
    "num": 6,
@@ -269,7 +274,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_2.jpg"
   },
   {
    "num": 7,
@@ -310,7 +316,8 @@
      "kata",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_3.jpg"
   },
   {
    "num": 8,
@@ -336,7 +343,8 @@
      "tunggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_3.jpg"
   },
   {
    "num": 9,
@@ -372,7 +380,8 @@
      "bagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_3.jpg"
   },
   {
    "num": 10,
@@ -408,7 +417,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_4.jpg"
   },
   {
    "num": 11,
@@ -439,7 +449,8 @@
      "maaf",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_4.jpg"
   },
   {
    "num": 12,
@@ -480,7 +491,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_23_4.jpg"
   }
  ],
  "written_by": "c",
@@ -497,7 +509,41 @@
    "1": {
     "id": "Hafiz, maaf sangat. Aku betul-betul terlupa tadi.",
     "ko": "Hafiz, 정말 미안해. 나 진짜 깜빡했어.",
-    "rd": "하피즈, 마아프 상앗. 아꾸 브뚤-브뚤 뜨르루빠 따디."
+    "rd": "하피즈, 마아프 상앗. 아꾸 브뚤-브뚤 뜨르루빠 따디.",
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

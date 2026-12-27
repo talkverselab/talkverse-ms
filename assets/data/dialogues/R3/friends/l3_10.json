@@ -84,7 +84,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_1.jpg"
   },
   {
    "num": 2,
@@ -115,7 +116,8 @@
      "betul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_1.jpg"
   },
   {
    "num": 3,
@@ -141,7 +143,8 @@
      "satu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_1.jpg"
   },
   {
    "num": 4,
@@ -172,7 +175,8 @@
      "kucing",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_1.jpg"
   },
   {
    "num": 5,
@@ -193,7 +197,8 @@
      "dua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_2.jpg"
   },
   {
    "num": 6,
@@ -234,7 +239,8 @@
      "kerenah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_2.jpg"
   },
   {
    "num": 7,
@@ -270,7 +276,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_2.jpg"
   },
   {
    "num": 8,
@@ -311,7 +318,8 @@
      "susah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_2.jpg"
   },
   {
    "num": 9,
@@ -347,7 +355,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_3.jpg"
   },
   {
    "num": 10,
@@ -403,7 +412,8 @@
      "hijau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_3.jpg"
   },
   {
    "num": 11,
@@ -449,7 +459,8 @@
      "tempat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_3.jpg"
   },
   {
    "num": 12,
@@ -465,7 +476,8 @@
      "betul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_3.jpg"
   },
   {
    "num": 13,
@@ -501,7 +513,8 @@
      "luruh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_4.jpg"
   },
   {
    "num": 14,
@@ -542,7 +555,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_4.jpg"
   },
   {
    "num": 15,
@@ -573,7 +587,8 @@
      "pelik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_10_4.jpg"
   }
  ],
  "written_by": "c"

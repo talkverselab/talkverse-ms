@@ -94,7 +94,8 @@
      "pening",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_1.jpg"
   },
   {
    "num": 2,
@@ -120,7 +121,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_1.jpg"
   },
   {
    "num": 3,
@@ -166,7 +168,8 @@
      "lenguh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_1.jpg"
   },
   {
    "num": 4,
@@ -197,7 +200,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_1.jpg"
   },
   {
    "num": 5,
@@ -243,7 +247,8 @@
      "baring",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_2.jpg"
   },
   {
    "num": 6,
@@ -269,7 +274,8 @@
      "sakit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_2.jpg"
   },
   {
    "num": 7,
@@ -290,7 +296,8 @@
      "ubat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_2.jpg"
   },
   {
    "num": 8,
@@ -336,7 +343,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_2.jpg"
   },
   {
    "num": 9,
@@ -362,7 +370,8 @@
      "vitamin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_3.jpg"
   },
   {
    "num": 10,
@@ -408,7 +417,8 @@
      "sebelas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_3.jpg"
   },
   {
    "num": 11,
@@ -439,7 +449,8 @@
      "syok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_3.jpg"
   },
   {
    "num": 12,
@@ -475,7 +486,8 @@
      "jiran",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_3.jpg"
   },
   {
    "num": 13,
@@ -491,7 +503,8 @@
      "tengok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_4.jpg"
   },
   {
    "num": 14,
@@ -517,7 +530,8 @@
      "koyok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_4.jpg"
   },
   {
    "num": 15,
@@ -548,7 +562,8 @@
      "satu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_4.jpg"
   },
   {
    "num": 16,
@@ -579,7 +594,8 @@
      "akhir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_39_4.jpg"
   }
  ],
  "written_by": "c",

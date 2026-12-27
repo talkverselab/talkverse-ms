@@ -34,9 +34,9 @@ class L0Place {
   static Future<List<L0Place>> load() => _f ??= ScriptSync.instance.load('map_places.json').then(parse).catchError((Object _) => const <L0Place>[]);
 }
 
-/// L0 상황 지도 — 말레이시아 동네 그림(assets/images/map/l0_town.jpg = 서버 art/map/ms/l0_town.jpg, 12-13 확인) 위에 장소 핀(ix·iy). 핀을 누르면 [onTap].
+/// L0 상황 지도 — 앱마다 다른 동네 그림(assets/images/map/l0_town.jpg = 서버 art/map/<코드>/l0_town.jpg) 위에 장소 핀(ix·iy). 핀을 누르면 [onTap].
 /// 그림은 3:2 그대로 늘리지 않는다 — 좁은 화면에서는 [minPicW] 폭으로 그리고 옆으로 밀어 보게 해 핀·이름표가 겹치지 않게 한다.
-/// 그림을 못 읽으면 코드로 그린 동네(_TownPainter)와 x·y 자리로 돌아간다(인도네시아어앱 판).
+/// 그림을 못 읽으면 코드로 그린 동네(_TownPainter)가 바탕이 된다.
 /// 핀 44pt 이상, 이름표는 한 줄(넘치면 글자를 줄임)이고 이름표 칸은 이웃 핀·이름표와 겹치지 않는 폭까지만(vi 7df0bf1f).
 /// 지도는 3:2 가 기본이고, 좁은 화면에서는 위아래 핀(학교·공원)이 겹치지 않을 만큼 높이를 늘린다.
 class L0PlaceMap extends StatelessWidget {
@@ -92,61 +92,6 @@ class L0PlaceMap extends StatelessWidget {
         );
         if (w <= viewW) return map;
         return SingleChildScrollView(key: const ValueKey('l0-map-scroll'), scrollDirection: Axis.horizontal, child: map);
-      });
-
-  /// 코드로 그린 동네(그림이 없는 판) — 인도네시아어앱의 x·y 배치. 지금은 쓰지 않지만 그림을 빼야 할 때 [build] 대신 쓴다.
-  Widget codeMap(BuildContext context) => LayoutBuilder(builder: (context, c) {
-        final w = c.maxWidth;
-        final pin = (w / 11).clamp(44.0, 64.0);
-        final font = (pin * 0.24).clamp(10.0, 13.0);
-        final labelH = font * 1.3 + 6;
-        final itemH = pin + 2 + labelH; // 핀 + 이름표 한 칸의 높이
-        // 위아래로 가장 가까운 두 장소(세로 차이가 가장 작은 쌍 중 가로로 핀 하나보다 가까운 것)가 겹치지 않는 높이
-        var h = w / 1.5;
-        for (final a in places) {
-          for (final b in places) {
-            final dy = (a.y - b.y).abs();
-            if (dy > 0.001 && (a.x - b.x).abs() * w < pin) h = math.max(h, (itemH + 2) / dy);
-          }
-        }
-        // 맨 아래 장소의 이름표가 지도 안에 들어오게
-        final maxY = places.fold<double>(0, (m, p) => math.max(m, p.y));
-        if (maxY < 1) h = math.max(h, (itemH - pin / 2 + 2) / (1 - maxY));
-
-        double cx(L0Place p) => p.x * w;
-        double top(L0Place p) => (p.y * h - pin / 2).clamp(0.0, math.max(0.0, h - itemH));
-        // 이름표 칸 폭: 세로로 겹치는 이웃이 있으면 그 이웃까지 거리 안으로
-        double slot(L0Place p) {
-          var s = pin * 2.6;
-          for (final q in places) {
-            if (identical(p, q)) continue;
-            final overlapY = top(p) < top(q) + itemH && top(q) < top(p) + itemH;
-            if (!overlapY) continue;
-            final dx = (cx(p) - cx(q)).abs();
-            s = math.min(s, math.min(dx, 2 * (dx - pin / 2)));
-          }
-          return math.max(s, pin);
-        }
-
-        return Container(
-          height: h,
-          clipBehavior: Clip.antiAlias,
-          decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.line)),
-          child: Stack(children: [
-            const Positioned.fill(child: CustomPaint(painter: _TownPainter())),
-            for (final p in places)
-              Builder(builder: (_) {
-                final s = slot(p);
-                return Positioned(
-                  left: (cx(p) - s / 2).clamp(0.0, math.max(0.0, w - s)),
-                  top: top(p),
-                  width: s,
-                  height: itemH,
-                  child: _Pin(place: p, size: pin, font: font, labelH: labelH, done: done[p.id] ?? 0, total: total[p.id] ?? 0, onTap: () => onTap(p)),
-                );
-              }),
-          ]),
-        );
       });
 }
 

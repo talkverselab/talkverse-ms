@@ -79,7 +79,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_1.jpg"
   },
   {
    "num": 2,
@@ -100,7 +101,8 @@
      "kantuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_1.jpg"
   },
   {
    "num": 3,
@@ -146,7 +148,8 @@
      "goreng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_1.jpg"
   },
   {
    "num": 4,
@@ -187,7 +190,8 @@
      "lapar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_2.jpg"
   },
   {
    "num": 5,
@@ -228,7 +232,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_2.jpg"
   },
   {
    "num": 6,
@@ -264,7 +269,8 @@
      "ada",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_2.jpg"
   },
   {
    "num": 7,
@@ -305,7 +311,8 @@
      "dua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_3.jpg"
   },
   {
    "num": 8,
@@ -356,7 +363,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_3.jpg"
   },
   {
    "num": 9,
@@ -402,7 +410,8 @@
      "jam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_3.jpg"
   },
   {
    "num": 10,
@@ -433,7 +442,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_4.jpg"
   },
   {
    "num": 11,
@@ -474,7 +484,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_4.jpg"
   },
   {
    "num": 12,
@@ -510,7 +521,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_03_4.jpg"
   }
  ],
  "written_by": "c",
@@ -527,7 +539,41 @@
    "1": {
     "id": "Hafiz, dah pukul satu, awak belum tidur?",
     "ko": "Hafiz, 벌써 한 시야. 아직 안 자?",
-    "rd": "하피즈, 다흐 뿌꿀 사뚜, 아왁 블룸 띠두르?"
+    "rd": "하피즈, 다흐 뿌꿀 사뚜, 아왁 블룸 띠두르?",
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

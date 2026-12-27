@@ -74,7 +74,8 @@
      "nyenyak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_1.jpg"
   },
   {
    "num": 2,
@@ -115,7 +116,8 @@
      "nenek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_1.jpg"
   },
   {
    "num": 3,
@@ -146,7 +148,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_1.jpg"
   },
   {
    "num": 4,
@@ -167,7 +170,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_2.jpg"
   },
   {
    "num": 5,
@@ -193,7 +197,8 @@
      "malu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_2.jpg"
   },
   {
    "num": 6,
@@ -219,7 +224,8 @@
      "sihat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_2.jpg"
   },
   {
    "num": 7,
@@ -255,7 +261,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_3.jpg"
   },
   {
    "num": 8,
@@ -276,7 +283,8 @@
      "bayi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_3.jpg"
   },
   {
    "num": 9,
@@ -317,7 +325,8 @@
      "debar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_3.jpg"
   },
   {
    "num": 10,
@@ -348,7 +357,8 @@
      "ingat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_4.jpg"
   },
   {
    "num": 11,
@@ -379,7 +389,8 @@
      "bunga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_4.jpg"
   },
   {
    "num": 12,
@@ -415,7 +426,8 @@
      "ingat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_4.jpg"
   }
  ],
  "written_by": "c",
@@ -432,12 +444,44 @@
    "1": {
     "id": "Selamat pagi, Amir. Eh... tidur nyenyak?",
     "ko": "좋은 아침, Amir. 저... 잘 잤어?",
-    "rd": "슬라맛 빠기, 아미르. 에... 띠두르 느냑?"
+    "rd": "슬라맛 빠기, 아미르. 에... 띠두르 느냑?",
+    "art": null
    },
    "4": {
     "id": "Amir je lah. Selain tu nak panggil apa?",
     "ko": "그냥 Amir 라고 해. 그거 말고 뭐라고 부르려고?",
-    "rd": "아미르 제 라흐. 슬라인 뚜 낙 빵길 아빠?"
+    "rd": "아미르 제 라흐. 슬라인 뚜 낙 빵길 아빠?",
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

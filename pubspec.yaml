@@ -108,5 +108,6 @@ flutter:
     - assets/data/roots/kata_conv.json
     - assets/data/freq/lang_ms_cliff2000.csv
     - assets/data/freq/conv_words_ms.json
+    - assets/data/freq/art_borrow.json
     - assets/data/variants/id_ms_diff.json
     - assets/audio/roots/

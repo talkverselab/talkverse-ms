@@ -59,7 +59,8 @@
      "lari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_1.jpg"
   },
   {
    "num": 2,
@@ -91,7 +92,8 @@
      "serius",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_1.jpg"
   },
   {
    "num": 3,
@@ -113,7 +115,8 @@
      "pusing",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_1.jpg"
   },
   {
    "num": 4,
@@ -135,7 +138,8 @@
      "kuat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_2.jpg"
   },
   {
    "num": 5,
@@ -170,7 +174,8 @@
      "larat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_3.jpg"
   },
   {
    "num": 6,
@@ -187,7 +192,8 @@
      "balik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_3.jpg"
   },
   {
    "num": 7,
@@ -226,7 +232,8 @@
      "depan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_3.jpg"
   },
   {
    "num": 8,
@@ -253,7 +260,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_4.jpg"
   },
   {
    "num": 9,
@@ -290,7 +298,8 @@
      "hadiah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a3_4.jpg"
   }
  ],
  "written_by": "x"

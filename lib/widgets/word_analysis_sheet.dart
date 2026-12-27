@@ -1,14 +1,14 @@
-import '../core/l10n.dart';
-import '../core/ui_lang.dart';
+import '../core/constants.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../core/l10n.dart';
 
-import '../core/constants.dart';
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../data/repositories/root_repository.dart';
 import '../main.dart';
 import '../services/affix_util.dart';
+import '../services/dialogue_service.dart';
 import '../services/tts_service.dart';
 
 /// 「단어 분석」 시트 — Grok UXUI 시안 02-2(사용자 통과 2026-11-03, `data/review/uxui/sian_02_2.jpg`).
@@ -20,7 +20,7 @@ class WordAnalysisSheet extends StatelessWidget {
   final List<RootFamilyItem> family;
   const WordAnalysisSheet({super.key, required this.parse, required this.root, required this.family});
 
-  /// 창에 보일 어근: 분해기가 찾은 어근 → 없으면 그 단어 자체.
+  /// 규칙으로 쪼갠 어근 → 없으면 그 단어 자체.
   /// 어근으로는 뜻을 알 수 없는 말(terlalu ≠ lalu, biasanya …)이 낱말로 실려 있으면 쪼개지 않고 그 낱말의 뜻을 보인다(12-26).
   static Future<(AffixParse, RootRow?)> resolve(RootRepository repo, AffixParse parse) async {
     final word = parse.word.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
@@ -31,11 +31,18 @@ class WordAnalysisSheet extends StatelessWidget {
     return (AffixParse(word: parse.word, segments: [AffixSegment(parse.word, AffixKind.root)], root: word, rootKnown: true), whole);
   }
 
-  static Future<void> show(BuildContext context, AffixParse parse) async {
+  /// [lemmas] = 그 문장의 낱말 칩 — 있으면 칩의 어근을 그대로 쓴다(규칙 분해가 berapa → apa 처럼 딴 뜻을 보이던 문제, 12-26).
+  static Future<void> show(BuildContext context, AffixParse parse, {List<Lemma> lemmas = const []}) async {
+    final base = lemmas.where((l) => l.surface.toLowerCase() == parse.word.toLowerCase()).firstOrNull?.base;
+    if (base != null) parse = AffixUtil.parse(parse.word, root: base);
     final word = parse.word.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
     if (word.isEmpty) return;
-    final RootRow? row;
-    (parse, row) = await resolve(rootRepo, parse);
+    RootRow? row;
+    if (base != null) {
+      row = await rootRepo.find(parse.root) ?? await rootRepo.find(word);
+    } else {
+      (parse, row) = await resolve(rootRepo, parse);
+    }
     final fam = row == null ? <RootFamilyItem>[] : rootRepo.familyOf(row);
     if (!context.mounted) return;
     TtsService.instance.speak(word);
@@ -73,19 +80,19 @@ class WordAnalysisSheet extends StatelessWidget {
               const Text('→', style: TextStyle(fontSize: 20, color: AppColors.muted)),
             ],
             Text(word, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi)),
-            if (meaning != null && meaning.isNotEmpty) Text('(${UiLang.trWord(meaning)})', style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
+            if (meaning != null && meaning.isNotEmpty) Text('(${glossTr(word, meaning)})', style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
             IconButton(visualDensity: VisualDensity.compact, onPressed: () => TtsService.instance.speak(word), icon: const Icon(Icons.volume_up, size: 20, color: AppColors.beni)),
           ]),
           if (root != null) ...[
             const SizedBox(height: 6),
-            Text('${trf('어근 {0}', [root!.root])}${root!.meaningKo != null ? ' · ${UiLang.trWord(root!.meaningKo!)}' : ''}',
+            Text('${trf('어근 {0}', [root!.root])}${root!.meaningKo != null ? ' · ${glossTr(root!.root, root!.meaningKo!)}' : ''}',
                 style: const TextStyle(fontSize: 12, color: AppColors.muted)),
             const SizedBox(height: 10),
             const Text('어근 가족', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: AppColors.muted)),
             const SizedBox(height: 6),
             Wrap(spacing: 8, runSpacing: 8, children: [
-              _chip(root!.root, UiLang.trWord(root!.meaningKo ?? ''), root!.root == word),
-              for (final f in family) _chip(f.word, UiLang.trWord(f.ko), f.word == word),
+              _chip(root!.root, root!.meaningKo, root!.root == word),
+              for (final f in family) _chip(f.word, f.ko, f.word == word),
             ]),
           ] else ...[
             const SizedBox(height: 8),
@@ -100,7 +107,7 @@ class WordAnalysisSheet extends StatelessWidget {
   String _affixLabel(AffixSegment s, int i, int n) => i == 0 ? '${s.text}-' : '-${s.text}';
 
   Widget _chip(String w, String? ko, bool on) => Tooltip(
-        message: ko ?? '',
+        message: glossTr(w, ko ?? ''),
         child: InkWell(
           onTap: () => TtsService.instance.speak(w),
           borderRadius: BorderRadius.circular(999),

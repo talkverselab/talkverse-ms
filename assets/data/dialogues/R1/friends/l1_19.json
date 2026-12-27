@@ -69,7 +69,8 @@
      "call",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "sesuai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_1.jpg"
   },
   {
    "num": 3,
@@ -131,7 +133,8 @@
      "pejabat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_2.jpg"
   },
   {
    "num": 4,
@@ -157,7 +160,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_2.jpg"
   },
   {
    "num": 5,
@@ -183,7 +187,8 @@
      "rilek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_3.jpg"
   },
   {
    "num": 6,
@@ -214,7 +219,8 @@
      "bilik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_3.jpg"
   },
   {
    "num": 7,
@@ -240,7 +246,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_4.jpg"
   },
   {
    "num": 8,
@@ -266,7 +273,8 @@
      "sepah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_4.jpg"
   }
  ],
  "written_by": "c"

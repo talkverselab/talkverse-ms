@@ -74,7 +74,8 @@
      "ahli",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_1.jpg"
   },
   {
    "num": 2,
@@ -110,7 +111,8 @@
      "kejut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_1.jpg"
   },
   {
    "num": 3,
@@ -146,7 +148,8 @@
      "nampak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_1.jpg"
   },
   {
    "num": 4,
@@ -182,7 +185,8 @@
      "kali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_1.jpg"
   },
   {
    "num": 5,
@@ -223,7 +227,8 @@
      "mahal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_2.jpg"
   },
   {
    "num": 6,
@@ -254,7 +259,8 @@
      "pantai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_2.jpg"
   },
   {
    "num": 7,
@@ -280,7 +286,8 @@
      "artis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_2.jpg"
   },
   {
    "num": 8,
@@ -311,7 +318,8 @@
      "sudut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_2.jpg"
   },
   {
    "num": 9,
@@ -352,7 +360,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_3.jpg"
   },
   {
    "num": 10,
@@ -393,7 +402,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_3.jpg"
   },
   {
    "num": 11,
@@ -419,7 +429,8 @@
      "langsung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_3.jpg"
   },
   {
    "num": 12,
@@ -460,7 +471,8 @@
      "hodoh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_3.jpg"
   },
   {
    "num": 13,
@@ -496,7 +508,8 @@
      "gambar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_4.jpg"
   },
   {
    "num": 14,
@@ -532,7 +545,8 @@
      "senam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_4.jpg"
   },
   {
    "num": 15,
@@ -563,7 +577,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_4.jpg"
   },
   {
    "num": 16,
@@ -599,7 +614,8 @@
      "gambar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_18_4.jpg"
   }
  ],
  "written_by": "c"

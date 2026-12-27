@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 import 'dart:math';
 
@@ -299,10 +300,10 @@ class CurriculumService {
   DateTime Function() now = DateTime.now;
   String get today => ymd(now());
 
-  /// 단계 목록(§12, 11-23) — 서버 `GET /api/curriculum/ms` 가 앱 묶음(`assets/curriculum_id.json`)보다 rev 가 높으면 그것. 읽기 실패면 회화 레벨(R) 그대로.
+  /// 단계 목록(§12, 11-23) — 서버 `GET /api/curriculum/<코드>` 가 앱 묶음(`assets/curriculum_id.json`)보다 rev 가 높으면 그것. 읽기 실패면 회화 레벨(R) 그대로.
   List<CurStage> stages = const [];
   int contentRev = -1;
-  static const contentUrl = 'https://talkverse.uk/api/curriculum/ms';
+  static const contentUrl = 'https://talkverse.uk/api/curriculum/${Lang.code}';
   static const _contentKey = 'curriculum_content';
 
   Future<void> ensureLoaded() async {
@@ -328,6 +329,11 @@ class CurriculumService {
     } catch (_) {}
     _apply(content);
     _loaded = true;
+    // 원고가 뒤늦게 서버 판으로 바뀌면 단계의 편 목록도 다시 맞춘다(12-25)
+    DialogueService.instance.revision.addListener(() {
+      _apply(_content);
+      changed.value++;
+    });
     _fetch(); // 뒤에서 서버 판 확인(기다리지 않음)
   }
 
@@ -337,7 +343,10 @@ class CurriculumService {
   /// 잠긴 단계인가(이용권이 있으면 늘 열림).
   bool stageLocked(String key) => !(stageOf(key)?.free ?? true) && !Entitlement.premium;
 
+  Map<String, dynamic>? _content;
+
   void _apply(Map<String, dynamic>? content) {
+    _content = content;
     freeSteps = (content?['freeSteps'] as num?)?.toInt() ?? 2;
     freeSenseLevels = (content?['freeSenseLevels'] as num?)?.toInt() ?? 5;
     final st = content == null ? <CurStage>[] : parseStages(content, DialogueService.instance.byId);

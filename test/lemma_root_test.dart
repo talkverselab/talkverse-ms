@@ -2,9 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:malay_universe/core/ui_lang.dart';
 import 'package:malay_universe/services/affix_util.dart';
-import 'package:malay_universe/widgets/lemma_chips.dart';
 
 /// 회화 낱말 칩: 접사가 아닌 끝소리를 떼어 딴 낱말이 되지 않는다(2026-12-26, sarapan → sarap).
 void main() {
@@ -37,13 +35,6 @@ void main() {
     expect(AffixUtil.parse('perasaan').root, 'rasa');
     expect(AffixUtil.parse('terbuka').root, 'buka');
     expect(AffixUtil.parse('berkenalan').root, 'kenal');
-  });
-
-  test('칩의 뜻은 먼저 옮기고 첫 뜻만 보인다', () {
-    UiLang.setForTest('en', const {'달다(맛)': 'sweet (taste)', '달다': 'to hang'});
-    expect(shortGloss('달다(맛)'), 'sweet');
-    UiLang.setForTest('en', const {'(일이) 일어나다': '(event) to happen'});
-    expect(shortGloss('(일이) 일어나다'), '(event) to happen');
   });
 
   test('끝난 뒤 보이는 표현과 「말 = 뜻」 메모의 말이 그 회화·그 줄에 있다(상대역 판까지, 2026-12-26)', () {

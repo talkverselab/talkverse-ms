@@ -69,7 +69,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_07_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "bayi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_07_1.jpg"
   },
   {
    "num": 3,
@@ -126,7 +128,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_07_2.jpg"
   },
   {
    "num": 4,
@@ -162,7 +165,8 @@
      "sembilan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_07_2.jpg"
   },
   {
    "num": 5,
@@ -188,7 +192,8 @@
      "sembilan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_07_3.jpg"
   },
   {
    "num": 6,
@@ -219,7 +224,8 @@
      "katil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_07_3.jpg"
   },
   {
    "num": 7,
@@ -245,7 +251,8 @@
      "selalu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_07_4.jpg"
   },
   {
    "num": 8,
@@ -271,7 +278,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_07_4.jpg"
   }
  ],
  "written_by": "c"

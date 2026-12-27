@@ -64,7 +64,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "rendang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_1.jpg"
   },
   {
    "num": 3,
@@ -116,7 +118,8 @@
      "masak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_2.jpg"
   },
   {
    "num": 4,
@@ -147,7 +150,8 @@
      "masin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_2.jpg"
   },
   {
    "num": 5,
@@ -173,7 +177,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_3.jpg"
   },
   {
    "num": 6,
@@ -199,7 +204,8 @@
      "goreng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_3.jpg"
   },
   {
    "num": 7,
@@ -230,7 +236,8 @@
      "sebenarnya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_4.jpg"
   },
   {
    "num": 8,
@@ -256,7 +263,8 @@
      "ayam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_4.jpg"
   }
  ],
  "written_by": "c"

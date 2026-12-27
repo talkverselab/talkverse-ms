@@ -79,7 +79,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_1.jpg"
   },
   {
    "num": 2,
@@ -120,7 +121,8 @@
      "hantu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_1.jpg"
   },
   {
    "num": 3,
@@ -156,7 +158,8 @@
      "kosong",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_1.jpg"
   },
   {
    "num": 4,
@@ -187,7 +190,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_1.jpg"
   },
   {
    "num": 5,
@@ -228,7 +232,8 @@
      "balik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_2.jpg"
   },
   {
    "num": 6,
@@ -269,7 +274,8 @@
      "peratus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_2.jpg"
   },
   {
    "num": 7,
@@ -290,7 +296,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_2.jpg"
   },
   {
    "num": 8,
@@ -331,7 +338,8 @@
      "bukti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_2.jpg"
   },
   {
    "num": 9,
@@ -372,7 +380,8 @@
      "syurga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_2.jpg"
   },
   {
    "num": 10,
@@ -403,7 +412,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_2.jpg"
   },
   {
    "num": 11,
@@ -444,7 +454,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_2.jpg"
   },
   {
    "num": 12,
@@ -485,7 +496,8 @@
      "ringgit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_3.jpg"
   },
   {
    "num": 13,
@@ -516,7 +528,8 @@
      "pokai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_3.jpg"
   },
   {
    "num": 14,
@@ -542,7 +555,8 @@
      "pinjam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_3.jpg"
   },
   {
    "num": 15,
@@ -588,7 +602,8 @@
      "ayam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_4.jpg"
   },
   {
    "num": 16,
@@ -609,7 +624,8 @@
      "dua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_12_4.jpg"
   }
  ],
  "written_by": "c"

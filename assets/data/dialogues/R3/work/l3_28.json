@@ -89,7 +89,8 @@
      "kerja",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_1.jpg"
   },
   {
    "num": 2,
@@ -130,7 +131,8 @@
      "kafe",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_1.jpg"
   },
   {
    "num": 3,
@@ -161,7 +163,8 @@
      "ajar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_1.jpg"
   },
   {
    "num": 4,
@@ -207,7 +210,8 @@
      "bersih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_1.jpg"
   },
   {
    "num": 5,
@@ -233,7 +237,8 @@
      "kerja",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_2.jpg"
   },
   {
    "num": 6,
@@ -284,7 +289,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_2.jpg"
   },
   {
    "num": 7,
@@ -315,7 +321,8 @@
      "sambil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_2.jpg"
   },
   {
    "num": 8,
@@ -351,7 +358,8 @@
      "ragu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_2.jpg"
   },
   {
    "num": 9,
@@ -382,7 +390,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_3.jpg"
   },
   {
    "num": 10,
@@ -418,7 +427,8 @@
      "sudut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_3.jpg"
   },
   {
    "num": 11,
@@ -444,7 +454,8 @@
      "tengok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_3.jpg"
   },
   {
    "num": 12,
@@ -480,7 +491,8 @@
      "asing",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_3.jpg"
   },
   {
    "num": 13,
@@ -516,7 +528,8 @@
      "burung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_4.jpg"
   },
   {
    "num": 14,
@@ -542,7 +555,8 @@
      "benar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_4.jpg"
   },
   {
    "num": 15,
@@ -568,7 +582,8 @@
      "bila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_4.jpg"
   },
   {
    "num": 16,
@@ -614,7 +629,8 @@
      "bos",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_28_4.jpg"
   }
  ],
  "written_by": "c",

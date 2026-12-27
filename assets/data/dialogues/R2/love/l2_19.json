@@ -79,7 +79,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_1.jpg"
   },
   {
    "num": 2,
@@ -115,7 +116,8 @@
      "cakap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_1.jpg"
   },
   {
    "num": 3,
@@ -151,7 +153,8 @@
      "pening",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_1.jpg"
   },
   {
    "num": 4,
@@ -187,7 +190,8 @@
      "ubat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_2.jpg"
   },
   {
    "num": 5,
@@ -228,7 +232,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_2.jpg"
   },
   {
    "num": 6,
@@ -254,7 +259,8 @@
      "kenal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_2.jpg"
   },
   {
    "num": 7,
@@ -290,7 +296,8 @@
      "bukan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_3.jpg"
   },
   {
    "num": 8,
@@ -311,7 +318,8 @@
      "pinjam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_3.jpg"
   },
   {
    "num": 9,
@@ -352,7 +360,8 @@
      "salah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_3.jpg"
   },
   {
    "num": 10,
@@ -378,7 +387,8 @@
      "lupa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_4.jpg"
   },
   {
    "num": 11,
@@ -404,7 +414,8 @@
      "suka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_4.jpg"
   },
   {
    "num": 12,
@@ -435,7 +446,8 @@
      "rasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_19_4.jpg"
   }
  ],
  "written_by": "c",
@@ -452,12 +464,44 @@
    "1": {
     "id": "Hafiz, aku... nak minta izin cakap sesuatu, boleh?",
     "ko": "Hafiz, 나... 뭐 하나 말해도 될까?",
-    "rd": "하피즈, 아꾸... 낙 민따 이진 짜깝 스수아뚜, 볼레흐?"
+    "rd": "하피즈, 아꾸... 낙 민따 이진 짜깝 스수아뚜, 볼레흐?",
+    "art": null
    },
    "11": {
     "id": "Jangan rakam! Aku suka kamu, Hafiz. Kamu.",
     "ko": "녹음하지 마! 나 너 좋아해, Hafiz. 너.",
-    "rd": "장안 라깜! 아꾸 수까 까무, 하피즈. 까무."
+    "rd": "장안 라깜! 아꾸 수까 까무, 하피즈. 까무.",
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

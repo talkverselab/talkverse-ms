@@ -57,7 +57,8 @@
      "ayah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_1.jpg"
   },
   {
    "num": 2,
@@ -89,7 +90,8 @@
      "hati-hati",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_1.jpg"
   },
   {
    "num": 3,
@@ -133,7 +135,8 @@
      "jelas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_1.jpg"
   },
   {
    "num": 4,
@@ -162,7 +165,8 @@
      "gaji",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_1.jpg"
   },
   {
    "num": 5,
@@ -194,7 +198,8 @@
      "masakan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_2.jpg"
   },
   {
    "num": 6,
@@ -228,7 +233,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_3.jpg"
   },
   {
    "num": 7,
@@ -272,7 +278,8 @@
      "pertama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_3.jpg"
   },
   {
    "num": 8,
@@ -299,7 +306,8 @@
      "uji",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_3.jpg"
   },
   {
    "num": 9,
@@ -346,7 +354,8 @@
      "nenek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_3.jpg"
   },
   {
    "num": 10,
@@ -373,7 +382,8 @@
      "catur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_3.jpg"
   },
   {
    "num": 11,
@@ -400,7 +410,8 @@
      "kalah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_4.jpg"
   },
   {
    "num": 12,
@@ -427,7 +438,8 @@
      "menang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_4.jpg"
   },
   {
    "num": 13,
@@ -454,7 +466,8 @@
      "gila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a2_4.jpg"
   }
  ],
  "written_by": "x",
@@ -467,6 +480,46 @@
    "B": "male"
   },
   "scene": "처음 Amir의 집에 인사 가는 날. 문 앞에서 Amir가 마지막 주의를 준다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   },
+   "13": {
+    "art": null
+   }
+  }
  }
 }

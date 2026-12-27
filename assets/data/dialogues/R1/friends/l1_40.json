@@ -54,7 +54,8 @@
      "kantuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_40_1.jpg"
   },
   {
    "num": 2,
@@ -80,7 +81,8 @@
      "sambung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_40_1.jpg"
   },
   {
    "num": 3,
@@ -116,7 +118,8 @@
      "indah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_40_2.jpg"
   },
   {
    "num": 4,
@@ -142,7 +145,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_40_2.jpg"
   },
   {
    "num": 5,
@@ -163,7 +167,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_40_3.jpg"
   },
   {
    "num": 6,
@@ -189,7 +194,8 @@
      "tanya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_40_3.jpg"
   },
   {
    "num": 7,
@@ -235,7 +241,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_40_4.jpg"
   },
   {
    "num": 8,
@@ -256,7 +263,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_40_4.jpg"
   }
  ],
  "written_by": "c"

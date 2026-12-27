@@ -89,7 +89,7 @@
    "ko": "나도. 같이 보자.",
    "note": "jom = ~하자 · sama-sama = 함께",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_2.jpg",
+   "art": "assets/images/scenes/r1_love_a4_1.jpg",
    "lemmas": [
     [
      "tengok",
@@ -233,7 +233,29 @@
    "4": {
     "id": "Hai, korang! Ayu, Nadia, Hafiz?",
     "ko": "어, 너희! Ayu, Nadia, Hafiz?",
-    "rd": "하이, 꼬랑! 아유, 나디아, 하피즈?"
+    "rd": "하이, 꼬랑! 아유, 나디아, 하피즈?",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
    }
   }
  }

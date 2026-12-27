@@ -64,7 +64,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_35_1.jpg"
   },
   {
    "num": 2,
@@ -85,7 +86,8 @@
      "biasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_35_1.jpg"
   },
   {
    "num": 3,
@@ -111,7 +113,8 @@
      "luar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_35_2.jpg"
   },
   {
    "num": 4,
@@ -137,7 +140,8 @@
      "ulang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_35_2.jpg"
   },
   {
    "num": 5,
@@ -168,7 +172,8 @@
      "perlahan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_35_3.jpg"
   },
   {
    "num": 6,
@@ -199,7 +204,8 @@
      "jelas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_35_3.jpg"
   },
   {
    "num": 7,
@@ -235,7 +241,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_35_4.jpg"
   },
   {
    "num": 8,
@@ -251,7 +258,8 @@
      "penting",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_35_4.jpg"
   }
  ],
  "written_by": "c"

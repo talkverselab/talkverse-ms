@@ -59,7 +59,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_08_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_08_1.jpg"
   },
   {
    "num": 3,
@@ -136,7 +138,8 @@
      "gila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_08_2.jpg"
   },
   {
    "num": 4,
@@ -172,7 +175,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_08_2.jpg"
   },
   {
    "num": 5,
@@ -198,7 +202,8 @@
      "sesuatu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_08_3.jpg"
   },
   {
    "num": 6,
@@ -224,7 +229,8 @@
      "payung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_08_3.jpg"
   },
   {
    "num": 7,
@@ -255,7 +261,8 @@
      "luar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_08_4.jpg"
   },
   {
    "num": 8,
@@ -286,7 +293,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_08_4.jpg"
   }
  ],
  "written_by": "c"

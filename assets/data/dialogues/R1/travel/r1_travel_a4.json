@@ -44,7 +44,6 @@
    "ko": "아저씨, 내일 귀국해요, 이게 마지막이에요.",
    "note": "ter-akhir = 마지막",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a4_1.jpg",
    "lemmas": [
     [
      "esok",
@@ -71,7 +70,6 @@
    "rd": "에, 에속 다흐 발릭 느가라 아왁?",
    "ko": "어, 내일 벌써 너희 나라로 가는 거야?",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a4_1.jpg",
    "lemmas": [
     [
      "esok",
@@ -99,7 +97,6 @@
    "ko": "네, 내일요. 그동안 다 고마웠어요.",
    "note": "untuk = ~에 대해",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a4_2.jpg",
    "lemmas": [
     [
      "esok",
@@ -132,7 +129,6 @@
    "ko": "넌 이미 내 자식 같아.",
    "note": "macam = ~같이",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a4_2.jpg",
    "lemmas": [
     [
      "dah",
@@ -155,7 +151,6 @@
    "ko": "아저씨, 울게 하지 마세요.",
    "note": "meN-tangis = 울다",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a4_3.jpg",
    "lemmas": [
     [
      "jangan",
@@ -178,7 +173,6 @@
    "ko": "자, 아저씨가 아끼는 이 열쇠고리 가져가.",
    "note": "rantai kunci = 열쇠고리, kesayangan = 아끼는 것",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a4_3.jpg",
    "lemmas": [
     [
      "ambil",
@@ -211,7 +205,6 @@
    "ko": "어, 택시 열쇠도 달려 있잖아요! 아저씨는 운전 어떻게 하시려고요?",
    "note": "pun = ~도, pandu = 운전하다",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a4_4.jpg",
    "lemmas": [
     [
      "kunci",

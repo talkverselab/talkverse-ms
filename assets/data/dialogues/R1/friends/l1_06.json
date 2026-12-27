@@ -64,7 +64,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "senyap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_1.jpg"
   },
   {
    "num": 3,
@@ -131,7 +133,8 @@
      "masa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_2.jpg"
   },
   {
    "num": 4,
@@ -157,7 +160,8 @@
      "marah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_2.jpg"
   },
   {
    "num": 5,
@@ -173,7 +177,8 @@
      "tunggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_3.jpg"
   },
   {
    "num": 6,
@@ -194,7 +199,8 @@
      "sikit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_3.jpg"
   },
   {
    "num": 7,
@@ -220,7 +226,8 @@
      "banyak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_4.jpg"
   },
   {
    "num": 8,
@@ -256,7 +263,8 @@
      "minit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_4.jpg"
   }
  ],
  "written_by": "c"

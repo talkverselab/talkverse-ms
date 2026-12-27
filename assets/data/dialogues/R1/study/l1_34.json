@@ -59,7 +59,8 @@
      "sedap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_34_1.jpg"
   },
   {
    "num": 2,
@@ -100,7 +101,8 @@
      "laksa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_34_1.jpg"
   },
   {
    "num": 3,
@@ -126,7 +128,8 @@
      "suka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_34_2.jpg"
   },
   {
    "num": 4,
@@ -162,7 +165,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_34_2.jpg"
   },
   {
    "num": 5,
@@ -188,7 +192,8 @@
      "bosan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_34_3.jpg"
   },
   {
    "num": 6,
@@ -224,7 +229,8 @@
      "mata",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_34_3.jpg"
   },
   {
    "num": 7,
@@ -250,7 +256,8 @@
      "gambar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_34_4.jpg"
   },
   {
    "num": 8,
@@ -281,7 +288,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_34_4.jpg"
   }
  ],
  "written_by": "c"

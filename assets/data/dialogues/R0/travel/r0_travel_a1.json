@@ -48,7 +48,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_1.jpg"
   },
   {
    "num": 2,
@@ -72,7 +73,8 @@
      "motosikal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_1.jpg"
   },
   {
    "num": 3,
@@ -94,7 +96,8 @@
      "bas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_2.jpg"
   },
   {
    "num": 4,
@@ -123,7 +126,8 @@
      "laju",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_3.jpg"
   },
   {
    "num": 5,
@@ -147,7 +151,8 @@
      "harga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_3.jpg"
   },
   {
    "num": 6,
@@ -169,7 +174,8 @@
      "tetamu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_4.jpg"
   }
  ],
  "written_by": "x"

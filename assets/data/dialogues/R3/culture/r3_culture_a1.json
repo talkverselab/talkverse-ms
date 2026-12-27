@@ -59,7 +59,8 @@
      "puasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_1.jpg"
   },
   {
    "num": 2,
@@ -86,7 +87,8 @@
      "ikut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_1.jpg"
   },
   {
    "num": 3,
@@ -115,7 +117,8 @@
      "kongsi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_1.jpg"
   },
   {
    "num": 4,
@@ -142,7 +145,8 @@
      "langsung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_1.jpg"
   },
   {
    "num": 5,
@@ -181,7 +185,8 @@
      "haus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_2.jpg"
   },
   {
    "num": 6,
@@ -228,7 +233,8 @@
      "depan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_3.jpg"
   },
   {
    "num": 7,
@@ -272,7 +278,8 @@
      "puasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_3.jpg"
   },
   {
    "num": 8,
@@ -299,7 +306,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_3.jpg"
   },
   {
    "num": 9,
@@ -321,7 +329,8 @@
      "manis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_3.jpg"
   },
   {
    "num": 10,
@@ -348,7 +357,8 @@
      "manis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_3.jpg"
   },
   {
    "num": 11,
@@ -395,7 +405,8 @@
      "baik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_3.jpg"
   },
   {
    "num": 12,
@@ -422,7 +433,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_4.jpg"
   },
   {
    "num": 13,
@@ -454,7 +466,8 @@
      "ajar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_culture_a1_4.jpg"
   }
  ],
  "written_by": "x"

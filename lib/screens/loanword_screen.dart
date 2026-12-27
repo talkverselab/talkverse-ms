@@ -12,7 +12,7 @@ import '../core/theme.dart';
 import '../services/tts_service.dart';
 import 'loanword_quiz_screen.dart';
 
-/// 외국어에서 온 말(kata serapan) — 영어·포르투갈어 등이 말레이어 철자로 바뀌는 규칙 + 줄기별 단어.
+/// 외국어에서 온 말(kata serapan) — 영어 등이 이 말의 철자로 바뀌는 규칙 + 줄기별 단어.
 /// 일본어앱 빌드 110(외국어 단어 3단계·퀴즈 복습)과 같은 구성(2026-11-18). 데이터 `assets/data/vocab/loanwords.json`.
 class LoanwordScreen extends StatefulWidget {
   const LoanwordScreen({super.key});
@@ -68,7 +68,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
   void _quiz() {
     final words = [
       for (final b in _branches)
-        for (final w in _visible(b)) LQWord(w.id, w.en, w.ko),
+        for (final w in _visible(b)) LQWord(w.id, w.en, glossTr(w.id, w.ko)),
     ];
     openPane(context, (_) => LoanwordQuizScreen(words: words));
   }
@@ -166,7 +166,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
-          child: Text('💡 ${b.rule}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
+          child: Text('💡 ${UiLang.tr(b.rule)}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
         ),
         const SizedBox(height: 8),
         for (final w in ws)
@@ -185,7 +185,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
                 ),
               ],
             ]),
-            subtitle: Text('${w.en} · ${UiLang.trWord(w.ko)}${w.note == null ? '' : '\n${UiLang.tr(w.note!)}'}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.35)),
+            subtitle: Text('${w.en} · ${glossTr(w.id, w.ko)}${w.note == null ? '' : '\n${UiLang.tr(w.note!)}'}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.35)),
             trailing: const Icon(Icons.volume_up, size: 18, color: AppColors.beni),
           ),
       ],

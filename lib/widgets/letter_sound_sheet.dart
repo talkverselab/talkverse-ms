@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:async';
 import '../core/embed_env.dart';
 
@@ -90,11 +91,11 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
               IconButton(iconSize: 44, color: color, tooltip: '다시 듣기', icon: const Icon(Icons.play_circle_fill), onPressed: _say),
             ]),
             const SizedBox(height: 20),
-            _section('👄 소리 나는 곳 · 입모양', s.place + (s.nums.isEmpty ? '' : '\n\n그림 번호: ${s.nums.map((n) => '$n ${placeNames[n]}').join(' · ')}'), color),
+            _section('👄 소리 나는 곳 · 입모양', UiLang.tr(s.place) + (s.nums.isEmpty ? '' : UiLang.tr('\n\n그림 번호: ${s.nums.map((n) => '$n ${UiLang.tr(placeNames[n] ?? '')}').join(' · ')}')), color), // 붙인 문장은 통째로 번역을 못 찾는다(uk 12-10)
             if (s.chart != null) ...[
               const SizedBox(height: 14),
               _box(color, [
-                Text('📍 모음 위치 — 말레이어 vs 한국어', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
+                Text('📍 모음 위치 — ${Lang.ko} vs 한국어', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
                 const SizedBox(height: 10),
                 VowelCompareChart(data: s.chart!),
               ]),
@@ -122,7 +123,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
                   ),
                 ),
                 const SizedBox(height: 6),
-                Text(placeNames.entries.map((e) => '${e.key} ${e.value}').join(' · '), style: const TextStyle(fontSize: 11, color: AppColors.sumiLight, height: 1.5)),
+                Text(placeNames.entries.map((e) => '${e.key} ${UiLang.tr(e.value)}').join(' · '), style: const TextStyle(fontSize: 11, color: AppColors.sumiLight, height: 1.5)),
               ],
             ],
             const SizedBox(height: 14),
@@ -141,9 +142,9 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
                       const SizedBox(width: 8),
                       Text(w, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                       const SizedBox(width: 8),
-                      if (UiLang.code == 'ko') Text(rd, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                      if (UiLang.code == 'ko') Text(rd, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)), // 한글 독음은 한국어 화면만(번역하면 낱말 뜻으로 바뀜)
                       const Spacer(),
-                      Flexible(child: Text(ko, textAlign: TextAlign.right, style: const TextStyle(fontSize: 13, color: AppColors.sumi))),
+                      Flexible(child: Text(glossTr(w, ko), textAlign: TextAlign.right, style: const TextStyle(fontSize: 13, color: AppColors.sumi))),
                     ]),
                   ),
                 ),

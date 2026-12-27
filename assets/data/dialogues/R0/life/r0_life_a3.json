@@ -54,7 +54,8 @@
      "jadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a3_1.jpg"
   },
   {
    "num": 2,
@@ -81,7 +82,8 @@
      "sayang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a3_1.jpg"
   },
   {
    "num": 3,
@@ -103,7 +105,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a3_2.jpg"
   },
   {
    "num": 4,
@@ -122,7 +125,8 @@
      "rahsia",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a3_2.jpg"
   },
   {
    "num": 5,
@@ -149,7 +153,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a3_3.jpg"
   },
   {
    "num": 6,
@@ -171,7 +176,8 @@
      "cucu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a3_4.jpg"
   }
  ],
  "written_by": "x"

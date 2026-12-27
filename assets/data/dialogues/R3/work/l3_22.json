@@ -79,7 +79,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_1.jpg"
   },
   {
    "num": 2,
@@ -125,7 +126,8 @@
      "hidup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_1.jpg"
   },
   {
    "num": 3,
@@ -166,7 +168,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_1.jpg"
   },
   {
    "num": 4,
@@ -202,7 +205,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_1.jpg"
   },
   {
    "num": 5,
@@ -253,7 +257,8 @@
      "mata",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_2.jpg"
   },
   {
    "num": 6,
@@ -294,7 +299,8 @@
      "hati",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_2.jpg"
   },
   {
    "num": 7,
@@ -335,7 +341,8 @@
      "hidup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_2.jpg"
   },
   {
    "num": 8,
@@ -371,7 +378,8 @@
      "kopi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_2.jpg"
   },
   {
    "num": 9,
@@ -407,7 +415,8 @@
      "hidup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_3.jpg"
   },
   {
    "num": 10,
@@ -443,7 +452,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_3.jpg"
   },
   {
    "num": 11,
@@ -474,7 +484,8 @@
      "baru",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_3.jpg"
   },
   {
    "num": 12,
@@ -515,7 +526,8 @@
      "biologi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_3.jpg"
   },
   {
    "num": 13,
@@ -551,7 +563,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_4.jpg"
   },
   {
    "num": 14,
@@ -592,7 +605,8 @@
      "sejarah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_4.jpg"
   },
   {
    "num": 15,
@@ -623,7 +637,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_22_4.jpg"
   }
  ],
  "written_by": "c"

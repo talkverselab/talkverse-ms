@@ -45,7 +45,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a1_1.jpg"
   },
   {
    "num": 2,
@@ -62,7 +63,8 @@
      "pasar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a1_1.jpg"
   },
   {
    "num": 3,
@@ -79,7 +81,8 @@
      "ikut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a1_2.jpg"
   },
   {
    "num": 4,
@@ -106,7 +109,8 @@
      "keledar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a1_3.jpg"
   },
   {
    "num": 5,
@@ -135,7 +139,8 @@
      "keledar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a1_3.jpg"
   },
   {
    "num": 6,
@@ -157,7 +162,8 @@
      "kaki",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a1_4.jpg"
   }
  ],
  "written_by": "x"

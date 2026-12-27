@@ -60,7 +60,8 @@
      "kejap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_1.jpg"
   },
   {
    "num": 2,
@@ -92,7 +93,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_1.jpg"
   },
   {
    "num": 3,
@@ -124,7 +126,8 @@
      "duduk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_1.jpg"
   },
   {
    "num": 4,
@@ -158,7 +161,8 @@
      "jam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_2.jpg"
   },
   {
    "num": 5,
@@ -190,7 +194,8 @@
      "minit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_2.jpg"
   },
   {
    "num": 6,
@@ -229,7 +234,8 @@
      "uji",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_3.jpg"
   },
   {
    "num": 7,
@@ -261,7 +267,8 @@
      "puluh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_3.jpg"
   },
   {
    "num": 8,
@@ -303,7 +310,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_3.jpg"
   },
   {
    "num": 9,
@@ -330,7 +338,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_4.jpg"
   },
   {
    "num": 10,
@@ -357,7 +366,8 @@
      "cepat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a1_4.jpg"
   }
  ],
  "written_by": "x"

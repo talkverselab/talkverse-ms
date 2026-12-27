@@ -89,7 +89,8 @@
      "harga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_1.jpg"
   },
   {
    "num": 2,
@@ -130,7 +131,8 @@
      "adik",
      "(손아랫사람을 부르는 말)"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_1.jpg"
   },
   {
    "num": 3,
@@ -156,7 +158,8 @@
      "kurang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_1.jpg"
   },
   {
    "num": 4,
@@ -197,7 +200,8 @@
      "kilang",
      "공장"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_1.jpg"
   },
   {
    "num": 5,
@@ -238,7 +242,8 @@
      "pelajar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_2.jpg"
   },
   {
    "num": 6,
@@ -269,7 +274,8 @@
      "adik",
      "(손아랫사람을 부르는 말)"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_2.jpg"
   },
   {
    "num": 7,
@@ -305,7 +311,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_2.jpg"
   },
   {
    "num": 8,
@@ -346,7 +353,8 @@
      "tau",
      "알지"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_2.jpg"
   },
   {
    "num": 9,
@@ -372,7 +380,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_3.jpg"
   },
   {
    "num": 10,
@@ -418,7 +427,8 @@
      "ringgit",
      "링깃"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_3.jpg"
   },
   {
    "num": 11,
@@ -454,7 +464,8 @@
      "tawar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_3.jpg"
   },
   {
    "num": 12,
@@ -490,7 +501,8 @@
      "gembira",
      "기쁘다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_3.jpg"
   },
   {
    "num": 13,
@@ -521,7 +533,8 @@
      "kawan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_4.jpg"
   },
   {
    "num": 14,
@@ -547,7 +560,8 @@
      "adik",
      "(손아랫사람을 부르는 말)"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_4.jpg"
   },
   {
    "num": 15,
@@ -573,7 +587,8 @@
      "jurus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_32_4.jpg"
   }
  ],
  "written_by": "c",

@@ -1,3 +1,4 @@
+import 'lang.dart';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' show Locale;
@@ -24,7 +25,8 @@ class UiLang {
     ('zh-Hant', '繁體中文', '중국어 번체'),
     ('th', 'ไทย', '태국어'),
     ('vi', 'Tiếng Việt', '베트남어'),
-    ('id', 'Bahasa Indonesia', '인도네시아어'),
+    if (Lang.code != 'id') ('id', 'Bahasa Indonesia', '인도네시아어'), // 배우는 말은 고르기에 넣지 않는다
+    if (Lang.code != 'ms') ('ms', 'Bahasa Melayu', '말레이어'),
     ('fil', 'Filipino', '필리핀어'),
     ('my', 'မြန်မာ', '미얀마어'),
     ('km', 'ខ្មែរ', '크메르어'),
@@ -65,6 +67,7 @@ class UiLang {
     'zh-Hant': ['一', '二', '三', '四', '五', '六', '日'],
     'th': ['จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส', 'อา'],
     'vi': ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'],
+    'ms': ['Is', 'Se', 'Ra', 'Kh', 'Ju', 'Sa', 'Ah'],
     'id': ['Sn', 'Sl', 'Rb', 'Km', 'Jm', 'Sb', 'Mg'],
     'fil': ['Lu', 'Ma', 'Mi', 'Hu', 'Bi', 'Sa', 'Li'],
     'my': ['လာ', 'ဂါ', 'ဟူး', 'တေး', 'ကြာ', 'နေ', 'နွေ'],
@@ -138,10 +141,14 @@ class UiLang {
     await _load0(fetch: false);
   }
 
+  /// 지금 표가 어느 언어 것인지 — 같은 언어를 다시 읽는 동안에는 있던 표를 그대로 둔다(잠깐 한국어로 보이지 않게).
+  static String? _tableOf;
+
   /// 테스트용 — 번역 표를 바로 넣는다.
   @visibleForTesting
   static void setForTest(String c, Map<String, String> s) {
     code = c;
+    _tableOf = c;
     _s = s;
     _t = const [];
     _c = const {};
@@ -157,7 +164,16 @@ class UiLang {
       _ui = const {};
       _t = const [];
       _c = const {};
+      _tableOf = want;
       return;
+    }
+    if (_tableOf != want) {
+      _memo.clear();
+      _s = const {};
+      _ui = const {};
+      _t = const [];
+      _c = const {};
+      _tableOf = want;
     }
     final s = <String, String>{};
     // 문장은 나중 묶음이 이기지만 틀은 먼저 맞는 것을 쓴다 → 묶음마다 모아 화면 문구 → 고른 언어 → 영어 차례로 잇는다(12-26)
@@ -167,6 +183,7 @@ class UiLang {
     try {
       texts.add(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {}
+    final uiCount = texts.length; // 화면 문구 묶음을 읽었으면 1
     // 뜻풀이 묶음: 고른 언어 것이 아직 없으면 영어 뜻풀이라도 — 그 위에 고른 언어 것을 얹는다(앱 안·서버 원고 → 기기에 받아 둔 것)
     var content = false;
     for (final c in {'en', code}) {
@@ -188,7 +205,7 @@ class UiLang {
       ts.add(t);
       try {
         final j = json.decode(text) as Map<String, dynamic>;
-        if (i == 0) {
+        if (i < uiCount) {
           (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
             if (v is String && v.isNotEmpty) ui[k] = v;
           });
@@ -220,7 +237,7 @@ class UiLang {
     _content = content;
     _s = s;
     _ui = ui;
-    _t = [if (ts.isNotEmpty) ...ts.first, for (final x in ts.skip(1).toList().reversed) ...x];
+    _t = [for (final x in ts.take(uiCount)) ...x, for (final x in ts.skip(uiCount).toList().reversed) ...x];
     _c = cw;
     if (fetch) {
       if (code != 'en') _fetchContent('en').ignore();
@@ -239,7 +256,7 @@ class UiLang {
       final tagKey = 'i18n_content_etag_$c';
       final f = await _contentFile(c);
       final r = await http.get(
-        Uri.parse('https://auth.talkverse.uk/art/script/ms/i18n_content/$c.json'),
+        Uri.parse('https://auth.talkverse.uk/art/script/${Lang.code}/i18n_content/$c.json'),
         headers: {if (f.existsSync() && p.getString(tagKey) != null) 'If-None-Match': p.getString(tagKey)!},
       ).timeout(const Duration(seconds: 40));
       if (r.statusCode != 200) return;
@@ -261,6 +278,9 @@ class UiLang {
     if (code != 'ko' && _content && out == ko && _hangul.hasMatch(ko) && _readingOnly.hasMatch(ko)) return '';
     return out;
   }
+
+  /// 번역 표에 [key] 그대로 있는 글(없으면 null).
+  static String? gloss(String key) => _s[key];
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {
@@ -297,15 +317,22 @@ class UiLang {
     return _memo[ko] = out;
   }
 
-  /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
   /// 화면 문구 우선 — 낱말 뜻풀이(「학교」= school 같은 소문자 뜻)가 같은 한국어의 화면 문구를 덮지 않게(지도 장소 이름 등).
   static String trUi(String ko) => code == 'ko' ? ko : (_ui[ko] ?? tr(ko));
 
+  /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
   static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
 
   /// 테스트용 — 겹친 낱말 뜻 표를 넣는다.
   @visibleForTesting
   static void setWordsForTest(Map<String, String> c) => _c = c;
+}
+
+/// 낱말 뜻 — 한국어가 겹치는 뜻(시=시간/시(詩), 저=Low/I)을 가르는 열쇠를 먼저 본다.
+/// 묶음의 꼴이 둘이다: 인도네시아어 묶음은 「낱말|뜻」 열쇠, 말레이어 묶음은 `c` 표. 깔린 앱이 읽으므로 두 꼴을 다 읽는다.
+String glossTr(String word, String ko) {
+  if (UiLang.code == 'ko' || ko.isEmpty) return ko;
+  return UiLang.gloss('$word|$ko') ?? UiLang.trWord(ko);
 }
 
 extension UiLangString on String {

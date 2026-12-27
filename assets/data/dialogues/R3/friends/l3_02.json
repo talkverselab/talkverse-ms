@@ -74,7 +74,8 @@
      "siar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_1.jpg"
   },
   {
    "num": 2,
@@ -115,7 +116,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_1.jpg"
   },
   {
    "num": 3,
@@ -146,7 +148,8 @@
      "jeneral",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_1.jpg"
   },
   {
    "num": 4,
@@ -202,7 +205,8 @@
      "nyala",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_1.jpg"
   },
   {
    "num": 5,
@@ -238,7 +242,8 @@
      "telefon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_2.jpg"
   },
   {
    "num": 6,
@@ -279,7 +284,8 @@
      "baiki",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_2.jpg"
   },
   {
    "num": 7,
@@ -310,7 +316,8 @@
      "kek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_2.jpg"
   },
   {
    "num": 8,
@@ -336,7 +343,8 @@
      "isteri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_3.jpg"
   },
   {
    "num": 9,
@@ -362,7 +370,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_3.jpg"
   },
   {
    "num": 10,
@@ -408,7 +417,8 @@
      "puluh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_3.jpg"
   },
   {
    "num": 11,
@@ -444,7 +454,8 @@
      "kek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_3.jpg"
   },
   {
    "num": 12,
@@ -500,7 +511,8 @@
      "layang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_4.jpg"
   },
   {
    "num": 13,
@@ -516,7 +528,8 @@
      "romantik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_4.jpg"
   },
   {
    "num": 14,
@@ -542,7 +555,8 @@
      "takut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_02_4.jpg"
   }
  ],
  "written_by": "c"

@@ -74,7 +74,8 @@
      "sembuh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_1.jpg"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "muka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_1.jpg"
   },
   {
    "num": 3,
@@ -141,7 +143,8 @@
      "muka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_1.jpg"
   },
   {
    "num": 4,
@@ -177,7 +180,8 @@
      "benar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_2.jpg"
   },
   {
    "num": 5,
@@ -213,7 +217,8 @@
      "jumpa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_2.jpg"
   },
   {
    "num": 6,
@@ -249,7 +254,8 @@
      "pasang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_2.jpg"
   },
   {
    "num": 7,
@@ -270,7 +276,8 @@
      "ingat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_3.jpg"
   },
   {
    "num": 8,
@@ -301,7 +308,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_3.jpg"
   },
   {
    "num": 9,
@@ -327,7 +335,8 @@
      "cakap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_3.jpg"
   },
   {
    "num": 10,
@@ -353,7 +362,8 @@
      "cakap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_4.jpg"
   },
   {
    "num": 11,
@@ -384,7 +394,8 @@
      "rakam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_4.jpg"
   },
   {
    "num": 12,
@@ -415,7 +426,8 @@
      "panas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_29_4.jpg"
   }
  ],
  "written_by": "c",
@@ -432,7 +444,41 @@
    "1": {
     "id": "Amir, kenapa diam je? Selesema belum sembuh?",
     "ko": "Amir, 왜 말이 없어? 감기 아직 안 나았어?",
-    "rd": "아미르, 끄나빠 디암 제? 슬르스마 블룸 슴부흐?"
+    "rd": "아미르, 끄나빠 디암 제? 슬르스마 블룸 슴부흐?",
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

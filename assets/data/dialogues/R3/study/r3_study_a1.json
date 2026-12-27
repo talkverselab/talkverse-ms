@@ -62,7 +62,8 @@
      "habis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_1.jpg"
   },
   {
    "num": 2,
@@ -101,7 +102,8 @@
      "baiki",
      "고쳐지다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_1.jpg"
   },
   {
    "num": 3,
@@ -143,7 +145,8 @@
      "merah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_1.jpg"
   },
   {
    "num": 4,
@@ -182,7 +185,8 @@
      "kurang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_1.jpg"
   },
   {
    "num": 5,
@@ -209,7 +213,8 @@
      "data",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_2.jpg"
   },
   {
    "num": 6,
@@ -243,7 +248,8 @@
      "baiki",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_2.jpg"
   },
   {
    "num": 7,
@@ -280,7 +286,8 @@
      "akademik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_2.jpg"
   },
   {
    "num": 8,
@@ -312,7 +319,8 @@
      "novelis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_3.jpg"
   },
   {
    "num": 9,
@@ -359,7 +367,8 @@
      "jelas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_3.jpg"
   },
   {
    "num": 10,
@@ -396,7 +405,8 @@
      "kering",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_3.jpg"
   },
   {
    "num": 11,
@@ -433,7 +443,8 @@
      "buang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_4.jpg"
   },
   {
    "num": 12,
@@ -455,7 +466,8 @@
      "profesor",
      "교수님"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_4.jpg"
   },
   {
    "num": 13,
@@ -487,7 +499,8 @@
      "cerita",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_4.jpg"
   }
  ],
  "written_by": "x"

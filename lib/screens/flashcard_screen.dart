@@ -1,3 +1,4 @@
+import '../core/l10n.dart';
 import '../core/ui_lang.dart';
 import 'dart:convert';
 import 'dart:math';
@@ -22,7 +23,7 @@ class _Card {
   String get key => '${d.id}#${t.num}';
 }
 
-/// 문장 플래시카드 — 한국어 먼저 → 탭하면 말레이어 공개 → 3단계 평가.
+/// 문장 플래시카드 — 한국어 먼저 → 탭하면 배우는 말 공개 → 3단계 평가.
 /// 카드는 통과한 회화(커리큘럼 기록)의 문장에서 뽑는다 — 없으면 마지막으로 연 편, 그것도 없으면 첫 무료 편.
 /// 평가는 기기에 저장하고 「다시」「어려움」을 받은 문장을 다음 복습에 먼저 낸다(외부 리뷰 12-13 — 옛 L1 문장 무작위·평가 미저장이던 것).
 class FlashcardScreen extends StatefulWidget {
@@ -163,7 +164,7 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                         if (t.note.isNotEmpty)
                           Padding(
                             padding: const EdgeInsets.only(top: 8),
-                            child: Text(t.note, textAlign: TextAlign.center,
+                            child: Text(tr(t.note), textAlign: TextAlign.center,
                                 style: const TextStyle(fontSize: 12, color: AppColors.kayuLight)),
                           ),
                       ] else

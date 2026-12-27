@@ -1,3 +1,4 @@
+import '../../core/lang.dart';
 import 'dart:convert';
 import '../../core/embed_env.dart';
 
@@ -115,7 +116,7 @@ class SeedLoader {
   Future<void> _seedWords() async {
     final String raw;
     try {
-      raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_ms_cliff2000.csv'));
+      raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_${Lang.code}_cliff2000.csv'));
     } catch (_) {
       return;
     }

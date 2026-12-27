@@ -1,12 +1,14 @@
+import 'lang.dart';
+
 /// 앱 전역 상수.
 class AppInfo {
-  static const appName = '말레이어유니버스';
-  static const appNameLatin = 'MalayUniverse';
-  static const packageId = 'com.talkverse.malay_universe';
+  static const appName = Lang.appName;
+  static const appNameLatin = Lang.appNameLatin;
+  static const packageId = Lang.packageId;
   static const year = 2026;
 }
 
-/// 언어 변이 — 말레이어(ms, 이 앱의 기본) / 인도네시아어(id, 「MS ↔ ID」 차이 화면용).
+/// 언어 변이 — 인도네시아어(id) / 말레이어(ms).
 /// zh 앱의 dialect(north/south) 에 대응.
 enum LangVariant {
   id('id', '인도네시아어', 'Bahasa Indonesia', 'id-ID'),
@@ -19,7 +21,10 @@ enum LangVariant {
   const LangVariant(this.code, this.labelKo, this.labelNative, this.ttsLocale);
 
   static LangVariant fromCode(String? code) =>
-      code == 'id' ? LangVariant.id : LangVariant.ms;
+      values.firstWhere((v) => v.code == code, orElse: () => own);
+
+  /// 이 앱이 가르치는 말.
+  static LangVariant get own => values.byName(Lang.code);
 }
 
 /// 학습 레벨 — zh 와 동일한 L1/L2/L3 3단.

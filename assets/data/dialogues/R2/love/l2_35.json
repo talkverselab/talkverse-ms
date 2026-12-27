@@ -79,7 +79,8 @@
      "lukis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_1.jpg"
   },
   {
    "num": 2,
@@ -110,7 +111,8 @@
      "unik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_1.jpg"
   },
   {
    "num": 3,
@@ -151,7 +153,8 @@
      "hitam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_1.jpg"
   },
   {
    "num": 4,
@@ -187,7 +190,8 @@
      "hidup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_2.jpg"
   },
   {
    "num": 5,
@@ -218,7 +222,8 @@
      "main",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_2.jpg"
   },
   {
    "num": 6,
@@ -249,7 +254,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_2.jpg"
   },
   {
    "num": 7,
@@ -280,7 +286,8 @@
      "tengok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_3.jpg"
   },
   {
    "num": 8,
@@ -321,7 +328,8 @@
      "kain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_3.jpg"
   },
   {
    "num": 9,
@@ -362,7 +370,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_3.jpg"
   },
   {
    "num": 10,
@@ -388,7 +397,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_4.jpg"
   },
   {
    "num": 11,
@@ -424,7 +434,8 @@
      "rasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_4.jpg"
   },
   {
    "num": 12,
@@ -455,7 +466,8 @@
      "cakap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_35_4.jpg"
   }
  ],
  "written_by": "c",
@@ -468,6 +480,43 @@
    "B": "male"
   },
   "scene": "Amir 의 그림 전시와 밴드 공연에 초대받은 날의 대화",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   }
+  }
  }
 }

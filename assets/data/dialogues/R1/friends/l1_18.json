@@ -59,7 +59,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_18_1.jpg"
   },
   {
    "num": 2,
@@ -85,7 +86,8 @@
      "janji",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_18_1.jpg"
   },
   {
    "num": 3,
@@ -126,7 +128,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_18_2.jpg"
   },
   {
    "num": 4,
@@ -162,7 +165,8 @@
      "lega",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_18_2.jpg"
   },
   {
    "num": 5,
@@ -183,7 +187,8 @@
      "jumpa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_18_3.jpg"
   },
   {
    "num": 6,
@@ -214,7 +219,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_18_3.jpg"
   },
   {
    "num": 7,
@@ -250,7 +256,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_18_4.jpg"
   },
   {
    "num": 8,
@@ -276,7 +283,8 @@
      "bayar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_18_4.jpg"
   }
  ],
  "written_by": "c"

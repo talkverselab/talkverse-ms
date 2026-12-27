@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 import '../core/embed_env.dart';
 
@@ -14,8 +15,8 @@ import 'script_sync.dart';
 ///
 /// 지금 데이터는 옛 `assets/data/dialogues/id/L1.json`(ep1·ep2, 각 40턴) 하나뿐이라 그것을 그대로 읽어 이 모양으로 바꾼다.
 /// 회화 콘텐츠는 바꾸지 않는다(사용자 지시 2026-11-02 "회화는 아직 하지마") — 새 구조(R0~R4·주제별 편 파일)는 회화 작성이 풀리면.
-/// 칸: tl = 말레이어, gloss = 단어별 뜻, rd = 한글 독음(아직 없음), ko = 한국어.
-/// 문장 내용어 한 개: 표면형(문장 속 모양)·어근(kata dasar)·읽기(말레이어는 비움) — 단어장 연결(2026-11-04, tools/add_lemmas.py).
+/// 칸: tl = 배우는 말, gloss = 단어별 뜻, rd = 한글 독음(아직 없음), ko = 한국어.
+/// 문장 내용어 한 개: 표면형(문장 속 모양)·어근(kata dasar)·읽기(비움) — 단어장 연결(2026-11-04, tools/add_lemmas.py).
 class Lemma {
   final String surface, base, reading;
   const Lemma(this.surface, this.base, this.reading);
@@ -86,9 +87,8 @@ class Dialogue {
 
   /// 이용권 없이 열리는 편(편 파일의 `free`) — L0 전부 · L1 절반 · L2~L4 다섯 편씩. 서버 원고로 바꿀 수 있다(12-03).
   final bool free;
-
-  /// 묶음 이름(편 파일의 `series`). 값이 있는 편(「토크버스 필수 회화」)은 그 레벨 주제 목록 맨 위 줄로 모이고 「★ 필수」 뱃지가 붙는다.
-  /// 편 id 를 코드에 박지 않는다 — 서버 원고의 series 로 더하고 뺀다(vi b8ba227d 와 같은 방식, 2026-12-25).
+  /// 묶음 이름(편 파일의 `series`, 서버 원고) — 값이 있으면 「토크버스 필수 회화」로 회화 목록 맨 위 줄에 「★ 필수」 뱃지와 함께(uk 12-14).
+  /// 편 id 를 코드에 박지 않는다 — 서버 원고에서 태그를 달거나 빼면 빌드 없이 바뀐다.
   final String series;
   bool get essential => series.isNotEmpty;
 
@@ -129,8 +129,8 @@ class Dialogue {
   /// 화자 표시 이름. `{name}` 자리는 학습자 이름(없으면 Alex·Stella).
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
-    if (raw.contains('{name}')) return LearnerPrefs.tagName;
-    return raw.replaceAll(RegExp(r'[{}]'), '');
+    if (raw.contains('{name}')) return LearnerPrefs.koName(LearnerPrefs.displayName);
+    return LearnerPrefs.koName(raw.replaceAll(RegExp(r'[{}]'), ''));
   }
 
   /// 목소리 성별 — 지금 회화는 화자 이름·성별이 정해진 이야기(A Mark 남 · B Sari 여)라 데이터의 성별을 따른다.
@@ -162,11 +162,7 @@ class DialogueService {
   static final DialogueService instance = DialogueService._();
 
   static const islands = ['survival', 'friends', 'love', 'life', 'travel', 'culture', 'work', 'study'];
-  /// 필수 회화 묶음의 주제 키(회화 홈 줄 이름) — 편 파일의 island 가 아니라 series 로 모인다.
-  static const kEssential = 'essential';
-
   static const islandKo = {
-    kEssential: '토크버스 필수 회화',
     'survival': '서바이벌',
     'friends': '친구',
     'love': '사랑',
@@ -177,7 +173,6 @@ class DialogueService {
     'study': '학업',
   };
   static const islandEmoji = {
-    kEssential: '⭐',
     'survival': '🆘',
     'friends': '🤝',
     'love': '💘',
@@ -264,9 +259,6 @@ class DialogueService {
       ..addAll(next);
   }
 
-  /// 고정 인물(data/review/uxui/CHARACTERS.md) 목소리 성별. A = 학습자 프로필.
-  static const _voice = {'Ayu': 'female', 'Raka': 'male', 'Bu Sri': 'female', 'Pak Darto': 'male', 'Nadia': 'female', 'Dimas': 'male', 'Kasir': 'female'};
-
   /// 새 회화(일본어앱 구조): assets/data/dialogues/R<레벨>/<주제>/<편id>.json — 2026-11-03.
   /// 편 목록 = 앱 안 편 + 서버에서 받은 새 편 − 서버 판에서 빠진 편.
   Future<List<Dialogue>> _readNew(ScriptSync sync) async {
@@ -296,7 +288,7 @@ class DialogueService {
           speakers: sp,
           genders: {
             for (final e in sp.entries)
-              if (_voice.containsKey(e.value)) e.key: _voice[e.value]!,
+              if (Lang.voices.containsKey(e.value)) e.key: Lang.voices[e.value]!,
             // 편 파일이 정한 성별(점원·기사처럼 고정 인물이 아닌 상대)
             for (final e in ((m['genders'] as Map?) ?? const {}).entries) e.key.toString(): e.value.toString(),
           },
@@ -307,12 +299,6 @@ class DialogueService {
     }
     return out;
   }
-
-  /// 시험용: 편 목록을 바로 채운다.
-  @visibleForTesting
-  void debugSetAll(List<Dialogue> ds) => _all
-    ..clear()
-    ..addAll(ds);
 
   Dialogue? byId(String id) => _all.where((d) => d.id == id).firstOrNull;
   List<Dialogue> get all => List.unmodifiable(_all);
@@ -331,17 +317,14 @@ class DialogueService {
     return islands.where(has.contains).toList();
   }
 
-  /// 회화 홈의 줄(주제 묶음) — 필수 회화가 있으면 맨 위, 그 편은 원래 주제 줄에서 뺀다.
-  List<String> bucketsOf(String region) {
-    final ds = _all.where((d) => d.region == region);
-    final has = ds.where((d) => !d.essential).map((d) => d.island).toSet();
-    return [if (ds.any((d) => d.essential)) kEssential, ...islands.where(has.contains)];
-  }
+  /// 시험용: 편 목록을 바로 채운다.
+  @visibleForTesting
+  void debugSetAll(List<Dialogue> ds) => _all
+    ..clear()
+    ..addAll(ds);
 
-  /// 회화 홈 줄 하나의 편 목록([bucketsOf] 의 키).
-  List<Dialogue> bucket(String region, String key) => key == kEssential
-      ? _all.where((d) => d.region == region && d.essential).toList()
-      : _all.where((d) => d.region == region && !d.essential && d.island == key).toList();
+  /// 「토크버스 필수 회화」 편 — 편 id 순.
+  List<Dialogue> get essentials => _all.where((d) => d.essential).toList()..sort((a, b) => a.id.compareTo(b.id));
 
   int count(String region) => _all.where((d) => d.region == region).length;
 }

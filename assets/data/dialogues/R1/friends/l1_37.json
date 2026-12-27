@@ -59,7 +59,8 @@
      "percaya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_1.jpg"
   },
   {
    "num": 2,
@@ -80,7 +81,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_1.jpg"
   },
   {
    "num": 3,
@@ -111,7 +113,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_2.jpg"
   },
   {
    "num": 4,
@@ -142,7 +145,8 @@
      "bila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_2.jpg"
   },
   {
    "num": 5,
@@ -168,7 +172,8 @@
      "panik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_3.jpg"
   },
   {
    "num": 6,
@@ -199,7 +204,8 @@
      "baik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_3.jpg"
   },
   {
    "num": 7,
@@ -225,7 +231,8 @@
      "pijama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_3.jpg"
   },
   {
    "num": 8,
@@ -251,7 +258,8 @@
      "mall",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_4.jpg"
   }
  ],
  "written_by": "c"

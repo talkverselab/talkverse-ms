@@ -69,7 +69,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "lupa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_1.jpg"
   },
   {
    "num": 3,
@@ -136,7 +138,8 @@
      "ringgit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_1.jpg"
   },
   {
    "num": 4,
@@ -163,7 +166,8 @@
      "bayar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_2.jpg"
   },
   {
    "num": 5,
@@ -192,7 +196,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_2.jpg"
   },
   {
    "num": 6,
@@ -214,7 +219,8 @@
      "tiba",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_3.jpg"
   },
   {
    "num": 7,
@@ -251,7 +257,8 @@
      "ganda",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_3.jpg"
   },
   {
    "num": 8,
@@ -293,7 +300,8 @@
      "ringgit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_4.jpg"
   },
   {
    "num": 9,
@@ -325,7 +333,8 @@
      "kasih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_friends_a2_4.jpg"
   }
  ],
  "written_by": "x"

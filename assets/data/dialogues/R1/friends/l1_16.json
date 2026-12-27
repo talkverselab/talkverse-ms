@@ -188,7 +188,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_16_3.jpg"
   },
   {
    "num": 6,
@@ -214,7 +215,8 @@
      "mandi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_16_3.jpg"
   },
   {
    "num": 7,
@@ -245,7 +247,8 @@
      "tolak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_16_4.jpg"
   },
   {
    "num": 8,
@@ -276,7 +279,8 @@
      "tolak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_16_4.jpg"
   }
  ],
  "written_by": "c"

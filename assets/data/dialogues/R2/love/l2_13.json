@@ -79,7 +79,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_1.jpg"
   },
   {
    "num": 2,
@@ -100,7 +101,8 @@
      "betul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_1.jpg"
   },
   {
    "num": 3,
@@ -126,7 +128,8 @@
      "pasal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_1.jpg"
   },
   {
    "num": 4,
@@ -147,7 +150,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_2.jpg"
   },
   {
    "num": 5,
@@ -183,7 +187,8 @@
      "kelakar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_2.jpg"
   },
   {
    "num": 6,
@@ -214,7 +219,8 @@
      "pandang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_2.jpg"
   },
   {
    "num": 7,
@@ -235,7 +241,8 @@
      "lindung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_3.jpg"
   },
   {
    "num": 8,
@@ -271,7 +278,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_3.jpg"
   },
   {
    "num": 9,
@@ -297,7 +305,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_3.jpg"
   },
   {
    "num": 10,
@@ -323,7 +332,8 @@
      "betul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_4.jpg"
   },
   {
    "num": 11,
@@ -349,7 +359,8 @@
      "kecewa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_4.jpg"
   },
   {
    "num": 12,
@@ -380,7 +391,8 @@
      "jelas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_13_4.jpg"
   }
  ],
  "written_by": "c",
@@ -397,7 +409,41 @@
    "12": {
     "id": "Kecewa? Amir, maksudnya apa, jelaskan lah!",
     "ko": "서운해? Amir, 그게 무슨 뜻이야, 말해 봐!",
-    "rd": "끄쯔와? 아미르, 막숫냐 아빠, 즐라스깐 라흐!"
+    "rd": "끄쯔와? 아미르, 막숫냐 아빠, 즐라스깐 라흐!",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
    }
   }
  }

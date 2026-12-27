@@ -89,7 +89,8 @@
      "balik",
      "돌아오다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_1.jpg"
   },
   {
    "num": 2,
@@ -120,7 +121,8 @@
      "perlahan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_1.jpg"
   },
   {
    "num": 3,
@@ -156,7 +158,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_1.jpg"
   },
   {
    "num": 4,
@@ -197,7 +200,8 @@
      "akhir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_1.jpg"
   },
   {
    "num": 5,
@@ -228,7 +232,8 @@
      "risau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_2.jpg"
   },
   {
    "num": 6,
@@ -264,7 +269,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_2.jpg"
   },
   {
    "num": 7,
@@ -295,7 +301,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_2.jpg"
   },
   {
    "num": 8,
@@ -321,7 +328,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_2.jpg"
   },
   {
    "num": 9,
@@ -362,7 +370,8 @@
      "curang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_3.jpg"
   },
   {
    "num": 10,
@@ -393,7 +402,8 @@
      "apam balik",
      "아팜 발릭 (땅콩·설탕을 넣어 접은 달콤한 팬케이크)"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_3.jpg"
   },
   {
    "num": 11,
@@ -439,7 +449,8 @@
      "manis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_3.jpg"
   },
   {
    "num": 12,
@@ -460,7 +471,8 @@
      "kantoi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_3.jpg"
   },
   {
    "num": 13,
@@ -486,7 +498,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_4.jpg"
   },
   {
    "num": 14,
@@ -522,7 +535,8 @@
      "gila",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_4.jpg"
   },
   {
    "num": 15,
@@ -563,7 +577,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_4.jpg"
   },
   {
    "num": 16,
@@ -594,7 +609,8 @@
      "lama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_4.jpg"
   }
  ],
  "written_by": "c"

@@ -60,7 +60,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a2_1.jpg"
   },
   {
    "num": 2,
@@ -89,7 +90,8 @@
      "Khamis",
      "목요일"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a2_1.jpg"
   },
   {
    "num": 3,
@@ -118,7 +120,8 @@
      "Khamis",
      "목요일"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a2_2.jpg"
   },
   {
    "num": 4,
@@ -157,7 +160,8 @@
      "Khamis",
      "목요일"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a2_3.jpg"
   },
   {
    "num": 5,
@@ -179,7 +183,8 @@
      "batik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a2_3.jpg"
   },
   {
    "num": 6,
@@ -196,7 +201,8 @@
      "ambil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a2_4.jpg"
   }
  ],
  "written_by": "x"

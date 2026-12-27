@@ -1,3 +1,4 @@
+import '../widgets/quit_guard.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -9,7 +10,6 @@ import '../services/curriculum_service.dart';
 import '../services/usage.dart';
 import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
-import '../widgets/quit_guard.dart';
 import '../widgets/indo_decor.dart';
 import '../widgets/lock.dart';
 
@@ -170,9 +170,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
                   Text(tr(_svc.stageTitle(lv)), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   if ((_svc.stageOf(lv)?.desc ?? '').isNotEmpty) Text(_svc.stageOf(lv)!.desc, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                   Text(
-                    _svc.levelList(lv).length == 1
-                        ? trf('1편 · 통과 {0}', [_svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length])
-                        : trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
+                    trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
                     style: const TextStyle(fontSize: 12, color: AppColors.muted),
                   ),
                 ]),
@@ -516,14 +514,14 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
       return ListenableBuilder(
         listenable: premiumChanged,
         builder: (context, _) => dialogueLocked(d)
-            ? Scaffold(backgroundColor: AppColors.washi, appBar: AppBar(title: Text('${d.emoji} ${d.title}')), body: LockedView(what: tr('이 회화는 이용권으로 열려요')))
+            ? Scaffold(backgroundColor: AppColors.washi, appBar: AppBar(title: Text('${d.emoji} ${tr(d.title)}')), body: LockedView(what: tr('이 회화는 이용권으로 열려요')))
             : CurriculumPracticeScreen(dialogue: d),
       );
     }
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
+        title: Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
         actions: [
           TextButton(onPressed: () => setState(() => _showKo = !_showKo), child: Text(_showKo ? tr('뜻 숨기기') : tr('뜻 보기'))),
         ],

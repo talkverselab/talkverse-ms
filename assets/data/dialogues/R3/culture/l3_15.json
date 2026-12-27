@@ -99,7 +99,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_1.jpg"
   },
   {
    "num": 2,
@@ -130,7 +131,8 @@
      "sangka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_1.jpg"
   },
   {
    "num": 3,
@@ -161,7 +163,8 @@
      "jerit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_1.jpg"
   },
   {
    "num": 4,
@@ -192,7 +195,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_1.jpg"
   },
   {
    "num": 5,
@@ -213,7 +217,8 @@
      "lama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_2.jpg"
   },
   {
    "num": 6,
@@ -244,7 +249,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_2.jpg"
   },
   {
    "num": 7,
@@ -265,7 +271,8 @@
      "cerita",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_2.jpg"
   },
   {
    "num": 8,
@@ -321,7 +328,8 @@
      "lagu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_2.jpg"
   },
   {
    "num": 9,
@@ -357,7 +365,8 @@
      "rindu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_3.jpg"
   },
   {
    "num": 10,
@@ -393,7 +402,8 @@
      "karun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_3.jpg"
   },
   {
    "num": 11,
@@ -419,7 +429,8 @@
      "menangis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_3.jpg"
   },
   {
    "num": 12,
@@ -460,7 +471,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_3.jpg"
   },
   {
    "num": 13,
@@ -491,7 +503,8 @@
      "dangdut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_4.jpg"
   },
   {
    "num": 14,
@@ -517,7 +530,8 @@
      "bahagian",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_4.jpg"
   },
   {
    "num": 15,
@@ -553,7 +567,8 @@
      "pecah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_4.jpg"
   },
   {
    "num": 16,
@@ -584,7 +599,8 @@
      "teruk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_4.jpg"
   }
  ],
  "written_by": "c"

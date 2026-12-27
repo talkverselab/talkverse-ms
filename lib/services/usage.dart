@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 
 import 'package:flutter/widgets.dart';
@@ -14,12 +15,12 @@ import '../usage_log.dart';
 class Usage {
   Usage._();
 
-  static const lang = 'ms';
+  static const lang = Lang.code;
 
   /// 환불 규정의 열람률 기준(%) — 서버가 rule 을 주면 그 값을 쓴다.
   static const refundCutPct = 30;
   static const refundUrl = 'https://talkverse.uk/refund/';
-  static String refundLine([int? pct]) => tr('환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.'); // 외부 리뷰 12-13 — 30% 문구 뺌
+  static String refundLine([int? pct]) => tr('환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.'); // 외부 리뷰 12-13
 
   /// 이용권 사는 화면(앱 안 결제)에 쓰는 한 줄 — 30% 문구는 쓰지 않는다(앱 안 결제 환불은 스토어가 정함, 사용자 확정 2026-11-28).
   static String get storeRefundLine => tr('환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.');

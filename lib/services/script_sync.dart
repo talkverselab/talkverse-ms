@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 import 'dart:io';
 
@@ -30,17 +31,17 @@ class ScriptSync {
         _fetch = fetch,
         _testBaseline = baseline;
 
-  static const root = 'https://auth.talkverse.uk/art/script/ms';
+  static const root = 'https://auth.talkverse.uk/art/script/${Lang.code}';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 3); // 15초였음 — 느린 망에서 그만큼 첫 화면이 늦었다(12-25)
+  static const startupWait = Duration(seconds: 3); // 15초였음 — 바뀐 원고가 많으면 첫 화면이 그만큼 늦었다(12-25)
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;
   Future<String?> Function(String url)? _fetch;
 
   Directory? _dir;
-  bool _ready = false;
-  Future<void>? _reading;
+  Future<void>? _ready;
+  bool _done = false;
   int baseRev = 0;
   Map<String, String> _base = {};
 
@@ -59,12 +60,10 @@ class ScriptSync {
   /// 앱 안에 없는 새 파일(새 회화 편).
   Iterable<String> get added => _over.keys.where((p) => !_base.containsKey(p));
 
-  /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만.
-  /// 함께 부르면 모두 다 읽을 때까지 기다린다(먼저 끝난 것으로 치면 받아 둔 새 원고를 놓친다).
+  /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만 — 읽는 중이면 그것이 끝나기를 기다린다(덜 읽은 채 돌아가면 서버 확인이 빠진다, 12-25).
   Future<void> init() async {
-    if (_ready) return;
-    await (_reading ??= _init());
-    _ready = true;
+    if (_done) return;
+    await (_ready ??= _init().whenComplete(() => _done = true));
   }
 
   Future<void> _init() async {
@@ -95,17 +94,19 @@ class ScriptSync {
     }
   }
 
-  /// 받은 원고 파일 자리 — `files/<경로>@<해시>`.
-  String _file(String rel, String hash) => '${_dir!.path}/files/$rel@$hash';
+  /// 받은 파일 자리 — 이름에 판(해시)을 붙인다. 새 판을 받는 동안 옛 판 파일을 덮지 않아, 도중에 앱이 꺼져도
+  /// state.json(옛 목록)과 파일이 어긋나지 않는다(외부 리뷰 12-13). 해시 없는 옛 이름은 읽기만 한다.
+  File _file(String rel, String? hash) => File('${_dir!.path}/files/$rel${hash == null ? '' : '${Lang.scriptFileMark}$hash'}');
 
   /// 원고 한 파일 — 덮어쓴 것이 있으면 그것, 없으면 앱 안 것. [rel] = `assets/data/` 아래 경로.
   Future<String> load(String rel) async {
     await init();
     if (_over.containsKey(rel) && _dir != null) {
-      try {
-        final h = File(_file(rel, _over[rel]!));
-        return await (h.existsSync() ? h : File('${_dir!.path}/files/$rel')).readAsString(); // 옛 판(해시 없는 이름)도 읽는다
-      } catch (_) {}
+      for (final f in [_file(rel, _over[rel]), _file(rel, null)]) {
+        try {
+          return await f.readAsString();
+        } catch (_) {}
+      }
     }
     return utf8.decode((await rootBundle.load(assetPath('assets/data/$rel'))).buffer.asUint8List());
   }
@@ -140,7 +141,7 @@ class ScriptSync {
       final need = <MapEntry<String, String>>[];
       for (final e in files.entries) {
         if (_base[e.key] == e.value) continue; // 앱 안 것과 같다
-        if (_over[e.key] == e.value && (await File(_file(e.key, e.value)).exists() || await File('${_dir!.path}/files/${e.key}').exists())) {
+        if (_over[e.key] == e.value && (await _file(e.key, e.value).exists() || await _file(e.key, null).exists())) {
           over[e.key] = e.value; // 이미 받은 판
         } else {
           need.add(e);
@@ -150,7 +151,7 @@ class ScriptSync {
         final text = await (_fetch ?? _get)('$root/${e.key}?v=${e.value}');
         if (text == null || !sha1.convert(utf8.encode(text)).toString().startsWith(e.value)) return false;
         json.decode(text);
-        final f = File(_file(e.key, e.value)); // 판마다 다른 이름 — 받는 도중 앱이 꺼져도 옛 목록이 가리키는 옛 파일은 그대로(외부 리뷰 12-13)
+        final f = _file(e.key, e.value);
         await f.parent.create(recursive: true);
         final tmp = File('${f.path}.tmp');
         await tmp.writeAsString(text, flush: true);
@@ -167,11 +168,11 @@ class ScriptSync {
       }
       final removed = {for (final p in _base.keys) if (!files.containsKey(p)) p};
       await File('${_dir!.path}/state.json').writeAsString(json.encode({'rev': r, 'files': over, 'removed': removed.toList()}), flush: true);
-      // 새 목록을 쓴 뒤에만 옛 판을 지운다(바뀐 파일의 옛 해시 이름·해시 없는 옛 이름 포함)
-      for (final e in _over.entries.where((e) => over[e.key] != e.value)) {
-        for (final f in [_file(e.key, e.value), '${_dir!.path}/files/${e.key}']) {
+      // 목록을 바꾼 뒤에 옛 판 파일을 지운다
+      for (final p in _over.keys.where((p) => over[p] != _over[p])) {
+        for (final f in [_file(p, _over[p]), if (_file(p, null).existsSync() && !over.containsKey(p)) _file(p, null)]) {
           try {
-            await File(f).delete();
+            await f.delete();
           } catch (_) {}
         }
       }
@@ -189,7 +190,7 @@ class ScriptSync {
   Future<String?> _get(String url) async {
     final client = _client ??= HttpClient()..connectionTimeout = const Duration(seconds: 8); // 파일마다 새로 연결하지 않는다
     final req = await client.getUrl(Uri.parse(url));
-    req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-ms/0.1');
+    req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-${Lang.code}/0.1');
     final res = await req.close().timeout(const Duration(seconds: 12));
     if (res.statusCode != 200) {
       await res.drain<void>();

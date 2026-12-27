@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -14,7 +15,7 @@ import '../widgets/lemma_chips.dart';
 import '../widgets/reading_toggle.dart';
 import '../widgets/word_analysis_sheet.dart';
 
-/// 편의 문장 플래시카드 — 일본어앱에서 옮김(2026-11-02). 앞면은 **그림만**(글자 없음), 탭하면 말레이어·단어 뜻·독음·한국어.
+/// 편의 문장 플래시카드 — 일본어앱에서 옮김(2026-11-02). 앞면은 **그림만**(글자 없음), 탭하면 배우는 말·단어 뜻·독음·한국어.
 /// 그림 = 턴 장면 그림(`art`) → 핵심 단어 그림 → 장면 카드. 틀림/맞음 2단계, 틀린 카드는 끝에 다시.
 class DialogueCardScreen extends StatefulWidget {
   final Dialogue dialogue;
@@ -73,7 +74,7 @@ class _DialogueCardScreenState extends State<DialogueCardScreen> {
       backgroundColor: AppColors.washi,
       appBar: AppBar(
         title: Column(mainAxisSize: MainAxisSize.min, children: [
-          Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
+          Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 2),
           Text('${_pos + 1} / ${_order.length}', style: const TextStyle(color: AppColors.muted, fontSize: 10, letterSpacing: 2)),
         ]),
@@ -118,8 +119,7 @@ class _CardArt extends StatelessWidget {
   const _CardArt({super.key, required this.d, required this.t});
 
   Future<String?> _url() async {
-    final scene = await sceneFor(d.id, t.num, d.turns.length, art: t.art);
-    if (scene != null) return scene;
+    if (t.art != null) return sceneVariant(t.art!);
     for (final w in t.pictureWords) {
       final u = await ArtService.instance.urlFor(w);
       if (u != null) return u;
@@ -160,10 +160,10 @@ class _CardText extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text('$name · ${t.num}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
                 const SizedBox(height: 8),
-                AffixText(LearnerPrefs.fill(t.tl), fontSize: 24, fontWeight: FontWeight.w900, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p)),
+                AffixText(LearnerPrefs.fill(t.tl), fontSize: 24, fontWeight: FontWeight.w900, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p, lemmas: t.lemmas)),
                 ValueListenableBuilder<bool>(
                   valueListenable: LearnerPrefs.reading,
-                  builder: (_, on, _) => on && t.rd.isNotEmpty ? Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.muted)) : const SizedBox.shrink(),
+                  builder: (_, on, _) => on && t.rd.isNotEmpty && UiLang.code == 'ko' ? Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.muted)) : const SizedBox.shrink(),
                 ),
                 // 시안 02-3: 단어 뜻(gloss `kata=뜻`) 줄 목록 → 번역 → 메모 상자
                 if (_glossRows(t.gloss).isNotEmpty) ...[
@@ -203,10 +203,10 @@ class _CardText extends StatelessWidget {
               child: Column(mainAxisSize: MainAxisSize.min, children: [
                 Text(name, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 const SizedBox(height: 10),
-                // 앞면에 한국어 뜻 — 무엇을 말할지 알고 말레이어로(사용자 지시 2026-11-04, 일본어앱과 같음)
+                // 앞면에 한국어 뜻 — 무엇을 말할지 알고 배우는 말로(사용자 지시 2026-11-04, 일본어앱과 같음)
                 Text(LearnerPrefs.fill(t.ko, ko: true), textAlign: TextAlign.center, style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.4)),
                 const SizedBox(height: 12),
-                Text(tr('이 말을 말레이어로 해 보세요'), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+                Text(tr('이 말을 ${Lang.ko}로 해 보세요'), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
                 const SizedBox(height: 4),
                 Text(tr('탭해서 확인'), style: const TextStyle(fontSize: 11, color: AppColors.muted, letterSpacing: 2)),
               ]),

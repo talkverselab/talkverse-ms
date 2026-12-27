@@ -74,7 +74,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_1.jpg"
   },
   {
    "num": 2,
@@ -130,7 +131,8 @@
      "terbang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_1.jpg"
   },
   {
    "num": 3,
@@ -161,7 +163,8 @@
      "tolak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_1.jpg"
   },
   {
    "num": 4,
@@ -202,7 +205,8 @@
      "esok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_2.jpg"
   },
   {
    "num": 5,
@@ -243,7 +247,8 @@
      "tanpa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_2.jpg"
   },
   {
    "num": 6,
@@ -279,7 +284,8 @@
      "pergi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_2.jpg"
   },
   {
    "num": 7,
@@ -305,7 +311,8 @@
      "bawa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_2.jpg"
   },
   {
    "num": 8,
@@ -346,7 +353,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_2.jpg"
   },
   {
    "num": 9,
@@ -377,7 +385,8 @@
      "terbang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_3.jpg"
   },
   {
    "num": 10,
@@ -408,7 +417,8 @@
      "jadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_3.jpg"
   },
   {
    "num": 11,
@@ -439,7 +449,8 @@
      "depan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_3.jpg"
   },
   {
    "num": 12,
@@ -475,7 +486,8 @@
      "cepat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_27_3.jpg"
   }
  ],
  "written_by": "c",
@@ -492,7 +504,41 @@
    "6": {
     "id": "Hafiz... Jangan macam tu, nanti berat hati aku nak pergi.",
     "ko": "Hafiz... 그러지 마, 발이 안 떨어지잖아.",
-    "rd": "하피즈... 장안 마짬 뚜, 난띠 브랏 하띠 아꾸 낙 쁘르기."
+    "rd": "하피즈... 장안 마짬 뚜, 난띠 브랏 하띠 아꾸 낙 쁘르기.",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

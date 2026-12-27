@@ -63,7 +63,8 @@
      "bahagia",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_1.jpg"
   },
   {
    "num": 2,
@@ -85,7 +86,8 @@
      "khabar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_1.jpg"
   },
   {
    "num": 3,
@@ -117,7 +119,8 @@
      "kerja",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_1.jpg"
   },
   {
    "num": 4,
@@ -139,7 +142,8 @@
      "tiba",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_1.jpg"
   },
   {
    "num": 5,
@@ -176,7 +180,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_2.jpg"
   },
   {
    "num": 6,
@@ -203,7 +208,8 @@
      "datang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_2.jpg"
   },
   {
    "num": 7,
@@ -232,7 +238,8 @@
      "ada",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_2.jpg"
   },
   {
    "num": 8,
@@ -259,7 +266,8 @@
      "datang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_3.jpg"
   },
   {
    "num": 9,
@@ -286,7 +294,8 @@
      "platform",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_3.jpg"
   },
   {
    "num": 10,
@@ -313,7 +322,8 @@
      "diam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_3.jpg"
   },
   {
    "num": 11,
@@ -342,7 +352,8 @@
      "pergi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_4.jpg"
   },
   {
    "num": 12,
@@ -364,7 +375,8 @@
      "putuskan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_4.jpg"
   },
   {
    "num": 13,
@@ -396,7 +408,8 @@
      "tahun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_love_a1_4.jpg"
   }
  ],
  "written_by": "x",
@@ -409,6 +422,46 @@
    "B": "female"
   },
   "scene": "1년 만에 우연히 만난 옛 연인 Ayu. 카페에서 그날 이야기를 꺼낸다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   },
+   "13": {
+    "art": null
+   }
+  }
  }
 }
