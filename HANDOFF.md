@@ -1,7 +1,45 @@
 # 말레이어앱 세션 — 인계 (2026-12-08 시작)
 
-> **지금(12-26, lab 계정으로 옮겨 재개함)**: 하던 일 없음 — 단어 뜻 고침(WORDCHECK2 2번)까지 끝(커밋 8ae5f38, 서버 rev 12).
-> **기다리는 것**: 다음 안드로이드 빌드(사용자가 말하면; 한 글자 낱말에서 깨지는 화면·새 뜻이 여기에 들어감), 아이폰(앱 레코드), 「PC 다시」 뒤 재녹음 527줄. `claude -p` 는 `CLAUDE_CONFIG_DIR=~/.claude-lab` 으로.
+## 인도네시아어 세션이 이어받음(12-27)
+사용자 「말레이시아 인니어 부터 묶자」(uk 가 전함) — 대화 창만 합치고 앱·저장소·서버는 그대로. 하던 일은 없다. 이 칸이 아래 옛 기록보다 우선한다.
+
+### 지금 상태
+- 폴더 `~/talkverse/ms`, GitHub `talkverselab/talkverse-ms`(**공개 저장소**), `main`. 마지막 작업 커밋 12f5873(단어표 WORDFIX4), 이 인계 커밋이 그 위에 있음.
+- 깔린 앱: 안드로이드 **0.1.0+14**(커밋 1493962) https://apps.talkverse.uk/osLT2/1541 . 아이폰은 아직 없음.
+- 서버 원고 **rev 15**(파일 256개, `--check` 이상 없음). 단어표 자료 번호(`assets/data/version.json`) **10**.
+- 시험 130개 통과(12-26). `flutter analyze` 오류 0, 남은 경고 1(`integration_test/dialogue_pane_test.dart` 안 쓰는 import).
+
+### 기다리는 일 (먼저 시작하지 말 것)
+1. **안드로이드 빌드 15** — 사용자가 말하면. 1493962 뒤의 코드·단어표(freq)·어근(roots) 변경은 모두 이 빌드부터 보인다: 켜기 빨라짐, 받기 전에 묻기, 학습 기록 남김, 한 글자 낱말에서 화면이 깨지던 것, 그림 고르게 나누기, 낱말 뜻·숨김. **기기에서 켜 본 적이 없으니 설치 뒤 이 여섯 가지를 볼 것.** 회화 원고와 번역 묶음은 서버로 이미 나갔다.
+2. **아이폰** — 사용자가 App Store Connect 에 앱 레코드(번들 ID `com.talkverse.malayUniverse`, 안드로이드의 `malay_universe` 와 철자가 다름)를 만들면 `tools/ios_release.sh`. 그 전에 성공 판정을 `** EXPORT SUCCEEDED **` 가 나왔을 때만으로 고칠 것. 아래 기록의 「1493962 로」는 12-25 기준이니 어느 커밋으로 할지 그때 확인.
+3. **재녹음 527줄** — `~/talkverse/READY/rerecord/ms.tsv`(머리줄 빼고 527), 사용자가 「PC 다시」 할 때. APK 14 의 PC 백업도 그때.
+4. **회화 그림** — 서버에 ms 그림이 0장. 올라오면 화면으로 확인하고 `ContentSync.estimate` 의 장당 크기를 다시 잰다.
+5. uk 에 넘긴 것: 암기 힌트 aji(옛 뜻 「주문」)·tahi(「파리똥」)가 새 뜻과 안 맞음.
+6. 안드로이드 구독 바꾸기 실구매 확인.
+
+### 자주 쓰는 명령 (`~/talkverse/ms` 에서)
+- **서버 올리기**: ① 앞 목록 남기기 `mkdir -p data/newdlg/server_backup_rev15 && curl -sf https://auth.talkverse.uk/art/script/ms/index.json -o data/newdlg/server_backup_rev15/index.json`(번호는 지금 rev) ② `python3 tools/script_publish.py`(미리 보기, 「빠짐」 0 이어야 함) ③ `--publish`(배경으로) ④ `--check` ⑤ `assets/data/script_rev.json` 커밋. 빠진 파일 채우기 `--fill`.
+- **서버 허락 범위**: 이 세션에서 사용자 「서버접근 및 읽기쓰기허용 지우기만uk승인」 — ms 서버 읽기·쓰기는 묻지 않고, 지우기와 「빠짐」 1 이상인 올리기는 uk 를 거친다. `wrangler r2 object delete` 는 설정에서 막혀 있으니 다른 길로 돌아가지 말 것.
+- **시험**: `flutter test`(약 1분 반) · `flutter analyze` · `python3 tools/turn_lock.py`(경고 0) · `python3 ~/talkverse-uk/tools/i18n_server_diff.py ms`(서버에 없는 문구 0). 함께 돌려도 된다.
+- **번역 묶음**: `data/i18n/<묶음>/src.json` ↔ `out/<코드>.json`(20개 언어) → `python3 tools/i18n/check_tv.py <코드> <묶음>` → 묶음 이름을 `tools/i18n/pack_content.py` 목록에 더함 → `pack_content.py` → **반드시 이어서 `pack_ui.py`**. 고친 뜻의 옛 한국어는 `data/i18n/words1226/old_ko.json` 에 더한다(깔린 앱이 옛 뜻으로 번역을 찾는다).
+- **단어표**: `assets/data/freq/lang_ms_cliff2000.csv`. 빼기 = `kind` 만 `hidden`(순위·뜻은 둠), `version.json` 번호 +1, 뺀 낱말·철자 바꾼 낱말은 `~/talkverse/READY/hints_run/renamed/ms.tsv` 에 한 줄.
+- **회화 JSON 쓰기**: `json.dumps(ensure_ascii=False, indent=1)` + 원래 끝 줄바꿈 그대로(안 그러면 파일 전체가 바뀐 것으로 나온다).
+- **빌드**(사용자가 말할 때만, 배경): `pubspec.yaml` 번호 +1 → `~/talkverse/READY/build_turn.sh ms flutter build apk --release` → `~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "Malay Universe" -c "<바뀐 것>"` → PC `D:\OneDrive\app project\Malay Universe\`(`malay-universe-latest.apk`·`malay-universe-0.1.0-<번호>.apk`) → `~/talkverse/BUILD_DONE.tsv` 에 줄. GitHub 빌드(release.yml)는 꺼 둠, `tools/zealot_push.sh` 는 그때 것이라 쓰지 않음.
+- **서명 키**: 인도네시아어앱과 같은 키 파일. `android/key.properties` + `android/app/signing-key.jks`(저장소에 없음). Doppler `keys/prd` 에 ms 이름은 따로 없고, 목록(`SIGNKEY_INDEX`)에서 id 경로로 적힌 `SIGNKEY_TALKVERSE_TR_ANDROID_APP_SIGNING_KEY_JKS`(키)·`SIGNKEY_TALKVERSE_VI_ANDROID_KEY_PROPERTIES`(속성)를 쓴다.
+
+### 인도네시아어앱과 다른 점·조심할 점
+- 앱 ID 안드로이드 `com.talkverse.malay_universe`, 서버 자리 `script/ms/`·`art/ms`. 도구 이름에 `_id` 가 남은 것이 있고(`rd_id.py` 등) 코드는 두 앱이 갈라졌으니 **파일을 통째로 베끼지 말고 필요한 곳만 옮길 것**. 명령 전에 지금 폴더가 ms 인지 id 인지 확인.
+- **그림 잇기가 다르다**: ms 는 서버에 그림이 있으면 턴에 `art` 가 없어도 저절로 나온다(`sceneFor`, 빌드 15 부터). id 는 `art` 를 적어야 나온다. id 처럼 「비운 줄」이 필요해지면 ms 코드를 먼저 고쳐야 한다.
+- **같은 뜻풀이 가르기**: ms 는 한국어 뜻을 괄호로 구별한다(「꿈(잠잘 때)」). id 의 `"key": 1`(낱말|뜻 열쇠) 방식은 ms 도구에 없다.
+- **어근 바로잡기**: ms 는 `tools/add_lemmas.py` 의 `ROOT_FIX`, id 는 `WHOLE`·`SURF`.
+- **인도네시아식 뜻을 넣지 말 것**: rapat(촘촘하다, 회의 아님)·tanggal(빠지다, 날짜 아님)·jemput(초대하다)·gang(패거리, 골목 아님)·punggung(엉덩이, 등 아님)·kaca(유리)·pamer(전시하다) 등. `test/word_table_test.dart` 가 일부를 지킨다. 철자도 다르다(kerana·khabar·berbeza).
+- 새 필수 회화 쓰기는 Fable, 코드·번역·점검은 Opus 5.6. `claude -p` 는 `CLAUDE_CONFIG_DIR=$HOME/.claude-lab` 으로 한 번에 하나.
+- 공개 저장소라 말뭉치·출처 이름, 작품 제목, 비밀값을 적지 않는다. `flutter_launcher_icons` 는 돌리지 않는다(iOS 번들 ID 를 망가뜨림). 시뮬레이터는 M4 에서만.
+- 화면 문구에서 지운 옛 문구·옛 뜻도 서버 묶음에는 남긴다(깔린 앱이 쓴다).
+
+### 메모리
+- 이 세션의 메모리 폴더는 비어 있다. 대화에만 있던 규칙은 위에 모두 옮겨 적었다.
+- 다시 열기: `~/logs/rc/start_ms_lab.sh`.
 
 ## ★★ 12-25 저녁 — 빌드 14 와 서버 rev 4 끝
 - **안드로이드 0.1.0+14** https://apps.talkverse.uk/osLT2/1541 (커밋 1493962, 같은 서명 키, 시험 103개 통과, 기기 실행 확인은 안 함). PC 백업은 PC 재개 뒤.
