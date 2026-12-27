@@ -29,7 +29,7 @@ abstract final class Lang {
   static const scriptFileMark = '@'; // 받은 원고 파일 이름과 해시 사이 글자 — 깔린 앱의 파일을 그대로 쓰려고 앱마다 둔다
 
   // ── 상품 ──
-  static const lifetimeKrw = 49000, lifetimeListKrw = 69900;
+  static const lifetimeKrw = 65000, lifetimeListKrw = 92900;
 
   /// 옛 평생 상품 ID — 복원·영수증에 오면 `lang_<코드>_life` 로 친다.
   static const legacyProducts = <String, String>{}; // 말레이어앱은 옛 상품이 없다
