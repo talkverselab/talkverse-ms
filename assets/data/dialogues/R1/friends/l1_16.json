@@ -64,7 +64,8 @@
      "minit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_16_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_16_1.jpg"
   },
   {
    "num": 3,
@@ -136,7 +138,8 @@
      "kaki",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_16_2.jpg"
   },
   {
    "num": 4,
@@ -167,7 +170,8 @@
      "kafe",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_16_2.jpg"
   },
   {
    "num": 5,

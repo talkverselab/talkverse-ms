@@ -94,7 +94,8 @@
      "minum",
      "마시다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_1.jpg"
   },
   {
    "num": 2,
@@ -140,7 +141,8 @@
      "tidur",
      "자다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_1.jpg"
   },
   {
    "num": 3,
@@ -186,7 +188,8 @@
      "pejabat",
      "사무실"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_1.jpg"
   },
   {
    "num": 4,
@@ -212,7 +215,8 @@
      "tadi",
      "아까"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_1.jpg"
   },
   {
    "num": 5,
