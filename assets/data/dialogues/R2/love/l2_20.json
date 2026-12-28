@@ -69,7 +69,8 @@
      "gelak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_1.jpg"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_1.jpg"
   },
   {
    "num": 3,
@@ -131,7 +133,8 @@
      "kawan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_1.jpg"
   },
   {
    "num": 4,
@@ -162,7 +165,8 @@
      "gurau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_2.jpg"
   },
   {
    "num": 5,
@@ -193,7 +197,8 @@
      "pasal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_2.jpg"
   },
   {
    "num": 6,
@@ -229,7 +234,8 @@
      "semalam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_2.jpg"
   },
   {
    "num": 7,
@@ -260,7 +266,8 @@
      "chat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_3.jpg"
   },
   {
    "num": 8,
@@ -291,7 +298,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_3.jpg"
   },
   {
    "num": 9,
@@ -322,7 +330,8 @@
      "tanya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_3.jpg"
   },
   {
    "num": 10,
@@ -363,7 +372,8 @@
      "kawan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_4.jpg"
   },
   {
    "num": 11,
@@ -394,7 +404,8 @@
      "pasangan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_4.jpg"
   },
   {
    "num": 12,
@@ -430,7 +441,8 @@
      "kahwin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_20_4.jpg"
   }
  ],
  "written_by": "c",
@@ -443,6 +455,43 @@
    "B": "female"
   },
   "scene": "Nadia 가 우리 무슨 사이냐고 묻는 채팅",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   }
+  }
  }
 }

@@ -415,13 +415,43 @@
   "scene": "이포에 사는 Amir 의 친척 집에서 호칭 때문에 헷갈리는 대화",
   "turns": {
    "3": {
-    "ko": "Mariam 누나, 내 사촌이야. Mak Ngah 는 이모·고모뻘 어른한테 쓰는 말이야."
+    "ko": "Mariam 누나, 내 사촌이야. Mak Ngah 는 이모·고모뻘 어른한테 쓰는 말이야.",
+    "art": "assets/images/scenes/l2_39_swap_1.jpg"
    },
    "5": {
-    "ko": "투안은 안 돼, 그건 옛날 말이야! 그냥 Asri 오빠라고 불러."
+    "ko": "투안은 안 돼, 그건 옛날 말이야! 그냥 Asri 오빠라고 불러.",
+    "art": "assets/images/scenes/l2_39_swap_2.jpg"
    },
    "6": {
-    "ko": "Asri 오빠. 그런데 어찌하여 네 동생은 그냥 Adik 이라고 불려?"
+    "ko": "Asri 오빠. 그런데 어찌하여 네 동생은 그냥 Adik 이라고 불려?",
+    "art": "assets/images/scenes/l2_39_swap_2.jpg"
+   },
+   "1": {
+    "art": "assets/images/scenes/l2_39_swap_1.jpg"
+   },
+   "2": {
+    "art": "assets/images/scenes/l2_39_swap_1.jpg"
+   },
+   "4": {
+    "art": "assets/images/scenes/l2_39_swap_2.jpg"
+   },
+   "7": {
+    "art": "assets/images/scenes/l2_39_swap_3.jpg"
+   },
+   "8": {
+    "art": "assets/images/scenes/l2_39_swap_3.jpg"
+   },
+   "9": {
+    "art": "assets/images/scenes/l2_39_swap_3.jpg"
+   },
+   "10": {
+    "art": "assets/images/scenes/l2_39_swap_4.jpg"
+   },
+   "11": {
+    "art": "assets/images/scenes/l2_39_swap_4.jpg"
+   },
+   "12": {
+    "art": "assets/images/scenes/l2_39_swap_4.jpg"
    }
   }
  }

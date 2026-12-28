@@ -69,7 +69,8 @@
      "sesuatu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_1.jpg"
   },
   {
    "num": 2,
@@ -100,7 +101,8 @@
      "ex",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_1.jpg"
   },
   {
    "num": 3,
@@ -141,7 +143,8 @@
      "mesej",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_1.jpg"
   },
   {
    "num": 4,
@@ -172,7 +175,8 @@
      "diri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_2.jpg"
   },
   {
    "num": 5,
@@ -208,7 +212,8 @@
      "niat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_2.jpg"
   },
   {
    "num": 6,
@@ -244,7 +249,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_2.jpg"
   },
   {
    "num": 7,
@@ -285,7 +291,8 @@
      "minit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_3.jpg"
   },
   {
    "num": 8,
@@ -316,7 +323,8 @@
      "mesej",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_3.jpg"
   },
   {
    "num": 9,
@@ -352,7 +360,8 @@
      "bangun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_3.jpg"
   },
   {
    "num": 10,
@@ -398,7 +407,8 @@
      "ubat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_4.jpg"
   },
   {
    "num": 11,
@@ -429,7 +439,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_4.jpg"
   },
   {
    "num": 12,
@@ -470,7 +481,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_04_4.jpg"
   }
  ],
  "written_by": "c",
@@ -487,7 +499,41 @@
    "1": {
     "id": "Nadia, aku boleh tanya sesuatu tak?",
     "ko": "Nadia, 나 뭐 하나 물어봐도 돼?",
-    "rd": "나디아, 아꾸 볼레흐 따냐 스수아뚜 딱?"
+    "rd": "나디아, 아꾸 볼레흐 따냐 스수아뚜 딱?",
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

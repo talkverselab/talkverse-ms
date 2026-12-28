@@ -517,7 +517,41 @@
    "6": {
     "id": "Hafiz! Sekarang aku dah tahu semua ceritanya.",
     "ko": "Hafiz! 이제 나 줄거리 다 알아 버렸잖아.",
-    "rd": "하피즈! 스까랑 아꾸 다흐 따후 스무아 쯔리따냐."
+    "rd": "하피즈! 스까랑 아꾸 다흐 따후 스무아 쯔리따냐.",
+    "art": "assets/images/scenes/l2_37_swap_2.jpg"
+   },
+   "1": {
+    "art": "assets/images/scenes/l2_37_swap_1.jpg"
+   },
+   "2": {
+    "art": "assets/images/scenes/l2_37_swap_1.jpg"
+   },
+   "3": {
+    "art": "assets/images/scenes/l2_37_swap_1.jpg"
+   },
+   "4": {
+    "art": "assets/images/scenes/l2_37_swap_2.jpg"
+   },
+   "5": {
+    "art": "assets/images/scenes/l2_37_swap_2.jpg"
+   },
+   "7": {
+    "art": "assets/images/scenes/l2_37_swap_3.jpg"
+   },
+   "8": {
+    "art": "assets/images/scenes/l2_37_swap_3.jpg"
+   },
+   "9": {
+    "art": "assets/images/scenes/l2_37_swap_3.jpg"
+   },
+   "10": {
+    "art": "assets/images/scenes/l2_37_swap_4.jpg"
+   },
+   "11": {
+    "art": "assets/images/scenes/l2_37_swap_4.jpg"
+   },
+   "12": {
+    "art": "assets/images/scenes/l2_37_swap_4.jpg"
    }
   }
  }

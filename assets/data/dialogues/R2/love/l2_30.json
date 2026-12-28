@@ -74,7 +74,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_1.jpg"
   },
   {
    "num": 2,
@@ -110,7 +111,8 @@
      "sesuai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_1.jpg"
   },
   {
    "num": 3,
@@ -146,7 +148,8 @@
      "bandar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_1.jpg"
   },
   {
    "num": 4,
@@ -172,7 +175,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_2.jpg"
   },
   {
    "num": 5,
@@ -218,7 +222,8 @@
      "minggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_2.jpg"
   },
   {
    "num": 6,
@@ -239,7 +244,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_2.jpg"
   },
   {
    "num": 7,
@@ -275,7 +281,8 @@
      "nota",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_3.jpg"
   },
   {
    "num": 8,
@@ -306,7 +313,8 @@
      "satu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_3.jpg"
   },
   {
    "num": 9,
@@ -347,7 +355,8 @@
      "terbang",
      "날다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_3.jpg"
   },
   {
    "num": 10,
@@ -373,7 +382,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_4.jpg"
   },
   {
    "num": 11,
@@ -404,7 +414,8 @@
      "semalam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_4.jpg"
   },
   {
    "num": 12,
@@ -435,7 +446,8 @@
      "nanti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_30_4.jpg"
   }
  ],
  "written_by": "c",
@@ -448,6 +460,43 @@
    "B": "female"
   },
   "scene": "다시 만날 날짜를 정하는 Ayu 와의 채팅",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   }
+  }
  }
 }

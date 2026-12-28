@@ -74,7 +74,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_1.jpg"
   },
   {
    "num": 2,
@@ -115,7 +116,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_1.jpg"
   },
   {
    "num": 3,
@@ -141,7 +143,8 @@
      "tunggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_1.jpg"
   },
   {
    "num": 4,
@@ -177,7 +180,8 @@
      "sikit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_2.jpg"
   },
   {
    "num": 5,
@@ -223,7 +227,8 @@
      "minit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_2.jpg"
   },
   {
    "num": 6,
@@ -254,7 +259,8 @@
      "balas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_2.jpg"
   },
   {
    "num": 7,
@@ -290,7 +296,8 @@
      "sunyi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_3.jpg"
   },
   {
    "num": 8,
@@ -316,7 +323,8 @@
      "belanja",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_3.jpg"
   },
   {
    "num": 9,
@@ -342,7 +350,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_3.jpg"
   },
   {
    "num": 10,
@@ -363,7 +372,8 @@
      "jadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_4.jpg"
   },
   {
    "num": 11,
@@ -399,7 +409,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_4.jpg"
   },
   {
    "num": 12,
@@ -430,7 +441,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_22_4.jpg"
   }
  ],
  "written_by": "c",
@@ -447,7 +459,41 @@
    "2": {
     "id": "Maaf, Ayu. Tadi aku ada kuliah, lepas tu tertidur.",
     "ko": "미안해, Ayu. 수업 듣고 와서 그대로 잠들어 버렸어.",
-    "rd": "마아프, 아유. 따디 아꾸 아다 꿀리아흐, 르빠스 뚜 뜨르띠두르."
+    "rd": "마아프, 아유. 따디 아꾸 아다 꿀리아흐, 르빠스 뚜 뜨르띠두르.",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

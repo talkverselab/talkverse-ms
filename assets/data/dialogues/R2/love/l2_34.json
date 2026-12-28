@@ -94,7 +94,8 @@
      "kampung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_1.jpg"
   },
   {
    "num": 2,
@@ -120,7 +121,8 @@
      "okey",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_1.jpg"
   },
   {
    "num": 3,
@@ -156,7 +158,8 @@
      "palsu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_1.jpg"
   },
   {
    "num": 4,
@@ -192,7 +195,8 @@
      "penjara",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_2.jpg"
   },
   {
    "num": 5,
@@ -233,7 +237,8 @@
      "tengah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_2.jpg"
   },
   {
    "num": 6,
@@ -279,7 +284,8 @@
      "penat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_2.jpg"
   },
   {
    "num": 7,
@@ -325,7 +331,8 @@
      "tengok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_3.jpg"
   },
   {
    "num": 8,
@@ -356,7 +363,8 @@
      "curi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_3.jpg"
   },
   {
    "num": 9,
@@ -397,7 +405,8 @@
      "hati-hati",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_3.jpg"
   },
   {
    "num": 10,
@@ -438,7 +447,8 @@
      "semalam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_4.jpg"
   },
   {
    "num": 11,
@@ -469,7 +479,8 @@
      "betul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_4.jpg"
   },
   {
    "num": 12,
@@ -495,7 +506,8 @@
      "simpan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_34_4.jpg"
   }
  ],
  "written_by": "c",
@@ -512,7 +524,41 @@
    "12": {
     "id": "Awak sendiri yang suruh simpan, Cik Saksi!",
     "ko": "네가 직접 맡겼잖아, 목격자 아가씨!",
-    "rd": "아왁 슨디리 양 수루흐 심빤, 찍 삭시!"
+    "rd": "아왁 슨디리 양 수루흐 심빤, 찍 삭시!",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
    }
   }
  }

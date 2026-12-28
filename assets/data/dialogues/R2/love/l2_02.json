@@ -69,7 +69,8 @@
      "sibuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_1.jpg"
   },
   {
    "num": 3,
@@ -126,7 +128,8 @@
      "kopi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_1.jpg"
   },
   {
    "num": 4,
@@ -157,7 +160,8 @@
      "mahal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_2.jpg"
   },
   {
    "num": 5,
@@ -203,7 +207,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_2.jpg"
   },
   {
    "num": 6,
@@ -239,7 +244,8 @@
      "ajak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_2.jpg"
   },
   {
    "num": 7,
@@ -275,7 +281,8 @@
      "ingat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_3.jpg"
   },
   {
    "num": 8,
@@ -306,7 +313,8 @@
      "barista",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_3.jpg"
   },
   {
    "num": 9,
@@ -337,7 +345,8 @@
      "asli",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_3.jpg"
   },
   {
    "num": 10,
@@ -373,7 +382,8 @@
      "nombor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_4.jpg"
   },
   {
    "num": 11,
@@ -404,7 +414,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_4.jpg"
   },
   {
    "num": 12,
@@ -430,7 +441,8 @@
      "kumis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_02_4.jpg"
   }
  ],
  "written_by": "c",
@@ -447,7 +459,41 @@
    "2": {
     "id": "Tak ganggu pun. Ada apa, Ayu?",
     "ko": "방해 아니야. 무슨 일이야, Ayu?",
-    "rd": "딱 강구 뿐. 아다 아빠, 아유?"
+    "rd": "딱 강구 뿐. 아다 아빠, 아유?",
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }
