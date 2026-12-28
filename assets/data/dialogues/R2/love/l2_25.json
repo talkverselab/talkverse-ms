@@ -462,7 +462,41 @@
    "1": {
     "id": "Amir, tunggu! Jangan jalan laju-laju lah.",
     "ko": "Amir, 기다려! 그렇게 빨리 걷지 마.",
-    "rd": "아미르, 뚱구! 장안 잘란 라주-라주 라흐."
+    "rd": "아미르, 뚱구! 장안 잘란 라주-라주 라흐.",
+    "art": "assets/images/scenes/l2_25_swap_1.jpg"
+   },
+   "2": {
+    "art": "assets/images/scenes/l2_25_swap_1.jpg"
+   },
+   "3": {
+    "art": "assets/images/scenes/l2_25_swap_1.jpg"
+   },
+   "4": {
+    "art": "assets/images/scenes/l2_25_swap_2.jpg"
+   },
+   "5": {
+    "art": "assets/images/scenes/l2_25_swap_2.jpg"
+   },
+   "6": {
+    "art": "assets/images/scenes/l2_25_swap_2.jpg"
+   },
+   "7": {
+    "art": "assets/images/scenes/l2_25_swap_3.jpg"
+   },
+   "8": {
+    "art": "assets/images/scenes/l2_25_swap_3.jpg"
+   },
+   "9": {
+    "art": "assets/images/scenes/l2_25_swap_3.jpg"
+   },
+   "10": {
+    "art": "assets/images/scenes/l2_25_swap_3.jpg"
+   },
+   "11": {
+    "art": "assets/images/scenes/l2_25_swap_4.jpg"
+   },
+   "12": {
+    "art": "assets/images/scenes/l2_25_swap_4.jpg"
    }
   }
  }

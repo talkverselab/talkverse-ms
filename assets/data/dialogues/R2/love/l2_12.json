@@ -64,7 +64,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_1.jpg"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "ayam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_1.jpg"
   },
   {
    "num": 3,
@@ -126,7 +128,8 @@
      "okey",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_1.jpg"
   },
   {
    "num": 4,
@@ -162,7 +165,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_2.jpg"
   },
   {
    "num": 5,
@@ -203,7 +207,8 @@
      "dapur",
      "부엌"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_2.jpg"
   },
   {
    "num": 6,
@@ -244,7 +249,8 @@
      "sakit",
      "아프다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_2.jpg"
   },
   {
    "num": 7,
@@ -275,7 +281,8 @@
      "sangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_3.jpg"
   },
   {
    "num": 8,
@@ -301,7 +308,8 @@
      "tau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_3.jpg"
   },
   {
    "num": 9,
@@ -332,7 +340,8 @@
      "ringan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_3.jpg"
   },
   {
    "num": 10,
@@ -358,7 +367,8 @@
      "bukan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_4.jpg"
   },
   {
    "num": 11,
@@ -389,7 +399,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_4.jpg"
   },
   {
    "num": 12,
@@ -435,7 +446,8 @@
      "tengok",
      "보다"
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_12_4.jpg"
   }
  ],
  "written_by": "c",
@@ -448,6 +460,43 @@
    "B": "female"
   },
   "scene": "Nadia 가 아프다는 말에 죽을 사 들고, 어머니도 계신 집으로 찾아간 대화",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   }
+  }
  }
 }
