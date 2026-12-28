@@ -234,28 +234,28 @@
     "id": "Hai, korang! Ayu, Nadia, Hafiz?",
     "ko": "어, 너희! Ayu, Nadia, Hafiz?",
     "rd": "하이, 꼬랑! 아유, 나디아, 하피즈?",
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_2.jpg"
    },
    "1": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_1.jpg"
    },
    "2": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_1.jpg"
    },
    "3": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_1.jpg"
    },
    "5": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_3.jpg"
    },
    "6": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_3.jpg"
    },
    "7": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_4.jpg"
    },
    "8": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_4.jpg"
    }
   }
  }
